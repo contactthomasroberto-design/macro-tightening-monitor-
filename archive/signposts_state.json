@@ -5,7 +5,7 @@
   "brent_high": false,
   "sahm": false,
   "oat_bund": true,
-  "usdjpy": false,
+  "usdjpy": true,
   "hy": false,
   "ebp": false,
   "vix": false

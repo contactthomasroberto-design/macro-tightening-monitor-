@@ -20,3 +20,26 @@ date,asset,weight,status,overlay,reason,version
 2026-11-20,BNO,0.04,optimal,0,first paper rebalance,0.3.2
 2026-11-20,KMLM,0.003083,optimal,0,first paper rebalance,0.3.2
 2026-11-20,UUP,0.059621,optimal,0,first paper rebalance,0.3.2
+2026-12-14,SPY,0.240353,optimal,0,weekly rebalance,0.4.0
+2026-12-14,VGK,0.068738,optimal,0,weekly rebalance,0.4.0
+2026-12-14,EWJ,0.033859,optimal,0,weekly rebalance,0.4.0
+2026-12-14,INDA,0.011846,optimal,0,weekly rebalance,0.4.0
+2026-12-14,EWT,0.01303,optimal,0,weekly rebalance,0.4.0
+2026-12-14,EWY,0.009151,optimal,0,weekly rebalance,0.4.0
+2026-12-14,EWZ,0.006407,optimal,0,weekly rebalance,0.4.0
+2026-12-14,EEM,0.04173,optimal,0,weekly rebalance,0.4.0
+2026-12-14,XLE,0.053757,optimal,0,weekly rebalance,0.4.0
+2026-12-14,XLV,0.06,optimal,0,weekly rebalance,0.4.0
+2026-12-14,HYNIX,0.015776,optimal,0,weekly rebalance,0.4.0
+2026-12-14,SAMSUNG,0.016881,optimal,0,weekly rebalance,0.4.0
+2026-12-14,MU,0.030281,optimal,0,weekly rebalance,0.4.0
+2026-12-14,TSM,0.00721,optimal,0,weekly rebalance,0.4.0
+2026-12-14,NVDA,-0.024448,optimal,0,weekly rebalance,0.4.0
+2026-12-14,ASML,0.0043,optimal,0,weekly rebalance,0.4.0
+2026-12-14,AGG,0.290707,optimal,0,weekly rebalance,0.4.0
+2026-12-14,SLV,-0.03,optimal,0,weekly rebalance,0.4.0
+2026-12-14,CPER,0.003001,optimal,0,weekly rebalance,0.4.0
+2026-12-14,BNO,0.04,optimal,0,weekly rebalance,0.4.0
+2026-12-14,VNQ,0.028703,optimal,0,weekly rebalance,0.4.0
+2026-12-14,KMLM,0.003015,optimal,0,weekly rebalance,0.4.0
+2026-12-14,UUP,0.075702,optimal,0,weekly rebalance,0.4.0

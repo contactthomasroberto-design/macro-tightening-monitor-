@@ -1,0 +1,24 @@
+asset,name,sleeve,target,current,trade,in_house
+AGG,US aggregate bonds,bond,0.29071,0.29071,0.0,False
+SPY,US equities (S&P 500),equity,0.24035,0.24035,0.0,False
+UUP,US dollar index (long),fx,0.0757,0.0757,0.0,False
+VGK,European equities,equity,0.06874,0.06874,0.0,False
+XLV,US health-care sector,sector,0.06,0.06,0.0,False
+XLE,US energy sector,sector,0.05376,0.05376,0.0,False
+EEM,Emerging-market equities (broad),equity,0.04173,0.04173,0.0,False
+BNO,Brent crude oil,real,0.04,0.04,0.0,False
+EWJ,Japanese equities,equity,0.03386,0.03386,0.0,False
+MU,Micron Technology,semis,0.03028,0.03028,0.0,False
+SLV,Silver,real,-0.03,-0.03,0.0,False
+VNQ,US real estate (REITs),real,0.0287,0.0287,0.0,False
+NVDA,NVIDIA,semis,-0.02445,-0.02445,0.0,False
+SAMSUNG,Samsung Electronics,semis,0.01688,0.01688,0.0,False
+HYNIX,SK Hynix,semis,0.01578,0.01578,0.0,False
+EWT,Taiwanese equities,equity,0.01303,0.01303,0.0,False
+INDA,Indian equities,equity,0.01185,0.01185,0.0,False
+EWY,Korean equities,equity,0.00915,0.00915,0.0,False
+TSM,TSMC (ADR),semis,0.00721,0.00721,0.0,False
+EWZ,Brazilian equities,equity,0.00641,0.00641,0.0,False
+ASML,ASML,semis,0.0043,0.0043,0.0,False
+KMLM,Managed futures (KFA Mount Lucas),alt,0.00301,0.00301,0.0,False
+CPER,Copper,real,0.003,0.003,0.0,False

@@ -1,19 +1,15 @@
 # Régime macro mondial et facteurs (calcul GitHub)
 
-*`macro-strategist` — 21/11/2026 02:59 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`macro-strategist` — 14/12/2026 15:33 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
-**En bref** : Régime growth down, inflation down ; recession -0.69, inflation +0.54, stress -0.29
+**En bref** : Régime growth up, inflation up ; recession -0.55, inflation +0.68, stress -0.16
 
-- Régime croissance/inflation : **growth down, inflation down** depuis 09/2026.
-- Facteurs macro du modèle (−1 à +1) : recession -0.69, inflation +0.54, stress -0.29.
-- Variation sur 3 mois : recession -0.11, inflation +0.68, stress +0.25.
-- 10 ans US : 5.04% (-0.11 sur un mois, au 19/11).
-- 10 ans réel : 2.88% (+0.08 sur un mois, au 19/11).
-- pente 10-2 ans : 0.29pt (-0.04 sur un mois, au 20/11).
-- spread HY : 3.52pt (+0.19 sur un mois, au 19/11).
-- VIX : 28.44 (+11.13 sur un mois, au 19/11).
-- dollar large : 122.65 (+1.21 sur un mois, au 13/11).
-
-**À surveiller / à débattre**
-
-- VIX à 28 : régime de stress, surveiller les corrélations actions-obligations.
+- Régime croissance/inflation : **growth up, inflation up** depuis 11/2026.
+- Facteurs macro du modèle (−1 à +1) : recession -0.55, inflation +0.68, stress -0.16.
+- Variation sur 3 mois : recession +0.06, inflation +1.20, stress +0.37.
+- 10 ans US : 4.93% (+0.07 sur un mois, au 10/12).
+- 10 ans réel : 2.80% (+0.17 sur un mois, au 10/12).
+- pente 10-2 ans : 0.14pt (-0.18 sur un mois, au 11/12).
+- spread HY : 3.80pt (+0.50 sur un mois, au 11/12).
+- VIX : 23.25 (+5.76 sur un mois, au 11/12).
+- dollar large : 124.59 (+3.22 sur un mois, au 04/12).

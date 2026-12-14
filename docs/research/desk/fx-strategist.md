@@ -1,28 +1,28 @@
 # Changes (calcul GitHub)
 
-*`fx-strategist` — 21/11/2026 02:59 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`fx-strategist` — 14/12/2026 15:33 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
-**En bref** : Préféré : US dollar index (long) (+0.2 pt/an) ; le moins attractif : Japanese yen (-0.5 pt/an).
+**En bref** : Préféré : US dollar index (long) (+0.3 pt/an) ; le moins attractif : Swiss franc (-0.5 pt/an).
 
-- US dollar index (long) : 1 mois +2,5 %, 12 mois +7,8 %, -0 % du plus haut, vol 5 % ; familles trend +0.8, macro -0.2, regime +0.2, value -1.0, carry +0.8, house +0.2 → **positive** (accord 67 %) ; vues publiées +0.2 (2) ; poids +6,2 % (+6,2 % vs 60/40).
-- Euro : 1 mois -2,1 %, 12 mois -4,0 %, -8 % du plus haut, vol 5 % ; familles trend -0.3, macro +0.1, regime -0.2, value +0.3, carry -0.8, house -1.0 → **negative** (accord 67 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
-- Swiss franc : 1 mois -2,3 %, 12 mois -4,6 %, -10 % du plus haut, vol 6 % ; familles trend -0.4, macro -0.1, regime +0.0, value -0.3 → **negative** (accord 75 %) ; vues publiées +0.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
-- Japanese yen : 1 mois -1,0 %, 12 mois -0,8 %, -4 % du plus haut, vol 8 % ; familles trend -0.1, macro -0.3, regime -0.5, value +1.0, carry -0.9, house -1.0 → **negative** (accord 83 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- US dollar index (long) : 1 mois +3,0 %, 12 mois +12,1 %, +0 % du plus haut, vol 5 % ; familles trend +0.9, macro -0.2, regime +0.2, value -1.0, carry +0.8, house +0.2 → **positive** (accord 67 %) ; vues publiées +0.2 (2) ; poids +7,6 % (+7,6 % vs 60/40).
+- Japanese yen : 1 mois -1,1 %, 12 mois -4,0 %, -6 % du plus haut, vol 6 % ; familles trend -0.1, macro -0.2, regime +0.3, value +1.0, carry -0.9, house -1.0 → **negative** (accord 67 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- Euro : 1 mois -2,7 %, 12 mois -7,6 %, -10 % du plus haut, vol 6 % ; familles trend -0.8, macro +0.0, regime -0.4, value +0.3, carry -0.8, house -1.0 → **negative** (accord 67 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- Swiss franc : 1 mois -3,7 %, 12 mois -8,6 %, -12 % du plus haut, vol 7 % ; familles trend -0.7, macro -0.1, regime -0.2, value -0.3 → **negative** (accord 100 %) ; vues publiées +0.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
-- DXY : 104 (+2 sur un mois, z +1.3 ; percentile 5 ans 64 %).
-- broad dollar : 123 (+1 sur un mois, z +0.4 ; percentile 5 ans 75 %).
-- EUR/USD : 1.10 (-0.03 sur un mois, z -1.4 ; percentile 5 ans 53 %).
-- USD/JPY : 160 (+2 sur un mois, z +0.3 ; percentile 5 ans 95 %).
-- USD/KRW : 1,335 (+9 sur un mois, z +0.3 ; percentile 5 ans 40 %).
-- US-euro 2Y differential : 1.63 (-0.13 sur un mois, z -0.7 ; percentile 5 ans 32 %).
-- US-Japan 2Y differential : 2.91 (+0.03 sur un mois, z +0.4 ; percentile 5 ans 35 %).
-- EUR futures: leveraged net : -76,587 (-7,747 sur un mois, z -0.3 ; percentile 5 ans 1 %).
-- JPY futures: leveraged net : -23,790 (-900 sur un mois, z -0.1 ; percentile 5 ans 74 %).
-- Valeur relative candidate : long US dollar index (long) / short Japanese yen — écart de vues +0.7 pt/an, corrélation 1 an -0.68, ratio à z +1.8 sur un an (le marché a déjà joué l'écart).
+- DXY : 106 (+3 sur un mois, z +1.5 ; percentile 5 ans 83 %).
+- broad dollar : 125 (+3 sur un mois, z +1.7 ; percentile 5 ans 87 %).
+- EUR/USD : 1.07 (-0.03 sur un mois, z -1.5 ; percentile 5 ans 30 %).
+- USD/JPY : 162 (+2 sur un mois, z +0.4 ; percentile 5 ans 98 %).
+- USD/KRW : 1,324 (-10 sur un mois, z -0.3 ; percentile 5 ans 32 %).
+- US-euro 2Y differential : 1.81 (+0.18 sur un mois, z +1.0 ; percentile 5 ans 49 %).
+- US-Japan 2Y differential : 2.96 (+0.18 sur un mois, z +1.0 ; percentile 5 ans 37 %).
+- EUR futures: leveraged net : -81,580 (-9,904 sur un mois, z -0.4 ; percentile 5 ans 0 %).
+- JPY futures: leveraged net : -644 (+16,211 sur un mois, z +0.6 ; percentile 5 ans 91 %).
+- Valeur relative candidate : long US dollar index (long) / short Swiss franc — écart de vues +0.8 pt/an, corrélation 1 an -0.86, ratio à z +2.7 sur un an (le marché a déjà joué l'écart).
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| UUP | US dollar index (long) | +2.5% | +6.0% | +7.8% | -0.0% | +5.0% | +0.2 | positive | +66.7% | +0.2 | 2 | +6.2% | +6.2% | +5% | +1.21 | +100% | -0.03 | -0.07 | -0.03 |
-| FXE | Euro | -2.1% | -5.9% | -4.0% | -8.3% | +4.8% | -0.2 | negative | +66.7% | -1.0 | 1 | +0.0% | +0.0% | -2% | -1.28 | +68% | +0.03 | +0.06 | +0.12 |
-| FXF | Swiss franc | -2.3% | -4.7% | -4.6% | -9.7% | +6.1% | -0.4 | negative | +75.0% | +0.0 | 1 | +0.0% | +0.0% | -2% | -1.14 | +66% | -0.06 | -0.11 | +0.10 |
-| FXY | Japanese yen | -1.0% | +0.4% | -0.8% | -4.2% | +7.9% | -0.5 | negative | +83.3% | -1.0 | 1 | +0.0% | +0.0% | -0% | -0.32 | +10% | -0.07 | -0.11 | +0.03 |
+| UUP | US dollar index (long) | +3.0% | +6.7% | +12.1% | +0.0% | +5.5% | +0.3 | positive | +66.7% | +0.2 | 2 | +7.6% | +7.6% | +9% | +1.43 | +100% | -0.03 | -0.07 | +0.06 |
+| FXY | Japanese yen | -1.1% | -3.6% | -4.0% | -6.2% | +5.7% | -0.3 | negative | +66.7% | -1.0 | 1 | +0.0% | +0.0% | -3% | -0.33 | +2% | -0.07 | -0.12 | -0.15 |
+| FXE | Euro | -2.7% | -6.1% | -7.6% | -10.0% | +5.6% | -0.4 | negative | +66.7% | -1.0 | 1 | +0.0% | +0.0% | -5% | -1.53 | +60% | +0.02 | +0.06 | +0.01 |
+| FXF | Swiss franc | -3.7% | -5.0% | -8.6% | -12.5% | +7.1% | -0.5 | negative | +100.0% | +0.0 | 1 | +0.0% | +0.0% | -5% | -1.67 | +55% | -0.05 | -0.11 | +0.08 |

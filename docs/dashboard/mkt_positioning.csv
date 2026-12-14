@@ -1,0 +1,8 @@
+série,id,reference date (Tue),net,4w change,percentile (3y),flag
+"Leveraged funds, 10Y Treasury (10Y equiv., contracts)",TFF_UST10_LEV,2026-12-08,-2617385.0,-316058.0,0.0,crowded short
+"Asset managers, 10Y Treasury (10Y equiv., contracts)",TFF_UST10_AM,2026-12-08,3224985.0,71224.0,98.06452,crowded long
+"Leveraged funds, 3M SOFR (10Y equiv., contracts)",TFF_SOFR3M_LEV,2026-12-08,-842878.57143,119990.71429,15.48387,
+"Leveraged funds, E-mini S&P 500 (USD bn)",TFF_ES_LEV,2026-12-08,-83.0493,30.91536,79.35484,
+"Asset managers, E-mini S&P 500 (USD bn)",TFF_ES_AM,2026-12-08,337.41104,-6.34435,78.06452,
+"Leveraged funds, euro FX (USD bn)",TFF_EUR_LEV,2026-12-08,-11.08617,-1.0314,0.0,crowded short
+"Leveraged funds, yen (USD bn)",TFF_JPY_LEV,2026-12-08,-0.05021,1.2834,84.51613,

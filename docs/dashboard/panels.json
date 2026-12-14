@@ -1,0 +1,219 @@
+{
+ "as_of": "2026-12-14",
+ "generated": "2026-12-14T15:33:42+00:00",
+ "panels": [
+  {
+   "section": "Portefeuille",
+   "id": "pf_views",
+   "title": "Vues par famille de signaux (rendement attendu annualisé)",
+   "kind": "table",
+   "note": "Black-Litterman : chaque famille (tendance, macro, régime, valeur, carry, news, comité…) donne une vue par instrument."
+  },
+  {
+   "section": "Portefeuille",
+   "id": "pf_risk_budget",
+   "title": "Budget de risque par classe d'actifs",
+   "kind": "table",
+   "note": "Part du risque ex ante et réalisée sur 3 ans."
+  },
+  {
+   "section": "Portefeuille",
+   "id": "pf_performance",
+   "title": "Performance par période",
+   "kind": "table",
+   "note": "Modèle (backtest), 60/40 et livre papier.",
+   "fmt": "pct"
+  },
+  {
+   "section": "Portefeuille",
+   "id": "pf_calendar",
+   "title": "Rendements mensuels du modèle",
+   "kind": "table",
+   "note": "",
+   "fmt": "pct"
+  },
+  {
+   "section": "Portefeuille",
+   "id": "pf_episodes",
+   "title": "Le portefeuille actuel dans les crises passées",
+   "kind": "table",
+   "note": "",
+   "fmt": "pct"
+  },
+  {
+   "section": "Portefeuille",
+   "id": "pf_forward_stress",
+   "title": "Stress prospectifs",
+   "kind": "table",
+   "note": ""
+  },
+  {
+   "section": "Portefeuille",
+   "id": "pf_fund_benchmarks",
+   "title": "Le modèle face aux fonds alternatifs",
+   "kind": "table",
+   "note": "CTA, parité de risque, multi-stratégie, hedge funds."
+  },
+  {
+   "section": "Portefeuille",
+   "id": "pf_style",
+   "title": "Expositions de style (régression)",
+   "kind": "table",
+   "note": ""
+  },
+  {
+   "section": "Portefeuille",
+   "id": "pf_liquidity",
+   "title": "Liquidité des positions",
+   "kind": "table",
+   "note": ""
+  },
+  {
+   "section": "Portefeuille",
+   "id": "pf_tests",
+   "title": "Hypothèses pré-enregistrées du modèle",
+   "kind": "table",
+   "note": ""
+  },
+  {
+   "section": "Portefeuille",
+   "id": "pf_hedge",
+   "title": "Couverture optionnelle",
+   "kind": "kpis",
+   "note": ""
+  },
+  {
+   "section": "Macro",
+   "id": "mac_kpis",
+   "title": "Croissance, inflation, récession",
+   "kind": "kpis",
+   "note": ""
+  },
+  {
+   "section": "Macro",
+   "id": "mac_infl",
+   "title": "Inflation US, glissement annuel (%)",
+   "kind": "line",
+   "note": ""
+  },
+  {
+   "section": "Macro",
+   "id": "mac_infl_mom",
+   "title": "Dynamique de l'inflation US (taux annualisés, %)",
+   "kind": "line",
+   "note": ""
+  },
+  {
+   "section": "Macro",
+   "id": "mac_ea_infl",
+   "title": "Inflation zone euro (%)",
+   "kind": "line",
+   "note": ""
+  },
+  {
+   "section": "Macro",
+   "id": "mac_nowcast",
+   "title": "Nowcast du PIB US et ses nouvelles",
+   "kind": "table",
+   "note": ""
+  },
+  {
+   "section": "Macro",
+   "id": "mac_recession",
+   "title": "Probabilité de récession à 12 mois (hors échantillon)",
+   "kind": "line",
+   "note": ""
+  },
+  {
+   "section": "Macro",
+   "id": "mac_leading",
+   "title": "Indicateurs avancés de récession",
+   "kind": "table",
+   "note": ""
+  },
+  {
+   "section": "Macro",
+   "id": "mac_policy",
+   "title": "Fed : taux directeur, inflation et chômage (%)",
+   "kind": "line",
+   "note": ""
+  },
+  {
+   "section": "Macro",
+   "id": "mac_regimes",
+   "title": "Régime macro US (croissance et inflation, %)",
+   "kind": "line",
+   "note": ""
+  },
+  {
+   "section": "Macro",
+   "id": "mac_scenarios",
+   "title": "Scénarios macro et leurs poids",
+   "kind": "table",
+   "note": ""
+  },
+  {
+   "section": "Marchés",
+   "id": "mkt_kpis",
+   "title": "État des marchés",
+   "kind": "kpis",
+   "note": ""
+  },
+  {
+   "section": "Marchés",
+   "id": "mkt_dashboard",
+   "title": "Tableau des marchés",
+   "kind": "table",
+   "note": "Variations en points de base pour les taux, en % pour le reste ; percentiles sur 10 ans."
+  },
+  {
+   "section": "Marchés",
+   "id": "mkt_stress",
+   "title": "Indice de stress financier",
+   "kind": "line",
+   "note": ""
+  },
+  {
+   "section": "Marchés",
+   "id": "mkt_corr",
+   "title": "Corrélations entre classes d'actifs",
+   "kind": "table",
+   "note": ""
+  },
+  {
+   "section": "Marchés",
+   "id": "mkt_yields",
+   "title": "Courbe des taux US (%)",
+   "kind": "line",
+   "note": ""
+  },
+  {
+   "section": "Marchés",
+   "id": "mkt_spreads",
+   "title": "Pentes de la courbe US (points de %)",
+   "kind": "line",
+   "note": ""
+  },
+  {
+   "section": "Marchés",
+   "id": "mkt_positioning",
+   "title": "Positionnement des spéculateurs (CFTC)",
+   "kind": "table",
+   "note": ""
+  },
+  {
+   "section": "Marchés",
+   "id": "mkt_forecast_book",
+   "title": "Carnet de prévisions à 13 semaines",
+   "kind": "table",
+   "note": ""
+  },
+  {
+   "section": "Marchés",
+   "id": "mkt_stress_episodes",
+   "title": "Épisodes de stress historiques",
+   "kind": "table",
+   "note": ""
+  }
+ ]
+}

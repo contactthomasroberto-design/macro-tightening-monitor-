@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-14",
+ "mode": "séance courte",
+ "analysts": [
+  "us-equity-analyst",
+  "rates-credit-analyst",
+  "energy-commodities-analyst",
+  "metals-analyst",
+  "cta-trend-strategist"
+ ],
+ "always": [
+  "chief-investment-officer",
+  "risk-manager"
+ ],
+ "quants": [],
+ "debates": 2,
+ "strategy_review": false
+}

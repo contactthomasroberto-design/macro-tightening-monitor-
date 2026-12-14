@@ -1,39 +1,36 @@
 # Europe : actions, euro, franc, obligations (calcul GitHub)
 
-*`europe-analyst` — 21/11/2026 02:59 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`europe-analyst` — 14/12/2026 15:33 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
-**En bref** : Préféré : European equities (+1.1 pt/an) ; le moins attractif : Swiss franc (-0.4 pt/an). 1 désaccord(s) avec les vues publiées.
+**En bref** : Préféré : European equities (+0.3 pt/an) ; le moins attractif : Swiss franc (-0.5 pt/an). 1 désaccord(s) avec les vues publiées.
 
-- European equities : 1 mois -4,8 %, 12 mois +9,3 %, -11 % du plus haut, vol 16 % ; familles trend +0.6, macro +0.5, regime +0.2, value -0.5, house +0.1 → **positive** (accord 80 %) ; vues publiées +0.1 (4) ; poids +8,8 % (-0,2 % vs 60/40).
-- Euro : 1 mois -2,1 %, 12 mois -4,0 %, -8 % du plus haut, vol 5 % ; familles trend -0.3, macro +0.1, regime -0.2, value +0.3, carry -0.8, house -1.0 → **negative** (accord 67 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
-- International government bonds (unhedged) : 1 mois -1,3 %, 12 mois -3,2 %, -7 % du plus haut, vol 7 % ; familles trend -0.3, macro -0.2, regime -0.3, house +0.5 → **negative** (accord 75 %) ; vues publiées +0.5 (2) ; poids +0,0 % (+0,0 % vs 60/40).
-- Swiss franc : 1 mois -2,3 %, 12 mois -4,6 %, -10 % du plus haut, vol 6 % ; familles trend -0.4, macro -0.1, regime +0.0, value -0.3 → **negative** (accord 75 %) ; vues publiées +0.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- European equities : 1 mois -5,2 %, 12 mois +5,0 %, -9 % du plus haut, vol 18 % ; familles trend +0.1, macro +0.3, regime +0.1, value -0.5, house +0.1 → **positive** (accord 80 %) ; vues publiées +0.1 (4) ; poids +6,9 % (-2,1 % vs 60/40).
+- International government bonds (unhedged) : 1 mois -0,4 %, 12 mois -4,5 %, -7 % du plus haut, vol 7 % ; familles trend -0.5, macro -0.2, regime +0.0, house +0.5 → **negative** (accord 50 %) ; vues publiées +0.5 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- Euro : 1 mois -2,7 %, 12 mois -7,6 %, -10 % du plus haut, vol 6 % ; familles trend -0.8, macro +0.0, regime -0.4, value +0.3, carry -0.8, house -1.0 → **negative** (accord 67 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- Swiss franc : 1 mois -3,7 %, 12 mois -8,6 %, -12 % du plus haut, vol 7 % ; familles trend -0.7, macro -0.1, regime -0.2, value -0.3 → **negative** (accord 100 %) ; vues publiées +0.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
-- Euro Stoxx 50 : 5,942 (-145 sur un mois, z -1.0 ; percentile 5 ans 87 %).
-- EUR/USD : 1.10 (-0.03 sur un mois, z -1.4 ; percentile 5 ans 53 %).
-- HICP : +4,0 % sur un an (précédent +3,8 %, au 10/2026).
-- HICP core : +2,6 % sur un an (précédent +2,5 %, au 10/2026).
-- HICP services : +3,3 % sur un an (précédent +3,2 %, au 10/2026).
-- unemployment : 6.60 (+0.10 sur un mois, z +1.4 ; percentile 5 ans 73 %).
+- Euro Stoxx 50 : 6,102 (-285 sur un mois, z -1.6 ; percentile 5 ans 90 %).
+- EUR/USD : 1.07 (-0.03 sur un mois, z -1.5 ; percentile 5 ans 30 %).
+- HICP : +3,7 % sur un an (précédent +4,0 %, au 11/2026).
+- HICP core : +2,4 % sur un an (précédent +2,6 %, au 11/2026).
+- HICP services : +3,1 % sur un an (précédent +3,3 %, au 11/2026).
+- unemployment : 6.60 (+0.00 sur un mois, z +0.0 ; percentile 5 ans 75 %).
 - ECB deposit rate : 2.50 (+0.00 sur un mois, z +0.3 ; percentile 5 ans 61 %).
-- euro 2Y AAA : 3.13 (+0.10 sur un mois, z +0.5 ; percentile 5 ans 97 %).
-- Bund 10Y (moyenne mensuelle BCE) : 3.42 (-0.06 sur un mois, z -0.5 ; percentile 5 ans 98 %).
-- BTP-Bund spread (moyenne mensuelle BCE) : 1.26 (+0.37 sur un mois, z +3.6 ; percentile 5 ans 40 %) ⚠.
-- OAT-Bund spread (moyenne mensuelle BCE) : 1.47 (+0.51 sur un mois, z +4.9 ; percentile 5 ans 100 %) ⚠.
-- Bono-Bund spread (moyenne mensuelle BCE) : 0.65 (+0.20 sur un mois, z +3.9 ; percentile 5 ans 32 %) ⚠.
-- EUR futures: leveraged funds net : -76,587 (-7,747 sur un mois, z -0.3 ; percentile 5 ans 1 %).
-- Valeur relative candidate : long European equities / short Swiss franc — écart de vues +1.5 pt/an, corrélation 1 an +0.47, ratio à z +0.2 sur un an .
+- euro 2Y AAA : 2.92 (-0.15 sur un mois, z -0.8 ; percentile 5 ans 83 %).
+- Bund 10Y (moyenne mensuelle BCE) : 3.29 (-0.12 sur un mois, z -0.9 ; percentile 5 ans 97 %).
+- BTP-Bund spread (moyenne mensuelle BCE) : 1.20 (-0.06 sur un mois, z -0.4 ; percentile 5 ans 38 %).
+- OAT-Bund spread (moyenne mensuelle BCE) : 1.52 (+0.04 sur un mois, z +0.2 ; percentile 5 ans 100 %).
+- Bono-Bund spread (moyenne mensuelle BCE) : 0.59 (-0.06 sur un mois, z -0.8 ; percentile 5 ans 25 %).
+- EUR futures: leveraged funds net : -81,580 (-9,904 sur un mois, z -0.4 ; percentile 5 ans 0 %).
+- Valeur relative candidate : long European equities / short Swiss franc — écart de vues +0.8 pt/an, corrélation 1 an +0.46, ratio à z +1.0 sur un an .
 
 **À surveiller / à débattre**
 
 - International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- Mouvement anormal : BTP-Bund spread (moyenne mensuelle BCE) : 1.26 (+0.37 sur un mois, z +3.6 ; percentile 5 ans 40 %) ⚠.
-- Mouvement anormal : OAT-Bund spread (moyenne mensuelle BCE) : 1.47 (+0.51 sur un mois, z +4.9 ; percentile 5 ans 100 %) ⚠.
-- Mouvement anormal : Bono-Bund spread (moyenne mensuelle BCE) : 0.65 (+0.20 sur un mois, z +3.9 ; percentile 5 ans 32 %) ⚠.
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| VGK | European equities | -4.8% | -11.1% | +9.3% | -11.1% | +16.1% | +1.1 | positive | +80.0% | +0.1 | 4 | +8.8% | -0.2% | +13% | -1.58 | +84% | +0.71 | +0.70 | +0.01 |
-| FXE | Euro | -2.1% | -5.9% | -4.0% | -8.3% | +4.8% | -0.2 | negative | +66.7% | -1.0 | 1 | +0.0% | +0.0% | -2% | -1.28 | +68% | +0.03 | +0.06 | +0.12 |
-| BWX | International government bonds (unhedged) | -1.3% | -3.7% | -3.2% | -7.0% | +7.0% | -0.3 | negative | +75.0% | +0.5 | 2 | +0.0% | +0.0% | -2% | -0.66 | +37% | +0.05 | +0.10 | +0.08 |
-| FXF | Swiss franc | -2.3% | -4.7% | -4.6% | -9.7% | +6.1% | -0.4 | negative | +75.0% | +0.0 | 1 | +0.0% | +0.0% | -2% | -1.14 | +66% | -0.06 | -0.11 | +0.10 |
+| VGK | European equities | -5.2% | -4.7% | +5.0% | -9.4% | +17.8% | +0.3 | positive | +80.0% | +0.1 | 4 | +6.9% | -2.1% | +10% | -1.66 | +84% | +0.70 | +0.71 | +0.02 |
+| BWX | International government bonds (unhedged) | -0.4% | -1.6% | -4.5% | -7.2% | +6.8% | -0.3 | negative | +50.0% | +0.5 | 1 | +0.0% | +0.0% | -4% | -0.21 | +35% | +0.05 | +0.10 | +0.00 |
+| FXE | Euro | -2.7% | -6.1% | -7.6% | -10.0% | +5.6% | -0.4 | negative | +66.7% | -1.0 | 1 | +0.0% | +0.0% | -5% | -1.53 | +60% | +0.02 | +0.06 | +0.01 |
+| FXF | Swiss franc | -3.7% | -5.0% | -8.6% | -12.5% | +7.1% | -0.5 | negative | +100.0% | +0.0 | 1 | +0.0% | +0.0% | -5% | -1.67 | +55% | -0.05 | -0.11 | +0.08 |

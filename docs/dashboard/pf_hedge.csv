@@ -1,0 +1,4 @@
+label,value,fmt,note
+Part couverte de l'actif,0.147218,pct,puts sur actions
+Prime (% de l'actif),0.001425,pct,
+VIX,23.25,num,
