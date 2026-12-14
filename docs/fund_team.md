@@ -107,3 +107,19 @@ Claude ne sert qu'à ce que le code ne sait pas faire : lire les publications, �
   Les autres jours : 2 débats au plus, pas de revue de stratégie.
 - **Modèle léger pour l'équipe** : chaque agent de .claude/agents/ tourne sur un modèle plus léger
   (`model: sonnet`), sauf le CIO, qui garde le modèle de la séance.
+
+## Stratégies et véhicules de hedge fund (depuis le 14/12/2026, portefeuille 0.4.0)
+
+- **TREND**, le CTA maison : global trend sur 17 marchés (actions, obligations, matières premières, devises),
+  signal = moyenne des signes des rendements à 1, 3 et 12 mois, taille inverse à la volatilité, cible 10 %.
+- **CRISIS**, la protection en baisse : court actions et long Treasuries, or et dollar quand le S&P 500 est sous
+  sa moyenne de 10 mois ou que la volatilité est dans son quintile haut ; sinon une petite poche Treasuries et or.
+- **Véhicules** : managed futures (DBMF, KMLM, CTA, WTMF), protection (TAIL, VIXM, BTAL, overlay de puts),
+  stratégies de hedge funds (QAI, MNA, RPAR). Poche alternative jusqu'à 35 % du livre.
+- Ces stratégies sont des instruments comme les autres : signaux, décisions du comité, optimiseur, risque, desk.
+- **Trois nouveaux membres** : stratégiste global trend (CTA), stratégiste volatilité et protection, analyste
+  stratégies de hedge funds. Au moins l'un d'eux siège chaque soir.
+- **Labo des stratégies** (scripts/strategy_lab.py, mercredi et samedi avec le labo quant) : chaque stratégie
+  seule, les grandes baisses du S&P 500, et le livre avec et sans elles (H57 à H59).
+- Chaque note suit la section « Expression et dimensionnement » de docs/research/STANDARDS.md : véhicule, taille
+  en risque, asymétrie, positionnement, sortie.

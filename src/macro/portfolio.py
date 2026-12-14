@@ -43,6 +43,7 @@ import pandas as pd
 import yaml
 from scipy import stats
 
+from macro import strategies
 from macro.config import ROOT
 
 PATH = ROOT / "config" / "portfolio.yaml"
@@ -62,7 +63,7 @@ def load_config(path=PATH) -> dict:
 # ------------------------------------------------------------------ data
 def usd_prices(get: Callable[[str], pd.Series | None], cfg: dict) -> pd.DataFrame:
     """Daily USD prices for the universe and the benchmark building blocks."""
-    ids = list(cfg["universe"]) + ["ACWI", "AGG", "SPY", "EFA", "EEM"]
+    ids = [a for a, v in cfg["universe"].items() if not v.get("synthetic")] + ["ACWI", "AGG", "SPY", "EFA", "EEM"]
     out = {}
     for i in dict.fromkeys(ids):
         s = get(i)
@@ -79,7 +80,10 @@ def usd_prices(get: Callable[[str], pd.Series | None], cfg: dict) -> pd.DataFram
                 continue
             s = s / fx.dropna().reindex(s.index, method="ffill")
         out[i] = s
-    return pd.DataFrame(out).sort_index()
+    px = pd.DataFrame(out).sort_index()
+    for sid, nav in strategies.build(px, cfg.get("strategies") or {}).items():
+        px[sid] = nav  # in-house strategies: NAVs computed point in time from the prices above
+    return px
 
 
 def weekly_returns(px: pd.DataFrame, cash_yield: pd.Series | None = None) -> pd.DataFrame:

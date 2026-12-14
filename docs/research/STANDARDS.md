@@ -29,7 +29,16 @@ La longueur ne remplace pas la matière : chaque paragraphe apporte un fait, un 
 7. **Les risques et ce qui nous ferait changer d'avis** : des seuils précis (un niveau, une statistique).
 8. **L'implication pour le portefeuille** : comparer avec nos poids et nos signaux actuels (desk, section
    « 1 bis » du rapport). Sommes-nous bien positionnés, en avance ou en retard ?
-9. **Propositions** (bloc YAML, obligatoire) : ce que le comité doit trancher.
+9. **Expression et dimensionnement** (comme un gérant de hedge fund) :
+   - le **véhicule** : ETF directionnel, paire (long/short), stratégie maison (TREND, CRISIS), véhicule alternatif
+     (managed futures, anti-beta, volatilité, arbitrage) ou couverture optionnelle (overlay de puts) ; pourquoi
+     celui-là plutôt qu'un autre (coût, liquidité, convexité, corrélation au livre) ;
+   - la **taille en risque** : contribution à la volatilité du livre, perte dans le scénario baissier, part du
+     budget de risque ; jamais une taille en nominal seul ;
+   - l'**asymétrie** : gain attendu contre perte attendue, et ce que coûte d'avoir tort ;
+   - le **positionnement** : la position est-elle encombrée (CFTC, CTA, flux, consensus) ?
+   - la **sortie** : le niveau ou l'événement qui invalide la thèse, et l'horizon au-delà duquel on la ferme.
+10. **Propositions** (bloc YAML, obligatoire) : ce que le comité doit trancher.
    ```yaml
    proposals:
      - ticker: EWJ            # instrument de config/portfolio.yaml
@@ -39,9 +48,20 @@ La longueur ne remplace pas la matière : chaque paragraphe apporte un fait, un 
        probability: 0.62
        rationale: "BoJ, gouvernance, flux étrangers ; voir sections 4 et 6"
    ```
-10. **Vues publiées** (bloc YAML `views:`) : seulement des positions explicites d'institutions identifiables,
+11. **Vues publiées** (bloc YAML `views:`) : seulement des positions explicites d'institutions identifiables,
     datées de moins de 30 jours, avec le lien.
-11. **Sources** : la liste des liens datés.
+12. **Sources** : la liste des liens datés.
+
+## Stratégies et véhicules disponibles
+Le livre peut tenir, en plus des marchés directionnels :
+- **TREND**, le CTA maison (global trend, 17 marchés, cible de volatilité 10 %) et les fonds de managed futures
+  DBMF, KMLM, CTA, WTMF ;
+- **CRISIS**, la protection en baisse maison (court actions, long Treasuries, or et dollar en marché baissier),
+  TAIL (Treasuries et puts), VIXM (volatilité longue), BTAL (anti-beta market neutral) et l'overlay de puts du
+  modèle ;
+- des stratégies de hedge funds liquides : QAI (multi-stratégie), MNA (arbitrage de fusions), RPAR (risk parity).
+Une proposition peut porter sur n'importe lequel de ces tickers : adoptée, elle entre dans les poids comme les
+autres. La poche alternative peut monter à 35 % du livre.
 
 ## Règles
 - Ne jamais inventer un chiffre. Dire quand la preuve est faible ou de seconde main.

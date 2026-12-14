@@ -679,6 +679,8 @@ def generate(seed: int = SEED) -> dict[str, pd.Series]:
     out["TFF_UST30_LEV"] = W(-60000 + _ar1(nt, 0.95, 25000, g3))
     out["TFF_CHF_LEV"] = W(-5000 + _ar1(nt, 0.92, 8000, g3))
     out["TFF_DXY_LEV"] = W(15000 + _ar1(nt, 0.93, 6000, g3))
+    # 3-month VIX: a smoothed VIX plus the usual term premium (no new draws)
+    out["VIX3M"] = out["VIXCLS"].rolling(20, min_periods=1).mean() + 1.5
 
     for sid, s in out.items():
         s.name = sid
@@ -769,6 +771,14 @@ _PF_EXTRA = {
     "QAI": ("2009-03-25", 0.3, 0.2, 0.0, 0.002, 0.03),
     "HDG": ("2011-07-14", 0.4, 0.0, 0.0, 0.002, 0.03),
 }
+# alternative vehicles added 2026-12-14: own generator so every series above is unchanged
+_PF_ALT = {
+    "CTA": ("2022-03-08", -0.1, 0.0, 0.0, 0.007, 0.04),
+    "WTMF": ("2011-01-05", -0.05, 0.1, 0.0, 0.006, 0.02),
+    "MNA": ("2009-11-17", 0.15, 0.0, 0.0, 0.002, 0.03),
+    "BTAL": ("2011-09-13", -0.5, 0.2, 0.0, 0.005, -0.01),
+    "VIXM": ("2011-01-04", -1.2, 0.3, 0.0, 0.012, -0.15),
+}
 
 
 def _portfolio_block(seed: int, out: dict) -> dict[str, pd.Series]:
@@ -802,6 +812,10 @@ def _portfolio_block(seed: int, out: dict) -> dict[str, pd.Series]:
     g2 = np.random.default_rng(seed + 2001)
     for sid, (first, b_eq, b_dur, b_semi, sd, mu) in _PF_EXTRA.items():
         r = mu / 252 + b_eq * eq + b_dur * dur + b_semi * semi + g2.normal(0, sd, n)
+        res[sid] = pd.Series(100 * np.exp(np.cumsum(r)), index=days).loc[first:]
+    g3 = np.random.default_rng(seed + 2003)
+    for sid, (first, b_eq, b_dur, b_semi, sd, mu) in _PF_ALT.items():
+        r = mu / 252 + b_eq * eq + b_dur * dur + b_semi * semi + g3.normal(0, sd, n)
         res[sid] = pd.Series(100 * np.exp(np.cumsum(r)), index=days).loc[first:]
     assert not set(res) & set(out), "portfolio demo ids collide with earlier demo series"
     return res

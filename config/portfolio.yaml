@@ -83,6 +83,16 @@ universe:
   DBMF: {name: "Managed futures (trend replication)", sleeve: alt, min: 0.0, max: 0.10, cost_bp: 6, borrow_bp: 0}
   KMLM: {name: "Managed futures (KFA Mount Lucas)", sleeve: alt, min: 0.0, max: 0.08, cost_bp: 8, borrow_bp: 0}
   TAIL: {name: "Tail-risk ETF (Treasuries + puts)", sleeve: alt, min: 0.0, max: 0.06, cost_bp: 8, borrow_bp: 0}
+  CTA:  {name: "Managed futures (Simplify, CTA)", sleeve: alt, min: 0.0, max: 0.08, cost_bp: 8, borrow_bp: 0}
+  WTMF: {name: "Managed futures (WisdomTree, WTMF)", sleeve: alt, min: 0.0, max: 0.06, cost_bp: 10, borrow_bp: 0}
+  QAI:  {name: "Hedge-fund multi-strategy replication (QAI)", sleeve: alt, min: 0.0, max: 0.08, cost_bp: 8, borrow_bp: 0}
+  MNA:  {name: "Merger arbitrage (MNA)", sleeve: alt, min: 0.0, max: 0.06, cost_bp: 10, borrow_bp: 0}
+  RPAR: {name: "Risk parity (RPAR)", sleeve: alt, min: 0.0, max: 0.08, cost_bp: 10, borrow_bp: 0}
+  BTAL: {name: "Anti-beta market neutral (BTAL)", sleeve: alt, min: 0.0, max: 0.08, cost_bp: 10, borrow_bp: 0}
+  VIXM: {name: "Long volatility (mid-term VIX futures, VIXM)", sleeve: alt, min: 0.0, max: 0.04, cost_bp: 10, borrow_bp: 0}
+  # --- in-house systematic strategies (src/macro/strategies.py; strategies: below), built from the universe's prices
+  TREND:  {name: "Global trend (in-house CTA)", sleeve: alt, synthetic: true, min: 0.0, max: 0.15, cost_bp: 5, borrow_bp: 0}
+  CRISIS: {name: "Downturn protection (in-house crisis offset)", sleeve: alt, synthetic: true, min: 0.0, max: 0.10, cost_bp: 5, borrow_bp: 0}
   # --- currencies
   UUP:  {name: "US dollar index (long)", sleeve: fx, min: -0.08, max: 0.08, cost_bp: 5, borrow_bp: 60, group: fx}
   FXY:  {name: "Japanese yen", sleeve: fx, min: -0.08, max: 0.08, cost_bp: 6, borrow_bp: 60, group: fx}
@@ -94,8 +104,29 @@ sleeves:
   equity_net: {min: 0.20, max: 0.90} # net equity exposure (regions, styles, sectors, semis)
   gross_max: 1.60                   # sum of absolute weights
   cash_max: 0.10                    # cash above 10% only when the drawdown overlay is engaged
-  alt_max: 0.15
+  alt_max: 0.35                     # owner decision 2026-12-14: room for trend, downturn and hedge-fund strategies (was 0.15)
   fx_gross_max: 0.20
+
+# In-house systematic strategies (src/macro/strategies.py). Each is a daily NAV computed point in time from the
+# universe's prices and held like any instrument (universe entries with synthetic: true). Changing a parameter is
+# a model change: research log and changelog.
+strategies:
+  cash: BIL
+  sleeves:
+    TREND:   # time-series momentum, 1/3/12-month sign blend (Hurst, Ooi, Pedersen 2017), inverse-volatility sizing
+      kind: trend
+      markets: [SPY, VGK, EWJ, EEM, IEF, TLT, BWX, TIP, GLD, SLV, DBC, BNO, CPER, UUP, FXY, FXE, FXF]
+      target_vol: 0.10
+      vol_days: 60
+      max_gross: 3.0
+      cost_bp: 5
+    CRISIS:  # short equities, long Treasuries, gold and dollar below the 10-month average or in high volatility
+      kind: crisis
+      equity: SPY
+      defensive: [TLT, GLD, UUP]
+      target_vol: 0.10
+      calm_weight: 0.25
+      cost_bp: 5
 
 # Return source of each instrument for the risk budget (portfolio.risk_budget): by sleeve, except these.
 risk_sources:
@@ -221,6 +252,15 @@ liquidity:
     DBMF: 3.0e+7
     KMLM: 5.0e+6
     TAIL: 5.0e+6
+    CTA: 1.0e+7                     # 2026-12-14 rough orders of magnitude, like the rows above
+    WTMF: 2.0e+6
+    QAI: 3.0e+6
+    MNA: 3.0e+6
+    RPAR: 3.0e+6
+    BTAL: 1.0e+7
+    VIXM: 5.0e+6
+    TREND: 1.0e+9                   # in-house strategies trade their (liquid) underlying ETFs
+    CRISIS: 1.0e+9
     UUP: 5.0e+7
     FXY: 5.0e+7
     FXE: 3.0e+7
@@ -278,6 +318,15 @@ anomalies:
     DBMF: KMLM
     KMLM: DBMF
     TAIL: SPY
+    CTA: DBMF
+    WTMF: DBMF
+    QAI: SPY
+    MNA: SPY
+    RPAR: AGG
+    BTAL: USMV
+    VIXM: TAIL
+    TREND: DBMF
+    CRISIS: TLT
     FXY: UUP
     FXE: UUP
     FXF: UUP
