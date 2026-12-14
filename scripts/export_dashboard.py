@@ -24,6 +24,7 @@ import numpy as np
 import pandas as pd
 
 import _bootstrap  # noqa: F401
+from macro import site_panels as sp
 from macro.config import ROOT
 from macro.pipeline import portfolio_bundle
 
@@ -159,6 +160,47 @@ def strategies_nav(last: pd.Timestamp) -> pd.DataFrame:
     return df.round(3).reset_index()
 
 
+def bundles():
+    """Cached getter of the computed macro bundles (SITE_PICKLES=<dir> reads stored results instead,
+    for a local preview without recomputing)."""
+    import os
+    import pickle
+
+    from macro import pipeline as pp
+
+    calls = {
+        "growth": pp.growth_bundle,
+        "inflation": lambda: pp.inflation_bundle("US"),
+        "inflation_ea": lambda: pp.inflation_bundle("EA"),
+        "policy": lambda: pp.policy_bundle("fed"),
+        "leading": pp.leading_bundle,
+        "regimes": pp.regime_bundle,
+        "scenarios": pp.scenario_bundle,
+        "markets": pp.markets_bundle,
+        "curves": pp.curves_bundle,
+        "positioning": pp.positioning_bundle,
+        "forecast_book": pp.forecast_book_bundle,
+        "stress": pp.stress_bundle,
+    }
+    files = {"growth": "growth__US", "inflation": "inflation__US", "inflation_ea": "inflation__EA", "policy": "policy__fed",
+             "leading": "leading__US", "regimes": "regimes__US", "scenarios": "scenarios__US", "markets": "markets__all",
+             "curves": "curves__all", "positioning": "positioning__all", "forecast_book": "forecast_book__all",
+             "stress": "stress_test__all"}  # fmt: skip
+    cache: dict = {}
+    src = os.environ.get("SITE_PICKLES")
+
+    def get(name: str) -> dict:
+        if name not in cache:
+            if src:
+                with open(f"{src}/{files[name]}.pkl", "rb") as fh:
+                    cache[name] = pickle.load(fh)[1]
+            else:
+                cache[name] = calls[name]()
+        return cache[name]
+
+    return get
+
+
 def main() -> int:
     b = portfolio_bundle()
     OUT.mkdir(parents=True, exist_ok=True)
@@ -178,6 +220,13 @@ def main() -> int:
         print(f"strategies.csv skipped: {e}")
     for name, df in files.items():
         df.to_csv(OUT / name, index=False)
+    site = sp.Site(OUT)
+    sp.portfolio_panels(site, b)
+    get = bundles()
+    sp.macro_panels(site, get)
+    sp.market_panels(site, get)
+    site.write(str(price_date(b).date()))
+    print(f"{len(site.panels)} panels -> {OUT.relative_to(ROOT)}/panels.json")
     (OUT / "manifest.json").write_text(
         json.dumps({"as_of": str(price_date(b).date()), "files": sorted(files)}, indent=1) + "\n",
         encoding="utf-8",
