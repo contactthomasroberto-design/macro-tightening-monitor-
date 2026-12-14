@@ -1,0 +1,164 @@
+{
+ "date": "2026-12-14",
+ "H60": false,
+ "H61": false,
+ "H61_condition": true,
+ "H62": false,
+ "H62_winners": [],
+ "scorecard": [
+  {
+   "index": "trend",
+   "IC 13w": -0.021356406220925453,
+   "IC 52w": 0.07171402004642086,
+   "t 52w": 1.5020575311187279,
+   "IC full": 0.034384764737009264,
+   "t full": 3.7100220791905927,
+   "hit rate": 0.5467248908296943,
+   "weeks": 1145,
+   "from": "2005-01",
+   "confidence (set)": 0.3,
+   "confidence (IC rule)": 0.3636
+  },
+  {
+   "index": "macro",
+   "IC 13w": -0.10443426231674914,
+   "IC 52w": 0.022714424866452202,
+   "t 52w": 0.4895406731834006,
+   "IC full": 0.0288654643758983,
+   "t full": 2.641588638454444,
+   "hit rate": 0.5362445414847161,
+   "weeks": 1145,
+   "from": "2005-01",
+   "confidence (set)": 0.2,
+   "confidence (IC rule)": 0.1639
+  },
+  {
+   "index": "regime",
+   "IC 13w": 0.021981730633508792,
+   "IC 52w": -0.017693651344603822,
+   "t 52w": -0.5874543628320517,
+   "IC full": 0.00635177461959464,
+   "t full": 0.7632451276788187,
+   "hit rate": 0.5231441048034935,
+   "weeks": 1145,
+   "from": "2005-01",
+   "confidence (set)": 0.15,
+   "confidence (IC rule)": 0.0
+  },
+  {
+   "index": "value",
+   "IC 13w": 0.06163127134801137,
+   "IC 52w": 0.02641511569693876,
+   "t 52w": 0.9988493508755246,
+   "IC full": -0.01910578007066227,
+   "t full": -2.422648414008722,
+   "hit rate": 0.4759825327510917,
+   "weeks": 1145,
+   "from": "2005-01",
+   "confidence (set)": 0.1,
+   "confidence (IC rule)": 0.0258
+  },
+  {
+   "index": "carry",
+   "IC 13w": 0.3076937290319096,
+   "IC 52w": 0.07704033717022353,
+   "t 52w": 1.1833713073588659,
+   "IC full": 0.06237241755816196,
+   "t full": 3.603293096016452,
+   "hit rate": 0.5406113537117904,
+   "weeks": 1145,
+   "from": "2005-01",
+   "confidence (set)": 0.15,
+   "confidence (IC rule)": 0.1778
+  },
+  {
+   "index": "micro",
+   "IC 13w": 0.12662235411089004,
+   "IC 52w": 0.15767626304352517,
+   "t 52w": 2.116404408506707,
+   "IC full": 0.016890040309338293,
+   "t full": 1.200492175763761,
+   "hit rate": 0.5195381882770871,
+   "weeks": 1126,
+   "from": "2005-01",
+   "confidence (set)": 0.2,
+   "confidence (IC rule)": 0.0472
+  }
+ ],
+ "models": [
+  {
+   "index": "annual return",
+   "Mod\u00e8le actuel": 0.087,
+   "H60 confiance par IC": 0.076,
+   "H61 planchers TREND/CRISIS": 0.0832,
+   "H62 tendance seule": 0.0871,
+   "H62 tendance + macro": 0.0871,
+   "H62 parit\u00e9 de risque (ERC)": 0.0232,
+   "60/40": 0.0643
+  },
+  {
+   "index": "volatility",
+   "Mod\u00e8le actuel": 0.0937,
+   "H60 confiance par IC": 0.0906,
+   "H61 planchers TREND/CRISIS": 0.0957,
+   "H62 tendance seule": 0.0969,
+   "H62 tendance + macro": 0.0955,
+   "H62 parit\u00e9 de risque (ERC)": 0.0103,
+   "60/40": 0.1133
+  },
+  {
+   "index": "Sharpe",
+   "Mod\u00e8le actuel": 0.7566,
+   "H60 confiance par IC": 0.6668,
+   "H61 planchers TREND/CRISIS": 0.7053,
+   "H62 tendance seule": 0.7359,
+   "H62 tendance + macro": 0.7453,
+   "H62 parit\u00e9 de risque (ERC)": 0.5827,
+   "60/40": 0.457
+  },
+  {
+   "index": "Sharpe since 2019",
+   "Mod\u00e8le actuel": 0.7885,
+   "H60 confiance par IC": 0.6718,
+   "H61 planchers TREND/CRISIS": 0.7559,
+   "H62 tendance seule": 0.7643,
+   "H62 tendance + macro": 0.7682,
+   "H62 parit\u00e9 de risque (ERC)": 0.6243,
+   "60/40": 0.5475
+  },
+  {
+   "index": "max drawdown",
+   "Mod\u00e8le actuel": -0.161,
+   "H60 confiance par IC": -0.18,
+   "H61 planchers TREND/CRISIS": -0.1835,
+   "H62 tendance seule": -0.1727,
+   "H62 tendance + macro": -0.1689,
+   "H62 parit\u00e9 de risque (ERC)": -0.0338,
+   "60/40": -0.3818
+  },
+  {
+   "index": "2022",
+   "Mod\u00e8le actuel": -0.0216,
+   "H60 confiance par IC": -0.1042,
+   "H61 planchers TREND/CRISIS": -0.0185,
+   "H62 tendance seule": -0.0031,
+   "H62 tendance + macro": 0.0105,
+   "H62 parit\u00e9 de risque (ERC)": 0.0016,
+   "60/40": -0.1591
+  }
+ ],
+ "ic_confidence_today": {
+  "trend": 0.3636,
+  "macro": 0.1639,
+  "regime": 0.0,
+  "value": 0.0258,
+  "carry": 0.1778,
+  "micro": 0.0472,
+  "house": 0.1,
+  "news": 0.0,
+  "committee": 0.05,
+  "valuation": 0.0,
+  "positioning": 0.0,
+  "earnings": 0.0
+ }
+}
