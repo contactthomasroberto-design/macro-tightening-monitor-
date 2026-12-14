@@ -1,17 +1,17 @@
 # Japon et Asie développée (calcul GitHub)
 
-*`japan-asia-analyst` — 14/12/2026 15:33 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`japan-asia-analyst` — 14/12/2026 16:22 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Korean equities (+2.7 pt/an) ; le moins attractif : Japanese yen (-0.3 pt/an).
 
-- Korean equities : 1 mois -0,9 %, 12 mois +58,9 %, -34 % du plus haut, vol 62 % ; familles trend +0.6, macro +0.3, regime +0.2, value +0.2, house +0.7 → **positive** (accord 100 %) ; vues publiées +0.7 (3) ; poids +0,9 % (+0,1 % vs 60/40).
-- Taiwanese equities : 1 mois -14,7 %, 12 mois +35,3 %, -30 % du plus haut, vol 66 % ; familles trend +0.5, macro +0.3, regime +0.1, value -0.2, house +0.2 → **positive** (accord 80 %) ; vues publiées +0.2 (4) ; poids +1,3 % (+0,1 % vs 60/40).
-- Japanese equities : 1 mois -4,4 %, 12 mois +8,6 %, -12 % du plus haut, vol 25 % ; familles trend +0.2, macro +0.3, regime +0.0, house +1.0 → **positive** (accord 100 %) ; vues publiées +1.0 (4) ; poids +3,4 % (+0,1 % vs 60/40).
+- Korean equities : 1 mois -1,4 %, 12 mois +58,2 %, -35 % du plus haut, vol 62 % ; familles trend +0.6, macro +0.3, regime +0.2, value +0.2, house +0.7 → **positive** (accord 100 %) ; vues publiées +0.7 (3) ; poids +0,9 % (+0,1 % vs 60/40).
+- Taiwanese equities : 1 mois -15,2 %, 12 mois +34,6 %, -30 % du plus haut, vol 66 % ; familles trend +0.5, macro +0.3, regime +0.1, value -0.2, house +0.2 → **positive** (accord 80 %) ; vues publiées +0.2 (4) ; poids +1,3 % (+0,1 % vs 60/40).
+- Japanese equities : 1 mois -4,5 %, 12 mois +8,5 %, -12 % du plus haut, vol 25 % ; familles trend +0.2, macro +0.3, regime +0.0, house +1.0 → **positive** (accord 100 %) ; vues publiées +1.0 (4) ; poids +3,4 % (+0,1 % vs 60/40).
 - Japanese yen : 1 mois -1,1 %, 12 mois -4,0 %, -6 % du plus haut, vol 6 % ; familles trend -0.1, macro -0.2, regime +0.3, value +1.0, carry -0.9, house -1.0 → **negative** (accord 67 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
 - Nikkei 225 : 57,565 (-3,255 sur un mois, z -1.3 ; percentile 5 ans 87 %).
 - USD/JPY : 162 (+2 sur un mois, z +0.4 ; percentile 5 ans 98 %).
-- USD/KRW : 1,324 (-10 sur un mois, z -0.3 ; percentile 5 ans 32 %).
+- USD/KRW : 1,323 (-10 sur un mois, z -0.3 ; percentile 5 ans 32 %).
 - Japan CPI : +2,1 % sur un an (précédent +1,9 %, au 09/2026).
 - BoJ policy rate : 1.23 (+0.00 sur un mois, z -0.6 ; percentile 5 ans 100 %).
 - JGB 2Y : 1.80 (-0.06 sur un mois, z -1.3 ; percentile 5 ans 95 %).
@@ -27,7 +27,7 @@
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| EWY | Korean equities | -0.9% | -18.0% | +58.9% | -34.3% | +61.8% | +2.7 | positive | +100.0% | +0.7 | 3 | +0.9% | +0.1% | +57% | -0.37 | +87% | +1.52 | +0.58 | +0.24 |
-| EWT | Taiwanese equities | -14.7% | -23.5% | +35.3% | -29.7% | +65.7% | +1.8 | positive | +80.0% | +0.2 | 4 | +1.3% | +0.1% | +54% | -2.19 | +87% | +1.44 | +0.72 | +0.18 |
-| EWJ | Japanese equities | -4.4% | -9.9% | +8.6% | -12.0% | +24.8% | +0.9 | positive | +100.0% | +1.0 | 4 | +3.4% | +0.1% | +13% | -1.33 | +86% | +0.91 | +0.72 | +0.20 |
-| FXY | Japanese yen | -1.1% | -3.6% | -4.0% | -6.2% | +5.7% | -0.3 | negative | +66.7% | -1.0 | 1 | +0.0% | +0.0% | -3% | -0.33 | +2% | -0.07 | -0.12 | -0.15 |
+| EWY | Korean equities | -1.4% | -18.3% | +58.2% | -34.6% | +61.7% | +2.7 | positive | +100.0% | +0.7 | 3 | +0.9% | +0.1% | +57% | -0.41 | +87% | +1.52 | +0.58 | +0.24 |
+| EWT | Taiwanese equities | -15.2% | -23.9% | +34.6% | -30.1% | +65.7% | +1.8 | positive | +80.0% | +0.2 | 4 | +1.3% | +0.1% | +54% | -2.24 | +87% | +1.44 | +0.72 | +0.18 |
+| EWJ | Japanese equities | -4.5% | -10.0% | +8.5% | -12.1% | +24.8% | +0.9 | positive | +100.0% | +1.0 | 4 | +3.4% | +0.1% | +13% | -1.35 | +86% | +0.91 | +0.72 | +0.20 |
+| FXY | Japanese yen | -1.1% | -3.6% | -4.0% | -6.2% | +5.7% | -0.3 | negative | +66.7% | -1.0 | 1 | +0.0% | +0.0% | -3% | -0.34 | +2% | -0.07 | -0.12 | -0.15 |

@@ -11,10 +11,10 @@
 
 Note du desk : [docs/research/desk/us-equity-analyst.md](desk/us-equity-analyst.md)
 
-- desk : Mouvement anormal : S&P 500 : 7,114 (-478 sur un mois, z -2.4 ; percentile 5 ans 87 %) ⚠.
+- desk : Mouvement anormal : S&P 500 : 7,094 (-498 sur un mois, z -2.5 ; percentile 5 ans 87 %) ⚠.
 - desk : Mouvement anormal : Nvidia : 128 (-38 sur un mois, z -2.2 ; percentile 5 ans 61 %) ⚠.
-- desk : Mouvement anormal : Microsoft : 439 (-83 sur un mois, z -2.6 ; percentile 5 ans 76 %) ⚠.
-- desk : US equities (S&P 500) : mouvement d'un mois à z -2.0.
+- desk : Mouvement anormal : Microsoft : 437 (-85 sur un mois, z -2.6 ; percentile 5 ans 75 %) ⚠.
+- desk : US equities (S&P 500) : mouvement d'un mois à z -2.1.
 - jamais au comité
 
 ### `rates-credit-analyst` — score 6.0
@@ -23,7 +23,7 @@ Note du desk : [docs/research/desk/rates-credit-analyst.md](desk/rates-credit-an
 
 - desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - desk : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- desk : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.34 sur 3 mois).
+- desk : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.33 sur 3 mois).
 - desk : US inflation-linked Treasuries : corrélation au S&P 500 en rupture (-0.38 sur 3 mois).
 - jamais au comité
 
@@ -57,20 +57,20 @@ Note du desk : [docs/research/desk/cta-trend-strategist.md](desk/cta-trend-strat
 
 | Analyste | Points du desk | Paris à échéance | Jours sans comité | Score |
 |---|---|---|---|---|
-| `us-equity-analyst` | 5 | 0 | 14 | 6.0 |
+| `us-equity-analyst` | 6 | 0 | 14 | 6.0 |
 | `rates-credit-analyst` | 4 | 0 | 14 | 6.0 |
 | `energy-commodities-analyst` | 3 | 0 | 14 | 5.0 |
 | `metals-analyst` | 3 | 0 | 14 | 5.0 |
 | `macro-strategist` | 2 | 0 | 14 | 4.0 |
 | `japan-asia-analyst` | 2 | 0 | 14 | 4.0 |
 | `semis-tech-analyst` | 2 | 0 | 14 | 4.0 |
+| `financials-analyst` | 2 | 0 | 14 | 4.0 |
 | `cta-trend-strategist` | 2 | 0 | 14 | 4.0 |
 | `volatility-tail-strategist` | 2 | 0 | 14 | 4.0 |
 | `us-economist` | 1 | 0 | 14 | 3.0 |
 | `europe-analyst` | 1 | 0 | 14 | 3.0 |
 | `emerging-markets-analyst` | 1 | 0 | 14 | 3.0 |
 | `oil-gas-analyst` | 1 | 0 | 14 | 3.0 |
-| `financials-analyst` | 1 | 0 | 14 | 3.0 |
 | `defense-industrials-analyst` | 1 | 0 | 14 | 3.0 |
 | `high-yield-credit-analyst` | 1 | 0 | 14 | 3.0 |
 | `multi-strategy-analyst` | 1 | 0 | 14 | 3.0 |

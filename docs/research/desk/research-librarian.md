@@ -1,6 +1,6 @@
 # Veille des publications (calcul GitHub)
 
-*`research-librarian` — 14/12/2026 15:33 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`research-librarian` — 14/12/2026 16:22 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : 750 publications relevées sur 3 jours, 41 institutions.
 

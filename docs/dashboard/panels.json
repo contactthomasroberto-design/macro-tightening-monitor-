@@ -1,11 +1,11 @@
 {
  "as_of": "2026-12-14",
- "generated": "2026-12-14T15:33:42+00:00",
+ "generated": "2026-12-14T16:22:36+00:00",
  "panels": [
   {
    "section": "Portefeuille",
    "id": "pf_views",
-   "title": "Vues par famille de signaux (rendement attendu annualisé)",
+   "title": "Vues par famille de signaux (score de −1 à +1)",
    "kind": "table",
    "note": "Black-Litterman : chaque famille (tendance, macro, régime, valeur, carry, news, comité…) donne une vue par instrument."
   },

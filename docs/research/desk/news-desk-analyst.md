@@ -1,6 +1,6 @@
 # News notées : pression par actif (calcul GitHub)
 
-*`news-desk-analyst` — 14/12/2026 15:33 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`news-desk-analyst` — 14/12/2026 16:22 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : 134 titres notés (FinBERT) sur 3 jours.
 
