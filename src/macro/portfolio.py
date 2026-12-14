@@ -355,9 +355,9 @@ def news_test(r: pd.DataFrame, tone: dict[str, pd.Series], bench: str = "SOX") -
         fwd = (1 + rel).rolling(4).apply(np.prod, raw=True).shift(-4) - 1
         d = pd.concat([sig, fwd.reindex(sig.index)], axis=1, keys=["s", "f"]).dropna().iloc[::4]
         rows.append(d)
-    if not rows:
+    pool = pd.concat(rows) if rows else pd.DataFrame()
+    if pool.empty:  # no tone history (news source down, no cached copy): no evidence, gate stays shut
         return {"IC": np.nan, "t": np.nan, "n": 0}
-    pool = pd.concat(rows)
     half = pool[pool.index >= pool.index.sort_values()[len(pool) // 2]]
     return information_coefficient(half["s"], half["f"])
 
