@@ -34,6 +34,9 @@ COVERAGE = {
     "high-yield-credit-analyst": ["HYG", "LQD"],
     "em-debt-analyst": ["EMB", "EMLC"],
     "fx-strategist": ["UUP", "FXY", "FXE", "FXF"],
+    "cta-trend-strategist": ["TREND", "DBMF", "KMLM", "CTA", "WTMF"],
+    "volatility-tail-strategist": ["CRISIS", "TAIL", "VIXM", "BTAL", "TLT", "GLD"],
+    "multi-strategy-analyst": ["QAI", "MNA", "RPAR", "BTAL", "TREND", "CRISIS"],
 }
 
 
@@ -609,6 +612,9 @@ TITLES = {
     "high-yield-credit-analyst": "Haut rendement",
     "em-debt-analyst": "Dette émergente",
     "fx-strategist": "Changes",
+    "cta-trend-strategist": "Global trend et managed futures",
+    "volatility-tail-strategist": "Volatilité, couverture et protection en baisse",
+    "multi-strategy-analyst": "Stratégies de hedge funds (multi-stratégie, arbitrage, risk parity)",
 }
 
 
@@ -628,6 +634,12 @@ def run(ctx: Context) -> list[Note]:
         except Exception as exc:  # noqa: BLE001
             n.findings.append(f"(scan de marché indisponible : {type(exc).__name__})")
     try:
+        _alt_extra(ctx, notes)
+    except Exception as exc:  # noqa: BLE001
+        notes.append(
+            Note("cta-trend-strategist", "Stratégies maison", f"Indisponible ({type(exc).__name__}: {exc})")
+        )
+    try:
         _semis_extra(ctx, next(n for n in notes if n.agent == "semis-tech-analyst"))
         notes.append(cross_asset_scan(ctx))
     except Exception as exc:  # noqa: BLE001
@@ -636,6 +648,111 @@ def run(ctx: Context) -> list[Note]:
         )
     notes.append(chief_investment_officer(ctx, notes))
     return notes
+
+
+def _ret(s: pd.Series | None, days: int) -> float:
+    if s is None or len(s.dropna()) <= days:
+        return np.nan
+    s = s.dropna()
+    return float(s.iloc[-1] / s.iloc[-1 - days] - 1)
+
+
+def _alt_extra(ctx: Context, notes: list[Note]) -> None:
+    """What only a trend follower and a volatility desk would compute: the in-house CTA's positions
+    market by market, its gap to the managed-futures funds, the volatility term structure, the cost
+    of protection and the state of the downturn sleeve."""
+    from macro import portfolio as pf
+    from macro import strategies
+
+    spec = ctx.cfg.get("strategies") or {}
+    px = ctx.px
+    by = {n.agent: n for n in notes}
+    cta, vol = by.get("cta-trend-strategist"), by.get("volatility-tail-strategist")
+    if cta is not None and "TREND" in spec.get("sleeves", {}) and "TREND" in px:
+        pos = strategies.latest_positions(px, spec, "TREND")
+        pos = pos[pos.abs() > 1e-4].sort_values()
+        prev = strategies.trend_weights(
+            px.iloc[:-20],
+            spec["sleeves"]["TREND"]["markets"],
+            spec["sleeves"]["TREND"],
+            strategies._cash(px.iloc[:-20], spec.get("cash", "BIL")),
+        ).iloc[-1]
+        flips = [a for a in pos.index if np.sign(prev.get(a, 0.0)) != np.sign(pos[a]) and abs(pos[a]) > 0.02]
+        nav = px["TREND"].dropna()
+        dd = float(nav.iloc[-1] / nav.iloc[-756:].max() - 1)
+        r1 = px[["TREND", "SPY"]].resample("W-FRI").last().pct_change().iloc[-52:]
+        rho = float(r1.corr().iloc[0, 1])
+        lines = [
+            "**CTA maison (TREND), positions de la semaine** (exposition en % du sleeve, signe = tendance 1, 3 et 12 mois) : "
+            + ", ".join(f"{ctx.name(a)} {100 * v:+.0f} %" for a, v in pos.items())
+            + ".",
+            f"TREND : 1 mois {pct(_ret(nav, 21))}, 3 mois {pct(_ret(nav, 63))}, 12 mois {pct(_ret(nav, 252))} ; "
+            f"{pct(dd, 0)} sous son plus haut de 3 ans ; corrélation hebdomadaire au S&P 500 sur un an {rho:+.2f}.",
+        ]
+        peers = [a for a in ("DBMF", "KMLM", "CTA", "WTMF") if a in px]
+        if peers:
+            lines.append(
+                "Écart aux fonds de managed futures sur 3 mois : "
+                + ", ".join(f"{a} {pct(_ret(px[a], 63))}" for a in peers)
+                + f" (TREND {pct(_ret(nav, 63))})."
+            )
+        cta.findings = lines + cta.findings
+        if flips:
+            cta.watch.append(
+                "Retournements de tendance sur 4 semaines : " + ", ".join(ctx.name(a) for a in flips) + "."
+            )
+        if dd < -0.10:
+            cta.watch.append(
+                f"TREND à {pct(dd, 0)} de son plus haut : drawdown de stratégie, à discuter (taille, horizon)."
+            )
+        if rho > 0.5:
+            cta.watch.append(
+                f"TREND corrélé au S&P 500 ({rho:+.2f}) : le CTA est long actions, il ne protège plus en cas de choc."
+            )
+    if vol is not None:
+        v, v3 = ctx.get("VIXCLS"), ctx.get("VIX3M")
+        lines, watch = [], []
+        if v is not None and not v.dropna().empty:
+            v = v.dropna()
+            lvl = float(v.iloc[-1])
+            pctile = float((v.iloc[-1260:] <= lvl).mean())
+            rate = 0.04
+            put = pf.bs_put(1.0, 0.95, 1 / 12, rate, lvl / 100 * 1.15)
+            lines.append(
+                f"VIX {lvl:.1f} (percentile 5 ans {100 * pctile:.0f} %) ; put S&P 500 à 1 mois 5 % hors de la monnaie ≈ "
+                f"{100 * put:.2f} % du notionnel (Black-Scholes, vol implicite = VIX × 1,15, approximation)."
+            )
+            if pctile > 0.9:
+                watch.append(
+                    f"Volatilité chère (VIX percentile {100 * pctile:.0f} %) : la protection coûte cher, préférer TREND/CRISIS aux puts."
+                )
+            elif pctile < 0.15:
+                watch.append(
+                    f"Volatilité bon marché (VIX percentile {100 * pctile:.0f} %) : moment favorable pour acheter de la protection."
+                )
+            if v3 is not None and not v3.dropna().empty:
+                ratio = lvl / float(v3.dropna().iloc[-1])
+                lines.append(
+                    f"Structure par terme VIX / VIX3M {ratio:.2f} ({'inversée : stress aigu' if ratio > 1 else 'normale (contango)'})."
+                )
+                if ratio > 1:
+                    watch.append(
+                        f"Structure de la volatilité inversée (VIX/VIX3M {ratio:.2f}) : régime de crise."
+                    )
+        if "CRISIS" in spec.get("sleeves", {}) and "CRISIS" in px:
+            on = strategies.regime_of_crisis(px, spec)
+            c = px["CRISIS"].dropna()
+            lines.append(
+                f"Sleeve de protection CRISIS : **{'défensif (court actions, long Treasuries, or, dollar)' if on else 'calme (petite poche Treasuries et or)'}** ; "
+                f"1 mois {pct(_ret(c, 21))}, 12 mois {pct(_ret(c, 252))}."
+            )
+            prev_on = strategies.regime_of_crisis(px.iloc[:-5], spec)
+            if on != prev_on:
+                watch.append(
+                    f"CRISIS vient de passer en mode {'défensif' if on else 'calme'} : à trancher au comité."
+                )
+        vol.findings = lines + vol.findings
+        vol.watch += watch
 
 
 def _semis_extra(ctx: Context, note: Note) -> None:
@@ -704,6 +821,7 @@ def markdown(n: Note, stamp: str) -> str:
 # Series of the data store each desk reads beyond its instruments: (id or "A-B" spread, label, how).
 # how: "level" (level, 1-month change, z of that change, 5-year percentile) or "yoy" (12-month % change).
 EXTRAS: dict[str, list[tuple[str, str, str]]] = {
+    "volatility-tail-strategist": [("VIXCLS", "VIX", "level"), ("VIX3M", "VIX 3 mois", "level")],
     "us-equity-analyst": [
         ("SPX", "S&P 500", "level"),
         ("SOX", "Philadelphia semis", "level"),

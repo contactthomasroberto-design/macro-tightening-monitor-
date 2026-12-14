@@ -58,3 +58,12 @@ def test_write_keeps_one_line_set_per_day(tmp_path):
     h = agenda.read_history(tmp_path / "h.csv")
     assert len(h) == len(plan["analysts"])
     assert "Dossier de chaque analyste" in (tmp_path / "a.md").read_text(encoding="utf-8")
+
+
+def test_a_strategy_desk_sits_every_evening():
+    today = pd.Timestamp("2026-12-15")
+    watch = {a: ["x"] * 4 for a in agenda.ANALYSTS[:6]}
+    t = agenda.score(watch, _bets([]), agenda.read_history(), today)
+    plan = agenda.select(t, today)
+    assert set(plan["analysts"]) & set(agenda.STRATEGY)
+    assert len(plan["analysts"]) == agenda.SEATS

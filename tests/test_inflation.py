@@ -87,3 +87,14 @@ def test_realtime_value_respects_release_lag():
     info = pd.DatetimeIndex(["2020-03-05", "2020-03-20"])
     v = inf.realtime_value(s, "M", 15, info)
     assert v.tolist() == [1.0, 2.0]  # Feb data published Mar 15
+
+
+def test_en_predict_is_nan_when_a_feature_of_the_last_month_is_missing():
+    """Regression: the latest forecast fed a NaN feature row to ElasticNet and stopped run_all."""
+    from sklearn.linear_model import LinearRegression
+
+    from macro.inflation import en_predict
+
+    m = LinearRegression().fit(np.array([[0.0, 1.0], [1.0, 0.0], [1.0, 1.0]]), np.array([1.0, 2.0, 3.0]))
+    assert np.isnan(en_predict(m, np.array([[1.0, np.nan]])))
+    assert abs(en_predict(m, np.array([[1.0, 1.0]])) - 3.0) < 1e-9

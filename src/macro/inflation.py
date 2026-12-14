@@ -568,6 +568,12 @@ def _en_model(X: pd.DataFrame, target: pd.Series, h: int, t: pd.Timestamp, cols:
     return model, resid_sd
 
 
+def en_predict(model, xt: np.ndarray) -> float:
+    """Elastic-net forecast, NaN when a feature of the origin month is not yet published."""
+    xt = np.asarray(xt, dtype=float)
+    return float(model.predict(xt)[0]) if not np.isnan(xt).any() else np.nan
+
+
 def en_features(X: pd.DataFrame) -> tuple[pd.DataFrame, list[str]]:
     lags = pd.concat({f"pi_L{j}": X["pi"].shift(j) for j in range(6)}, axis=1)
     Z = pd.concat([X, lags], axis=1)
@@ -612,11 +618,8 @@ def pseudo_oos(
                 en_cache[h] = _en_model(Z, inp.target, h, t, en_cols)
             if en_cache[h] is not None:
                 xt = Z.loc[[t], en_cols].to_numpy(dtype=float)
-                fc["EN"] = (
-                    (float(en_cache[h][0].predict(xt)[0]), en_cache[h][1])
-                    if not np.isnan(xt).any()
-                    else (np.nan, np.nan)
-                )
+                p = en_predict(en_cache[h][0], xt)
+                fc["EN"] = (p, en_cache[h][1] if p == p else np.nan)
             else:
                 fc["EN"] = (np.nan, np.nan)
             comb = [fc[m][0] for m in ("AR", "PC", "MF", "EN") if fc[m][0] == fc[m][0]]
@@ -676,9 +679,7 @@ def latest_forecasts(inp: ForecastInputs, oos: dict, horizons=range(1, 13)) -> p
             "AR": _ar_forecast(X, inp.target, h, t)[0],
             "PC": _reg_forecast(X, inp.target, ["pi", "ugap", "oil12", "exp"], h, t)[0],
             "MF": _mf_forecast(inp, h, t)[0],
-            "EN": float(en[0].predict(Z.loc[[t], en_cols].to_numpy(dtype=float))[0])
-            if en is not None
-            else np.nan,
+            "EN": en_predict(en[0], Z.loc[[t], en_cols].to_numpy(dtype=float)) if en is not None else np.nan,
         }
         fc["COMB"] = float(np.nanmean([fc[m] for m in ("AR", "PC", "MF", "EN")]))
         for m, v in fc.items():

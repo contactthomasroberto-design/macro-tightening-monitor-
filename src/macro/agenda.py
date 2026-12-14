@@ -8,7 +8,8 @@ evidence picks the few whose markets need judgement tonight:
 - their own open bets that fall due within a week (they must defend or update them);
 - how long since they last sat on the committee, so no market goes unread for long.
 
-The CIO and the risk manager always sit. On Fridays the full weekly committee meets: every analyst,
+The CIO and the risk manager always sit, and so does at least one strategy desk (trend, volatility
+or hedge-fund strategies). On Fridays the full weekly committee meets: every analyst,
 the quants and the strategy review. The selection is a rule on computed inputs, not an opinion."""
 
 from __future__ import annotations
@@ -42,8 +43,12 @@ ANALYSTS = (
     "high-yield-credit-analyst",
     "em-debt-analyst",
     "fx-strategist",
+    "cta-trend-strategist",
+    "volatility-tail-strategist",
+    "multi-strategy-analyst",
 )
 ALWAYS = ("chief-investment-officer", "risk-manager")
+STRATEGY = ("cta-trend-strategist", "volatility-tail-strategist", "multi-strategy-analyst")
 WEEKLY = ("quant-researcher", "signals-researcher", "portfolio-construction-quant", "stress-testing-analyst")
 FULL_DAY = 4  # Friday (Monday = 0)
 SEATS = 5
@@ -97,6 +102,9 @@ def select(table: pd.DataFrame, today: pd.Timestamp, seats: int = SEATS) -> dict
     """Who sits tonight. Fridays: the full weekly committee."""
     full = pd.Timestamp(today).weekday() == FULL_DAY
     picked = list(table["agent"]) if full else list(table[table["score"] > 0]["agent"].head(seats))
+    if not full and picked and not set(picked) & set(STRATEGY):
+        # a strategy desk sits every evening: the trend, volatility and hedge-fund strategies are part of the book
+        picked[-1] = next(a for a in table["agent"] if a in STRATEGY)
     return {
         "date": pd.Timestamp(today).date().isoformat(),
         "mode": "comité complet (hebdomadaire)" if full else "séance courte",

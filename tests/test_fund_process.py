@@ -156,3 +156,10 @@ def test_freeze_holds_weight_and_impact():
     )
     imp = fp.committee_impact(pd.Series({"SPY": 0.5, "TLT": 0.1}), pd.Series({"SPY": 0.45, "TLT": 0.1}))
     assert list(imp.index) == ["SPY"] and imp.loc["SPY", "change"] == pytest.approx(0.05)
+
+
+def test_period_returns_of_a_series_younger_than_a_year():
+    """Regression: the paper book (started 2026-11) has no previous calendar year; this raised KeyError."""
+    idx = pd.bdate_range("2026-11-20", "2026-12-11")
+    p = fp.period_returns(pd.Series(0.001, index=idx))
+    assert np.isnan(p["2025"]) and p["month to date"] > 0

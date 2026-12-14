@@ -524,3 +524,12 @@ def test_usd_prices_drop_non_positive_prices():
     cfg = {"universe": {"HYNIX": {}}}
     px = pf.usd_prices(lambda k: s if k == "HYNIX" else None, cfg)
     assert (px["HYNIX"].dropna() > 0).all() and px["HYNIX"].notna().sum() == 3
+
+
+def test_news_test_with_empty_tone_history_keeps_the_gate_shut():
+    """Regression: an empty tone series (news source down, no cached copy) crashed news_test."""
+    idx = pd.date_range("2020-01-03", periods=60, freq="W-FRI")
+    r = pd.DataFrame({"SOX": 0.0, **{a: 0.0 for a in pf.NEWS_TONE_OF}}, index=idx)
+    tone = {tid: pd.Series(dtype=float) for tid in pf.NEWS_TONE_OF.values()}
+    res = pf.news_test(r, tone)
+    assert res["n"] == 0 and pf.news_confidence(res) == 0.0

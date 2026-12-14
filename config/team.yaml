@@ -24,6 +24,10 @@ teams:
     high-yield-credit-analyst: {title: "Analyste haut rendement", mandate: "Spreads, défauts, murs de refinancement, crédit privé, signaux du crédit pour les actions."}
     em-debt-analyst: {title: "Analyste dette émergente", mandate: "Dette souveraine en dollars et en devise locale, inflation et banques centrales émergentes."}
     fx-strategist: {title: "Stratégiste changes", mandate: "Dollar, yen, euro, franc suisse, devises asiatiques ; portage, positionnement, risque d'intervention."}
+  Stratégies alternatives:
+    cta-trend-strategist: {title: "Stratégiste global trend (CTA)", mandate: "Sleeve CTA maison (TREND), fonds de managed futures, tendances par marché, positionnement et encombrement des CTA."}
+    volatility-tail-strategist: {title: "Stratégiste volatilité et protection", mandate: "VIX et structure par terme, coût de la protection, sleeve de protection en baisse (CRISIS), puts, TAIL, VIXM, BTAL."}
+    multi-strategy-analyst: {title: "Analyste stratégies de hedge funds", mandate: "Styles de hedge funds, multi-stratégie, arbitrage de fusions, risk parity, market neutral ; répartition entre les sleeves de stratégie."}
   Quant et risque:
     quant-researcher: {title: "Responsable recherche quantitative", mandate: "Tests des modèles, surapprentissage, hypothèses pré-enregistrées ; coordonne l'équipe quant."}
     signals-researcher: {title: "Chercheur signaux", mandate: "Conception et audit des signaux (tendance, value, portage, macro, news) en données datées et hors échantillon."}

@@ -381,7 +381,7 @@ def period_returns(ret: pd.Series, asof: pd.Timestamp | None = None) -> pd.Serie
             "quarter to date": _compound(ret.loc[q0:]),
             "year to date": _compound(ret.loc[y0:]),
             "last 12 months": _compound(ret.loc[t - pd.DateOffset(years=1) + pd.Timedelta(days=1) :]),
-            f"{t.year - 1}": _compound(ret.loc[f"{t.year - 1}"]),
+            f"{t.year - 1}": _compound(ret[ret.index.year == t.year - 1]),  # empty for a young series
             "since inception (annualised)": (1 + _compound(ret)) ** (1 / years) - 1 if years > 0 else np.nan,
         }
     )
