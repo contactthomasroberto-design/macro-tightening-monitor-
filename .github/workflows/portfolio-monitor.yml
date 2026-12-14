@@ -4,9 +4,8 @@ name: portfolio-monitor
 # in refresh.yml. Every two hours rather than hourly to stay inside the free Actions minutes of a
 # private repository (about 360 runs a month of 2-3 minutes).
 on:
-  # PAUSED 2026-12-14 by the owner; uncomment to resume.
-  # schedule:
-  #   - cron: "23 */2 * * *"
+  schedule:
+    - cron: "23 */2 * * *"
   workflow_dispatch:
 permissions:
   contents: write

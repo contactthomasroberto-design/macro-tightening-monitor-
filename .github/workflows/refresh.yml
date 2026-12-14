@@ -4,17 +4,16 @@ name: refresh
 # Community Cloud redeploy, so the online dashboard starts from the new numbers.
 # Secrets: FRED_API_KEY (optional; enables ALFRED vintages). Never echoed.
 on:
-  # PAUSED 2026-12-14 by the owner; uncomment to resume.
-  # schedule:  # weekdays; GitHub can start scheduled runs late, the dashboard also polls on its own
-  #   - cron: "17 7 * * 1-5"    # 07:17 UTC: after the Tokyo and Seoul closes (Asia desk)
-  #   - cron: "47 10 * * 1-5"   # 10:47 UTC: after Japanese (overnight) and euro-area 11:00 CET releases
-  #   - cron: "17 14 * * 1-5"   # 14:17 UTC: after 8:30 ET US releases (CPI, payrolls, GDP, PCE)
-  #   - cron: "47 16 * * 1-5"   # 16:47 UTC: after the European close
-  #   - cron: "37 21 * * 1-5"   # 21:37 UTC: after the US close and FRED's daily market updates
+  schedule:  # weekdays; GitHub can start scheduled runs late, the dashboard also polls on its own
+    - cron: "17 7 * * 1-5"    # 07:17 UTC: after the Tokyo and Seoul closes (Asia desk)
+    - cron: "47 10 * * 1-5"   # 10:47 UTC: after Japanese (overnight) and euro-area 11:00 CET releases
+    - cron: "17 14 * * 1-5"   # 14:17 UTC: after 8:30 ET US releases (CPI, payrolls, GDP, PCE)
+    - cron: "47 16 * * 1-5"   # 16:47 UTC: after the European close
+    - cron: "37 21 * * 1-5"   # 21:37 UTC: after the US close and FRED's daily market updates
   workflow_dispatch:
-  # push:  # after a code change, rebuild the warm-start snapshot with the new code
-  #   branches: [main]
-  #   paths: ["src/**", "app/**", "config/**", "requirements.txt"]
+  push:  # after a code change, rebuild the warm-start snapshot with the new code
+    branches: [main]
+    paths: ["src/**", "app/**", "config/**", "requirements.txt"]
 permissions:
   contents: write
   issues: write  # signpost alerts open an issue, which GitHub e-mails to the owner
@@ -102,7 +101,7 @@ jobs:
           git config user.name "macro-monitor-bot"
           git config user.email "actions@users.noreply.github.com"
           git add archive/forecasts.csv README.md docs/figures snapshot/live
-          for f in archive/forecast_book.csv archive/signposts_state.json archive/portfolio_book.csv archive/portfolio_daily docs/reports/daily archive/decisions.csv archive/process_alerts.json docs/research/postmortems docs/research/desk archive/desk_log.csv archive/strategy_metrics.csv docs/factsheets archive/health.json docs/engineering; do
+          for f in archive/forecast_book.csv archive/signposts_state.json archive/portfolio_book.csv archive/portfolio_daily docs/reports/daily archive/decisions.csv archive/process_alerts.json docs/research/postmortems docs/research/desk archive/desk_log.csv docs/research/agenda.md archive/agenda.json archive/agenda_log.csv archive/strategy_metrics.csv docs/factsheets archive/health.json docs/engineering; do
             if [ -e "$f" ]; then git add "$f"; fi
           done
           if ! git diff --cached --quiet; then
