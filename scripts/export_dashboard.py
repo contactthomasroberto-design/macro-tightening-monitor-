@@ -38,10 +38,22 @@ def _f(x) -> float | None:
     return None if not np.isfinite(v) else round(v, 6)
 
 
+def price_date(b: dict) -> pd.Timestamp:
+    """Last price date. b["as_of"] labels the current week by its Friday, which may be ahead."""
+    dates = [pd.Timestamp(d) for d in (b.get("prices_as_of") or {}).values() if pd.notna(d)]
+    return min(max(dates), pd.Timestamp(b["as_of"])) if dates else pd.Timestamp(b["as_of"])
+
+
+def _clip_dates(df: pd.DataFrame, last: pd.Timestamp) -> pd.DataFrame:
+    """A partial week labelled by its coming Friday is dated by its last price instead."""
+    df.index = pd.DatetimeIndex([min(d, last) for d in df.index], name="date")
+    return df[~df.index.duplicated(keep="last")]
+
+
 def headline(b: dict) -> pd.DataFrame:
     risk = b.get("risk", {})
     nav = b.get("paper_nav", pd.Series(dtype=float))
-    as_of = pd.Timestamp(b["as_of"])
+    as_of = price_date(b)
     row = {
         "as_of": as_of.date().isoformat(),
         "version": b.get("version"),
@@ -103,7 +115,7 @@ def backtest(b: dict) -> pd.DataFrame:
     bench = b["benchmark"].reindex(m.index)
     df = pd.DataFrame({"model": _nav(m), "benchmark": _nav(bench)})
     df["model_drawdown"] = df["model"] / df["model"].cummax() - 1
-    df.index.name = "date"
+    df = _clip_dates(df, price_date(b))
     return df.round(4).reset_index()
 
 
@@ -133,7 +145,7 @@ def scenarios(b: dict) -> pd.DataFrame:
     return pd.DataFrame({"scenario": s.index, "pnl": s.round(5).to_numpy()}).sort_values("pnl")
 
 
-def strategies_nav() -> pd.DataFrame:
+def strategies_nav(last: pd.Timestamp) -> pd.DataFrame:
     from macro.pipeline import portfolio_inputs
 
     cfg, px, _ = portfolio_inputs()
@@ -143,7 +155,7 @@ def strategies_nav() -> pd.DataFrame:
     df = px.reindex(columns=[i for i in ids if i in px]).dropna(how="all")
     df = df.resample("W-FRI").last().dropna(how="all")
     df = 100 * df / df.bfill().iloc[0]
-    df.index.name = "date"
+    df = _clip_dates(df, last)
     return df.round(3).reset_index()
 
 
@@ -161,13 +173,13 @@ def main() -> int:
         "scenarios.csv": scenarios(b),
     }
     try:
-        files["strategies.csv"] = strategies_nav()
+        files["strategies.csv"] = strategies_nav(price_date(b))
     except Exception as e:  # noqa: BLE001  (the dashboard shows the rest)
         print(f"strategies.csv skipped: {e}")
     for name, df in files.items():
         df.to_csv(OUT / name, index=False)
     (OUT / "manifest.json").write_text(
-        json.dumps({"as_of": str(pd.Timestamp(b["as_of"]).date()), "files": sorted(files)}, indent=1) + "\n",
+        json.dumps({"as_of": str(price_date(b).date()), "files": sorted(files)}, indent=1) + "\n",
         encoding="utf-8",
     )
     print(f"{len(files)} files -> {OUT.relative_to(ROOT)}")
