@@ -202,8 +202,9 @@ def bundles():
 
 
 def main() -> int:
-    b = portfolio_bundle()
     OUT.mkdir(parents=True, exist_ok=True)
+    print("feeds:", sp.recent_feeds(OUT, ROOT / "archive"))
+    b = portfolio_bundle()
     pos = positions(b)
     files = {
         "headline.csv": headline(b),

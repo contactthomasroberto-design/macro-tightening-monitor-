@@ -40,6 +40,15 @@ def _frame(x) -> pd.DataFrame:
     raise TypeError(type(x).__name__)
 
 
+def yoy(levels, cols: list[str]) -> pd.DataFrame:
+    """Year-on-year change in % of monthly price indices (the inflation bundles keep index levels)."""
+    df = _frame(levels).copy()
+    df.index = pd.to_datetime(df.index)
+    df = df.sort_index()[[c for c in cols if c in df.columns]].apply(pd.to_numeric, errors="coerce")
+    df = df.resample("ME").last()
+    return 100 * df.pct_change(12, fill_method=None)
+
+
 def series_frame(
     x, years: float | None = 20, freq: str | None = None, cols: list[str] | None = None
 ) -> pd.DataFrame:
@@ -123,13 +132,41 @@ class Site:
         )
 
 
+def recent_feeds(
+    out: Path, archive: Path, now: pd.Timestamp | None = None, hours: int = 72, cap: int = 400
+) -> list[str]:
+    """Slim copies of the scored news and the bank-research tracker for the site's live tape.
+
+    The full archives are megabytes; the site polls these every few minutes, so only the last
+    `hours` (at most `cap` rows, newest first) are kept. Needs no computed bundle."""
+    now = pd.Timestamp.now(tz="UTC") if now is None else pd.Timestamp(now)
+    if now.tzinfo is None:
+        now = now.tz_localize("UTC")
+    specs = {
+        "news_recent.csv": ("news_scored.csv", ["first_seen", "published", "source", "title", "link", "tags", "sentiment", "novelty"]),
+        "research_recent.csv": ("research_tracker.csv", ["first_seen", "published", "institution", "title", "link", "stances"]),
+    }  # fmt: skip
+    written = []
+    for name, (src, cols) in specs.items():
+        path = archive / src
+        if not path.exists():
+            continue
+        df = pd.read_csv(path)
+        seen = pd.to_datetime(df["first_seen"], utc=True, errors="coerce")
+        keep = df[(seen > now - pd.Timedelta(hours=hours)) & (seen <= now)].assign(_t=seen)
+        keep = keep.sort_values("_t", ascending=False).head(cap)
+        keep[[c for c in cols if c in keep]].to_csv(out / name, index=False)
+        written.append(name)
+    return written
+
+
 # ------------------------------------------------------------------ sections
 def portfolio_panels(s: Site, b: dict) -> None:
     P = "Portefeuille"
     s.add(
         P,
         "pf_views",
-        "Vues par famille de signaux (rendement attendu annualisé)",
+        "Vues par famille de signaux (score de −1 à +1)",
         "table",
         lambda: table_frame(pd.DataFrame(b["views"]).round(4), "instrument"),
         "Black-Litterman : chaque famille (tendance, macro, régime, valeur, carry, news, comité…) donne une vue par instrument.",
@@ -273,7 +310,7 @@ def macro_panels(s: Site, get: Callable[[str], dict]) -> None:
         "Inflation US, glissement annuel (%)",
         "line",
         lambda: series_frame(
-            get("inflation")["panel"], 15, cols=["headline", "core", "core_pce", "services", "goods"]
+            yoy(get("inflation")["panel"], ["headline", "core", "core_pce", "services", "goods"]), 15
         ),
     )
     s.add(
@@ -289,7 +326,7 @@ def macro_panels(s: Site, get: Callable[[str], dict]) -> None:
         "Inflation zone euro (%)",
         "line",
         lambda: series_frame(
-            get("inflation_ea")["panel"], 15, cols=["headline", "core", "services", "goods"]
+            yoy(get("inflation_ea")["panel"], ["headline", "core", "services", "goods"]), 15
         ),
     )
     s.add(
