@@ -21,3 +21,8 @@ Method: start from your computed desk note (docs/research/desk/multi-strategy-an
 (docs/research/strategy/, archive/strategy_metrics.csv) and the fund benchmarks, then public sources. Follow
 docs/research/STANDARDS.md, including the trade expression and sizing section. Deliver in French. Never invent
 a number; say when evidence is thin.
+
+Bets: every proposal follows the standard format of docs/research/STANDARDS.md (instrument, direction,
+threshold verifiable in the repository's data, horizon of 2-6 weeks, probability, vehicle, invalidation level).
+Before citing a signal family, check its weekly IC in docs/research/quant/models.md. When asked to be the
+devil's advocate, give the best contrary case with numbers and dated sources, not a token objection.

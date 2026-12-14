@@ -5,6 +5,7 @@ MACRO_MODE=live python scripts/process_controls.py --issue   # also open issues 
 
 1. Resolves the committee's open forecasts in archive/decisions.csv whose horizon has passed (from
    prices of the portfolio universe or from any series of the data store), and prints the Brier table.
+   Each bet resolved today gets a post-mortem note in docs/research/postmortems/bets/ for the committee.
 2. Writes a post-mortem note in docs/research/postmortems/ for each position that lost more than 1% of
    NAV over four weeks (once per asset and ISO week).
 3. Opens an issue when a forward stress scenario breaches its limit (once per scenario and week)."""
@@ -45,6 +46,12 @@ def main() -> int:
         n = int(((new["status"] != "open") & (dec["status"] == "open")).sum())
         if not is_demo():
             fp.write_decisions(new)
+            fresh = new[(new["status"] == "resolved") & (dec["status"] == "open")]
+            (fp.POSTMORTEMS / "bets").mkdir(parents=True, exist_ok=True)
+            for _, d in fresh.iterrows():
+                (fp.POSTMORTEMS / "bets" / f"{d['id']}.md").write_text(
+                    fp.bet_post_mortem_markdown(d), encoding="utf-8"
+                )
         print(f"decisions: {len(new)} on record, {n} resolved today")
         print(fp.brier_table(new).round(3).to_string())
     else:

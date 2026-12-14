@@ -1018,6 +1018,72 @@ def views_at(inp: Inputs, t, assets: list[str], cfg: dict) -> dict[str, pd.Serie
     return v
 
 
+# ------------------------------------------------------------------ IC-calibrated confidence (H60)
+IC_FAMILIES = ("trend", "macro", "regime", "value", "carry", "micro")
+
+
+def weekly_ic(scores: pd.Series, fwd: pd.Series, min_assets: int = 5) -> float:
+    """Cross-sectional rank correlation between one week's scores and the next week's returns."""
+    d = pd.concat([scores, fwd], axis=1, join="inner").dropna()
+    if len(d) < min_assets or d.iloc[:, 0].nunique() < 2 or d.iloc[:, 1].nunique() < 2:
+        return np.nan
+    return float(d.iloc[:, 0].rank().corr(d.iloc[:, 1].rank()))
+
+
+def ic_confidence(ic: pd.DataFrame, base: dict, cfg_ic: dict | None = None) -> dict:
+    """Confidence of each backtestable family from its own trailing information coefficient
+    (research log H60, pre-registered): c = base × clip(t / 2, 0, 1.5), capped, where t is the
+    t-statistic of the mean weekly IC over the last `window` weeks. Below `min_weeks` of history the
+    hand-set base is kept. Families outside IC_FAMILIES keep their own rule (house, news, committee)."""
+    p = {"window": 156, "min_weeks": 52, "cap": 0.6} | (cfg_ic or {})
+    out = dict(base)
+    for fam in IC_FAMILIES:
+        if fam not in ic or fam not in base:
+            continue
+        x = ic[fam].dropna().iloc[-int(p["window"]) :]
+        if len(x) < p["min_weeks"] or x.std() == 0:
+            continue
+        t = x.mean() / (x.std() / np.sqrt(len(x)))
+        out[fam] = float(min(p["cap"], base[fam] * float(np.clip(t / 2, 0.0, 1.5))))
+    return out
+
+
+def _views_cached(inp: Inputs, t, assets: list[str], cfg: dict) -> dict[str, pd.Series]:
+    key = ("views", t, tuple(assets), tuple(cfg["model"].get("trend_horizons") or ()))
+    if key not in inp.cache:
+        inp.cache[key] = views_at(inp, t, assets, cfg)
+    return inp.cache[key]
+
+
+def family_ic_history(inp: Inputs, t, assets: list[str], cfg: dict, weeks: int = 156) -> pd.DataFrame:
+    """Weekly IC of each family up to t, point in time: the score at s against the return of the
+    week after s, for every s whose following week ends on or before t."""
+    idx = inp.r.index[inp.r.index <= t]
+    rows = {}
+    for s, nxt in zip(idx[-weeks - 1 : -1], idx[-weeks:], strict=False):
+        key = ("ic", s, tuple(assets))
+        if key not in inp.cache:
+            v = _views_cached(inp, s, assets, cfg)
+            fwd = inp.r.loc[nxt, assets]
+            inp.cache[key] = {f: weekly_ic(v[f], fwd) for f in IC_FAMILIES if f in v}
+        rows[s] = inp.cache[key]
+    return pd.DataFrame(rows).T
+
+
+def _with_floors(cfg: dict) -> dict:
+    """Strategy floors (research log H61): a minimum weight for the in-house sleeves, held outside
+    Black-Litterman's views. Off (0) until the lab's verdict and the owner's decision."""
+    fl = {k: float(v) for k, v in ((cfg.get("strategies") or {}).get("floors") or {}).items() if float(v) > 0}
+    fl = {k: v for k, v in fl.items() if k in cfg["universe"]}
+    if not fl:
+        return cfg
+    out = dict(cfg)
+    out["universe"] = {
+        k: (dict(v, min=max(v.get("min", 0.0), fl[k])) if k in fl else v) for k, v in cfg["universe"].items()
+    }
+    return out
+
+
 def target_at(
     inp: Inputs,
     t,
@@ -1034,13 +1100,30 @@ def target_at(
         c = covariance(
             inp.r.loc[:t, assets], m["cov_window_weeks"], m["cov_min_weeks"], m.get("cov_halflife_weeks")
         )
-        inp.cache[key] = (c, views_at(inp, t, list(c.index), cfg))
+        inp.cache[key] = (c, _views_cached(inp, t, list(c.index), cfg))
     cov, all_views = inp.cache[key]
     w_eq = equilibrium_weights(list(cov.index), cfg)
     views = {k: v for k, v in all_views.items() if k in families}
+    conf = None
+    if m.get("confidence_mode") == "ic":  # H60, off by default
+        ic = family_ic_history(
+            inp, t, list(cov.index), cfg, int((m.get("ic_confidence") or {}).get("window", 156))
+        )
+        conf = ic_confidence(ic, m["confidence"], m.get("ic_confidence"))
+        cfg = dict(cfg, model=dict(m, confidence=conf))
+    cfg = _with_floors(cfg)
     mu, pi = black_litterman(cov, w_eq, views, cfg)
     w, status = optimise(mu, cov, w_eq, cfg, vol_scale, w_prev, long_only)
-    return {"weights": w, "status": status, "mu": mu, "pi": pi, "cov": cov, "w_eq": w_eq, "views": views}
+    return {
+        "weights": w,
+        "status": status,
+        "mu": mu,
+        "pi": pi,
+        "cov": cov,
+        "w_eq": w_eq,
+        "views": views,
+        "confidence": conf,
+    }
 
 
 # ------------------------------------------------------------------ backtest

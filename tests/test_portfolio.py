@@ -533,3 +533,52 @@ def test_news_test_with_empty_tone_history_keeps_the_gate_shut():
     tone = {tid: pd.Series(dtype=float) for tid in pf.NEWS_TONE_OF.values()}
     res = pf.news_test(r, tone)
     assert res["n"] == 0 and pf.news_confidence(res) == 0.0
+
+
+def test_weekly_ic_is_a_rank_correlation_and_needs_enough_assets():
+    a = list("ABCDEF")
+    s = pd.Series([1, 2, 3, 4, 5, 6.0], index=a)
+    assert pf.weekly_ic(s, pd.Series([0.1, 0.2, 0.3, 0.4, 0.5, 0.9], index=a)) == pytest.approx(1.0)
+    assert pf.weekly_ic(s, -s) == pytest.approx(-1.0)
+    assert np.isnan(pf.weekly_ic(s.iloc[:3], s.iloc[:3]))
+
+
+def test_ic_confidence_rewards_proven_families_and_silences_the_rest():
+    g = np.random.default_rng(0)
+    n = 156
+    ic = pd.DataFrame(
+        {
+            "trend": 0.08 + g.normal(0, 0.1, n),  # t ≈ 10: capped at 1.5 × base
+            "value": -0.05 + g.normal(0, 0.1, n),  # negative: no weight
+            "macro": np.r_[np.full(n - 30, np.nan), g.normal(0, 0.1, 30)],  # too short: base kept
+        }
+    )
+    base = {"trend": 0.3, "value": 0.1, "macro": 0.2, "house": 0.1}
+    c = pf.ic_confidence(ic, base)
+    assert c["trend"] == pytest.approx(0.45) and c["value"] == 0.0
+    assert c["macro"] == 0.2 and c["house"] == 0.1
+
+
+def test_family_ic_history_uses_no_future_returns():
+    r = _returns(5)
+    inp = pf.Inputs(r=r, macro=pd.DataFrame())
+    assets = [a for a in CFG["universe"] if a in r][:20]
+    t = r.index[300]
+    a = pf.family_ic_history(inp, t, assets, CFG, weeks=20)
+    r2 = r.copy()
+    r2.loc[r.index[301] :] *= -3  # change the future
+    b = pf.family_ic_history(pf.Inputs(r=r2, macro=pd.DataFrame()), t, assets, CFG, weeks=20)
+    pd.testing.assert_frame_equal(a, b)
+    assert a.index.max() < t and len(a) == 20
+
+
+def test_strategy_floors_raise_the_minimum_weight_only_when_set():
+    assert pf._with_floors(CFG) is CFG  # floors at 0 by default: nothing changes
+    x = copy.deepcopy(CFG)
+    x["strategies"]["floors"] = {"TREND": 0.10, "CRISIS": 0.0}
+    y = pf._with_floors(x)
+    assert (
+        y["universe"]["TREND"]["min"] == 0.10
+        and y["universe"]["CRISIS"]["min"] == CFG["universe"]["CRISIS"]["min"]
+    )
+    assert x["universe"]["TREND"]["min"] == CFG["universe"]["TREND"]["min"]  # the input is not mutated

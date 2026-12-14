@@ -79,6 +79,9 @@
         <div class="card c12"><h2>Carte des signaux : 9 familles × instruments</h2><p class="sub">Score de chaque famille de vues Black-Litterman sur chaque instrument, de −1 (baissier) à +1 (haussier). Tri par poids cible.</p><div class="scroll tall" id="heat"></div></div>
       </div>
       <div class="grid">
+        <div class="card c12"><h2>Bulletin des familles de signaux<span class="r" id="famicdate"></span></h2><p class="sub">IC = corrélation de rang, chaque semaine, entre les scores d'une famille et les rendements de la semaine suivante. Un IC de 0,02 à 0,05 tenu dans la durée est utile ; t &gt; 2 = significatif. « Confiance règle H60 » = ce que donnerait la calibration par l'IC, en test (pas encore appliquée).</p><div class="scroll" id="famic"></div></div>
+      </div>
+      <div class="grid">
         <div class="card c7"><h2>News notées par FinBERT<span class="r" id="newscount"></span></h2><p class="sub">Ton de −1 (négatif) à +1 (positif), nouveauté de 0 à 1. Elles alimentent la famille « news » quand le test de signal est ouvert.</p><div class="seg" id="newsseg" style="margin-bottom:8px"></div><ul class="feed scroll" id="news" style="max-height:620px"></ul></div>
         <div class="card c5"><h2>Ton par thème, 72 h</h2><p class="sub">Moyenne du ton FinBERT et nombre de titres.</p><div class="bars" id="tone"></div><h2 style="margin-top:18px">Publications des banques et gérants</h2><p class="sub">Suivies par le bibliothécaire ; seules les vues vérifiées entrent dans le modèle.</p><ul class="feed scroll" id="research" style="max-height:340px"></ul></div>
       </div>
