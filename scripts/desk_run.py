@@ -11,7 +11,8 @@ from __future__ import annotations
 import pandas as pd
 
 import _bootstrap  # noqa: F401
-from macro import desk, team
+from macro import agenda, desk, team
+from macro import fund_process as fp
 from macro import portfolio as pf
 from macro.config import ROOT
 from macro.pipeline import portfolio_bundle, try_series
@@ -79,6 +80,14 @@ def main() -> int:
         log.to_csv(team.DESK_LOG, index=False)
     team.append_log(rows, team.DESK_LOG)
     print(f"{len(notes)} notes -> {OUT.relative_to(ROOT)}, {len(rows)} team-log lines")
+    # tonight's agenda: which analysts the evening session runs (no AI; src/macro/agenda.py)
+    pts: dict[str, list[str]] = {}
+    for n in notes:
+        pts.setdefault(n.agent, []).extend(n.watch)
+    table = agenda.score(pts, fp.read_decisions(), agenda.read_history(), now.tz_localize(None))
+    plan = agenda.select(table, now.tz_localize(None))
+    agenda.write(plan, table)
+    print(f"agenda: {plan['mode']}, {', '.join(plan['analysts'])}")
     return 0
 
 

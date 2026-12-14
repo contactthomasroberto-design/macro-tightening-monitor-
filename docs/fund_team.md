@@ -91,3 +91,19 @@ Calculés dans GitHub à chaque rafraîchissement (`scripts/process_controls.py`
   publiées par une institution identifiable le sont, avec la date et le lien.
 - Aucun paramètre n'est modifié par l'équipe : un changement est une hypothèse, testée avant d'être adoptée.
 - Les sources payantes, les contenus derrière un paywall et le scraping de sites qui l'interdisent sont exclus.
+
+## Mode économe (depuis le 14/12/2026)
+
+Tout ce qui se calcule tourne dans GitHub Actions, sans token (le dépôt est public, les minutes sont illimitées).
+Claude ne sert qu'à ce que le code ne sait pas faire : lire les publications, écrire les thèses, débattre.
+
+- **Une seule séance Claude par jour**, le soir (23 h 41, Zurich). La recherche de midi est fusionnée dedans.
+- **L'ordre du jour est calculé par GitHub** à chaque rafraîchissement (src/macro/agenda.py, écrit par
+  scripts/desk_run.py) : docs/research/agenda.md et archive/agenda.json. Siègent le CIO, le directeur des
+  risques et les 5 analystes dont le score est le plus haut : points à débattre du desk (4 au plus par
+  analyste), paris qui arrivent à échéance dans la semaine (2 points chacun), et jours sans comité (1 point par
+  semaine, 2 au plus). Le fichier donne à chaque analyste retenu son dossier : ses raisons et sa note du desk.
+- **Le vendredi, comité complet** : tous les analystes, les quants, 4 débats et la revue de stratégie.
+  Les autres jours : 2 débats au plus, pas de revue de stratégie.
+- **Modèle léger pour l'équipe** : chaque agent de .claude/agents/ tourne sur un modèle plus léger
+  (`model: sonnet`), sauf le CIO, qui garde le modèle de la séance.
