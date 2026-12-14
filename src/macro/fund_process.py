@@ -292,6 +292,50 @@ def post_mortem_markdown(pm: dict, loss: float, day: str) -> str:
     )
 
 
+def bet_post_mortem_markdown(d: pd.Series | dict) -> str:
+    """Post-mortem of a resolved committee bet: what was said, what happened and its Brier score, from
+    the registry alone; the committee completes the 'why' at its next session (docs/research/STANDARDS.md)."""
+    p, o = float(d["probability"]), float(d["outcome"])
+    brier = (p - o) ** 2
+    x = float(d["realised"])
+    shown = f"{100 * x:+.2f} %" if d["metric"] == "return" else f"{x:.4g}"
+    thr = float(d["threshold"])
+    thr_s = f"{100 * thr:+.2f} %" if d["metric"] == "return" else f"{thr:.4g}"
+    sens = "au-dessus de" if d["direction"] == "above" else "en dessous de"
+    day = pd.Timestamp(d["date"]).date().isoformat()
+    hor = pd.Timestamp(d["horizon"]).date().isoformat()
+    if o == 1:
+        verdict = "juste" + (" mais sous-confiant" if p < 0.5 else "")
+    else:
+        verdict = "faux" + (" et sur-confiant" if p >= 0.7 else "")
+    return "\n".join(
+        [
+            f"# Post-mortem du pari {d['id']}",
+            "",
+            f"**{d['agent']}**, le {day} : « {d['claim']} »",
+            "",
+            "| | |",
+            "|---|---|",
+            f"| Cible | {d['target']} ({'rendement' if d['metric'] == 'return' else 'niveau'}) {sens} {thr_s} |",
+            f"| Horizon | {hor} |",
+            f"| Probabilité annoncée | {100 * p:.0f} % |",
+            f"| Réalisé | {shown} |",
+            f"| Résultat | {'oui' if o == 1 else 'non'} ({verdict}) |",
+            f"| Score de Brier du pari | {brier:.3f} (0 = parfait, 0,25 = pile ou face) |",
+            f"| Source | {d.get('source', '')} |",
+            "",
+            "Constaté par le code à partir des données, sans jugement humain (scripts/process_controls.py).",
+            "",
+            "## À compléter par le comité (séance suivante)",
+            "- La thèse était-elle juste pour les bonnes raisons ? (relire la note source)",
+            "- Le niveau d'invalidation a-t-il été touché avant l'échéance ?",
+            "- La probabilité était-elle bien calibrée ? (comparer au score de Brier de l'auteur)",
+            "- Leçon : rien / ajuster la façon de parier / hypothèse à pré-enregistrer",
+            "",
+        ]
+    )
+
+
 # ---------------------------------------------------------------------------- forward stress tests
 def load_scenarios(path: Path = SCENARIOS) -> dict:
     with open(path, encoding="utf-8") as fh:

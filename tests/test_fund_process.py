@@ -163,3 +163,25 @@ def test_period_returns_of_a_series_younger_than_a_year():
     idx = pd.bdate_range("2026-11-20", "2026-12-11")
     p = fp.period_returns(pd.Series(0.001, index=idx))
     assert np.isnan(p["2025"]) and p["month to date"] > 0
+
+
+def test_bet_post_mortem_states_the_claim_the_outcome_and_its_brier_score():
+    d = {
+        "id": "2026-12-01-macro-strategist-1",
+        "date": "2026-12-01",
+        "agent": "macro-strategist",
+        "claim": "SPY monte de plus de 2 % en 4 semaines.",
+        "target": "SPY",
+        "metric": "return",
+        "direction": "above",
+        "threshold": 0.02,
+        "horizon": "2026-12-29",
+        "probability": 0.8,
+        "source": "docs/research/daily/2026-12-01.md",
+        "outcome": 0,
+        "realised": -0.031,
+    }
+    md = fp.bet_post_mortem_markdown(d)
+    assert "faux et sur-confiant" in md and "0.640" in md
+    assert "-3.10 %" in md and "+2.00 %" in md and "80 %" in md
+    assert "invalidation" in md

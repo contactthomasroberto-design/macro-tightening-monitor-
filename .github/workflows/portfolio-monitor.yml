@@ -1,11 +1,12 @@
 name: portfolio-monitor
-# Every two hours, every day: score the latest headlines with FinBERT (archive/news_scored.csv) and
-# check the paper portfolio's drawdown and day's loss. It checks and alerts; the daily rebalance runs
-# in refresh.yml. Every two hours rather than hourly to stay inside the free Actions minutes of a
-# private repository (about 360 runs a month of 2-3 minutes).
+# The fund's pulse, every 30 minutes, every day: score the latest headlines with FinBERT
+# (archive/news_scored.csv), collect bank and fund publications, check the paper portfolio's drawdown
+# and day's loss, and refresh the site's news and research feeds. It checks and alerts; the daily
+# rebalance runs in refresh.yml. No AI tokens. The repository is public, so standard GitHub-hosted
+# runners cost no Actions minutes; on a private repository go back to "23 */2 * * *".
 on:
   schedule:
-    - cron: "23 */2 * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -47,11 +48,14 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/portfolio_monitor.py --issue
+      - name: Refresh the site's news and research feeds
+        continue-on-error: true
+        run: python scripts/export_feeds.py
       - name: Commit the news archive and alert states
         run: |
           git config user.name "macro-monitor-bot"
           git config user.email "actions@users.noreply.github.com"
-          for f in archive/news_scored.csv archive/news_alerts.json archive/portfolio_alerts.json archive/research_tracker.csv archive/price_anomalies.csv archive/price_anomaly_alerts.json; do
+          for f in archive/news_scored.csv archive/news_alerts.json archive/portfolio_alerts.json archive/research_tracker.csv archive/price_anomalies.csv archive/price_anomaly_alerts.json docs/dashboard/news_recent.csv docs/dashboard/research_recent.csv; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
           if ! git diff --cached --quiet; then

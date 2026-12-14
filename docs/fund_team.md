@@ -123,3 +123,16 @@ Claude ne sert qu'à ce que le code ne sait pas faire : lire les publications, �
   seule, les grandes baisses du S&P 500, et le livre avec et sans elles (H57 à H59).
 - Chaque note suit la section « Expression et dimensionnement » de docs/research/STANDARDS.md : véhicule, taille
   en risque, asymétrie, positionnement, sortie.
+
+## Pouls, labo modèle et discipline des paris (depuis le 14/12/2026)
+
+- **Pouls toutes les 30 minutes** (portfolio-monitor.yml) : news notées par FinBERT, publications des banques et
+  gérants, contrôles du livre, et fils du site (news_recent.csv, research_recent.csv). Sans IA, gratuit.
+- **Labo modèle** (scripts/model_lab.py, avec le labo quant) : bulletin des familles de signaux (IC sur 13 et
+  52 semaines et sur tout l'historique, archive/quant_lab/family_scorecard.csv, affiché sur le site) et trois
+  hypothèses pré-enregistrées : H60 (confiance de chaque famille calibrée sur son IC), H61 (planchers TREND et
+  CRISIS), H62 (un modèle plus simple fait-il aussi bien ?). Le code est livré éteint ; le propriétaire décide
+  après le verdict.
+- **Paris du comité** : format standard (instrument, sens, seuil vérifiable, horizon de 2 à 6 semaines,
+  probabilité, véhicule, niveau d'invalidation), avocat du diable et pré-mortem à chaque séance, post-mortem
+  automatique de chaque pari échu (docs/research/postmortems/bets/) complété par le comité suivant.

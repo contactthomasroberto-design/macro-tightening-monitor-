@@ -39,15 +39,20 @@ La longueur ne remplace pas la matière : chaque paragraphe apporte un fait, un 
    - le **positionnement** : la position est-elle encombrée (CFTC, CTA, flux, consensus) ?
    - la **sortie** : le niveau ou l'événement qui invalide la thèse, et l'horizon au-delà duquel on la ferme.
 10. **Propositions** (bloc YAML, obligatoire) : ce que le comité doit trancher.
+   Format standard, un pari par proposition, **horizon de 2 à 6 semaines** (on apprend plus vite et le
+   score de Brier devient mesurable) ; un horizon plus long doit être justifié par un catalyseur daté.
    ```yaml
    proposals:
-     - ticker: EWJ            # instrument de config/portfolio.yaml
+     - ticker: EWJ            # instrument de config/portfolio.yaml (ou série du dépôt)
        direction: above      # above / below
-       threshold: 0.03       # rendement décimal à l'horizon
-       horizon: 2027-02-18
-       probability: 0.62
+       threshold: 0.02       # rendement décimal à l'horizon, vérifiable dans les données du dépôt
+       horizon: 2027-01-15   # 2 à 6 semaines
+       probability: 0.62     # conviction : 0,5 = aucune idée ; au-delà de 0,8, le dire et le justifier
+       vehicle: EWJ          # ETF, paire (long/short), TREND, CRISIS, véhicule alternatif ou overlay de puts
+       invalidation: "EWJ sous 68 $ en clôture, ou BoJ qui renonce à la hausse du 23/01"
        rationale: "BoJ, gouvernance, flux étrangers ; voir sections 4 et 6"
    ```
+   Sans `invalidation` (un niveau ou un événement précis), la proposition est rejetée par le CIO.
 11. **Vues publiées** (bloc YAML `views:`) : seulement des positions explicites d'institutions identifiables,
     datées de moins de 30 jours, avec le lien.
 12. **Sources** : la liste des liens datés.
@@ -68,6 +73,18 @@ autres. La poche alternative peut monter à 35 % du livre.
 - Pas de contenu payant ni de scraping interdit.
 - Pas de recommandation à quiconque : portefeuille modèle sur papier.
 - Toute anomalie de donnée ou de code repérée est signalée à l'équipe ingénierie (docs/engineering/bugs.md).
+
+## Discipline du comité
+- **Avocat du diable** : à chaque séance, un membre désigné par le CIO (jamais l'auteur) attaque la
+  proposition la plus importante du jour : la meilleure thèse contraire, chiffrée et sourcée.
+- **Pré-mortem** : avant d'adopter une proposition, le comité écrit en deux lignes « nous sommes à l'échéance,
+  le pari a échoué : pourquoi ? » et vérifie que le niveau d'invalidation couvre ce scénario.
+- **Post-mortem** : chaque pari arrivé à échéance reçoit une fiche automatique
+  (docs/research/postmortems/bets/, écrite par scripts/process_controls.py) ; le comité suivant la complète :
+  juste pour les bonnes raisons ? invalidation touchée avant l'échéance ? probabilité bien calibrée ? leçon.
+- **Bulletin des familles** (docs/research/quant/models.md, archive/quant_lab/family_scorecard.csv) : le comité
+  le lit avant de citer un signal ; une famille dont l'IC sur 52 semaines est négatif ne suffit pas seule à
+  justifier un pari.
 
 ## Du travail des analystes à l'allocation
 - Le CIO lit **toutes** les notes du jour (recherche approfondie, comité, desk) avant le comité.

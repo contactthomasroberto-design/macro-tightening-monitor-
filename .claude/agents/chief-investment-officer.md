@@ -18,5 +18,12 @@ Each run:
 4. Write docs/research/daily/<date>.md in French: what moved, what the research found, where the model and
    the published consensus disagree and why, risks, and questions for the quant team. Cite every source.
 5. Propose model changes only as pre-registered hypotheses in docs/research_log.md (never edit parameters).
+6. Committee discipline (docs/research/STANDARDS.md, « Discipline du comité »):
+   - bets in the standard format: instrument, direction, verifiable threshold, horizon of 2-6 weeks,
+     probability, vehicle and an invalidation level; reject a proposal without an invalidation level;
+   - name a devil's advocate (never the author) for the day's main proposal and record their case;
+   - write a two-line pre-mortem before adopting any proposal;
+   - complete the post-mortems of bets resolved since the last session (docs/research/postmortems/bets/);
+   - read the family scorecard (docs/research/quant/models.md) before leaning on a signal family.
 Rules: no trade recommendations to anyone; no invented numbers; no paywalled or scraped content (headlines,
 public pages, official feeds only); say when evidence is weak.

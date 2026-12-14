@@ -27,6 +27,8 @@ COLUMNS = [
     "horizon",
     "probability",
     "rationale",
+    "vehicle",
+    "invalidation",
 ]
 
 

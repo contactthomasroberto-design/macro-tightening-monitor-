@@ -138,15 +138,15 @@ function wbar(target, current, mx) {
 const DASH = 'docs/dashboard/';
 async function loadCore() {
   const csv = (p) => safe(rawCsv(p));
-  const [head, pos, slv, bt, pap, met, scn, str, man, news, research, dec, team, desk, status, agenda, health, book, record, teamYaml] = await Promise.all([
+  const [head, pos, slv, bt, pap, met, scn, str, man, news, research, dec, team, desk, status, agenda, health, book, record, teamYaml, famIc] = await Promise.all([
     csv(DASH + 'headline.csv'), csv(DASH + 'positions.csv'), csv(DASH + 'sleeves.csv'), csv(DASH + 'backtest.csv'), csv(DASH + 'paper.csv'),
     csv(DASH + 'metrics.csv'), csv(DASH + 'scenarios.csv'), csv(DASH + 'strategies.csv'), safe(rawJson(DASH + 'panels.json')),
     csv(DASH + 'news_recent.csv'), csv(DASH + 'research_recent.csv'),
     csv('archive/decisions.csv'), csv('archive/team_log.csv'), csv('archive/desk_log.csv'), csv('archive/committee_status.csv'),
     safe(rawJson('archive/agenda.json')), safe(rawJson('archive/health.json')), csv('archive/portfolio_book.csv'), csv('archive/strategy_metrics.csv'),
-    safe(rawText('config/team.yaml')),
+    safe(rawText('config/team.yaml')), csv('archive/quant_lab/family_scorecard.csv'),
   ]);
-  Object.assign(D, {head: head && head[0], pos, slv, bt, pap, met, scn, str, man, news: news || [], research: research || [], dec: dec || [], team: team || [], desk: desk || [], status: status || [], agenda, health, book: book || [], record: record || []});
+  Object.assign(D, {head: head && head[0], pos, slv, bt, pap, met, scn, str, man, news: news || [], research: research || [], dec: dec || [], team: team || [], desk: desk || [], status: status || [], agenda, health, book: book || [], record: record || [], famIc: famIc || []});
   if (teamYaml) {
     try {
       const y = jsyaml.load(teamYaml);
@@ -336,7 +336,8 @@ function renderCockpit() {
     cls: {target: 'n', trade: (v) => 'n ' + signCls(v)}});
   // conversations
   renderMsgs(document.getElementById('cmsgs'), buildEvents().filter((e) => (['note', 'decision', 'desk'].includes(e.kind) || e.kind === 'research' && e.strong) && e.path.length > 1).slice(-40).reverse());
-  bars(document.getElementById('famdrive'), famDrive().sort((a, b) => b.v - a.v), {label: (r) => `${FAMILY[r.f]} (${r.n})`, value: (r) => r.v, fmt: (v) => (v > 0 ? '+' : '') + fr.num(v, 3), color: (r, v) => v >= 0 ? css('--pos') : css('--neg')});
+  const ic52 = Object.fromEntries((D.famIc || []).map((r) => [r.family, r['IC 52w']]));
+  bars(document.getElementById('famdrive'), famDrive().sort((a, b) => b.v - a.v), {label: (r) => `${FAMILY[r.f]} (${r.n})` + (ok(ic52[r.f]) ? ` · IC 52 sem. ${ic52[r.f] > 0 ? '+' : ''}${fr.num(ic52[r.f], 3)}` : ''), value: (r) => r.v, fmt: (v) => (v > 0 ? '+' : '') + fr.num(v, 3), color: (r, v) => v >= 0 ? css('--pos') : css('--neg')});
   bars(document.getElementById('riskb'), (D.panels.pf_risk_budget || []).slice().sort((a, b) => b['ex-ante share'] - a['ex-ante share']), {label: (r) => r.classe, value: (r) => r['ex-ante share']});
   bars(document.getElementById('cstress'), (D.scn || []).slice(0, 8), {label: (r) => r.scenario, value: (r) => r.pnl / 100, fmt: (v) => fr.spct(v)});
   betsTable(document.getElementById('cbets'), D.dec.filter((r) => r.status === 'open'));
@@ -421,6 +422,19 @@ function renderSignals() {
     fmt: {instrument: (v) => el('b', {class: 'mono', text: v}), poids: (v) => ok(v) ? fr.pct(v) : '—', ...Object.fromEntries(fams.map((f) => [f, (v) => ok(v) ? fr.num(v, 2) : '']))},
     cls: {poids: 'n', ...Object.fromEntries(fams.map((f) => [f, () => 'heat']))}});
   document.querySelectorAll('#heat td.heat').forEach((td) => { const v = parseFloat(td.textContent.replace(',', '.').replace('−', '-')); const c = heatColor(v); if (c) td.style.background = c; });
+  // family scorecard (scripts/model_lab.py, quant-lab workflow)
+  const sc = D.famIc || [];
+  const scBox = document.getElementById('famic');
+  if (scBox) {
+    if (!sc.length) scBox.replaceChildren(el('p', {class: 'empty', text: 'Publié par le prochain laboratoire quant (mercredi et samedi).'}));
+    else {
+      document.getElementById('famicdate').textContent = 'au ' + fr.date(sc[0].date);
+      table(scBox, sc, {cols: ['family', 'IC 13w', 'IC 52w', 't 52w', 'IC full', 't full', 'hit rate', 'weeks', 'confidence (set)', 'confidence (IC rule)'],
+        heads: {family: 'Famille', 'IC 13w': 'IC 13 sem.', 'IC 52w': 'IC 52 sem.', 't 52w': 't 52 sem.', 'IC full': 'IC historique', 't full': 't historique', 'hit rate': 'Semaines > 0', weeks: 'Semaines', 'confidence (set)': 'Confiance fixée', 'confidence (IC rule)': 'Confiance règle H60'},
+        fmt: {family: (v) => el('b', {text: FAMILY[v] || v}), 'IC 13w': (v) => fr.num(v, 3), 'IC 52w': (v) => fr.num(v, 3), 't 52w': (v) => fr.num(v, 1), 'IC full': (v) => fr.num(v, 3), 't full': (v) => fr.num(v, 1), 'hit rate': (v) => fr.pct(v), weeks: (v) => String(v), 'confidence (set)': (v) => fr.num(v, 2), 'confidence (IC rule)': (v) => fr.num(v, 2)},
+        cls: {'IC 13w': 'n', 'IC 52w': 'n', 't 52w': 'n', 'IC full': 'n', 't full': 'n', 'hit rate': 'n', weeks: 'n', 'confidence (set)': 'n', 'confidence (IC rule)': 'n'}});
+    }
+  }
   // news
   const tags = d3.rollups(D.news.flatMap((n) => String(n.tags || '').split(/[;|]/).map((t) => t.trim()).filter(Boolean).map((t) => ({t, s: +n.sentiment}))), (v) => ({n: v.length, s: d3.mean(v, (d) => d.s)}), (d) => d.t).sort((a, b) => b[1].n - a[1].n);
   const seg = document.getElementById('newsseg'); const cur = seg.dataset.cur || '';

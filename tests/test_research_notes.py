@@ -8,7 +8,8 @@ def test_proposals_and_follow_up(tmp_path):
     d.mkdir(parents=True)
     (d / "japan-asia-analyst.md").write_text(
         "# Japon\n\ntexte\n\n```yaml\nproposals:\n  - ticker: EWJ\n    direction: above\n    threshold: 0.03\n"
-        "    horizon: 2027-02-18\n    probability: 0.62\n    rationale: BoJ\n```\n"
+        "    horizon: 2027-02-18\n    probability: 0.62\n    rationale: BoJ\n    vehicle: EWJ\n"
+        "    invalidation: EWJ sous 68\n```\n"
     )
     c = tmp_path / "committee" / "2026-11-19"
     c.mkdir(parents=True)
@@ -17,6 +18,8 @@ def test_proposals_and_follow_up(tmp_path):
     )
     p = rn.proposals(tmp_path)
     assert set(p["agent"]) == {"japan-asia-analyst", "fx-strategist"}
+    ewj = p.set_index("ticker").loc["EWJ"]
+    assert ewj["vehicle"] == "EWJ" and ewj["invalidation"] == "EWJ sous 68"
     dec = pd.DataFrame(
         [{"agent": "chief-investment-officer", "target": "EWJ", "direction": "above", "date": "2026-11-20"}]
     )

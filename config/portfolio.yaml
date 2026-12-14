@@ -112,6 +112,7 @@ sleeves:
 # a model change: research log and changelog.
 strategies:
   cash: BIL
+  floors: {TREND: 0.0, CRISIS: 0.0}  # candidate (H61): minimum weights held outside the views; the lab tests 0.10 / 0.05
   sleeves:
     TREND:   # time-series momentum, 1/3/12-month sign blend (Hurst, Ooi, Pedersen 2017), inverse-volatility sizing
       kind: trend
@@ -167,6 +168,8 @@ model:
     scale: 0.8                      # volatility budget (macro events) or sleeve maximum (company events)
     macro_kinds: [fomc, cpi]        # payrolls excluded a priori: with them most weeks would be de-risked
     sleeve_kinds: {nvda_earnings: semis}
+  confidence_mode: fixed             # candidate (H60): "ic" sets the backtestable families' confidence from their own trailing IC
+  ic_confidence: {window: 156, min_weeks: 52, cap: 0.6}
   vol_cap_vs_benchmark: 1.0         # ex-ante volatility ≤ benchmark's ex-ante volatility
   tracking_error_max: 0.08          # annual ex-ante tracking error
   no_trade_band: 0.0025             # trades below 0.25 pp of NAV are skipped
