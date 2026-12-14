@@ -20,33 +20,42 @@ async function api(path) {
 }
 const safe = (p) => p.catch((e) => { console.warn(e.message); return null; });
 
+const ok = (v) => v != null && v !== '' && !Number.isNaN(+v);
 const fr = {
-  num: (v, d = 2) => (v == null || v === '' || Number.isNaN(+v)) ? '—' : (+v).toLocaleString('fr-CH', {minimumFractionDigits: d, maximumFractionDigits: d}),
-  pct: (v, d = 1) => (v == null || v === '' || Number.isNaN(+v)) ? '—' : (100 * v).toLocaleString('fr-CH', {minimumFractionDigits: d, maximumFractionDigits: d}) + ' %',
-  spct: (v, d = 1) => (v == null || v === '' || Number.isNaN(+v)) ? '—' : (v > 0 ? '+' : '') + fr.pct(v, d),
-  date: (v) => { if (!v) return '—'; const d = v instanceof Date ? v : new Date(String(v).length <= 10 ? v + 'T00:00:00Z' : v); return Number.isNaN(+d) ? String(v) : d.toLocaleDateString('fr-CH', {timeZone: 'UTC'}); },
+  num: (v, d = 2) => !ok(v) ? '—' : (+v).toLocaleString('fr-CH', {minimumFractionDigits: d, maximumFractionDigits: d}),
+  pct: (v, d = 1) => !ok(v) ? '—' : (100 * v).toLocaleString('fr-CH', {minimumFractionDigits: d, maximumFractionDigits: d}) + ' %',
+  spct: (v, d = 1) => !ok(v) ? '—' : (v > 0 ? '+' : '') + fr.pct(v, d),
+  date: (v) => { const d = toDate(v); return d ? d.toLocaleDateString('fr-CH', {timeZone: 'UTC'}) : '—'; },
+  hm: (v) => { const d = toDate(v); return d ? d.toLocaleTimeString('fr-CH', {hour: '2-digit', minute: '2-digit'}) : '—'; },
   ago: (v) => {
-    const t = new Date(v); if (Number.isNaN(+t)) return '—';
+    const t = toDate(v); if (!t) return '—';
     const m = Math.round((Date.now() - t) / 60000);
     if (m < 1) return "à l'instant"; if (m < 60) return `il y a ${m} min`;
     const h = Math.round(m / 60); if (h < 48) return `il y a ${h} h`;
     return `il y a ${Math.round(h / 24)} j`;
   },
 };
+function toDate(v) {
+  if (v == null || v === '') return null;
+  if (v instanceof Date) return Number.isNaN(+v) ? null : v;
+  const s = String(v);
+  const d = new Date(s.length <= 10 ? s + 'T00:00:00Z' : s.replace(' ', 'T').replace(/\+00:00$/, 'Z'));
+  return Number.isNaN(+d) ? null : d;
+}
 
 function el(tag, attrs = {}, ...kids) {
   const e = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) {
     if (v == null) continue;
-    if (k === 'class') e.className = v; else if (k === 'text') e.textContent = v; else e.setAttribute(k, v);
+    if (k === 'class') e.className = v; else if (k === 'text') e.textContent = v; else if (k === 'style' && typeof v === 'object') Object.assign(e.style, v); else e.setAttribute(k, v);
   }
-  for (const k of kids.flat()) if (k != null) e.append(k instanceof Node ? k : document.createTextNode(String(k)));
+  for (const k of kids.flat()) if (k != null && k !== false) e.append(k instanceof Node ? k : document.createTextNode(String(k)));
   return e;
 }
 
 const WORKFLOWS = {
-  'refresh.yml': 'Mise à jour des données et du modèle',
-  'portfolio-monitor.yml': 'Moniteur du portefeuille',
+  'refresh.yml': 'Mise à jour des données',
+  'portfolio-monitor.yml': 'Moniteur du livre',
   'quant-lab.yml': 'Laboratoire quant',
   'ci.yml': 'Tests (CI)',
   'pages.yml': 'Publication du site',

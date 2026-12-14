@@ -3,289 +3,139 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Fonds modèle — tableau de bord</title>
-<meta name="description" content="Tableau de bord du fonds modèle sur papier : portefeuille, risque, macro, marchés, équipe de recherche, mis à jour à chaque calcul GitHub.">
+<title>Fonds modèle — terminal</title>
+<meta name="description" content="Terminal du fonds modèle sur papier : portefeuille, signaux, équipe de recherche et flux en direct, lus dans le dépôt GitHub à chaque calcul.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
+<script>try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/4.1.0/js-yaml.min.js"></script>
 <script src="common.js"></script>
 </head>
 <body>
-<div class="wrap">
-  <header class="top">
-    <div>
-      <h1>Fonds modèle</h1>
-      <p>Portefeuille sur papier géré par l'algorithme et le comité de recherche. Ce n'est pas un conseil en investissement. Données au <b id="asof">—</b>, modèle <span id="ver">—</span>.</p>
-    </div>
-    <div class="status" id="status"><span class="chip"><span class="dot live"></span>Chargement…</span></div>
-  </header>
+<div class="app">
+  <nav class="nav" aria-label="Sections">
+    <div class="brand"><div class="mark">MT</div><div><b>Fonds modèle</b><span>portefeuille sur papier</span></div></div>
+    <a class="item" href="#cockpit"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Cockpit</a>
+    <a class="item" href="#portefeuille"><svg viewBox="0 0 24 24"><path d="M12 3v9l7.8 4.5A9 9 0 1 1 12 3z"/><path d="M15 3.5A9 9 0 0 1 20.5 12H15z"/></svg>Portefeuille</a>
+    <a class="item" href="#signaux"><svg viewBox="0 0 24 24"><path d="M3 12h3l3-7 4 14 3-7h5"/></svg>Signaux et news<span class="badge" id="nb-news" hidden></span></a>
+    <a class="item" href="#equipe"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.4 3-5.2 6-5.2s5.4 1.8 6 5.2"/><circle cx="17.5" cy="9" r="2.4"/><path d="M16.5 14.4c2.4.2 4 1.8 4.5 4.6"/></svg>Équipe<span class="badge" id="nb-team" hidden></span></a>
+    <a class="item" href="#flux"><svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><path d="M7 6.8 10.3 11M7 17.2l3.3-4.2M14 12h3"/></svg>Flux en direct</a>
+    <a class="item" href="#macro"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></svg>Macro</a>
+    <a class="item" href="#marches"><svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>Marchés</a>
+    <div class="grow"></div>
+    <div class="sys" id="sys"><div class="h">Systèmes</div></div>
+    <button class="themebtn" id="theme" type="button">Thème clair / sombre</button>
+  </nav>
+  <div class="main">
+    <header class="bar">
+      <div class="row">
+        <h1 id="title">Cockpit</h1>
+        <span class="meta">Données au <b id="asof">—</b> · modèle <b id="ver">—</b></span>
+        <div class="right"><span class="pill"><span class="dot live" id="livedot"></span><span id="updated">Connexion…</span></span></div>
+      </div>
+      <div class="tape" aria-label="Dernières news notées"><div class="track" id="tape"></div></div>
+    </header>
+
+    <!-- COCKPIT -->
+    <section class="view" id="v-cockpit">
+      <div class="kpis" id="kpis"></div>
+      <div class="grid">
+        <div class="card c12"><h2>Chaîne de décision des dernières 24 h<span class="r"><a href="#flux">voir les flux en direct →</a></span></h2><div class="pipe" id="pipe"></div></div>
+      </div>
+      <div class="grid">
+        <div class="card c8"><h2>Valeur liquidative<span class="r"><span class="seg" id="navseg"><button aria-pressed="true" data-k="paper">Livre papier</button><button data-k="bt">Backtest depuis 2005</button></span></span></h2><p class="sub" id="navsub"></p><div class="legend" id="navleg"></div><div class="fig tall" id="nav"></div></div>
+        <div class="card c4"><h2>Allocation cible<span class="r" id="grossnet"></span></h2><p class="sub">Poids net par poche, en % de l'actif.</p><div class="stack" id="stack"></div><div class="alloc" id="alloc"></div></div>
+      </div>
+      <div class="grid">
+        <div class="card c7"><h2>Positions principales<span class="r"><a href="#portefeuille">tout le portefeuille →</a></span></h2><p class="sub">Barre : poids cible ; trait : poids actuel du livre. Ordre = écart à exécuter.</p><div class="scroll" id="toppos"></div></div>
+        <div class="card c5"><h2>Échanges de l'équipe<span class="r"><a href="#equipe">équipe →</a></span></h2><p class="sub">Qui a envoyé quoi à qui, du plus récent au plus ancien.</p><ul class="feed scroll" id="cmsgs" style="max-height:420px"></ul></div>
+      </div>
+      <div class="grid">
+        <div class="card c4"><h2>Ce qui fait bouger le modèle</h2><p class="sub">Score moyen de chaque famille de signaux (−1 à +1) sur les positions, pondéré par les poids cibles ; entre parenthèses, le nombre d'instruments couverts.</p><div class="bars" id="famdrive"></div></div>
+        <div class="card c4"><h2>Risque</h2><p class="sub">Part du risque ex ante par classe d'actifs.</p><div class="bars" id="riskb"></div></div>
+        <div class="card c4"><h2>Stress sur la cible</h2><p class="sub">Gain ou perte en % de l'actif.</p><div class="bars" id="cstress"></div></div>
+      </div>
+      <div class="grid">
+        <div class="card c6"><h2>Paris ouverts du comité</h2><p class="sub">Probabilité annoncée ; notés à l'échéance (score de Brier).</p><div class="scroll" id="cbets" style="max-height:340px"></div></div>
+        <div class="card c6"><h2>Performance par période</h2><div class="scroll" id="cperf"></div></div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="view" id="v-portefeuille">
+      <div class="kpis" id="pkpis"></div>
+      <div class="grid">
+        <div class="card c12"><h2>Positions et signaux qui les portent<span class="r" id="poscount"></span></h2><p class="sub">Cible du modèle, poids actuel du livre, ordre à passer, puis le score de chaque famille de signaux sur l'instrument (de −1 à +1 ; vert = haussier, rouge = baissier). Black-Litterman transforme ces scores en rendements attendus.</p><div class="scroll tall" id="positions"></div></div>
+      </div>
+      <div class="grid" id="pfgrid"></div>
+    </section>
+
+    <!-- SIGNALS -->
+    <section class="view" id="v-signaux">
+      <div class="grid">
+        <div class="card c12"><h2>Carte des signaux : 9 familles × instruments</h2><p class="sub">Score de chaque famille de vues Black-Litterman sur chaque instrument, de −1 (baissier) à +1 (haussier). Tri par poids cible.</p><div class="scroll tall" id="heat"></div></div>
+      </div>
+      <div class="grid">
+        <div class="card c7"><h2>News notées par FinBERT<span class="r" id="newscount"></span></h2><p class="sub">Ton de −1 (négatif) à +1 (positif), nouveauté de 0 à 1. Elles alimentent la famille « news » quand le test de signal est ouvert.</p><div class="seg" id="newsseg" style="margin-bottom:8px"></div><ul class="feed scroll" id="news" style="max-height:620px"></ul></div>
+        <div class="card c5"><h2>Ton par thème, 72 h</h2><p class="sub">Moyenne du ton FinBERT et nombre de titres.</p><div class="bars" id="tone"></div><h2 style="margin-top:18px">Publications des banques et gérants</h2><p class="sub">Suivies par le bibliothécaire ; seules les vues vérifiées entrent dans le modèle.</p><ul class="feed scroll" id="research" style="max-height:340px"></ul></div>
+      </div>
+      <div class="grid">
+        <div class="card c12"><h2>Notes du desk calculées par GitHub</h2><p class="sub">Une note chiffrée par analyste à chaque calcul : c'est la matière première de la séance du soir.</p><div class="scroll" id="desk"></div></div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="view" id="v-equipe">
+      <div class="kpis" id="tkpis"></div>
+      <div class="grid">
+        <div class="card c12"><h2>L'équipe<span class="r"><span class="dot sit"></span> siège ce soir &nbsp; <span class="dot live"></span> travaille &nbsp; <span class="dot ok"></span> a rendu sa note</span></h2><div class="team" id="team" style="margin-top:12px"></div></div>
+      </div>
+      <div class="grid">
+        <div class="card c7"><h2>Dernière note du comité<span class="r" id="notelink"></span></h2><div class="scroll tall prose" id="note"></div></div>
+        <div class="card c5"><h2>Journal du comité</h2><p class="sub">Chaque étape de la séance, en temps réel pendant qu'elle a lieu.</p><ul class="feed scroll" id="journal" style="max-height:720px"></ul></div>
+      </div>
+      <div class="grid">
+        <div class="card c12"><h2>Tous les paris</h2><div class="scroll" id="bets"></div></div>
+      </div>
+    </section>
+
+    <!-- FLOW -->
+    <section class="view" id="v-flux">
+      <div class="flowwrap">
+        <div class="card flowcard">
+          <div class="head">
+            <span class="seg" id="fmode"><button data-m="replay" aria-pressed="true">Rejeu</button><button data-m="live">Direct</button></span>
+            <span class="seg" id="fwin"><button data-h="24" aria-pressed="true">24 h</button><button data-h="72">72 h</button><button data-h="168">7 j</button></span>
+            <button class="btn" id="fplay" type="button">Pause</button>
+            <span class="clock" id="fclock">—</span>
+            <input class="scrub" id="fscrub" type="range" min="0" max="1000" value="0" aria-label="Position dans le rejeu">
+          </div>
+          <div class="canvasbox" id="fbox"><canvas id="fcanvas"></canvas></div>
+          <div class="keyrow">
+            <span><span class="dot" style="background:var(--accent)"></span>donnée ou calcul</span>
+            <span><span class="dot" style="background:var(--pos)"></span>news positive / vue haussière</span>
+            <span><span class="dot" style="background:var(--neg)"></span>news négative / vue baissière</span>
+            <span><span class="dot" style="background:var(--amber)"></span>note d'analyste, décision du comité</span>
+            <span><span class="dot" style="background:var(--violet)"></span>publication de banque</span>
+            <span>Épaisseur des liens vers le portefeuille = poids cible. Cliquez sur un nœud pour ses échanges.</span>
+          </div>
+        </div>
+        <div class="side">
+          <div class="card" id="fdetail"><h2>Cliquez sur un nœud</h2><p class="sub">Vous verrez avec qui il échange, ce qu'il reçoit et ce qu'il envoie.</p></div>
+          <div class="card"><h2>Messages en circulation</h2><p class="sub" id="fsub">Chaque message est un événement réel des journaux du fonds.</p><ul class="feed msgs" id="fmsgs"></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="v-macro"><div class="grid" id="sec-Macro"></div></section>
+    <section class="view" id="v-marches"><div class="grid" id="sec-Marchés"></div></section>
+    <footer>Portefeuille modèle sur papier, sans conseil en investissement. Les chiffres sont lus directement dans le dépôt public <a id="repo">GitHub</a> et se mettent à jour à chaque calcul ; aucune donnée payante, sources citées dans chaque note.</footer>
+  </div>
 </div>
-<nav class="tabs wrap" id="tabs" role="tablist">
-  <button role="tab" data-tab="synthese" aria-selected="true">Synthèse</button>
-  <button role="tab" data-tab="portefeuille">Portefeuille</button>
-  <button role="tab" data-tab="macro">Macro</button>
-  <button role="tab" data-tab="marches">Marchés</button>
-  <button role="tab" data-tab="equipe">Équipe et recherche</button>
-  <a href="brain.html">Cerveau en direct →</a>
-</nav>
-<main class="wrap">
-  <section id="synthese" role="tabpanel">
-    <p class="lede" id="lede">—</p>
-    <div class="grid">
-      <div class="card w12"><h2>Chiffres clés</h2><div class="kpis" id="kpis"></div></div>
-      <div class="card w8"><h2>Le modèle contre le 60/40, base 100</h2><p class="note">Backtest hebdomadaire en walk-forward depuis 2005, net de frais, échelle logarithmique.</p><div class="legend" id="bt-legend"></div><div class="fig tall" id="bt"></div></div>
-      <div class="card w4"><h2>Allocation cible par poche</h2><p class="note">Poids net en % de l'actif ; vers la gauche, une position courte.</p><div class="bars" id="sleeves"></div></div>
-      <div class="card"><h2>Livre papier, base 100</h2><p class="note">Poids réellement enregistrés, valorisés chaque jour.</p><div class="fig short" id="paper"></div></div>
-      <div class="card"><h2>Poches de stratégie maison, base 100</h2><p class="note">TREND : CTA de tendance sur 17 marchés. CRISIS : protection contre les baisses.</p><div class="legend" id="st-legend"></div><div class="fig short" id="strat"></div></div>
-      <div class="card"><h2>Activité récente</h2><p class="note">Calculs GitHub et travaux de l'équipe, du plus récent au plus ancien.</p><ul class="feed" id="feed"></ul></div>
-      <div class="card"><h2>Paris en cours du comité</h2><p class="note">Probabilité annoncée ; notés à l'échéance (score de Brier).</p><div class="scroll" id="bets-open"></div></div>
-    </div>
-  </section>
-  <section id="portefeuille" role="tabpanel" hidden>
-    <div class="grid">
-      <div class="card w12"><h2>Positions</h2><p class="note">Cible du modèle, poids actuel du livre et ordre à passer, en % de l'actif.</p><div class="scroll" id="positions"></div></div>
-      <div class="card"><h2>Scénarios de stress sur la cible</h2><p class="note">Gain ou perte en % de l'actif.</p><div class="bars" id="scen"></div></div>
-      <div class="card"><h2>Backtest : modèle et 60/40</h2><div class="scroll" id="metrics"></div></div>
-    </div>
-    <div class="grid" id="sec-Portefeuille" style="margin-top:16px"></div>
-  </section>
-  <section id="macro" role="tabpanel" hidden><div class="grid" id="sec-Macro"></div></section>
-  <section id="marches" role="tabpanel" hidden><div class="grid" id="sec-Marchés"></div></section>
-  <section id="equipe" role="tabpanel" hidden>
-    <div class="grid">
-      <div class="card w4"><h2>Ordre du jour de ce soir</h2><p class="note">Choisi par GitHub selon les signaux du desk, les paris à échéance et le temps depuis le dernier passage.</p><div id="agenda"></div></div>
-      <div class="card w8"><h2>Comité en direct</h2><p class="note">Ce que chaque membre fait pendant la séance du soir.</p><div class="scroll" id="committee"></div></div>
-      <div class="card w12"><h2>Travaux de l'équipe</h2><p class="note">Notes de recherche (Claude) et notes du desk calculées par GitHub.</p><div class="scroll" id="work"></div></div>
-      <div class="card w8"><h2>Dernière note du comité</h2><div class="scroll" id="note" style="max-height:640px"></div></div>
-      <div class="card w4"><h2>Calculs GitHub</h2><p class="note">Derniers passages de chaque tâche automatique.</p><div class="scroll" id="runs"></div></div>
-      <div class="card w12"><h2>Tous les paris</h2><div class="scroll" id="bets-all"></div></div>
-      <div class="card"><h2>Santé du modèle</h2><p class="note">Contrôles automatiques à chaque calcul.</p><div class="scroll" id="health"></div></div>
-      <div class="card"><h2>Suivi quotidien de la stratégie</h2><div class="scroll" id="record"></div></div>
-    </div>
-  </section>
-</main>
-<div class="wrap"><footer>Les chiffres viennent directement du dépôt public <a id="repo">GitHub</a> et se mettent à jour à chaque calcul ; la page se recharge toute seule toutes les 5 minutes. Aucune donnée payante ; sources citées dans chaque note.</footer></div>
-
-<script>
-{
-const COLORS = ['var(--s1)', 'var(--s2)', 'var(--s3)', 'var(--s4)', 'var(--s5)', 'var(--s6)'];
-document.getElementById('repo').href = GH;
-const SLEEVE = {equity: 'Actions', semis: 'Semi-conducteurs', bond: 'Obligations', credit: 'Crédit', cash: 'Liquidités', commodity: 'Matières premières', real: 'Actifs réels', fx: 'Devises', alt: 'Alternatifs', style: 'Styles', sector: 'Secteurs', em_debt: 'Dette émergente', hedge: 'Couverture'};
-const sl = (s) => SLEEVE[s] || s || '—';
-
-// ---------- tabs
-const tabs = [...document.querySelectorAll('#tabs button')];
-function show(id) {
-  tabs.forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === id)));
-  document.querySelectorAll('main>section').forEach((s) => { s.hidden = s.id !== id; });
-  if (location.hash.slice(1) !== id) history.replaceState(null, '', '#' + id);
-  requestAnimationFrame(() => window.dispatchEvent(new Event('resize')));
-}
-tabs.forEach((b) => b.addEventListener('click', () => show(b.dataset.tab)));
-if (tabs.some((b) => b.dataset.tab === location.hash.slice(1))) show(location.hash.slice(1));
-
-// ---------- drawing helpers
-const redraws = [];
-window.addEventListener('resize', () => redraws.forEach((f) => f()));
-function lines(box, rows, keys, {log = false, labels = {}, fmt = (v) => fr.num(v, 1)} = {}) {
-  const draw = () => {
-    box.replaceChildren(); if (box.offsetParent === null) return;
-    const W = box.clientWidth, H = box.clientHeight, m = {t: 10, r: 14, b: 24, l: 48};
-    const data = rows.filter((r) => r.date instanceof Date || r.date).map((r) => ({...r, date: r.date instanceof Date ? r.date : new Date(r.date)}));
-    const vals = data.flatMap((r) => keys.map((k) => r[k])).filter((v) => v != null && Number.isFinite(+v) && (!log || v > 0));
-    if (!data.length || !vals.length) { box.append(el('p', {class: 'empty', text: 'Pas encore de données.'})); return; }
-    const x = d3.scaleUtc().domain(d3.extent(data, (r) => r.date)).range([m.l, W - m.r]);
-    const ext = d3.extent(vals); const y = log ? d3.scaleLog().domain([ext[0] * 0.95, ext[1] * 1.05]).range([H - m.b, m.t]) : d3.scaleLinear().domain(ext).nice().range([H - m.b, m.t]);
-    const svg = d3.select(box).append('svg').attr('role', 'img').attr('aria-label', keys.map((k) => labels[k] || k).join(', '));
-    svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor(W / 100))).tickSizeOuter(0)).call((g) => g.selectAll('line,path').attr('stroke', 'var(--line)'));
-    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5, log ? '~s' : undefined).tickSize(-(W - m.l - m.r))).call((g) => g.select('.domain').remove()).call((g) => g.selectAll('line').attr('stroke', 'var(--line)').attr('stroke-opacity', 0.6));
-    keys.forEach((k, i) => svg.append('path').datum(data.filter((r) => r[k] != null && Number.isFinite(+r[k]) && (!log || r[k] > 0))).attr('fill', 'none').attr('stroke-width', i ? 1.5 : 2).style('stroke', COLORS[i % COLORS.length]).attr('d', d3.line().x((r) => x(r.date)).y((r) => y(r[k]))));
-    const tip = el('div', {class: 'tip'}); tip.hidden = true; box.append(tip);
-    const rule = svg.append('line').attr('y1', m.t).attr('y2', H - m.b).attr('stroke', 'var(--muted)').attr('visibility', 'hidden');
-    const bis = d3.bisector((r) => r.date).center;
-    svg.on('pointermove', (ev) => {
-      const r = data[bis(data, x.invert(d3.pointer(ev)[0]))]; if (!r) return;
-      rule.attr('x1', x(r.date)).attr('x2', x(r.date)).attr('visibility', 'visible');
-      tip.replaceChildren(el('div', {text: fr.date(r.date)}), ...keys.map((k, i) => el('div', {}, el('span', {class: 'sw', style: `background:${COLORS[i % COLORS.length]}`}), `${labels[k] || k} : ${fmt(r[k])}`)));
-      tip.hidden = false; tip.style.left = Math.max(0, Math.min(x(r.date) + 12, W - tip.offsetWidth - 4)) + 'px'; tip.style.top = m.t + 'px';
-    }).on('pointerleave', () => { tip.hidden = true; rule.attr('visibility', 'hidden'); });
-  };
-  redraws.push(draw); draw();
-}
-function legend(box, keys, labels = {}) { box.replaceChildren(...keys.map((k, i) => el('span', {}, el('i', {class: 'sw', style: `background:${COLORS[i % COLORS.length]}`}), labels[k] || k))); }
-function bars(box, rows, label, val, fmt) {
-  box.replaceChildren();
-  const mx = d3.max(rows, (r) => Math.abs(+r[val])) || 1;
-  rows.forEach((r) => {
-    const v = +r[val], w = 50 * Math.abs(v) / mx;
-    const fill = el('div', {class: 'fill', style: `width:${w}%;left:${v >= 0 ? 50 : 50 - w}%;background:${v >= 0 ? 'var(--accent)' : 'var(--bad)'}`});
-    box.append(el('div', {class: 'bar'}, el('span', {text: label(r)}), el('div', {class: 'track'}, el('div', {class: 'mid'}), fill), el('span', {class: 'n', style: 'text-align:right', text: fmt(v)})));
-  });
-}
-function smart(v, fmt) {
-  if (v == null || v === '') return '—';
-  if (v instanceof Date) return fr.date(v);
-  if (typeof v === 'boolean') return v ? 'oui' : 'non';
-  if (typeof v !== 'number') return String(v);
-  if (fmt === 'pct') return fr.pct(v, 1);
-  const a = Math.abs(v);
-  return fr.num(v, a >= 1000 ? 0 : a >= 10 ? 1 : a >= 1 ? 2 : 3);
-}
-function table(box, rows, {cols, heads = {}, fmt = {}, defFmt, cls = {}} = {}) {
-  box.replaceChildren();
-  if (!rows || !rows.length) { box.append(el('p', {class: 'empty', text: 'Rien pour l’instant.'})); return; }
-  cols = cols || Object.keys(rows[0]);
-  const num = (c) => rows.some((r) => typeof r[c] === 'number');
-  const t = el('table', {}, el('thead', {}, el('tr', {}, cols.map((c) => el('th', {class: num(c) ? 'n' : null, text: heads[c] ?? c})))));
-  const tb = el('tbody'); t.append(tb);
-  rows.forEach((r) => tb.append(el('tr', {}, cols.map((c) => {
-    const v = r[c]; const td = el('td', {class: [num(c) ? 'n' : '', cls[c] ? cls[c](v, r) : ''].join(' ').trim() || null});
-    const out = fmt[c] ? fmt[c](v, r) : smart(v, defFmt);
-    if (out instanceof Node) td.append(out); else td.textContent = out;
-    return td;
-  }))));
-  box.append(t);
-}
-const signCls = (v) => (typeof v === 'number' ? (v > 0 ? 'pos' : v < 0 ? 'neg' : '') : '');
-
-// ---------- generic panels from docs/dashboard/panels.json
-function panelCard(p, rows) {
-  const wide = p.kind === 'table' && rows.length && Object.keys(rows[0]).length > 6;
-  const card = el('div', {class: 'card' + (wide ? ' w12' : ''), id: 'p-' + p.id}, el('h2', {text: p.title}), p.note ? el('p', {class: 'note', text: p.note}) : null);
-  if (p.kind === 'kpis') {
-    const g = el('div', {class: 'kpis'}); card.append(g); card.classList.add('w12');
-    rows.forEach((r) => g.append(el('div', {class: 'kpi'}, el('div', {class: 'l', text: r.label}), el('div', {class: 'v', text: r.fmt === 'pct' ? fr.pct(r.value) : r.fmt === 'text' ? String(r.value ?? '—') : fr.num(r.value, 2)}), r.note ? el('div', {class: 's', text: r.note}) : null)));
-  } else if (p.kind === 'line') {
-    const keys = Object.keys(rows[0]).filter((k) => k !== 'date').slice(0, 6);
-    const lg = el('div', {class: 'legend'}); const f = el('div', {class: 'fig'}); card.append(lg, f);
-    requestAnimationFrame(() => { legend(lg, keys); lines(f, rows, keys); });
-  } else {
-    const s = el('div', {class: 'scroll'}); card.append(s); table(s, rows, {defFmt: p.fmt, cls: Object.fromEntries(Object.keys(rows[0]).map((c) => [c, p.fmt === 'pct' ? signCls : () => '']))});
-  }
-  return card;
-}
-
-// ---------- loading
-async function loadAll() {
-  redraws.length = 0;
-  const D = 'docs/dashboard/';
-  const [head, pos, slv, bt, pap, met, scn, str, man, dec, runs, commits] = await Promise.all([
-    safe(rawCsv(D + 'headline.csv')), safe(rawCsv(D + 'positions.csv')), safe(rawCsv(D + 'sleeves.csv')), safe(rawCsv(D + 'backtest.csv')),
-    safe(rawCsv(D + 'paper.csv')), safe(rawCsv(D + 'metrics.csv')), safe(rawCsv(D + 'scenarios.csv')), safe(rawCsv(D + 'strategies.csv')),
-    safe(rawJson(D + 'panels.json')), safe(rawCsv('archive/decisions.csv')), safe(workflowRuns(40)), safe(api('commits?per_page=25')),
-  ]);
-  const h = head && head[0] || {};
-  document.getElementById('asof').textContent = fr.date(h.as_of);
-  document.getElementById('ver').textContent = h.version || '—';
-  document.getElementById('lede').textContent = head ? `Le portefeuille vise une volatilité de ${fr.pct(h.volatility)} (60/40 : ${fr.pct(h.benchmark_volatility)}), avec ${fr.pct(h.net_equity, 0)} d'exposition nette aux actions et ${fr.pct(h.gross, 0)} d'exposition brute. Le livre papier fait ${fr.spct(h.paper_return, 2)} depuis le ${fr.date(h.paper_start)}${h.rebalance_due ? ' ; un rééquilibrage est dû.' : '.'}` : 'Les fichiers du tableau de bord apparaîtront après le prochain calcul GitHub.';
-
-  // status chips
-  const st = document.getElementById('status'); st.replaceChildren();
-  ['refresh.yml', 'portfolio-monitor.yml', 'quant-lab.yml', 'ci.yml'].forEach((f) => {
-    const r = (runs || []).find((x) => x.file === f); const s = runState(r);
-    st.append(el('a', {class: 'chip', href: r ? r.url : GH + 'actions', title: WORKFLOWS[f]}, el('span', {class: 'dot ' + s.cls}), `${WORKFLOWS[f]} · ${r ? (s.cls === 'live' ? 'en cours' : fr.ago(r.updated)) : '—'}`));
-  });
-
-  // KPIs
-  const k = document.getElementById('kpis'); k.replaceChildren();
-  const kp = (l, v, s, c) => k.append(el('div', {class: 'kpi'}, el('div', {class: 'l', text: l}), el('div', {class: 'v ' + (c || ''), text: v}), s ? el('div', {class: 's', text: s}) : null));
-  kp('Livre papier', fr.spct(h.paper_return, 2), `depuis le ${fr.date(h.paper_start)} · repli ${fr.pct(h.paper_drawdown, 2)}`, signCls(h.paper_return));
-  kp('Volatilité ex ante', fr.pct(h.volatility), `écart de suivi au 60/40 : ${fr.pct(h.tracking_error)}`);
-  kp('VaR 95 % (1 semaine)', fr.pct(h.var95_1w), `ES : ${fr.pct(h.es95_1w)}`);
-  kp('Exposition brute', fr.pct(h.gross, 0), `nette actions : ${fr.pct(h.net_equity, 0)}`);
-  kp('Sharpe dégonflé', fr.pct(h.deflated_sharpe, 0), 'probabilité que le Sharpe soit réel');
-  const extra = man ? man.panels.filter((p) => p.kind === 'kpis' && p.section !== 'Portefeuille') : [];
-  for (const p of extra) { const rows = await safe(rawCsv(D + p.id + '.csv')); (rows || []).slice(0, 3).forEach((r) => kp(r.label, r.fmt === 'pct' ? fr.pct(r.value) : r.fmt === 'text' ? String(r.value) : fr.num(r.value, 2), r.note)); }
-
-  // charts
-  if (bt) { const L = {model: 'Modèle', benchmark: '60/40'}; legend(document.getElementById('bt-legend'), ['model', 'benchmark'], L); lines(document.getElementById('bt'), bt, ['model', 'benchmark'], {log: true, labels: L}); }
-  if (pap) lines(document.getElementById('paper'), pap, ['nav'], {labels: {nav: 'Livre papier'}, fmt: (v) => fr.num(v, 2)});
-  if (str && str.length) { const ks = Object.keys(str[0]).filter((c) => c !== 'date'); const L = {TREND: 'TREND (CTA)', CRISIS: 'CRISIS (baisses)'}; legend(document.getElementById('st-legend'), ks, L); lines(document.getElementById('strat'), str, ks, {log: true, labels: L}); }
-  if (slv) bars(document.getElementById('sleeves'), slv, (r) => sl(r.sleeve), 'net', (v) => fr.pct(v));
-  if (scn) bars(document.getElementById('scen'), scn, (r) => r.scenario, 'pnl', (v) => fr.spct(v / 100, 1));
-  if (pos) table(document.getElementById('positions'), pos, {cols: ['asset', 'name', 'sleeve', 'target', 'current', 'trade'], heads: {asset: 'Code', name: 'Instrument', sleeve: 'Poche', target: 'Cible', current: 'Actuel', trade: 'Ordre'},
-    fmt: {sleeve: sl, target: (v) => fr.pct(v), current: (v) => fr.pct(v), trade: (v) => Math.abs(v) < 5e-4 ? '—' : fr.spct(v), name: (v, r) => { const s = el('span', {text: v}); if (r.in_house === true || r.in_house === 'True') s.append(' ', el('span', {class: 'tag', text: 'maison'})); return s; }}, cls: {trade: signCls}});
-  const RATIO = new Set(['Sharpe', 'Calmar', 'information ratio', 'beta to benchmark']);
-  const MET = {'annual return': 'Rendement annuel', volatility: 'Volatilité', Sharpe: 'Sharpe', 'max drawdown': 'Perte maximale', 'worst 52 weeks': 'Pire année glissante', Calmar: 'Calmar', 'tracking error': 'Écart de suivi', 'information ratio': "Ratio d'information", 'beta to benchmark': 'Bêta au 60/40'};
-  if (met) table(document.getElementById('metrics'), met, {heads: {metric: 'Mesure', model: 'Modèle', benchmark: '60/40'}, fmt: {metric: (v) => MET[v] || v, model: (v, r) => RATIO.has(r.metric) ? fr.num(v, 2) : fr.pct(v), benchmark: (v, r) => RATIO.has(r.metric) ? fr.num(v, 2) : fr.pct(v)}});
-
-  // generic sections
-  if (man) {
-    for (const sec of ['Portefeuille', 'Macro', 'Marchés']) {
-      const box = document.getElementById('sec-' + sec); if (!box) continue; box.replaceChildren();
-      const ps = man.panels.filter((p) => p.section === sec);
-      const all = await Promise.all(ps.map((p) => safe(rawCsv(D + p.id + '.csv'))));
-      ps.forEach((p, i) => { if (all[i] && all[i].length) box.append(panelCard(p, all[i])); });
-    }
-  }
-
-  // bets
-  const STATUS = (r) => r.status === 'open' ? 'en cours' : (r.outcome === 1 || r.outcome === true || r.outcome === 'True' ? 'juste' : r.outcome === 0 || r.outcome === false || r.outcome === 'False' ? 'faux' : r.status);
-  if (dec) {
-    const sorted = [...dec].sort((a, b) => String(b.date).localeCompare(String(a.date)));
-    const cols = ['date', 'agent', 'claim', 'probability', 'horizon', 'status'];
-    const opt = {cols, heads: {date: 'Date', agent: 'Auteur', claim: 'Pari', probability: 'Proba.', horizon: 'Échéance', status: 'Statut'}, fmt: {probability: (v) => fr.pct(v, 0), horizon: fr.date, date: fr.date, status: (v, r) => STATUS(r)}};
-    table(document.getElementById('bets-open'), sorted.filter((r) => r.status === 'open'), opt);
-    table(document.getElementById('bets-all'), sorted, opt);
-  }
-
-  // runs
-  if (runs) table(document.getElementById('runs'), runs.slice(0, 25), {cols: ['file', 'status', 'updated'], heads: {file: 'Tâche', status: 'État', updated: 'Quand'},
-    fmt: {file: (v, r) => el('a', {href: r.url, text: WORKFLOWS[v] || r.name}), status: (v, r) => { const s = runState(r); return el('span', {}, el('span', {class: 'dot ' + s.cls, style: 'display:inline-block;margin-right:6px'}), s.label); }, updated: (v) => fr.ago(v)}});
-
-  // team: agenda, committee, work log, desk, note, health, record
-  const [agenda, status, team, desk, health, record, notes] = await Promise.all([
-    safe(rawJson('archive/agenda.json')), safe(rawCsv('archive/committee_status.csv')), safe(rawCsv('archive/team_log.csv')), safe(rawCsv('archive/desk_log.csv')),
-    safe(rawJson('archive/health.json')), safe(rawCsv('archive/strategy_metrics.csv')), safe(api('contents/docs/research/daily')),
-  ]);
-  const ag = document.getElementById('agenda'); ag.replaceChildren();
-  if (agenda) {
-    ag.append(el('p', {}, el('b', {text: agenda.mode}), ` · ${fr.date(agenda.date)} · ${agenda.debates} débats` + (agenda.strategy_review ? ' · revue de stratégie' : '')));
-    const ul = el('ul', {class: 'feed'});
-    [...agenda.always, ...agenda.analysts, ...(agenda.quants || [])].forEach((a) => ul.append(el('li', {}, el('span', {class: 'tag', text: agenda.always.includes(a) ? 'toujours' : (agenda.quants || []).includes(a) ? 'quant' : 'analyste'}), el('span', {text: a}), el('span'))));
-    ag.append(ul);
-  } else ag.append(el('p', {class: 'empty', text: "L'ordre du jour apparaît après le premier calcul du soir."}));
-  if (status && status.length) {
-    const latest = d3.rollups(status, (v) => v[v.length - 1], (r) => r.agent + '|' + r.task).map((d) => d[1]).sort((a, b) => String(b.time).localeCompare(String(a.time)));
-    table(document.getElementById('committee'), latest, {cols: ['time', 'agent', 'stage', 'status', 'task'], heads: {time: 'Heure (UTC)', agent: 'Membre', stage: 'Étape', status: 'État', task: 'Tâche'},
-      fmt: {time: (v) => String(v instanceof Date ? v.toISOString().slice(0, 16).replace('T', ' ') : v), status: (v) => el('span', {}, el('span', {class: 'dot ' + (v === 'terminé' ? 'ok' : v === 'en cours' ? 'live' : 'idle'), style: 'display:inline-block;margin-right:6px'}), v)}});
-  } else table(document.getElementById('committee'), []);
-  const work = [...(team || []).map((r) => ({...r, source: 'comité (Claude)'})), ...(desk || []).map((r) => ({...r, source: 'desk (GitHub)'}))].sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 120);
-  table(document.getElementById('work'), work, {cols: ['date', 'source', 'agent', 'task', 'summary', 'link'], heads: {date: 'Date', source: 'Source', agent: 'Membre', task: 'Tâche', summary: 'Résumé', link: 'Note'}, fmt: {date: fr.date, link: (v) => v ? el('a', {href: GH + 'blob/main/' + v, text: 'ouvrir'}) : '—'}});
-  if (health) {
-    const rows = (health.results || []).map((r) => ({contrôle: r.check, état: r.ok ? 'ok' : 'échec', détail: r.detail})).sort((a, b) => (a.état === 'échec' ? -1 : 1) - (b.état === 'échec' ? -1 : 1));
-    table(document.getElementById('health'), rows, {cls: {état: (v) => v === 'échec' ? 'neg' : 'pos'}});
-  }
-  if (record) table(document.getElementById('record'), [...record].reverse().slice(0, 30), {cols: ['date', 'version', 'annual return', 'volatility', 'Sharpe', 'max drawdown', 'deflated Sharpe', 'PBO'], fmt: {date: fr.date, 'annual return': (v) => fr.pct(v), volatility: (v) => fr.pct(v), 'max drawdown': (v) => fr.pct(v), 'deflated Sharpe': (v) => fr.pct(v, 0), PBO: (v) => fr.pct(v, 0), Sharpe: (v) => fr.num(v, 2)}});
-  const nb = document.getElementById('note');
-  if (notes && notes.length) {
-    const last = notes.filter((n) => n.name.endsWith('.md')).sort((a, b) => b.name.localeCompare(a.name))[0];
-    const md = await safe(rawText('docs/research/daily/' + last.name));
-    nb.replaceChildren(el('p', {class: 'note'}, el('a', {href: last.html_url, text: last.name.replace('.md', '')})));
-    if (md) { const div = el('div'); div.innerHTML = DOMPurifyLite(marked.parse(md)); nb.append(div); }
-  }
-
-  // feed
-  const feed = document.getElementById('feed'); feed.replaceChildren();
-  const items = [
-    ...(runs || []).slice(0, 12).map((r) => ({t: r.updated, tag: 'GitHub', text: `${WORKFLOWS[r.file] || r.name} : ${runState(r).label}`, href: r.url})),
-    ...(commits || []).map((c) => ({t: c.commit.committer.date, tag: 'commit', text: c.commit.message.split('\n')[0], href: c.html_url})),
-    ...work.slice(0, 20).map((w) => ({t: String(w.date), tag: w.source.startsWith('comité') ? 'comité' : 'desk', text: `${w.agent} — ${w.task}`, href: w.link ? GH + 'blob/main/' + w.link : null})),
-  ].sort((a, b) => new Date(b.t) - new Date(a.t)).slice(0, 18);
-  items.forEach((i) => feed.append(el('li', {}, el('span', {class: 'tag', text: i.tag}), i.href ? el('a', {href: i.href, text: i.text}) : el('span', {text: i.text}), el('span', {class: 'when', text: fr.ago(i.t)}))));
-}
-// markdown from the repo is our own text; still strip scripts and inline handlers
-function DOMPurifyLite(html) {
-  const t = document.createElement('template'); t.innerHTML = html;
-  t.content.querySelectorAll('script,iframe,object,style').forEach((n) => n.remove());
-  t.content.querySelectorAll('*').forEach((n) => [...n.attributes].forEach((a) => { if (/^on/i.test(a.name) || /^\s*javascript:/i.test(a.value)) n.removeAttribute(a.name); }));
-  return t.innerHTML;
-}
-loadAll();
-setInterval(loadAll, 5 * 60 * 1000);
-}
-</script>
+<script src="app.js"></script>
+<script src="flow.js"></script>
 </body>
 </html>
