@@ -1,0 +1,178 @@
+"""Export the small files behind the fund dashboard (a claude.ai page) to docs/dashboard/.
+
+MACRO_MODE=live python scripts/export_dashboard.py
+
+Run by the refresh workflow after run_all.py, so it only reads computed results. Every file is a
+plain CSV the dashboard attaches as a source:
+
+- headline.csv    one row: date, model version, gross, net equity, overlay, volatility, VaR, ES, ...
+- positions.csv   per instrument: name, sleeve, target and current weight, trade
+- sleeves.csv     target weight by sleeve (long, short, net)
+- backtest.csv    weekly walk-forward NAV of the model and its 60/40 benchmark (start = 100)
+- paper.csv       daily NAV of the paper book since its first rebalance (start = 100), drawdown
+- metrics.csv     backtest metrics, model vs benchmark
+- scenarios.csv   stress scenarios on the current target (P&L in % of NAV)
+- strategies.csv  in-house strategy sleeves (TREND, CRISIS): weekly NAV, start = 100
+The fund's bets (archive/decisions.csv) and daily strategy record (archive/strategy_metrics.csv) are
+attached as they are."""
+
+from __future__ import annotations
+
+import json
+
+import numpy as np
+import pandas as pd
+
+import _bootstrap  # noqa: F401
+from macro.config import ROOT
+from macro.pipeline import portfolio_bundle
+
+OUT = ROOT / "docs" / "dashboard"
+
+
+def _f(x) -> float | None:
+    try:
+        v = float(x)
+    except (TypeError, ValueError):
+        return None
+    return None if not np.isfinite(v) else round(v, 6)
+
+
+def headline(b: dict) -> pd.DataFrame:
+    risk = b.get("risk", {})
+    nav = b.get("paper_nav", pd.Series(dtype=float))
+    as_of = pd.Timestamp(b["as_of"])
+    row = {
+        "as_of": as_of.date().isoformat(),
+        "version": b.get("version"),
+        "target_status": b.get("target_status"),
+        "gross": _f(b.get("gross")),
+        "net_equity": _f(b.get("net_equity")),
+        "overlay_state": int(b.get("overlay_state", 0)),
+        "rebalance_due": bool(b.get("rebalance_due")),
+        "volatility": _f(risk.get("volatility")),
+        "benchmark_volatility": _f(risk.get("benchmark volatility")),
+        "tracking_error": _f(risk.get("tracking error")),
+        "var95_1w": _f(risk.get("VaR 95% (1 week)")),
+        "es95_1w": _f(risk.get("expected shortfall 95% (1 week)")),
+        "paper_return": _f(nav.iloc[-1] / nav.iloc[0] - 1) if len(nav) > 1 else None,
+        "paper_drawdown": _f(-b.get("paper_drawdown", 0.0)),
+        "paper_start": nav.index[0].date().isoformat() if len(nav) else None,
+        "deflated_sharpe": _f(b.get("deflated_sharpe")),
+        "stale_assets": " ".join(map(str, b.get("stale") or [])),
+    }
+    return pd.DataFrame([row])
+
+
+def positions(b: dict) -> pd.DataFrame:
+    uni = b["config"]["universe"]
+    tgt = b["target"]
+    cur = b.get("current", pd.Series(dtype=float))
+    ids = sorted(set(tgt.index[tgt.abs() > 1e-5]) | set(cur.index[cur.abs() > 1e-5]))
+    rows = []
+    for a in ids:
+        u = uni.get(a, {})
+        t, c = float(tgt.get(a, 0.0)), float(cur.get(a, 0.0))
+        rows.append(
+            {
+                "asset": a,
+                "name": u.get("name", a),
+                "sleeve": u.get("sleeve", ""),
+                "target": round(t, 5),
+                "current": round(c, 5),
+                "trade": round(t - c, 5),
+                "in_house": bool(u.get("synthetic", False)),
+            }
+        )
+    return pd.DataFrame(rows).sort_values("target", key=abs, ascending=False)
+
+
+def sleeves(pos: pd.DataFrame) -> pd.DataFrame:
+    g = pos.groupby("sleeve")["target"]
+    df = pd.DataFrame({"long": g.apply(lambda s: s[s > 0].sum()), "short": g.apply(lambda s: s[s < 0].sum())})
+    df["net"] = df["long"] + df["short"]
+    return df.round(5).reset_index().sort_values("net", ascending=False)
+
+
+def _nav(r: pd.Series) -> pd.Series:
+    return 100 * (1 + r.fillna(0.0)).cumprod()
+
+
+def backtest(b: dict) -> pd.DataFrame:
+    m = b["backtests"]["full model"]["returns"]
+    bench = b["benchmark"].reindex(m.index)
+    df = pd.DataFrame({"model": _nav(m), "benchmark": _nav(bench)})
+    df["model_drawdown"] = df["model"] / df["model"].cummax() - 1
+    df.index.name = "date"
+    return df.round(4).reset_index()
+
+
+def paper(b: dict) -> pd.DataFrame:
+    nav = b.get("paper_nav", pd.Series(dtype=float))
+    if nav.empty:
+        return pd.DataFrame(columns=["date", "nav", "drawdown"])
+    df = pd.DataFrame({"nav": 100 * nav / nav.iloc[0]})
+    df["drawdown"] = df["nav"] / df["nav"].cummax() - 1
+    df.index.name = "date"
+    return df.round(5).reset_index()
+
+
+def metrics(b: dict) -> pd.DataFrame:
+    t = b["metrics"]
+    keep = [k for k in t.index if not isinstance(t.loc[k, "full model"], (dict, list))]
+    df = t.loc[keep, ["full model", "benchmark 60/40"]].rename(
+        columns={"full model": "model", "benchmark 60/40": "benchmark"}
+    )
+    df.index.name = "metric"
+    return df.apply(pd.to_numeric, errors="coerce").round(4).reset_index()
+
+
+def scenarios(b: dict) -> pd.DataFrame:
+    s = b.get("scenarios", pd.Series(dtype=float))
+    s = pd.to_numeric(s, errors="coerce").dropna()
+    return pd.DataFrame({"scenario": s.index, "pnl": s.round(5).to_numpy()}).sort_values("pnl")
+
+
+def strategies_nav() -> pd.DataFrame:
+    from macro.pipeline import portfolio_inputs
+
+    cfg, px, _ = portfolio_inputs()
+    ids = [k for k, v in cfg["universe"].items() if v.get("synthetic")]
+    if not ids:
+        return pd.DataFrame(columns=["date"])
+    df = px.reindex(columns=[i for i in ids if i in px]).dropna(how="all")
+    df = df.resample("W-FRI").last().dropna(how="all")
+    df = 100 * df / df.bfill().iloc[0]
+    df.index.name = "date"
+    return df.round(3).reset_index()
+
+
+def main() -> int:
+    b = portfolio_bundle()
+    OUT.mkdir(parents=True, exist_ok=True)
+    pos = positions(b)
+    files = {
+        "headline.csv": headline(b),
+        "positions.csv": pos,
+        "sleeves.csv": sleeves(pos),
+        "backtest.csv": backtest(b),
+        "paper.csv": paper(b),
+        "metrics.csv": metrics(b),
+        "scenarios.csv": scenarios(b),
+    }
+    try:
+        files["strategies.csv"] = strategies_nav()
+    except Exception as e:  # noqa: BLE001  (the dashboard shows the rest)
+        print(f"strategies.csv skipped: {e}")
+    for name, df in files.items():
+        df.to_csv(OUT / name, index=False)
+    (OUT / "manifest.json").write_text(
+        json.dumps({"as_of": str(pd.Timestamp(b["as_of"]).date()), "files": sorted(files)}, indent=1) + "\n",
+        encoding="utf-8",
+    )
+    print(f"{len(files)} files -> {OUT.relative_to(ROOT)}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
