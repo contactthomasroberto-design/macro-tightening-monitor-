@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-14",
+ "H57": false,
+ "H58": "False",
+ "H59": "True",
+ "standalone": [
+  {
+   "index": "TREND",
+   "from": "1994-02",
+   "annual return": 0.020883753058245746,
+   "volatility": 0.11326905097938465,
+   "Sharpe": 0.025393701768888707,
+   "max drawdown": -0.39456582515647176,
+   "corr 60/40": -0.14562664130324895,
+   "mean in worst 60/40 weeks": 0.002041446612928441
+  },
+  {
+   "index": "CRISIS",
+   "from": "1994-02",
+   "annual return": 0.007219085555806748,
+   "volatility": 0.06293898280231007,
+   "Sharpe": -0.23889520470618467,
+   "max drawdown": -0.3913891827322903,
+   "corr 60/40": -0.46288073914668115,
+   "mean in worst 60/40 weeks": 0.00815868040063458
+  },
+  {
+   "index": "DBMF",
+   "from": "2019-05",
+   "annual return": 0.09073284213983479,
+   "volatility": 0.11459323500569533,
+   "Sharpe": 0.5839279434573272,
+   "max drawdown": -0.19863335154548567,
+   "corr 60/40": 0.14159763078923415,
+   "mean in worst 60/40 weeks": -0.004316385397843029
+  },
+  {
+   "index": "KMLM",
+   "from": "2020-12",
+   "annual return": 0.05694598801109141,
+   "volatility": 0.13684015334929361,
+   "Sharpe": 0.24773158375473742,
+   "max drawdown": -0.31005875644369274,
+   "corr 60/40": -0.26479006153608736,
+   "mean in worst 60/40 weeks": 0.011262177001722976
+  },
+  {
+   "index": "CTA",
+   "from": "2022-03",
+   "annual return": 0.05139369911376779,
+   "volatility": 0.1769995511102408,
+   "Sharpe": 0.1507425054260805,
+   "max drawdown": -0.22088705018278532,
+   "corr 60/40": -0.21756750734655964,
+   "mean in worst 60/40 weeks": 0.005434758742429756
+  },
+  {
+   "index": "WTMF",
+   "from": "2011-01",
+   "annual return": 0.010437678935066197,
+   "volatility": 0.06649012377772541,
+   "Sharpe": -0.029238424946783883,
+   "max drawdown": -0.3073151704887248,
+   "corr 60/40": 0.1429380820102334,
+   "mean in worst 60/40 weeks": -0.0037002949315334643
+  },
+  {
+   "index": "TAIL",
+   "from": "2017-04",
+   "annual return": -0.06858876699789673,
+   "volatility": 0.13602552964147124,
+   "Sharpe": -0.6326545861794934,
+   "max drawdown": -0.5485672645275065,
+   "corr 60/40": -0.6830263420527555,
+   "mean in worst 60/40 weeks": 0.026602718417068263
+  },
+  {
+   "index": "VIXM",
+   "from": "2011-01",
+   "annual return": -0.17605236101272204,
+   "volatility": 0.30326994736406526,
+   "Sharpe": -0.5382508838142221,
+   "max drawdown": -0.9641739329699778,
+   "corr 60/40": -0.7352940717709355,
+   "mean in worst 60/40 weeks": 0.06384133020126036
+  },
+  {
+   "index": "BTAL",
+   "from": "2011-09",
+   "annual return": -0.027747284230180913,
+   "volatility": 0.15670110669379048,
+   "Sharpe": -0.1977651306514407,
+   "max drawdown": -0.5229180789682235,
+   "corr 60/40": -0.567879552530302,
+   "mean in worst 60/40 weeks": 0.024935792648769814
+  },
+  {
+   "index": "QAI",
+   "from": "2009-04",
+   "annual return": 0.032888521897197265,
+   "volatility": 0.057924512287771006,
+   "Sharpe": 0.36238556228800606,
+   "max drawdown": -0.14894729876768897,
+   "corr 60/40": 0.8816041489485961,
+   "mean in worst 60/40 weeks": -0.012927642248271165
+  },
+  {
+   "index": "MNA",
+   "from": "2009-11",
+   "annual return": 0.026577055331141075,
+   "volatility": 0.056617014369717014,
+   "Sharpe": 0.25195304124995177,
+   "max drawdown": -0.12970699541237019,
+   "corr 60/40": 0.5288654307337936,
+   "mean in worst 60/40 weeks": -0.007398315148380483
+  },
+  {
+   "index": "RPAR",
+   "from": "2019-12",
+   "annual return": 0.029138684753057698,
+   "volatility": 0.1273103373978729,
+   "Sharpe": 0.07551929326876164,
+   "max drawdown": -0.2945118211378228,
+   "corr 60/40": 0.8144461616734266,
+   "mean in worst 60/40 weeks": -0.023188102735938222
+  },
+  {
+   "index": "SPY",
+   "from": "1993-02",
+   "annual return": 0.10468290751109621,
+   "volatility": 0.1705503181984113,
+   "Sharpe": 0.5273550947388556,
+   "max drawdown": -0.5461304374696382,
+   "corr 60/40": 0.952070087077186,
+   "mean in worst 60/40 weeks": -0.04052387065934458
+  },
+  {
+   "index": "TLT",
+   "from": "2002-08",
+   "annual return": 0.03399815274088591,
+   "volatility": 0.13431975117493553,
+   "Sharpe": 0.19275970750111118,
+   "max drawdown": -0.47826775175681024,
+   "corr 60/40": -0.10835157488844706,
+   "mean in worst 60/40 weeks": 0.005815145799567973
+  },
+  {
+   "index": "GLD",
+   "from": "2004-11",
+   "annual return": 0.09531624319455623,
+   "volatility": 0.1747512612185036,
+   "Sharpe": 0.5113890946043459,
+   "max drawdown": -0.44744598905953836,
+   "corr 60/40": 0.19376830313359433,
+   "mean in worst 60/40 weeks": -0.006602981011734797
+  }
+ ],
+ "episodes": [
+  {
+   "index": "Crise financi\u00e8re 2007-09",
+   "TREND": 0.2247,
+   "CRISIS": 0.2387,
+   "SPY": -0.5519,
+   "TLT": 0.2507,
+   "GLD": 0.2392,
+   "WTMF": NaN,
+   "VIXM": NaN,
+   "QAI": NaN,
+   "MNA": NaN,
+   "BTAL": NaN,
+   "TAIL": NaN,
+   "DBMF": NaN,
+   "RPAR": NaN,
+   "KMLM": NaN,
+   "CTA": NaN
+  },
+  {
+   "index": "Dette US et zone euro 2011",
+   "TREND": -0.0227,
+   "CRISIS": 0.1674,
+   "SPY": -0.1861,
+   "TLT": 0.3456,
+   "GLD": 0.0564,
+   "WTMF": -0.0982,
+   "VIXM": 0.4453,
+   "QAI": -0.0363,
+   "MNA": -0.069,
+   "BTAL": NaN,
+   "TAIL": NaN,
+   "DBMF": NaN,
+   "RPAR": NaN,
+   "KMLM": NaN,
+   "CTA": NaN
+  },
+  {
+   "index": "Chine et p\u00e9trole 2015-16",
+   "TREND": 0.0369,
+   "CRISIS": 0.089,
+   "SPY": -0.1297,
+   "TLT": 0.1325,
+   "GLD": 0.0291,
+   "WTMF": -0.0178,
+   "VIXM": 0.2324,
+   "QAI": -0.0727,
+   "MNA": -0.0211,
+   "BTAL": 0.2165,
+   "TAIL": NaN,
+   "DBMF": NaN,
+   "RPAR": NaN,
+   "KMLM": NaN,
+   "CTA": NaN
+  },
+  {
+   "index": "Fed et taux, fin 2018",
+   "TREND": -0.0075,
+   "CRISIS": 0.0765,
+   "SPY": -0.1935,
+   "TLT": 0.0453,
+   "GLD": 0.0503,
+   "WTMF": -0.005,
+   "VIXM": 0.3215,
+   "QAI": -0.0507,
+   "MNA": -0.0148,
+   "BTAL": 0.1186,
+   "TAIL": 0.239,
+   "DBMF": NaN,
+   "RPAR": NaN,
+   "KMLM": NaN,
+   "CTA": NaN
+  },
+  {
+   "index": "Covid 2020",
+   "TREND": 0.0552,
+   "CRISIS": 0.1451,
+   "SPY": -0.3372,
+   "TLT": 0.1423,
+   "GLD": -0.0362,
+   "WTMF": 0.0248,
+   "VIXM": 0.9771,
+   "QAI": -0.1397,
+   "MNA": -0.1282,
+   "BTAL": 0.0893,
+   "TAIL": 0.2837,
+   "DBMF": -0.066,
+   "RPAR": -0.1373,
+   "KMLM": NaN,
+   "CTA": NaN
+  },
+  {
+   "index": "Inflation et hausses de taux 2022",
+   "TREND": 0.1648,
+   "CRISIS": 0.0461,
+   "SPY": -0.245,
+   "TLT": -0.2933,
+   "GLD": -0.0733,
+   "WTMF": -0.0193,
+   "VIXM": 0.2048,
+   "QAI": -0.1235,
+   "MNA": -0.0286,
+   "BTAL": 0.1665,
+   "TAIL": -0.0392,
+   "DBMF": 0.3154,
+   "RPAR": -0.2789,
+   "KMLM": 0.4773,
+   "CTA": NaN
+  },
+  {
+   "index": "Droits de douane 2025",
+   "TREND": -0.0198,
+   "CRISIS": 0.045,
+   "SPY": -0.1876,
+   "TLT": 0.0084,
+   "GLD": 0.0161,
+   "WTMF": -0.0555,
+   "VIXM": 0.2664,
+   "QAI": -0.0746,
+   "MNA": 0.0062,
+   "BTAL": 0.1792,
+   "TAIL": 0.2706,
+   "DBMF": -0.0718,
+   "RPAR": -0.0656,
+   "KMLM": -0.0277,
+   "CTA": -0.0667
+  }
+ ],
+ "book": [
+  {
+   "index": "annual return",
+   "0.4.0 (avec strat\u00e9gies)": 0.0873,
+   "0.3.2 (sans)": 0.0824,
+   "60/40": 0.0644
+  },
+  {
+   "index": "volatility",
+   "0.4.0 (avec strat\u00e9gies)": 0.0937,
+   "0.3.2 (sans)": 0.0941,
+   "60/40": 0.1133
+  },
+  {
+   "index": "Sharpe",
+   "0.4.0 (avec strat\u00e9gies)": 0.7593,
+   "0.3.2 (sans)": 0.7086,
+   "60/40": 0.4584
+  },
+  {
+   "index": "max drawdown",
+   "0.4.0 (avec strat\u00e9gies)": -0.1613,
+   "0.3.2 (sans)": -0.1876,
+   "60/40": -0.3818
+  },
+  {
+   "index": "worst 52 weeks",
+   "0.4.0 (avec strat\u00e9gies)": -0.1477,
+   "0.3.2 (sans)": -0.1736,
+   "60/40": -0.3301
+  },
+  {
+   "index": "Calmar",
+   "0.4.0 (avec strat\u00e9gies)": 0.5411,
+   "0.3.2 (sans)": 0.4391,
+   "60/40": 0.1687
+  },
+  {
+   "index": "tracking error",
+   "0.4.0 (avec strat\u00e9gies)": 0.0645,
+   "0.3.2 (sans)": 0.0612,
+   "60/40": NaN
+  },
+  {
+   "index": "information ratio",
+   "0.4.0 (avec strat\u00e9gies)": 0.2977,
+   "0.3.2 (sans)": 0.2404,
+   "60/40": NaN
+  },
+  {
+   "index": "beta to benchmark",
+   "0.4.0 (avec strat\u00e9gies)": 0.68,
+   "0.3.2 (sans)": 0.6988,
+   "60/40": NaN
+  }
+ ]
+}
