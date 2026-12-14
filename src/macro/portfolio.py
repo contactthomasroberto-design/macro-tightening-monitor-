@@ -63,7 +63,13 @@ def load_config(path=PATH) -> dict:
 # ------------------------------------------------------------------ data
 def usd_prices(get: Callable[[str], pd.Series | None], cfg: dict) -> pd.DataFrame:
     """Daily USD prices for the universe and the benchmark building blocks."""
-    ids = [a for a, v in cfg["universe"].items() if not v.get("synthetic")] + ["ACWI", "AGG", "SPY", "EFA", "EEM"]
+    ids = [a for a, v in cfg["universe"].items() if not v.get("synthetic")] + [
+        "ACWI",
+        "AGG",
+        "SPY",
+        "EFA",
+        "EEM",
+    ]
     out = {}
     for i in dict.fromkeys(ids):
         s = get(i)
