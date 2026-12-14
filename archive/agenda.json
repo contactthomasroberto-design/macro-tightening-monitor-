@@ -4,9 +4,9 @@
  "analysts": [
   "us-equity-analyst",
   "rates-credit-analyst",
+  "semis-tech-analyst",
   "energy-commodities-analyst",
-  "metals-analyst",
-  "cta-trend-strategist"
+  "volatility-tail-strategist"
  ],
  "always": [
   "chief-investment-officer",

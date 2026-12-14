@@ -2,7 +2,7 @@
 
 **Mode : séance courte.** Calculé par GitHub, sans IA, à partir du desk, des paris en cours et du temps écoulé depuis le dernier passage de chaque analyste (src/macro/agenda.py).
 
-- Siègent : `chief-investment-officer`, `risk-manager`, `us-equity-analyst`, `rates-credit-analyst`, `energy-commodities-analyst`, `metals-analyst`, `cta-trend-strategist`
+- Siègent : `chief-investment-officer`, `risk-manager`, `us-equity-analyst`, `rates-credit-analyst`, `semis-tech-analyst`, `energy-commodities-analyst`, `volatility-tail-strategist`
 - Débats : 2 sujets au plus ; revue de stratégie : non (vendredi)
 
 ## Dossier de chaque analyste retenu
@@ -11,10 +11,10 @@
 
 Note du desk : [docs/research/desk/us-equity-analyst.md](desk/us-equity-analyst.md)
 
-- desk : Mouvement anormal : S&P 500 : 7,094 (-498 sur un mois, z -2.5 ; percentile 5 ans 87 %) ⚠.
-- desk : Mouvement anormal : Nvidia : 128 (-38 sur un mois, z -2.2 ; percentile 5 ans 61 %) ⚠.
-- desk : Mouvement anormal : Microsoft : 437 (-85 sur un mois, z -2.6 ; percentile 5 ans 75 %) ⚠.
-- desk : US equities (S&P 500) : mouvement d'un mois à z -2.1.
+- desk : Mouvement anormal : S&P 500 : 7,041 (-551 sur un mois, z -2.7 ; percentile 5 ans 87 %) ⚠.
+- desk : Mouvement anormal : Nvidia : 126 (-40 sur un mois, z -2.3 ; percentile 5 ans 60 %) ⚠.
+- desk : Mouvement anormal : Microsoft : 436 (-86 sur un mois, z -2.7 ; percentile 5 ans 75 %) ⚠.
+- desk : US equities (S&P 500) : mouvement d'un mois à z -2.3.
 - jamais au comité
 
 ### `rates-credit-analyst` — score 6.0
@@ -27,30 +27,31 @@ Note du desk : [docs/research/desk/rates-credit-analyst.md](desk/rates-credit-an
 - desk : US inflation-linked Treasuries : corrélation au S&P 500 en rupture (-0.38 sur 3 mois).
 - jamais au comité
 
+### `semis-tech-analyst` — score 5.0
+
+Note du desk : [docs/research/desk/semis-tech-analyst.md](desk/semis-tech-analyst.md)
+
+- desk : Mouvement anormal : Nvidia (USD) : 126 (-40 sur un mois, z -2.3 ; percentile 5 ans 60 %) ⚠.
+- desk : TSMC (ADR) : mouvement d'un mois à z -2.3.
+- desk : NVIDIA : mouvement d'un mois à z -2.1.
+- jamais au comité
+
 ### `energy-commodities-analyst` — score 5.0
 
 Note du desk : [docs/research/desk/energy-commodities-analyst.md](desk/energy-commodities-analyst.md)
 
 - desk : Brent crude oil : nos signaux (positive) contredisent les vues publiées (-0.5) — à débattre.
 - desk : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- desk : Copper : mouvement d'un mois à z -2.2.
+- desk : Copper : mouvement d'un mois à z -2.3.
 - jamais au comité
 
-### `metals-analyst` — score 5.0
+### `volatility-tail-strategist` — score 5.0
 
-Note du desk : [docs/research/desk/metals-analyst.md](desk/metals-analyst.md)
+Note du desk : [docs/research/desk/volatility-tail-strategist.md](desk/volatility-tail-strategist.md)
 
 - desk : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- desk : Silver : corrélation au S&P 500 en rupture (+0.31 sur 3 mois).
-- desk : Copper : mouvement d'un mois à z -2.2.
-- jamais au comité
-
-### `cta-trend-strategist` — score 4.0
-
-Note du desk : [docs/research/desk/cta-trend-strategist.md](desk/cta-trend-strategist.md)
-
-- desk : Managed futures (Simplify, CTA) : mouvement d'un mois à z -2.2.
-- desk : Retournements de tendance sur 4 semaines : European equities, US Treasuries 20y+, US Treasuries 7-10y.
+- desk : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +4.1.
+- desk : Tail-risk ETF (Treasuries + puts) : mouvement d'un mois à z +2.0.
 - jamais au comité
 
 ## Classement complet
@@ -59,14 +60,14 @@ Note du desk : [docs/research/desk/cta-trend-strategist.md](desk/cta-trend-strat
 |---|---|---|---|---|
 | `us-equity-analyst` | 6 | 0 | 14 | 6.0 |
 | `rates-credit-analyst` | 4 | 0 | 14 | 6.0 |
+| `semis-tech-analyst` | 3 | 0 | 14 | 5.0 |
 | `energy-commodities-analyst` | 3 | 0 | 14 | 5.0 |
 | `metals-analyst` | 3 | 0 | 14 | 5.0 |
+| `volatility-tail-strategist` | 3 | 0 | 14 | 5.0 |
 | `macro-strategist` | 2 | 0 | 14 | 4.0 |
 | `japan-asia-analyst` | 2 | 0 | 14 | 4.0 |
-| `semis-tech-analyst` | 2 | 0 | 14 | 4.0 |
 | `financials-analyst` | 2 | 0 | 14 | 4.0 |
 | `cta-trend-strategist` | 2 | 0 | 14 | 4.0 |
-| `volatility-tail-strategist` | 2 | 0 | 14 | 4.0 |
 | `us-economist` | 1 | 0 | 14 | 3.0 |
 | `europe-analyst` | 1 | 0 | 14 | 3.0 |
 | `emerging-markets-analyst` | 1 | 0 | 14 | 3.0 |
