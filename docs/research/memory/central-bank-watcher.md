@@ -4,11 +4,13 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 
 ## Thèses ouvertes
 
-_(thèse, date, ce qui la ferait abandonner)_
+- 15/12/2026 (rôle statu quo imposé) · La BoJ monte à 1,50 % les 17-18/12 comme prévu (sondage Reuters 70/70, sources des 6-9/12), puis rien ne bouge jusqu'à fin janvier : Fed à 4,25 %, 10 ans entre 4,75 et 5,00 %. Abandon si le 10 ans sort de cette fourchette en clôture ou si la BoJ ne monte pas.
+- 18/11/2026 · Pari call rate BoJ au-dessus de 1,40 % fin décembre (p=0,70, naïve 0,05) : devrait se réaliser après le 18/12 ; noter au post-mortem si la naïve historique est inadaptée à un événement annoncé.
 
 ## Erreurs passées et leçons
 
-_(date, erreur, leçon)_
+- 15/12/2026 · Piège : les sources BoJ trouvées avaient 6 à 9 jours, au-delà de la fenêtre de 72 h. Leçon : les citer comme contexte et chercher en priorité une source datée du jour (communiqué, déclaration officielle).
+- 15/12/2026 · Piège : le calendrier du dossier affiche un communiqué du FOMC chaque jour du 15 au 29/12 ; c'est un artefact, pas une réunion.
 
 ## Sources fiables et pièges
 
