@@ -582,3 +582,18 @@ def test_strategy_floors_raise_the_minimum_weight_only_when_set():
         and y["universe"]["CRISIS"]["min"] == CFG["universe"]["CRISIS"]["min"]
     )
     assert x["universe"]["TREND"]["min"] == CFG["universe"]["TREND"]["min"]  # the input is not mutated
+
+
+def test_listed_excludes_in_house_strategies():
+    """Regression: health_check.py and evening_report.py looped over the whole universe with
+    try_series and crashed on TREND (a synthetic strategy, not a catalogue series), so the daily
+    report and the health page stopped at 2026-11-21."""
+    from macro.config import catalogue
+
+    cfg = pf.load_config()
+    ids = pf.listed(cfg)
+    synth = [a for a, v in cfg["universe"].items() if v.get("synthetic")]
+    assert synth and not set(synth) & set(ids)
+    cat = catalogue()
+    for a in ids:
+        cat.get(a)  # raises KeyError for an id without a series

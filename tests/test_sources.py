@@ -313,3 +313,17 @@ def test_gdelt_tone_timeline():
     with patch.object(sources, "get", return_value=FakeResp(js=js)):
         df = sources.fetch_gdelt(catalogue().get("NEWS_TONE_MEMORY"))
     assert df["value"].tolist() == [-1.5, -0.5] and df["date"].iloc[0] == pd.Timestamp("2025-01-01")
+
+
+def test_excel_column_prefers_densest_sheet():
+    """Regression: the NY Fed ACM workbook carries ACMTP10 in a monthly and a daily sheet; the
+    reader took the first match and turned the daily series monthly (31-day median gap)."""
+    monthly = pd.DataFrame({"DATE": pd.date_range("2024-01-31", periods=12, freq="ME"), "ACMTP10": 0.5})
+    daily = pd.DataFrame({"DATE": pd.bdate_range("2024-01-02", periods=250), "ACMTP10": 0.6})
+    buf = io.BytesIO()
+    with pd.ExcelWriter(buf) as xw:
+        monthly.to_excel(xw, sheet_name="ACM Monthly", index=False)
+        daily.to_excel(xw, sheet_name="ACM Daily", index=False)
+    out = sources._excel_column(buf.getvalue(), "ACMTP10")
+    assert len(out) == 250
+    assert out["date"].diff().dt.days.median() <= 4

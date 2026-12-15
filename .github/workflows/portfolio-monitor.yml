@@ -9,6 +9,7 @@ on:
     - cron: "7,37 * * * *"
   workflow_dispatch:
 permissions:
+  actions: write
   contents: write
   issues: write
 concurrency:
@@ -22,8 +23,10 @@ jobs:
       MACRO_MODE: live
       HF_HUB_DISABLE_TELEMETRY: "1"
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+        with:
+          ref: main  # a queued run must not build on the commit that queued it
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
           cache: pip
@@ -60,5 +63,17 @@ jobs:
           done
           if ! git diff --cached --quiet; then
             git commit -m "chore(news): scored headlines and alert state"
-            for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
+            bash scripts/ci_push.sh
+          fi
+      - name: Keep the scheduler relay alive (scheduler.yml)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/scheduler.yml/runs?per_page=10" \
+            --jq '[.workflow_runs[] | select(.status != "completed")] | length')
+          if [ "$n" = "0" ]; then
+            gh api -X POST "repos/${{ github.repository }}/actions/workflows/scheduler.yml/dispatches" -f ref=main
+            echo "relay restarted"
           fi

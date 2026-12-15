@@ -440,17 +440,24 @@ def _manual(spec: SeriesSpec) -> pd.DataFrame | None:
 
 
 def _excel_column(content: bytes, column: str) -> pd.DataFrame:
-    """Find `column` in any sheet of a workbook; the first datetime-like column is the date."""
+    """Find `column` in the sheets of a workbook; the first column is the date. When several sheets
+    carry it (the NY Fed ACM file has a monthly and a daily sheet, in an order that has changed), the
+    one with the most observations wins, so a daily series is not read from its monthly copy."""
     sheets = pd.read_excel(io.BytesIO(content), sheet_name=None, header=None)
+    best: pd.DataFrame | None = None
     for _, raw in sheets.items():
         for hdr in range(min(10, len(raw))):
             row = raw.iloc[hdr].astype(str).str.strip()
             if column in set(row):
                 df = raw.iloc[hdr + 1 :].copy()
                 df.columns = row
-                date_col = df.columns[0]
-                return _tidy(df[date_col], df[column])
-    raise SourceError(f"column {column!r} not found in workbook")
+                out = _tidy(df[df.columns[0]], df[column])
+                if best is None or len(out) > len(best):
+                    best = out
+                break
+    if best is None:
+        raise SourceError(f"column {column!r} not found in workbook")
+    return best
 
 
 def fetch_research_file(spec: SeriesSpec, vintage: str | None = None) -> pd.DataFrame:
