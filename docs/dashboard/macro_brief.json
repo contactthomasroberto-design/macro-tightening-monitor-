@@ -1,0 +1,747 @@
+{
+ "date": "2026-12-15",
+ "releases": [],
+ "markets": [
+  {
+   "group": "2. Taux et banques centrales (variations en points de base)",
+   "label": "Fed, borne haute",
+   "value": 4.25,
+   "date": "2026-12-14",
+   "d1": 0.0,
+   "w1": 25.0,
+   "m1": 25.0,
+   "unit": "bp"
+  },
+  {
+   "group": "2. Taux et banques centrales (variations en points de base)",
+   "label": "SOFR",
+   "value": 4.13,
+   "date": "2026-12-11",
+   "d1": -2.000000000000046,
+   "w1": 21.999999999999975,
+   "m1": 23.99999999999998,
+   "unit": "bp"
+  },
+  {
+   "group": "2. Taux et banques centrales (variations en points de base)",
+   "label": "Treasury 2 ans",
+   "value": 4.74,
+   "date": "2026-12-11",
+   "d1": -4.0000000000000036,
+   "w1": -4.999999999999982,
+   "m1": 0.9999999999999787,
+   "unit": "bp"
+  },
+  {
+   "group": "2. Taux et banques centrales (variations en points de base)",
+   "label": "Treasury 10 ans",
+   "value": 4.88,
+   "date": "2026-12-11",
+   "d1": -4.999999999999982,
+   "w1": -12.99999999999999,
+   "m1": -10.000000000000053,
+   "unit": "bp"
+  },
+  {
+   "group": "2. Taux et banques centrales (variations en points de base)",
+   "label": "Treasury 30 ans",
+   "value": 5.3,
+   "date": "2026-12-10",
+   "d1": -0.9999999999999787,
+   "w1": -12.00000000000001,
+   "m1": 4.0000000000000036,
+   "unit": "bp"
+  },
+  {
+   "group": "2. Taux et banques centrales (variations en points de base)",
+   "label": "Pente 10 ans - 2 ans",
+   "value": 0.14,
+   "date": "2026-12-11",
+   "d1": -0.9999999999999981,
+   "w1": -7.999999999999999,
+   "m1": -10.999999999999998,
+   "unit": "bp"
+  },
+  {
+   "group": "2. Taux et banques centrales (variations en points de base)",
+   "label": "Taux réel 10 ans (TIPS)",
+   "value": 2.8,
+   "date": "2026-12-10",
+   "d1": -1.000000000000023,
+   "w1": -15.000000000000036,
+   "m1": 13.999999999999968,
+   "unit": "bp"
+  },
+  {
+   "group": "2. Taux et banques centrales (variations en points de base)",
+   "label": "Point mort d'inflation 10 ans",
+   "value": 2.09,
+   "date": "2026-12-11",
+   "d1": -4.0000000000000036,
+   "w1": -2.0000000000000018,
+   "m1": -11.000000000000032,
+   "unit": "bp"
+  },
+  {
+   "group": "2. Taux et banques centrales (variations en points de base)",
+   "label": "Prime de terme 10 ans (ACM)",
+   "value": 0.6816508584166163,
+   "date": "2026-10-30",
+   "d1": -20.60235818874805,
+   "w1": 1.9669289169961246,
+   "m1": 19.65264118567056,
+   "unit": "bp"
+  },
+  {
+   "group": "2. Taux et banques centrales (variations en points de base)",
+   "label": "BCE, taux de dépôt",
+   "value": 2.5,
+   "date": "2026-11-25",
+   "d1": 0.0,
+   "w1": 0.0,
+   "m1": 0.0,
+   "unit": "bp"
+  },
+  {
+   "group": "2. Taux et banques centrales (variations en points de base)",
+   "label": "Zone euro AAA 2 ans",
+   "value": 2.9226865945,
+   "date": "2026-12-11",
+   "d1": -5.186630200000009,
+   "w1": -9.09642435000002,
+   "m1": -15.245497839999977,
+   "unit": "bp"
+  },
+  {
+   "group": "2. Taux et banques centrales (variations en points de base)",
+   "label": "Zone euro AAA 10 ans",
+   "value": 3.1660627265,
+   "date": "2026-12-11",
+   "d1": -3.4604775300000057,
+   "w1": -9.894398570000007,
+   "m1": -20.118318990000006,
+   "unit": "bp"
+  },
+  {
+   "group": "2. Taux et banques centrales (variations en points de base)",
+   "label": "BoJ, taux au jour le jour",
+   "value": 1.228,
+   "date": "2026-12-10",
+   "d1": -0.40000000000000036,
+   "w1": 0.09999999999998899,
+   "m1": 0.09999999999998899,
+   "unit": "bp"
+  },
+  {
+   "group": "2. Taux et banques centrales (variations en points de base)",
+   "label": "JGB 2 ans",
+   "value": 1.796,
+   "date": "2026-12-11",
+   "d1": -2.6999999999999913,
+   "w1": -5.600000000000005,
+   "m1": -6.499999999999995,
+   "unit": "bp"
+  },
+  {
+   "group": "2. Taux et banques centrales (variations en points de base)",
+   "label": "JGB 10 ans",
+   "value": 2.586,
+   "date": "2026-12-11",
+   "d1": -9.50000000000002,
+   "w1": -19.700000000000006,
+   "m1": -25.4,
+   "unit": "bp"
+  },
+  {
+   "group": "3. Crédit (points de base), volatilité et stress (points)",
+   "label": "Spread crédit IG (OAS)",
+   "value": 0.97,
+   "date": "2026-12-10",
+   "d1": 2.0000000000000018,
+   "w1": 3.9999999999999925,
+   "m1": 6.999999999999995,
+   "unit": "bp"
+  },
+  {
+   "group": "3. Crédit (points de base), volatilité et stress (points)",
+   "label": "Spread haut rendement (OAS)",
+   "value": 3.76,
+   "date": "2026-12-10",
+   "d1": 10.999999999999988,
+   "w1": 27.99999999999998,
+   "m1": 46.0,
+   "unit": "bp"
+  },
+  {
+   "group": "3. Crédit (points de base), volatilité et stress (points)",
+   "label": "VIX",
+   "value": 23.299999237060547,
+   "date": "2026-12-14",
+   "d1": 4.9999237060546875,
+   "w1": 3.9999008178710938,
+   "m1": 400.0,
+   "unit": "pt"
+  },
+  {
+   "group": "3. Crédit (points de base), volatilité et stress (points)",
+   "label": "MOVE (volatilité des taux)",
+   "value": 93.11080169677734,
+   "date": "2026-12-14",
+   "d1": 552.0805358886719,
+   "w1": -113.91983032226562,
+   "m1": -531.9198608398438,
+   "unit": "pt"
+  },
+  {
+   "group": "3. Crédit (points de base), volatilité et stress (points)",
+   "label": "Conditions financières (Chicago Fed)",
+   "value": -0.422,
+   "date": "2026-12-04",
+   "d1": 0.10000000000000009,
+   "w1": 2.8000000000000025,
+   "m1": 9.800000000000002,
+   "unit": "pt"
+  },
+  {
+   "group": "3. Crédit (points de base), volatilité et stress (points)",
+   "label": "Stress financier (St. Louis Fed)",
+   "value": -0.4519,
+   "date": "2026-12-04",
+   "d1": -31.000000000000007,
+   "w1": 6.869999999999993,
+   "m1": 43.03999999999999,
+   "unit": "pt"
+  },
+  {
+   "group": "4. Devises et matières premières",
+   "label": "Dollar (DXY)",
+   "value": 105.95600128173828,
+   "date": "2026-12-15",
+   "d1": 0.00033990854810572735,
+   "w1": 0.011609733079719353,
+   "m1": 0.02462041900653933,
+   "unit": "pct"
+  },
+  {
+   "group": "4. Devises et matières premières",
+   "label": "EUR/USD",
+   "value": 1.0765421390533447,
+   "date": "2026-12-14",
+   "d1": 0.0003230032120875581,
+   "w1": -0.005188925855775128,
+   "m1": -0.025772445167477787,
+   "unit": "pct"
+  },
+  {
+   "group": "4. Devises et matières premières",
+   "label": "USD/JPY",
+   "value": 161.7689971923828,
+   "date": "2026-12-14",
+   "d1": 0.0012936347917018587,
+   "w1": 0.006401590544069746,
+   "m1": 0.011846737716233458,
+   "unit": "pct"
+  },
+  {
+   "group": "4. Devises et matières premières",
+   "label": "Brent",
+   "value": 85.38999938964844,
+   "date": "2026-12-14",
+   "d1": 0.007313940912285544,
+   "w1": -0.05006118623378486,
+   "m1": -0.10884993047791847,
+   "unit": "pct"
+  },
+  {
+   "group": "4. Devises et matières premières",
+   "label": "Or",
+   "value": 3727.5,
+   "date": "2026-12-14",
+   "d1": -0.00432725682698043,
+   "w1": -0.015139518095775406,
+   "m1": -0.04061463641031282,
+   "unit": "pct"
+  }
+ ],
+ "glance": [
+  {
+   "id": "GDPNOW",
+   "description": "Atlanta Fed GDPNow, latest nowcast for each quarter (external benchmark for the DFM nowcast)",
+   "period": "10/2026",
+   "kind": "niveau",
+   "value": "1,51",
+   "prev": "3,27"
+  },
+  {
+   "id": "WEI",
+   "description": "Weekly Economic Index (Lewis-Mertens-Stock, Dallas Fed via FRED)",
+   "period": "05/12/2026",
+   "kind": "niveau",
+   "value": "3,13",
+   "prev": "3,76"
+  },
+  {
+   "id": "CPIAUCSL",
+   "description": "CPI all items SA",
+   "period": "11/2026",
+   "kind": "sur un an",
+   "value": "+3,7 %",
+   "prev": "+4,1 %"
+  },
+  {
+   "id": "CPILFESL",
+   "description": "CPI less food and energy SA",
+   "period": "11/2026",
+   "kind": "sur un an",
+   "value": "+2,9 %",
+   "prev": "+2,9 %"
+  },
+  {
+   "id": "PCEPILFE",
+   "description": "Core PCE price index",
+   "period": "10/2026",
+   "kind": "sur un an",
+   "value": "+3,3 %",
+   "prev": "+3,1 %"
+  },
+  {
+   "id": "UNRATE",
+   "description": "Unemployment rate",
+   "period": "11/2026",
+   "kind": "niveau",
+   "value": "4,00",
+   "prev": "4,10"
+  },
+  {
+   "id": "PAYEMS",
+   "description": "Nonfarm payrolls",
+   "period": "11/2026",
+   "kind": "variation",
+   "value": "-6 k",
+   "prev": "+144 k"
+  },
+  {
+   "id": "ICSA",
+   "description": "Initial jobless claims",
+   "period": "05/12/2026",
+   "kind": "niveau",
+   "value": "193 000",
+   "prev": "181 000"
+  },
+  {
+   "id": "UMCSENT",
+   "description": "University of Michigan consumer sentiment",
+   "period": "10/2026",
+   "kind": "sur un an",
+   "value": "-10,4 %",
+   "prev": "-12,7 %"
+  },
+  {
+   "id": "EA_HICP",
+   "description": "HICP overall index",
+   "period": "11/2026",
+   "kind": "sur un an",
+   "value": "+3,7 %",
+   "prev": "+4,0 %"
+  },
+  {
+   "id": "EA_HICP_CORE",
+   "description": "HICP excl. energy",
+   "period": "11/2026",
+   "kind": "sur un an",
+   "value": "+2,4 %",
+   "prev": "+2,6 %"
+  },
+  {
+   "id": "EA_UNRATE",
+   "description": "Euro area unemployment rate (country group code may change with enlargement)",
+   "period": "10/2026",
+   "kind": "niveau",
+   "value": "6,60",
+   "prev": "6,60"
+  },
+  {
+   "id": "JP_CPI",
+   "description": "Japan CPI all items (BIS long CPI series; replaces the discontinued OECD MEI series on FRED; BIS republishes national CPI with a ~2-month delay)",
+   "period": "09/2026",
+   "kind": "sur un an",
+   "value": "+2,1 %",
+   "prev": "+1,9 %"
+  },
+  {
+   "id": "GSCPI",
+   "description": "NY Fed Global Supply Chain Pressure Index",
+   "period": "11/2026",
+   "kind": "niveau",
+   "value": "1,08",
+   "prev": "1,24"
+  }
+ ],
+ "next": [
+  {
+   "id": "PPIFIS",
+   "description": "PPI final demand",
+   "period": "11/2026",
+   "eta": "2026-12-15"
+  },
+  {
+   "id": "RSAFS",
+   "description": "Advance retail sales",
+   "period": "11/2026",
+   "eta": "2026-12-15"
+  },
+  {
+   "id": "INDPRO",
+   "description": "Industrial production",
+   "period": "11/2026",
+   "eta": "2026-12-16"
+  },
+  {
+   "id": "HOUST",
+   "description": "Housing starts",
+   "period": "11/2026",
+   "eta": "2026-12-17"
+  }
+ ],
+ "classes": [
+  {
+   "classe": "Obligations d'État",
+   "n": 12,
+   "w1": 0.0048000000000000004,
+   "m1": 0.00886,
+   "ytd": -0.00118
+  },
+  {
+   "classe": "Crédit",
+   "n": 16,
+   "w1": 0.00043999999999999996,
+   "m1": -0.0021349999999999997,
+   "ytd": -0.0033299999999999996
+  },
+  {
+   "classe": "Immobilier",
+   "n": 3,
+   "w1": -0.00418,
+   "m1": -0.0168,
+   "ytd": -0.06545
+  },
+  {
+   "classe": "Stratégies alternatives",
+   "n": 15,
+   "w1": -0.00645,
+   "m1": -0.02089,
+   "ytd": -0.01732
+  },
+  {
+   "classe": "Devises",
+   "n": 9,
+   "w1": -0.01157,
+   "m1": -0.02614,
+   "ytd": -0.03443
+  },
+  {
+   "classe": "Secteurs US",
+   "n": 17,
+   "w1": -0.03744,
+   "m1": -0.04302,
+   "ytd": 0.06788
+  },
+  {
+   "classe": "Actions émergentes",
+   "n": 22,
+   "w1": -0.0175,
+   "m1": -0.060125,
+   "ytd": -0.04254
+  },
+  {
+   "classe": "Actions monde",
+   "n": 18,
+   "w1": -0.03743,
+   "m1": -0.06612000000000001,
+   "ytd": 0.034644999999999995
+  },
+  {
+   "classe": "Actions US",
+   "n": 13,
+   "w1": -0.03462,
+   "m1": -0.06692,
+   "ytd": 0.06715
+  },
+  {
+   "classe": "Matières premières",
+   "n": 18,
+   "w1": -0.032,
+   "m1": -0.08157500000000001,
+   "ytd": -0.055545
+  },
+  {
+   "classe": "Thématiques",
+   "n": 9,
+   "w1": -0.03542,
+   "m1": -0.09069,
+   "ytd": -0.16324
+  },
+  {
+   "classe": "Crypto",
+   "n": 3,
+   "w1": -0.02448,
+   "m1": -0.34836,
+   "ytd": -0.48661
+  }
+ ],
+ "conditions": [
+  {
+   "label": "Conditions financières (Chicago Fed, NFCI)",
+   "value": -0.422,
+   "date": "2026-12-04",
+   "pct": 0.5919540229885057,
+   "z": -0.21207071519662532,
+   "min": -0.789,
+   "max": 3.087,
+   "start": "2006-12-08",
+   "unit": "pt"
+  },
+  {
+   "label": "Stress financier (St. Louis Fed)",
+   "value": -0.4519,
+   "date": "2026-12-04",
+   "pct": 0.37547892720306514,
+   "z": -0.40485153890300757,
+   "min": -1.1264,
+   "max": 9.6827,
+   "start": "2006-12-08",
+   "unit": "pt"
+  },
+  {
+   "label": "Impulsion des conditions financières sur la croissance (Fed, FCI-G 1 an)",
+   "value": -0.0465290891683759,
+   "date": "2026-10-01",
+   "pct": 0.7219917012448133,
+   "z": 0.2608688647626439,
+   "min": -1.60863280250596,
+   "max": 2.08353943252433,
+   "start": "2006-10-01",
+   "unit": "pt"
+  },
+  {
+   "label": "Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek)",
+   "value": -0.07229472449092134,
+   "date": "2026-11-01",
+   "pct": 0.5311203319502075,
+   "z": -0.18974037573984953,
+   "min": -0.9466016038627952,
+   "max": 3.41943442056339,
+   "start": "2006-11-01",
+   "unit": "%"
+  },
+  {
+   "label": "Spread de crédit GZ",
+   "value": 1.084729713000313,
+   "date": "2026-11-01",
+   "pct": 0.12033195020746888,
+   "z": -0.889012432273518,
+   "min": 0.8348695931054154,
+   "max": 7.844395345971491,
+   "start": "2006-11-01",
+   "unit": "%"
+  },
+  {
+   "label": "Probabilité de récession 12 mois (modèle EBP)",
+   "value": 0.1741625372468493,
+   "date": "2026-11-01",
+   "pct": 0.5311203319502075,
+   "z": -0.26931722771589184,
+   "min": 0.02083074023924891,
+   "max": 0.9997211738974257,
+   "start": "2006-11-01",
+   "unit": "prob"
+  },
+  {
+   "label": "Baa moins Treasury 10 ans",
+   "value": 1.56,
+   "date": "2026-12-10",
+   "pct": 0.061024409763905565,
+   "z": -1.1267966873575772,
+   "min": 1.36,
+   "max": 6.16,
+   "start": "2006-12-11",
+   "unit": "%"
+  },
+  {
+   "label": "Spread IG (OAS ICE BofA)",
+   "value": 0.97,
+   "date": "2026-12-10",
+   "pct": 0.8611464968152867,
+   "z": 1.0676268824629904,
+   "min": 0.73,
+   "max": 1.21,
+   "start": "2023-12-12",
+   "unit": "%"
+  },
+  {
+   "label": "Spread haut rendement (OAS ICE BofA)",
+   "value": 3.76,
+   "date": "2026-12-10",
+   "pct": 0.9758269720101781,
+   "z": 2.177575786676807,
+   "min": 2.59,
+   "max": 4.61,
+   "start": "2023-12-12",
+   "unit": "%"
+  },
+  {
+   "label": "Pente 10 ans - 3 mois",
+   "value": 0.51,
+   "date": "2026-12-11",
+   "pct": 0.2863709032773781,
+   "z": -0.5710659944093989,
+   "min": -1.89,
+   "max": 3.83,
+   "start": "2006-12-11",
+   "unit": "%"
+  },
+  {
+   "label": "Pente 10 ans - 2 ans",
+   "value": 0.14,
+   "date": "2026-12-11",
+   "pct": 0.1642685851318945,
+   "z": -0.9333869948228468,
+   "min": -1.08,
+   "max": 2.91,
+   "start": "2006-12-11",
+   "unit": "%"
+  },
+  {
+   "label": "Prime de terme 10 ans (ACM)",
+   "value": 0.6816508584166163,
+   "date": "2026-10-30",
+   "pct": 0.6846473029045643,
+   "z": 0.28634784235871685,
+   "min": -1.371497439884562,
+   "max": 3.4342952025958833,
+   "start": "2006-10-31",
+   "unit": "%"
+  },
+  {
+   "label": "Inflation anticipée 5 ans dans 5 ans",
+   "value": 2.13,
+   "date": "2026-11-24",
+   "pct": 0.3270037977213672,
+   "z": -0.27231332248554535,
+   "min": 0.43,
+   "max": 3.05,
+   "start": "2006-11-24",
+   "unit": "%"
+  },
+  {
+   "label": "Taux réel 10 ans",
+   "value": 2.8,
+   "date": "2026-12-10",
+   "pct": 0.9896062362582451,
+   "z": 1.9625975971618534,
+   "min": -1.19,
+   "max": 3.15,
+   "start": "2006-12-11",
+   "unit": "%"
+  },
+  {
+   "label": "Taux hypothécaire 30 ans",
+   "value": 7.23,
+   "date": "2026-12-10",
+   "pct": 0.985632183908046,
+   "z": 1.8598190708762852,
+   "min": 2.65,
+   "max": 7.79,
+   "start": "2006-12-14",
+   "unit": "%"
+  },
+  {
+   "label": "VIX",
+   "value": 23.299999237060547,
+   "date": "2026-12-14",
+   "pct": 0.772104112855156,
+   "z": 0.41202113532186463,
+   "min": 9.140000343322754,
+   "max": 82.69000244140625,
+   "start": "2006-12-14",
+   "unit": "pt"
+  },
+  {
+   "label": "MOVE",
+   "value": 93.11080169677734,
+   "date": "2026-12-14",
+   "pct": 0.6564777327935223,
+   "z": 0.214449491354984,
+   "min": 36.619998931884766,
+   "max": 264.6000061035156,
+   "start": "2006-12-14",
+   "unit": "pt"
+  },
+  {
+   "label": "Italie - Allemagne 10 ans (BTP-Bund)",
+   "value": 1.2039999999999997,
+   "date": "2026-11-01",
+   "pct": 0.3112033195020747,
+   "z": -0.490382015796241,
+   "min": 0.20999999999999996,
+   "max": 5.187,
+   "start": "2006-11-01",
+   "unit": "%"
+  },
+  {
+   "label": "France - Allemagne 10 ans (OAT-Bund)",
+   "value": 1.5169999999999995,
+   "date": "2026-11-01",
+   "pct": 0.995850622406639,
+   "z": 3.876837870058951,
+   "min": 0.03000000000000025,
+   "max": 1.54,
+   "start": "2006-11-01",
+   "unit": "%"
+  },
+  {
+   "label": "Espagne - Allemagne 10 ans",
+   "value": 0.5949999999999998,
+   "date": "2026-11-01",
+   "pct": 0.1825726141078838,
+   "z": -0.6622101790600402,
+   "min": 0.03600000000000003,
+   "max": 5.553999999999999,
+   "start": "2006-11-01",
+   "unit": "%"
+  },
+  {
+   "label": "États-Unis - Allemagne 10 ans",
+   "value": 1.6369999999999996,
+   "date": "2026-11-01",
+   "pct": 0.6099585062240664,
+   "z": 0.4807669172854116,
+   "min": -0.7999999999999998,
+   "max": 2.75,
+   "start": "2006-11-01",
+   "unit": "%"
+  },
+  {
+   "label": "États-Unis - Japon 10 ans",
+   "value": 2.294,
+   "date": "2026-12-01",
+   "pct": 0.6224066390041494,
+   "z": 0.2298810756874707,
+   "min": 0.532,
+   "max": 3.928,
+   "start": "2006-12-01",
+   "unit": "%"
+  },
+  {
+   "label": "Haut rendement - IG (OAS)",
+   "value": 2.79,
+   "date": "2026-12-01",
+   "pct": 0.972972972972973,
+   "z": 2.3434680077801593,
+   "min": 1.8299999999999998,
+   "max": 2.8499999999999996,
+   "start": "2023-12-01",
+   "unit": "%"
+  }
+ ]
+}

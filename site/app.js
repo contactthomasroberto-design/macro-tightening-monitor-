@@ -16,7 +16,7 @@ const signCls = (v) => (ok(v) ? (+v > 0 ? 'pos' : +v < 0 ? 'neg' : '') : '');
 const agentName = (id) => (D.agents && D.agents[id] && D.agents[id].title) || id;
 
 /* ------------------------------------------------------------ routing */
-const VIEWS = {cockpit: 'Cockpit', portefeuille: 'Portefeuille', signaux: 'Signaux et news', equipe: 'Équipe de recherche', flux: 'Flux en direct', macro: 'Macro', marches: 'Marchés'};
+const VIEWS = {cockpit: 'Cockpit', portefeuille: 'Portefeuille', signaux: 'Signaux et news', equipe: 'Équipe de recherche', flux: 'Flux en direct', macro: 'Macro', marches: 'Marchés', univers: 'Univers'};
 function route() {
   let v = location.hash.slice(1);
   if (!VIEWS[v]) v = 'cockpit';
@@ -138,15 +138,16 @@ function wbar(target, current, mx) {
 const DASH = 'docs/dashboard/';
 async function loadCore() {
   const csv = (p) => safe(rawCsv(p));
-  const [head, pos, slv, bt, pap, met, scn, str, man, news, research, dec, team, desk, status, agenda, health, book, record, teamYaml, famIc] = await Promise.all([
+  const [head, pos, slv, bt, pap, met, scn, str, man, news, research, dec, team, desk, status, agenda, health, book, record, teamYaml, famIc, scan, scanDiv, brief] = await Promise.all([
     csv(DASH + 'headline.csv'), csv(DASH + 'positions.csv'), csv(DASH + 'sleeves.csv'), csv(DASH + 'backtest.csv'), csv(DASH + 'paper.csv'),
     csv(DASH + 'metrics.csv'), csv(DASH + 'scenarios.csv'), csv(DASH + 'strategies.csv'), safe(rawJson(DASH + 'panels.json')),
     csv(DASH + 'news_recent.csv'), csv(DASH + 'research_recent.csv'),
     csv('archive/decisions.csv'), csv('archive/team_log.csv'), csv('archive/desk_log.csv'), csv('archive/committee_status.csv'),
     safe(rawJson('archive/agenda.json')), safe(rawJson('archive/health.json')), csv('archive/portfolio_book.csv'), csv('archive/strategy_metrics.csv'),
     safe(rawText('config/team.yaml')), csv('archive/quant_lab/family_scorecard.csv'),
+    csv(DASH + 'scan_universe.csv'), csv(DASH + 'scan_diversification.csv'), safe(rawJson(DASH + 'macro_brief.json')),
   ]);
-  Object.assign(D, {head: head && head[0], pos, slv, bt, pap, met, scn, str, man, news: news || [], research: research || [], dec: dec || [], team: team || [], desk: desk || [], status: status || [], agenda, health, book: book || [], record: record || [], famIc: famIc || []});
+  Object.assign(D, {head: head && head[0], pos, slv, bt, pap, met, scn, str, man, news: news || [], research: research || [], dec: dec || [], team: team || [], desk: desk || [], status: status || [], agenda, health, book: book || [], record: record || [], famIc: famIc || [], scan: scan || [], scanDiv: scanDiv || [], brief});
   if (teamYaml) {
     try {
       const y = jsyaml.load(teamYaml);
@@ -533,11 +534,59 @@ function renderSections() {
   }
 }
 
+/* ------------------------------------------------------------ macro bulletin and whole-market scanner (GitHub, no AI) */
+function renderBrief() {
+  const box = document.getElementById('brief'); box.replaceChildren();
+  const b = D.brief; if (!b) return;
+  const card = (cls, title, sub) => { const s = el('div', {class: 'scroll'}); box.append(el('div', {class: 'card ' + cls}, el('h2', {}, title, el('span', {class: 'r'}, el('a', {href: GH + 'blob/main/docs/research/macro/latest.md', target: '_blank', rel: 'noopener', text: 'bulletin complet'}))), sub ? el('p', {class: 'sub', text: sub}) : null, s)); return s; };
+  const mv = (v, r) => !ok(v) ? '—' : r.unit === 'pct' ? fr.spct(v / 1) : r.unit === 'pt' ? (v >= 0 ? '+' : '') + fr.num(v / 100, 2) + ' pt' : (v >= 0 ? '+' : '') + fr.num(v, 0) + ' pb';
+  const sg = (v) => 'n ' + signCls(v);
+  table(card('c12', `Bulletin macro du ${fr.date(b.date)}`, 'Calculé chaque jour par GitHub sans IA à partir des séries publiques du dépôt (FRED, BCE, BoJ, NY Fed, Yahoo). Des faits et leurs sources, aucune prévision.'), b.markets,
+    {cols: ['label', 'value', 'date', 'd1', 'w1', 'm1'], heads: {label: 'Indicateur', value: 'Dernier', date: 'Date', d1: '1 jour', w1: '1 semaine', m1: '1 mois'},
+      fmt: {value: (v) => fr.num(v, 2), date: (v) => fr.date(v), d1: mv, w1: mv, m1: mv}, cls: {value: 'n', d1: sg, w1: sg, m1: sg}});
+  if ((b.conditions || []).length) table(card('c12', 'Conditions financières et spreads dans leur histoire', 'Percentile et écart z du dernier point sur 20 ans (ou toute l’histoire disponible). 100 = plus haut de la fenêtre. Une position statistique, pas une prévision.'), b.conditions,
+    {cols: ['label', 'value', 'date', 'pct', 'z', 'start'], heads: {label: 'Indicateur', value: 'Dernier', date: 'Date', pct: 'Percentile', z: 'Écart z', start: 'Depuis'},
+      fmt: {value: (v, r) => r.unit === 'prob' ? fr.pct(v, 0) : fr.num(v, 2), date: (v) => fr.date(v), pct: (v) => fr.num(100 * v, 0), z: (v) => ok(v) ? (v >= 0 ? '+' : '') + fr.num(v, 1) : '—', start: (v) => String(v).slice(0, 4)},
+      cls: {value: 'n', pct: 'n', z: 'n'}, wrap: ['label']});
+  if ((b.releases || []).length) table(card('c6', 'Nouvelles publications', 'Depuis le bulletin précédent.'), b.releases, {cols: ['description', 'period', 'kind', 'value', 'prev'], heads: {description: 'Série', period: 'Période', kind: 'Lecture', value: 'Dernier', prev: 'Précédent'}, wrap: ['description']});
+  table(card('c6', 'Croissance et inflation', 'Dernière lecture publiée de chaque série.'), b.glance, {cols: ['description', 'period', 'kind', 'value', 'prev'], heads: {description: 'Série', period: 'Période', kind: 'Lecture', value: 'Dernier', prev: 'Précédent'}, wrap: ['description']});
+  table(card('c6', 'Prochaines publications estimées', 'Dernière période publiée plus le délai habituel : pas un calendrier officiel.'), b.next, {cols: ['description', 'period', 'eta'], heads: {description: 'Série', period: 'Période attendue', eta: 'Vers le'}, fmt: {eta: (v) => fr.date(v), period: (v) => String(v).slice(0, 7)}, wrap: ['description']});
+}
+
+const U = {cls: '', sort: 'm1'};
+function renderUniverse() {
+  const rows = D.scan || [];
+  const sel = document.getElementById('uclass'), srt = document.getElementById('usort');
+  const classes = [...new Set(rows.map((r) => r.classe))].sort();
+  if (sel.options.length !== classes.length + 1) {
+    sel.replaceChildren(el('option', {value: '', text: 'Toutes les classes'}), ...classes.map((c) => el('option', {value: c, text: c})));
+    sel.value = U.cls; srt.value = U.sort;
+    sel.onchange = () => { U.cls = sel.value; renderUniverse(); };
+    srt.onchange = () => { U.sort = srt.value; renderUniverse(); };
+  }
+  const tag = (v) => el('span', {class: 'tag ' + (v === 'détenu' ? 'acc' : v === 'hors univers' ? 'amb' : ''), text: v});
+  const pc = (v) => ok(v) ? fr.spct(+v) : '—', nm = (v) => ok(v) ? fr.num(+v, 2) : '—', sg = (v) => 'n ' + (ok(v) ? signCls(+v) : '');
+  const shown = rows.filter((r) => !U.cls || r.classe === U.cls).sort((a, b) => (ok(b[U.sort]) ? b[U.sort] : -1e9) - (ok(a[U.sort]) ? a[U.sort] : -1e9));
+  table(document.getElementById('utable'), shown, {cols: ['ticker', 'classe', 'statut', 'd1', 'w1', 'm1', 'ytd', 'y1', 'vol', 'dd_1y', 'trend', 'z_m1', 'corr_book'],
+    heads: {ticker: 'Code', classe: 'Classe', statut: 'Statut', d1: 'Jour', w1: '1 sem.', m1: '1 mois', ytd: 'Depuis le 1er janv.', y1: '1 an', vol: 'Volatilité', dd_1y: 'Depuis le plus haut 1 an', trend: 'Tendance', z_m1: 'Écart z 1 mois', corr_book: 'Corr. au livre'},
+    fmt: {ticker: (v) => el('b', {class: 'mono', text: v}), statut: tag, d1: pc, w1: pc, m1: pc, ytd: pc, y1: pc, vol: (v) => ok(v) ? fr.pct(+v, 0) : '—', dd_1y: pc, trend: nm, z_m1: nm, corr_book: nm},
+    cls: {d1: sg, w1: sg, m1: sg, ytd: sg, y1: sg, vol: 'n', dd_1y: sg, trend: sg, z_m1: sg, corr_book: 'n'}});
+  const g = d3.rollups(rows, (v) => ({n: v.length, w1: d3.median(v, (r) => r.w1), m1: d3.median(v, (r) => r.m1), ytd: d3.median(v, (r) => r.ytd), y1: d3.median(v, (r) => r.y1)}), (r) => r.classe)
+    .map(([classe, x]) => ({classe, ...x})).sort((a, b) => b.m1 - a.m1);
+  table(document.getElementById('uclasses'), g, {cols: ['classe', 'n', 'w1', 'm1', 'ytd', 'y1'], heads: {classe: 'Classe', n: 'Nombre', w1: '1 sem.', m1: '1 mois', ytd: 'Depuis le 1er janv.', y1: '1 an'},
+    fmt: {n: (v) => String(v), w1: pc, m1: pc, ytd: pc, y1: pc}, cls: {n: 'n', w1: sg, m1: sg, ytd: sg, y1: sg}});
+  const cl = Object.fromEntries(rows.map((r) => [r.ticker, r.classe]));
+  table(document.getElementById('udiv'), (D.scanDiv || []).slice(0, 15).map((r) => ({...r, classe: cl[r.ticker] || ''})), {cols: ['ticker', 'classe', 'd_sharpe', 'd_dd', 'corr_book', 'sharpe_alone'],
+    heads: {ticker: 'Code', classe: 'Classe', d_sharpe: 'Δ Sharpe du livre', d_dd: 'Δ perte max.', corr_book: 'Corr. au livre', sharpe_alone: 'Sharpe seul'},
+    fmt: {ticker: (v) => el('b', {class: 'mono', text: v}), d_sharpe: (v) => ok(v) ? (v >= 0 ? '+' : '') + fr.num(+v, 2) : '—', d_dd: pc, corr_book: nm, sharpe_alone: nm},
+    cls: {d_sharpe: sg, d_dd: sg, corr_book: 'n', sharpe_alone: sg}});
+}
+
 /* ------------------------------------------------------------ main loop */
 async function refresh(withApi) {
   await Promise.all([loadCore(), withApi ? loadApi() : null]);
   renderShell();
-  for (const f of [renderCockpit, renderPortfolio, renderSignals, renderTeam, renderSections]) { try { await f(); } catch (e) { console.error(f.name, e); } }
+  for (const f of [renderCockpit, renderPortfolio, renderSignals, renderTeam, renderSections, renderBrief, renderUniverse]) { try { await f(); } catch (e) { console.error(f.name, e); } }
   window.dispatchEvent(new Event('fund:data'));
 }
 route();

@@ -25,6 +25,7 @@
     <a class="item" href="#flux"><svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><path d="M7 6.8 10.3 11M7 17.2l3.3-4.2M14 12h3"/></svg>Flux en direct</a>
     <a class="item" href="#macro"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></svg>Macro</a>
     <a class="item" href="#marches"><svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>Marchés</a>
+    <a class="item" href="#univers"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8 11h6M11 8v6"/></svg>Univers</a>
     <div class="grow"></div>
     <div class="sys" id="sys"><div class="h">Systèmes</div></div>
     <button class="themebtn" id="theme" type="button">Thème clair / sombre</button>
@@ -133,8 +134,15 @@
       </div>
     </section>
 
-    <section class="view" id="v-macro"><div class="grid" id="sec-Macro"></div></section>
+    <section class="view" id="v-macro"><div class="grid" id="brief"></div><div class="grid" id="sec-Macro"></div></section>
     <section class="view" id="v-marches"><div class="grid" id="sec-Marchés"></div></section>
+    <section class="view" id="v-univers">
+      <div class="grid">
+        <div class="card c12"><h2>Tout le marché, détenu ou non<span class="r"><select id="uclass" aria-label="Classe d'actifs"></select> <select id="usort" aria-label="Trier par"><option value="m1">Trier : 1 mois</option><option value="w1">1 semaine</option><option value="d1">Jour</option><option value="ytd">Depuis le 1er janv.</option><option value="y1">1 an</option><option value="trend">Tendance</option><option value="z_m1">Écart z (1 mois)</option><option value="corr_book">Corrélation au livre</option></select></span></h2><p class="sub" id="usub">Environ 155 ETF dans toutes les classes d'actifs, calculés chaque jour par GitHub sans IA (cours Yahoo). « hors univers » : jamais détenu par le modèle. Aucune recommandation : un instrument n'entre dans le modèle qu'après un test walk-forward et la décision du propriétaire.</p><div class="scroll tall" id="utable"></div></div>
+        <div class="card c6"><h2>Médiane par classe</h2><p class="sub">Rendement médian des instruments de chaque classe.</p><div class="scroll" id="uclasses"></div></div>
+        <div class="card c6"><h2>Ce qui diversifierait le livre</h2><p class="sub">Instruments non détenus : Sharpe et perte maximale du livre papier avec 5 % de l'instrument (pris au prorata, hebdomadaire, 3 ans). Un passé, pas une prévision.</p><div class="scroll" id="udiv"></div></div>
+      </div>
+    </section>
     <footer>Portefeuille modèle sur papier, sans conseil en investissement. Les chiffres sont lus directement dans le dépôt public <a id="repo">GitHub</a> et se mettent à jour à chaque calcul ; aucune donnée payante, sources citées dans chaque note.</footer>
   </div>
 </div>
