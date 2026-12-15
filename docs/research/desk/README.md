@@ -1,4 +1,4 @@
-# Desk GitHub — 15/12/2026 15:57 UTC
+# Desk GitHub — 15/12/2026 16:15 UTC
 
 Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des familles de signaux sur tout l'univers, scans de tous les marchés suivis. Le comité du soir les débat.
 
@@ -8,14 +8,14 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `us-economist` | [Activité, emploi et inflation US (calcul GitHub)](us-economist.md) | Nowcast du PIB (2026Q4) : 2.7 % annualisé (68 % : 0.8 à 4.7). |
 | `central-bank-watcher` | [Banques centrales : prix de marché vs taux (calcul GitHub)](central-bank-watcher.md) | Fed funds effectif : 4.14 %. |
 | `quant-researcher` | [Robustesse du modèle et tests pré-enregistrés (calcul GitHub)](quant-researcher.md) | Deflated Sharpe 0.03 sur 10 configurations (< 0,95 : pas de preuve d'alpha au-delà de la chance). |
-| `signals-researcher` | [Contribution et cohérence des familles de signaux (calcul GitHub)](signals-researcher.md) | Poids de chaque famille dans les rendements attendus (somme des /contributions/, pt/an) : trend 31.0, macro 8.0, regime 6.3, value 6.0, house 5.3, carry 2.2, micro 1.0, committee 0.0, news 0.0. |
+| `signals-researcher` | [Contribution et cohérence des familles de signaux (calcul GitHub)](signals-researcher.md) | Poids de chaque famille dans les rendements attendus (somme des /contributions/, pt/an) : trend 31.1, macro 8.0, regime 6.3, value 6.0, house 5.3, carry 2.2, micro 1.0, committee 0.0, news 0.0. |
 | `portfolio-construction-quant` | [Construction : contraintes, brut, rotation (calcul GitHub)](portfolio-construction-quant.md) | Statut de l'optimiseur : optimal. Brut +111 % (plafond +160 %), actions nettes +53 %, 26 lignes, 2 shorts. |
 | `risk-manager` | [Risque du livre (calcul GitHub)](risk-manager.md) | Volatilité ex ante +8,1 % (60/40 +9,0 %), tracking error +4,7 %. |
 | `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-13,7 %) ; 0 hors limite. |
 | `execution-trading-analyst` | [Ordres et coûts (calcul GitHub)](execution-trading-analyst.md) | 60 ordres papier, rotation +5,4 % ; coût estimé 0.00 % de la VL (0 pb). |
 | `data-quality-engineer` | [Fraîcheur et anomalies des données (calcul GitHub)](data-quality-engineer.md) | Dernière date de prix : 15/12/2026 ; instruments en retard de plus de 3 jours : aucun. |
-| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 488 titres notés (FinBERT) sur 3 jours. |
-| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 1873 publications relevées sur 3 jours, 48 institutions. |
+| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 497 titres notés (FinBERT) sur 3 jours. |
+| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 1910 publications relevées sur 3 jours, 48 institutions. |
 | `us-equity-analyst` | [Actions US : indices, styles, secteurs (calcul GitHub)](us-equity-analyst.md) | Préféré : US energy sector (+2.5 pt/an) ; le moins attractif : US aerospace and defence (+0.3 pt/an). |
 | `europe-analyst` | [Europe : actions, euro, franc, obligations (calcul GitHub)](europe-analyst.md) | Préféré : European equities (+0.3 pt/an) ; le moins attractif : Swiss franc (-0.5 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `japan-asia-analyst` | [Japon et Asie développée (calcul GitHub)](japan-asia-analyst.md) | Préféré : Korean equities (+2.8 pt/an) ; le moins attractif : Japanese yen (-0.3 pt/an). |
@@ -34,42 +34,43 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `volatility-tail-strategist` | [Volatilité, couverture et protection en baisse (calcul GitHub)](volatility-tail-strategist.md) | Préféré : Downturn protection (in-house crisis offset) (-0.1 pt/an) ; le moins attractif : Long volatility (mid-term VIX futures, VIXM) (-1.2 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `multi-strategy-analyst` | [Stratégies de hedge funds (multi-stratégie, arbitrage, risk parity) (calcul GitHub)](multi-strategy-analyst.md) | Préféré : Global trend (in-house CTA) (+0.5 pt/an) ; le moins attractif : Anti-beta market neutral (BTAL) (-0.6 pt/an). |
 | `macro-strategist` | [Tour d'horizon cross-asset : tous les marchés suivis (calcul GitHub)](macro-strategist-2.md) | 23 marchés ; 2 mouvement(s) d'un mois au-delà de 2 écarts-types. |
-| `chief-investment-officer` | [Synthèse du desk GitHub (calcul GitHub)](chief-investment-officer.md) | 50 point(s) à arbitrer au comité de ce soir. |
+| `chief-investment-officer` | [Synthèse du desk GitHub (calcul GitHub)](chief-investment-officer.md) | 51 point(s) à arbitrer au comité de ce soir. |
 
-## Points à débattre (50)
+## Points à débattre (51)
 
 - `us-economist` : CPI core réaccélère (3 mois +3,6 % > 12 mois +2,9 %).
 - `quant-researcher` : Deflated Sharpe sous 0,5 : rester prudent sur les tailles.
-- `us-equity-analyst` : Mouvement anormal : S&P 500 : 6,961 (-600 sur un mois, z -2.9 ; percentile 5 ans 86 %) ⚠.
-- `us-equity-analyst` : Mouvement anormal : Nvidia : 121 (-42 sur un mois, z -2.4 ; percentile 5 ans 57 %) ⚠.
-- `us-equity-analyst` : Mouvement anormal : Microsoft : 429 (-94 sur un mois, z -2.9 ; percentile 5 ans 73 %) ⚠.
+- `us-equity-analyst` : Mouvement anormal : S&P 500 : 6,950 (-612 sur un mois, z -3.0 ; percentile 5 ans 86 %) ⚠.
+- `us-equity-analyst` : Mouvement anormal : Nvidia : 121 (-41 sur un mois, z -2.4 ; percentile 5 ans 57 %) ⚠.
+- `us-equity-analyst` : Mouvement anormal : Microsoft : 428 (-95 sur un mois, z -2.9 ; percentile 5 ans 73 %) ⚠.
 - `us-equity-analyst` : US equities (S&P 500) : mouvement d'un mois à z -2.5.
-- `us-equity-analyst` : US quality factor : mouvement d'un mois à z -2.7.
-- `us-equity-analyst` : US minimum volatility factor : mouvement d'un mois à z -2.6.
-- `us-equity-analyst` : US energy sector : mouvement d'un mois à z -2.1.
-- `us-equity-analyst` : US financials sector : mouvement d'un mois à z -2.6.
+- `us-equity-analyst` : US equal-weight S&P 500 : mouvement d'un mois à z -2.0.
+- `us-equity-analyst` : US quality factor : mouvement d'un mois à z -2.8.
+- `us-equity-analyst` : US minimum volatility factor : mouvement d'un mois à z -2.7.
+- `us-equity-analyst` : US energy sector : mouvement d'un mois à z -2.2.
+- `us-equity-analyst` : US financials sector : mouvement d'un mois à z -2.7.
 - `europe-analyst` : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `europe-analyst` : European equities : mouvement d'un mois à z -2.1.
 - `japan-asia-analyst` : Mouvement anormal : JGB 10Y : 2.59 (-0.31 sur un mois, z -2.9 ; percentile 5 ans 88 %) ⚠.
 - `japan-asia-analyst` : Taiwanese equities : mouvement d'un mois à z -3.7.
 - `emerging-markets-analyst` : Emerging-market equities (broad) : mouvement d'un mois à z -2.2.
 - `emerging-markets-analyst` : Indian equities : corrélation au S&P 500 en rupture (-0.42 sur 3 mois).
-- `semis-tech-analyst` : Mouvement anormal : Nvidia (USD) : 121 (-42 sur un mois, z -2.4 ; percentile 5 ans 57 %) ⚠.
-- `semis-tech-analyst` : TSMC (ADR) : mouvement d'un mois à z -2.3.
-- `semis-tech-analyst` : NVIDIA : mouvement d'un mois à z -2.2.
+- `semis-tech-analyst` : Mouvement anormal : Nvidia (USD) : 121 (-41 sur un mois, z -2.4 ; percentile 5 ans 57 %) ⚠.
+- `semis-tech-analyst` : TSMC (ADR) : mouvement d'un mois à z -2.4.
+- `semis-tech-analyst` : NVIDIA : mouvement d'un mois à z -2.1.
 - `energy-commodities-analyst` : Brent crude oil : nos signaux (positive) contredisent les vues publiées (-0.5) — à débattre.
 - `energy-commodities-analyst` : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- `energy-commodities-analyst` : US energy sector : mouvement d'un mois à z -2.1.
+- `energy-commodities-analyst` : US energy sector : mouvement d'un mois à z -2.2.
 - `energy-commodities-analyst` : Copper : mouvement d'un mois à z -2.1.
 - `oil-gas-analyst` : Brent crude oil : nos signaux (positive) contredisent les vues publiées (-0.5) — à débattre.
-- `oil-gas-analyst` : US energy sector : mouvement d'un mois à z -2.1.
+- `oil-gas-analyst` : US energy sector : mouvement d'un mois à z -2.2.
 - `metals-analyst` : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `metals-analyst` : Silver : corrélation au S&P 500 en rupture (+0.31 sur 3 mois).
 - `metals-analyst` : Copper : mouvement d'un mois à z -2.1.
 - `financials-analyst` : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
-- `financials-analyst` : US financials sector : mouvement d'un mois à z -2.6.
+- `financials-analyst` : US financials sector : mouvement d'un mois à z -2.7.
 - `financials-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.30 sur 3 mois).
-- `defense-industrials-analyst` : Global infrastructure : mouvement d'un mois à z -2.1.
+- `defense-industrials-analyst` : Global infrastructure : mouvement d'un mois à z -2.2.
 - `defense-industrials-analyst` : Copper : mouvement d'un mois à z -2.1.
 - `rates-credit-analyst` : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - `rates-credit-analyst` : US Treasuries 7-10y : nos signaux (negative) contredisent les vues publiées (+0.1) — à débattre.
@@ -83,8 +84,8 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 - `cta-trend-strategist` : Managed futures (Simplify, CTA) : mouvement d'un mois à z -2.3.
 - `cta-trend-strategist` : Retournements de tendance sur 4 semaines : European equities, US Treasuries 20y+, US Treasuries 7-10y.
 - `volatility-tail-strategist` : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- `volatility-tail-strategist` : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +3.7.
-- `volatility-tail-strategist` : Tail-risk ETF (Treasuries + puts) : mouvement d'un mois à z +2.3.
-- `multi-strategy-analyst` : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +3.7.
-- `macro-strategist` : [Equities] S&P 500 : 6,961 (-600 sur un mois, z -2.9 ; percentile 5 ans 86 %) ⚠.
+- `volatility-tail-strategist` : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +3.8.
+- `volatility-tail-strategist` : Tail-risk ETF (Treasuries + puts) : mouvement d'un mois à z +2.4.
+- `multi-strategy-analyst` : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +3.8.
+- `macro-strategist` : [Equities] S&P 500 : 6,950 (-612 sur un mois, z -3.0 ; percentile 5 ans 86 %) ⚠.
 - `macro-strategist` : [Rates] Japan 10Y : 2.59 (-0.31 sur un mois, z -2.9 ; percentile 5 ans 88 %) ⚠.

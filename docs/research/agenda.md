@@ -21,7 +21,7 @@ Note du desk : [docs/research/desk/metals-analyst.md](desk/metals-analyst.md)
 Note du desk : [docs/research/desk/financials-analyst.md](desk/financials-analyst.md)
 
 - desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
-- desk : US financials sector : mouvement d'un mois à z -2.6.
+- desk : US financials sector : mouvement d'un mois à z -2.7.
 - desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.30 sur 3 mois).
 - jamais au comité
 
@@ -29,9 +29,9 @@ Note du desk : [docs/research/desk/financials-analyst.md](desk/financials-analys
 
 Note du desk : [docs/research/desk/us-equity-analyst.md](desk/us-equity-analyst.md)
 
-- desk : Mouvement anormal : S&P 500 : 6,961 (-600 sur un mois, z -2.9 ; percentile 5 ans 86 %) ⚠.
-- desk : Mouvement anormal : Nvidia : 121 (-42 sur un mois, z -2.4 ; percentile 5 ans 57 %) ⚠.
-- desk : Mouvement anormal : Microsoft : 429 (-94 sur un mois, z -2.9 ; percentile 5 ans 73 %) ⚠.
+- desk : Mouvement anormal : S&P 500 : 6,950 (-612 sur un mois, z -3.0 ; percentile 5 ans 86 %) ⚠.
+- desk : Mouvement anormal : Nvidia : 121 (-41 sur un mois, z -2.4 ; percentile 5 ans 57 %) ⚠.
+- desk : Mouvement anormal : Microsoft : 428 (-95 sur un mois, z -2.9 ; percentile 5 ans 73 %) ⚠.
 - desk : US equities (S&P 500) : mouvement d'un mois à z -2.5.
 
 ### `rates-credit-analyst` — score 4.1
@@ -57,7 +57,7 @@ Note du desk : [docs/research/desk/cta-trend-strategist.md](desk/cta-trend-strat
 |---|---|---|---|---|
 | `metals-analyst` | 3 | 0 | 14 | 5.0 |
 | `financials-analyst` | 3 | 0 | 14 | 5.0 |
-| `us-equity-analyst` | 8 | 0 | 1 | 4.1 |
+| `us-equity-analyst` | 9 | 0 | 1 | 4.1 |
 | `rates-credit-analyst` | 7 | 0 | 1 | 4.1 |
 | `energy-commodities-analyst` | 4 | 0 | 1 | 4.1 |
 | `macro-strategist` | 2 | 0 | 14 | 4.0 |

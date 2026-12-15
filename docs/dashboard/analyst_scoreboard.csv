@@ -1,17 +1,17 @@
-agent,resolved,open,Brier,skill,mean probability,hit rate,on_side_now
-central-bank-watcher,0,2,,,,,0.5
-chief-investment-officer,0,3,,,,,0.3333333333333333
-emerging-markets-analyst,0,1,,,,,0.0
-europe-analyst,0,1,,,,,0.0
-financials-analyst,0,2,,,,,0.0
-fx-strategist,0,1,,,,,1.0
-macro-strategist,0,1,,,,,1.0
-metals-analyst,0,2,,,,,0.5
-oil-gas-analyst,0,1,,,,,1.0
-quant-researcher,0,1,,,,,0.0
-rates-credit-analyst,0,2,,,,,0.0
-risk-manager,0,3,,,,,0.0
-semis-tech-analyst,0,1,,,,,0.0
-stress-testing-analyst,0,1,,,,,0.0
-us-equity-analyst,0,3,,,,,0.3333333333333333
-volatility-tail-strategist,0,2,,,,,0.5
+agent,resolved,open,Brier_x,skill,mean probability,hit rate,on_side_now,resolved_vs_naive,Brier_y,Brier naive,skill vs naive,mean abs edge
+central-bank-watcher,0,2,,,,,0.5,0.0,,,,0.6756613460975611
+chief-investment-officer,0,3,,,,,0.3333333333333333,0.0,,,,0.16140069500133655
+emerging-markets-analyst,0,1,,,,,0.0,0.0,,,,0.04861956963053188
+europe-analyst,0,1,,,,,0.0,0.0,,,,0.1386984904120767
+financials-analyst,0,2,,,,,0.0,0.0,,,,0.05999799116110888
+fx-strategist,0,1,,,,,1.0,0.0,,,,0.042818110850897706
+macro-strategist,0,1,,,,,1.0,0.0,,,,0.08677736777367773
+metals-analyst,0,2,,,,,0.5,0.0,,,,0.11920609462710502
+oil-gas-analyst,0,1,,,,,1.0,0.0,,,,0.13812423873325214
+quant-researcher,0,1,,,,,0.0,0.0,,,,0.12484451718494272
+rates-credit-analyst,0,2,,,,,0.0,0.0,,,,0.12328412295576074
+risk-manager,0,3,,,,,0.0,0.0,,,,0.15777255088461825
+semis-tech-analyst,0,1,,,,,0.0,0.0,,,,0.10257648953301124
+stress-testing-analyst,0,1,,,,,0.0,0.0,,,,0.15839966485127774
+us-equity-analyst,0,3,,,,,0.3333333333333333,0.0,,,,0.18416890117087048
+volatility-tail-strategist,0,2,,,,,0.5,0.0,,,,0.09937449879711313

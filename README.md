@@ -11,13 +11,13 @@ model archive (code, model cards, forecast archive, track record, changelog).
 ## 1. Executive summary
 
 <!-- SUMMARY:START -->
-_Generated 2026-12-15T15:59:41Z from data as of 2026-12-15 (git c5245f5). Educational research product. May be revised or discontinued. Not an official view of any central bank and not investment advice._
+_Generated 2026-12-15T16:17:55Z from data as of 2026-12-15 (git 5479452). Educational research product. May be revised or discontinued. Not an official view of any central bank and not investment advice._
 
 - FED: core PCE inflation is 3.3% (+1.3 pp vs target); the policy rate (3.88%) is 1.71 pp below a Taylor (1993) prescription with r* at the middle of the 0.00-1.50% range.
 - ECB: HICP excl. energy and food inflation is 2.4% (+0.4 pp vs target); the policy rate (2.50%) is 1.63 pp below a Taylor (1993) prescription with r* at the middle of the 0.00-1.50% range.
 - BOJ: CPI all items inflation is 2.1% (+0.1 pp vs target); the policy rate (1.04%) is 1.85 pp below a Taylor (1993) prescription with r* at the middle of the 0.00-1.50% range.
 - The models imply further Fed tightening over the next four quarters (probability-weighted mean change +0.45 pp).
-- Priced policy rate in 12 months: 4.63% (Atlanta Fed Market Probability Tracker (SOFR options, risk-neutral mean) (as of 2026-12-11)); model median 4.50%.
+- Priced policy rate in 12 months: 4.61% (Atlanta Fed Market Probability Tracker (SOFR options, risk-neutral mean) (as of 2026-12-14)); model median 4.50%.
 - GDP nowcast for 2026Q4: 2.7% annualised (68% band 0.8 to 4.7).
 - Financial-conditions gap +1.50 pp of growth (FCI-lite; positive = more tightening needed to close the output gap).
 - 12-month recession probability 8% (probit, 35 episodes in sample).

@@ -4,9 +4,7 @@ Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/s
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-| Série | Période | Lecture | Dernier | Précédent | Région |
-|---|---|---|---|---|---|
-| PPI final demand (`PPIFIS`) | 11/2026 | sur un an | **+5,7 %** | +6,3 % | US |
+Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -34,7 +32,7 @@ Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/s
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,99 | 11/12 | +2 pb | +5 pb | +10 pb |
 | Spread haut rendement (OAS) | 3,80 | 11/12 | +4 pb | +25 pb | +60 pb |
-| VIX | 25,21 | 15/12 | +0,60 pt | +3,38 pt | +2,30 pt |
+| VIX | 24,96 | 15/12 | +0,35 pt | +3,13 pt | +2,05 pt |
 | VIX 3 mois | 25,06 | 14/12 | +0,84 pt | +1,26 pt | +5,00 pt |
 | MOVE (volatilité des taux) | 92,16 | 15/12 | -0,20 pt | -1,35 pt | -6,63 pt |
 | Conditions financières (Chicago Fed) | -0,42 | 04/12 | +0,00 pt | +0,03 pt | +0,10 pt |
@@ -44,11 +42,11 @@ Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/s
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 105,93 | 15/12 | +0,0 % | +1,1 % | +2,4 % |
-| EUR/USD | 1,07 | 15/12 | -0,4 % | -1,1 % | -2,5 % |
-| USD/JPY | 161,98 | 15/12 | +0,4 % | +1,0 % | +1,4 % |
-| Brent | 82,09 | 15/12 | -3,2 % | -9,5 % | -14,3 % |
-| Or | 3708,40 | 15/12 | +0,5 % | -2,3 % | -4,6 % |
+| Dollar (DXY) | 105,90 | 15/12 | -0,0 % | +1,1 % | +2,4 % |
+| EUR/USD | 1,08 | 15/12 | -0,3 % | -1,1 % | -2,5 % |
+| USD/JPY | 161,95 | 15/12 | +0,3 % | +1,0 % | +1,4 % |
+| Brent | 81,95 | 15/12 | -3,3 % | -9,7 % | -14,5 % |
+| Or | 3722,70 | 15/12 | +0,9 % | -2,0 % | -4,2 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -71,7 +69,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,09 | 14/12/2026 | 28 | -0,4 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,79 | 11/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 25,21 | 15/12/2026 | 83 | +0,6 | 9,14 / 82,69 | 2006 |
+| VIX | 24,96 | 15/12/2026 | 82 | +0,6 | 9,14 / 82,69 | 2006 |
 | MOVE | 92,16 | 15/12/2026 | 65 | +0,2 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
@@ -211,18 +209,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Obligations d'État | 12 | +0,4 % | +0,9 % | -0,2 % |
-| Crédit | 16 | -0,1 % | -0,2 % | -0,4 % |
-| Immobilier | 3 | -0,8 % | -2,0 % | -6,9 % |
-| Devises | 9 | -1,1 % | -2,3 % | -3,6 % |
-| Stratégies alternatives | 15 | -0,8 % | -2,6 % | -2,0 % |
-| Secteurs US | 17 | -3,6 % | -4,7 % | +6,7 % |
-| Actions US | 13 | -4,3 % | -7,1 % | +5,8 % |
-| Actions émergentes | 22 | -3,8 % | -7,4 % | -7,2 % |
-| Matières premières | 18 | -3,7 % | -7,6 % | -5,9 % |
-| Actions monde | 18 | -5,2 % | -7,8 % | +1,8 % |
-| Thématiques | 9 | -3,6 % | -7,9 % | -16,2 % |
-| Crypto | 3 | -5,1 % | -34,6 % | -50,2 % |
+| Obligations d'État | 12 | +0,5 % | +0,9 % | -0,1 % |
+| Crédit | 16 | -0,1 % | -0,2 % | -0,3 % |
+| Immobilier | 3 | -0,8 % | -1,9 % | -6,8 % |
+| Devises | 9 | -1,1 % | -2,2 % | -3,5 % |
+| Stratégies alternatives | 15 | -0,9 % | -2,6 % | -2,1 % |
+| Secteurs US | 17 | -3,6 % | -4,7 % | +7,2 % |
+| Actions US | 13 | -4,2 % | -7,0 % | +5,9 % |
+| Actions émergentes | 22 | -3,8 % | -7,3 % | -7,1 % |
+| Actions monde | 18 | -5,1 % | -7,7 % | +2,0 % |
+| Matières premières | 18 | -3,8 % | -7,7 % | -5,9 % |
+| Thématiques | 9 | -3,7 % | -7,8 % | -16,1 % |
+| Crypto | 3 | -5,5 % | -34,8 % | -50,4 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

@@ -1,0 +1,3 @@
+date,bets,risk_on,risk_off,share_same,flag
+2026-11-18,4,0,4,1.0,False
+2026-12-15,9,0,9,1.0,True

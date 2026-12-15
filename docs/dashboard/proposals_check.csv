@@ -1,0 +1,13 @@
+date,agent,ticker,direction,probability,voices,market,houses,model
+2026-12-15,financials-analyst,XLF,above,0.42,0,,,
+2026-12-15,financials-analyst,LQD,below,0.45,0,,,
+2026-12-15,metals-analyst,GLD,above,0.55,0,,,
+2026-12-15,metals-analyst,CPER,above,0.55,0,,,
+2026-12-15,rates-credit-analyst,SHY,above,0.58,0,,,
+2026-12-15,rates-credit-analyst,LQD,below,0.46,0,,,
+2026-12-15,risk-manager,HYG,below,0.3,0,,,
+2026-12-15,risk-manager,SPY,below,0.35,0,,,
+2026-12-15,us-equity-analyst,SPY,above,0.62,0,,,
+2026-12-15,us-equity-analyst,SPY,below,0.12,0,,,
+2026-12-15,volatility-tail-strategist,SPY,above,0.7,0,,,
+2026-12-15,volatility-tail-strategist,VIXM,below,0.58,0,,,
