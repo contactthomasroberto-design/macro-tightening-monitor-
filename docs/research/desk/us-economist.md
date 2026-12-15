@@ -1,10 +1,10 @@
 # Activité, emploi et inflation US (calcul GitHub)
 
-*`us-economist` — 14/12/2026 17:07 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`us-economist` — 15/12/2026 08:26 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
-**En bref** : Nowcast du PIB (2026Q4) : 2.8 % annualisé (68 % : 0.8 à 4.7).
+**En bref** : Nowcast du PIB (2026Q4) : 2.7 % annualisé (68 % : 0.8 à 4.7).
 
-- Nowcast du PIB (2026Q4) : 2.8 % annualisé (68 % : 0.8 à 4.7).
+- Nowcast du PIB (2026Q4) : 2.7 % annualisé (68 % : 0.8 à 4.7).
 - Probabilité de récession à 12 mois (probit) : 8 %.
 - CPI : +3,7 % sur un an (11/2026), +3,7 % annualisé sur 3 mois (11/2026).
 - CPI core : +2,9 % sur un an (11/2026), +3,6 % annualisé sur 3 mois (11/2026).

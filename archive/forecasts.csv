@@ -457,3 +457,4 @@ run_date,mode,git_hash,data_as_of,module,model,model_version,region,variable,tar
 2026-12-14,live,4bc6bc8,2026-11-01,inflation,EN,0.1.0,EA,EA headline inflation yoy,2027-11-01,12,4.1607,2.4480,0.1342,1.7263,4.1607,6.5951,8.1873,"latest-vintage, not point-in-time"
 2026-12-14,live,4bc6bc8,2026-11-01,inflation,COMB,0.1.0,EA,EA headline inflation yoy,2027-11-01,12,3.0224,2.0869,-0.4103,0.9471,3.0224,5.0978,6.4551,"latest-vintage, not point-in-time"
 2026-12-14,live,4bc6bc8,2026-12-14,growth,DFM nowcast,0.1.0,US,US real GDP growth q/q annualised,2026-10-01,0,2.7761,1.9537,-0.4374,0.8333,2.7761,4.7190,5.9897,"latest-vintage, not point-in-time"
+2026-12-15,live,c258b53,2026-12-15,growth,DFM nowcast,0.1.0,US,US real GDP growth q/q annualised,2026-10-01,0,2.7301,1.9534,-0.4830,0.7875,2.7301,4.6727,5.9433,"latest-vintage, not point-in-time"
