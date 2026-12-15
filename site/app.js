@@ -138,7 +138,7 @@ function wbar(target, current, mx) {
 const DASH = 'docs/dashboard/';
 async function loadCore() {
   const csv = (p) => safe(rawCsv(p));
-  const [head, pos, slv, bt, pap, met, scn, str, man, news, research, dec, team, desk, status, agenda, health, book, record, teamYaml, famIc, scan, scanDiv, brief, board, betsLive, attr, regStress, famClass] = await Promise.all([
+  const [head, pos, slv, bt, pap, met, scn, str, man, news, research, dec, team, desk, status, agenda, health, book, record, teamYaml, famIc, scan, scanDiv, brief, board, betsLive, attr, regStress, famClass, prepJ] = await Promise.all([
     csv(DASH + 'headline.csv'), csv(DASH + 'positions.csv'), csv(DASH + 'sleeves.csv'), csv(DASH + 'backtest.csv'), csv(DASH + 'paper.csv'),
     csv(DASH + 'metrics.csv'), csv(DASH + 'scenarios.csv'), csv(DASH + 'strategies.csv'), safe(rawJson(DASH + 'panels.json')),
     csv(DASH + 'news_recent.csv'), csv(DASH + 'research_recent.csv'),
@@ -147,9 +147,9 @@ async function loadCore() {
     safe(rawText('config/team.yaml')), csv('archive/quant_lab/family_scorecard.csv'),
     csv(DASH + 'scan_universe.csv'), csv(DASH + 'scan_diversification.csv'), safe(rawJson(DASH + 'macro_brief.json')),
     csv(DASH + 'analyst_scoreboard.csv'), csv(DASH + 'bets_live.csv'), csv(DASH + 'attribution.csv'),
-    csv(DASH + 'regime_stress.csv'), csv('archive/quant_lab/family_by_class.csv'),
+    csv(DASH + 'regime_stress.csv'), csv('archive/quant_lab/family_by_class.csv'), safe(rawJson(DASH + 'evening_prep.json')),
   ]);
-  Object.assign(D, {head: head && head[0], pos, slv, bt, pap, met, scn, str, man, news: news || [], research: research || [], dec: dec || [], team: team || [], desk: desk || [], status: status || [], agenda, health, book: book || [], record: record || [], famIc: famIc || [], scan: scan || [], scanDiv: scanDiv || [], brief, board: board || [], betsLive: betsLive || [], attr: attr || [], regStress: regStress || [], famClass: famClass || []});
+  Object.assign(D, {head: head && head[0], pos, slv, bt, pap, met, scn, str, man, news: news || [], research: research || [], dec: dec || [], team: team || [], desk: desk || [], status: status || [], agenda, health, book: book || [], record: record || [], famIc: famIc || [], scan: scan || [], scanDiv: scanDiv || [], brief, board: board || [], betsLive: betsLive || [], attr: attr || [], regStress: regStress || [], famClass: famClass || [], prep: prepJ});
   if (teamYaml) {
     try {
       const y = jsyaml.load(teamYaml);
@@ -551,6 +551,13 @@ function renderBrief() {
       fmt: {value: (v, r) => r.unit === 'prob' ? fr.pct(v, 0) : fr.num(v, 2), date: (v) => fr.date(v), pct: (v) => fr.num(100 * v, 0), z: (v) => ok(v) ? (v >= 0 ? '+' : '') + fr.num(v, 1) : '—', start: (v) => String(v).slice(0, 4)},
       cls: {value: 'n', pct: 'n', z: 'n'}, wrap: ['label']});
   const pc = (v) => ok(v) ? fr.spct(+v) : '—', z2 = (v) => ok(v) ? (v >= 0 ? '+' : '') + fr.num(+v, 2) : '—';
+  const P = D.prep || {};
+  if ((P.alerts || []).length) table(card('c6', 'Mouvements inhabituels du jour', 'Variation du jour contre l’écart-type des variations quotidiennes de l’année précédente (|z| ≥ 2). À traiter en priorité par le desk concerné.'), P.alerts,
+    {cols: ['label', 'date', 'change', 'z'], heads: {label: 'Série', date: 'Date', change: 'Variation', z: 'z'}, fmt: {date: (v) => fr.date(v), change: (v, r) => r.pct ? fr.spct(+v, 2) : (v >= 0 ? '+' : '') + fr.num(100 * v, 0) + ' pb', z: (v) => (v >= 0 ? '+' : '') + fr.num(+v, 1)}, cls: {change: sg, z: sg}, wrap: ['label']});
+  if ((P.analogs || []).length) table(card('c6', 'Dates comparables', 'Les 5 mois passés dont la situation macro ressemblait le plus à aujourd’hui (taux, pente, crédit, conditions financières, inflation, chômage, Fed), et ce qui a suivi. 5 cas ne font pas une loi.'), P.analogs,
+    {cols: ['date', 'spx_3m', 'spx_12m', 'ust10_12m_bp', 'baa_12m_bp', 'recession_12m'], heads: {date: 'Mois', spx_3m: 'S&P 3 m', spx_12m: 'S&P 12 m', ust10_12m_bp: '10 ans 12 m (pb)', baa_12m_bp: 'Baa 12 m (pb)', recession_12m: 'Récession 12 m'},
+      fmt: {date: (v) => String(v).slice(5, 7) + '/' + String(v).slice(0, 4), spx_3m: (v) => ok(v) ? fr.spct(+v) : '—', spx_12m: (v) => ok(v) ? fr.spct(+v) : '—', ust10_12m_bp: (v) => ok(v) ? (v >= 0 ? '+' : '') + fr.num(+v, 0) : '—', baa_12m_bp: (v) => ok(v) ? (v >= 0 ? '+' : '') + fr.num(+v, 0) : '—'},
+      cls: {spx_3m: sg, spx_12m: sg, ust10_12m_bp: 'n', baa_12m_bp: 'n'}});
   if ((b.surprises || []).length) table(card('c6', 'Indice de surprises économiques', 'Publications comparées à leur propre tendance (pas au consensus, payant), en écarts-types robustes, 90 jours pondérés. Positif = données plus fortes que leur tendance.'), b.surprises,
     {cols: ['basket', 'now', 'm1', 'm3', 'n'], heads: {basket: 'Panier', now: 'Aujourd’hui', m1: 'Il y a 1 mois', m3: 'Il y a 3 mois', n: 'Publications'}, fmt: {now: z2, m1: z2, m3: z2, n: (v) => String(v)}, cls: {now: sg, m1: sg, m3: sg, n: 'n'}});
   if ((b.calendar || []).length) table(card('c6', 'Calendrier officiel (FRED, 14 jours)', 'Dates publiées par la Réserve fédérale de Saint-Louis.'), b.calendar, {cols: ['date', 'name'], heads: {date: 'Date', name: 'Publication'}, fmt: {date: (v) => fr.date(v)}});
@@ -600,6 +607,13 @@ function renderUniverse() {
 }
 
 /* ------------------------------------------------------------ analyst scoreboard and paper-book attribution */
+function renderMeetings() {
+  const box = document.getElementById('meetings'); if (!box) return;
+  const P = D.prep || {};
+  const link = (p, t) => el('a', {href: GH + 'blob/main/' + p, target: '_blank', rel: 'noopener', text: t});
+  table(box, P.dossiers || [], {cols: ['desk', 'members', 'path', 'synthese'], heads: {desk: 'Desk', members: 'Membres', path: 'Dossier (GitHub)', synthese: 'Synthèse (réunion de 19h)'},
+    fmt: {desk: (v) => el('b', {text: v}), members: (v) => (v || []).map(agentName).join(', '), path: (v) => link(v, 'ouvrir'), synthese: (v) => link(v, 'ouvrir')}, wrap: ['members']});
+}
 function renderBoard() {
   const nm = (v, d = 3) => ok(v) ? fr.num(+v, d) : '—';
   const rows = [...(D.board || [])].sort((a, b) => (a.agent === 'team') - (b.agent === 'team') || (ok(a.Brier) ? a.Brier : 9) - (ok(b.Brier) ? b.Brier : 9));
@@ -645,7 +659,7 @@ function renderAttribution() {
 async function refresh(withApi) {
   await Promise.all([loadCore(), withApi ? loadApi() : null]);
   renderShell();
-  for (const f of [renderCockpit, renderPortfolio, renderSignals, renderTeam, renderSections, renderBrief, renderUniverse, renderBoard, renderAttribution, renderRegimeStress, renderFamClass]) { try { await f(); } catch (e) { console.error(f.name, e); } }
+  for (const f of [renderCockpit, renderPortfolio, renderSignals, renderTeam, renderSections, renderBrief, renderUniverse, renderBoard, renderAttribution, renderRegimeStress, renderFamClass, renderMeetings]) { try { await f(); } catch (e) { console.error(f.name, e); } }
   window.dispatchEvent(new Event('fund:data'));
 }
 route();

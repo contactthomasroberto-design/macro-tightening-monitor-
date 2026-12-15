@@ -338,3 +338,113 @@ def test_ic_by_group_within_class():
     ic = rs.ic_by_group(scores, fwd, groups)
     tab = rs.ic_group_table(ic).set_index("group")
     assert np.isclose(tab.loc["eq", "IC full"], 1.0) and np.isclose(tab.loc["bd", "IC full"], -1.0)
+
+
+# ------------------------------------------------------------------ evening preparation (macro.prep)
+def test_unusual_moves_flags_big_and_skips_stale():
+    from macro import prep
+
+    idx = pd.bdate_range(end="2026-12-14", periods=300)
+    rng = np.random.default_rng(5)
+    calm = pd.Series(4 + np.cumsum(rng.normal(0, 0.01, 300)), idx)
+    jump = calm.copy()
+    jump.iloc[-1] = jump.iloc[-2] + 0.2  # 20 bp in a day, about 20 standard deviations
+    old = jump[:-10]
+    mv = prep.unusual_moves(
+        {"A": (calm, "a", False), "B": (jump, "b", False), "C": (old, "c", False)},
+        today=pd.Timestamp("2026-12-15"),
+    )
+    assert list(mv["id"]) == ["B"] and mv.iloc[0]["z"] > 5
+
+
+def test_analogs_find_the_matching_past_month():
+    from macro import prep
+
+    m = pd.date_range("1990-01-01", periods=400, freq="MS")
+    x = pd.Series(np.sin(np.arange(400) / 7.0), m)
+    st = prep.state_matrix({"x": x, "y": x.shift(3).bfill()})
+    an = prep.analogs(st, n=3)
+    assert len(an) == 3 and an["distance"].iloc[0] < 0.1
+    assert all(an["date"] < st.index[-24])
+    gaps = an["date"].sort_values().diff().dropna().dt.days
+    assert (gaps >= 180).all()
+
+
+def test_what_followed_price_and_rate():
+    from macro import prep
+
+    m = pd.date_range("2000-01-01", periods=30, freq="MS")
+    px = pd.Series(np.linspace(100, 129, 30), m)
+    rate = pd.Series(np.linspace(5, 2.1, 30), m)
+    f = prep.what_followed([m[0], m[-2]], {"P": (px, True), "R": (rate, False)}).set_index("date")
+    assert np.isclose(f.loc[m[0], "P 12m"], 112 / 100 - 1) and np.isclose(f.loc[m[0], "R 3m"], -0.3)
+    assert "P 3m" not in f.columns or np.isnan(f.loc[m[-2]].get("P 3m", np.nan))
+
+
+def test_memory_keeps_the_analyst_text_and_refreshes_the_auto_block():
+    from macro import prep
+
+    dec = pd.DataFrame(
+        [
+            {
+                "agent": "a",
+                "status": "open",
+                "date": "2026-12-01",
+                "horizon": "2026-12-31",
+                "probability": 0.6,
+                "claim": "X monte",
+                "outcome": None,
+            }
+        ]
+    )
+    first = prep.merge_memory(None, "a", "Analyste A", prep.memory_auto_block("a", dec))
+    edited = first.replace("_(thèse, date, ce qui la ferait abandonner)_", "Ma thèse sur X")
+    dec.loc[0, ["status", "outcome"]] = ["resolved", 1]
+    again = prep.merge_memory(edited, "a", "Analyste A", prep.memory_auto_block("a", dec))
+    assert "Ma thèse sur X" in again and "**gagné**" in again and again.count(prep.AUTO_START) == 1
+
+
+def test_bets_due_and_prep_sheet():
+    from macro import prep
+
+    dec = pd.DataFrame(
+        [
+            {
+                "id": "b1",
+                "agent": "a",
+                "claim": "c",
+                "target": "SPY",
+                "metric": "return",
+                "direction": "above",
+                "threshold": 0.0,
+                "probability": 0.6,
+                "date": "2026-12-01",
+                "horizon": "2026-12-17",
+                "status": "open",
+            },
+            {
+                "id": "b2",
+                "agent": "a",
+                "claim": "c",
+                "target": "SPY",
+                "metric": "return",
+                "direction": "above",
+                "threshold": 0.0,
+                "probability": 0.6,
+                "date": "2026-12-01",
+                "horizon": "2027-01-17",
+                "status": "open",
+            },
+        ]
+    )
+    due = prep.bets_due(dec, pd.Timestamp("2026-12-15"))
+    assert list(due["id"]) == ["b1"]
+    md = prep.bet_prep_markdown(due.iloc[0], {"now": 0.012, "on_side": True})
+    assert "+1.20 %" in md and "du bon côté" in md
+
+
+def test_bulletin_sections_split():
+    from macro import prep
+
+    s = prep.bulletin_sections("# T\n\n## 1. Un\nA\n## 4 bis. Deux\nB\n")
+    assert set(s) == {"1", "4 bis"} and s["4 bis"].endswith("B")
