@@ -19,8 +19,10 @@ import subprocess
 import pandas as pd
 
 import _bootstrap  # noqa: F401
+from macro import forecast_check as fc
 from macro import fund_process as fp
 from macro import portfolio as pf
+from macro import research_notes as rn
 from macro.config import ROOT
 from macro.pipeline import portfolio_bundle, try_series
 from macro.utils import is_demo
@@ -66,10 +68,44 @@ def main() -> int:
             )
             board = bt.rename_axis("agent").reset_index()
             board["on_side_now"] = board["agent"].map(on)
+            # the naive forecaster (historical frequency of each bet's event, point in time)
+            nv = fc.add_naive(new, get)
+            sk = fc.skill_vs_naive(nv)
+            board = board.merge(sk.rename_axis("agent").reset_index(), on="agent", how="left")
             board.to_csv(dash / "analyst_scoreboard.csv", index=False)
+            if not marks.empty:
+                marks = marks.merge(nv[["id", "naive", "edge"]], on="id", how="left")
             marks.to_csv(dash / "bets_live.csv", index=False)
+            cons = fc.consensus(nv, get)
+            cons.to_csv(dash / "consensus_check.csv", index=False)
+            print(sk.round(3).to_string())
+            if not cons.empty:
+                print(cons.tail(3).to_string(index=False))
     else:
         print("decisions: none on record yet")
+
+    # 1b. proposals of the last 30 days: do they place themselves against the market, the published
+    # houses and the model (docs/research/STANDARDS.md)?
+    if not is_demo():
+        props = rn.proposals()
+        if not props.empty:
+            recent = props[props["date"] >= today - pd.Timedelta(days=30)].copy()
+            recent["date"] = recent["date"].dt.date
+            cols = [
+                "date",
+                "agent",
+                "ticker",
+                "direction",
+                "probability",
+                "voices",
+                "market",
+                "houses",
+                "model",
+            ]
+            recent[cols].to_csv(ROOT / "docs" / "dashboard" / "proposals_check.csv", index=False)
+            print(
+                f"proposals (30 days): {len(recent)}, {int((recent['voices'] < 3).sum())} without the three voices"
+            )
 
     # 2. post-mortems
     state = json.loads(STATE.read_text()) if STATE.exists() else {}

@@ -51,8 +51,19 @@ La longueur ne remplace pas la matière : chaque paragraphe apporte un fait, un 
        vehicle: EWJ          # ETF, paire (long/short), TREND, CRISIS, véhicule alternatif ou overlay de puts
        invalidation: "EWJ sous 68 $ en clôture, ou BoJ qui renonce à la hausse du 23/01"
        rationale: "BoJ, gouvernance, flux étrangers ; voir sections 4 et 6"
+       market: "prix : 2 hausses BoJ intégrées d'ici juin (OIS, lien daté) ; la thèse en suppose une de plus"
+       houses: "d'accord : Nomura (03/12) ; contre : UBS (28/11) ; config/house_views.yaml"
+       model: "contre le modèle : tendance −0,2 et macro +0,3 sur EWJ (docs/dashboard/why.csv) ; pourquoi il a tort"
    ```
    Sans `invalidation` (un niveau ou un événement précis), la proposition est rejetée par le CIO.
+   **Se situer contre trois voix qui ne sont pas l'IA** (obligatoire, sinon rejet) : `market` dit ce que les
+   prix intègrent déjà (futures, OIS, inflation implicite, courbe, volatilité implicite) et en quoi le pari en
+   diffère ; `houses` dit quelles maisons publiées sont d'accord ou contre ; `model` dit si le pari va avec ou
+   contre les signaux du modèle et pourquoi. Un pari qui ne diffère ni du marché, ni des maisons, ni du modèle
+   n'est pas une idée : c'est le consensus, il est rejeté.
+   GitHub calcule ensuite pour chaque pari la **probabilité naïve** (fréquence historique de l'événement sur
+   10 ans, à la date du pari) : l'écart entre la probabilité de l'analyste et la naïve est sa vraie opinion. Un
+   « S&P au-dessus de −3 % » à 70 % est baissier si l'histoire dit 80 %.
 11. **Vues publiées** (bloc YAML `views:`) : seulement des positions explicites d'institutions identifiables,
     datées de moins de 30 jours, avec le lien.
 12. **Sources** : la liste des liens datés.
@@ -86,6 +97,20 @@ les mouvements inhabituels du jour (`docs/research/alerts/latest.md`), les dates
   bloc automatique.
 - **Le comité du soir** part des synthèses : il ne relance pas de notes d'analystes, il arbitre, désigne
   l'avocat du diable et enregistre les décisions.
+
+## Limites de l'équipe, et contre-mesures
+Tous les analystes sont un seul modèle d'IA dans des rôles différents : ils partagent les mêmes biais et les
+mêmes angles morts. Le débat structure la réflexion ; il ne vaut pas des avis indépendants. D'où :
+- **rôles contraires imposés** : dans chaque réunion de desk et au comité, un membre défend obligatoirement
+  le scénario baissier et un autre le scénario « rien ne change » (statu quo), quelle que soit sa conviction ;
+- **voix externes obligatoires** : marché, maisons publiées et modèle (champs `market`, `houses`, `model`) ;
+- **contrôle de consensus** (`docs/dashboard/consensus_check.csv`, calculé par GitHub) : quand 80 % ou plus
+  des paris d'une séance penchent du même côté du risque, le comité le lit comme un signal d'alerte et
+  l'avocat du diable attaque ce consensus en priorité ;
+- **mesure, pas confiance** : l'équipe est comparée à la prévision naïve (`skill vs naive` dans
+  `docs/dashboard/analyst_scoreboard.csv`). Le poids du comité dans le modèle reste à 0,05 tant qu'il n'a pas
+  20 paris notés, puis suit son score de Brier, et tombe à 0 si son score est négatif (règle H52, fixée
+  d'avance, que le comité ne peut pas changer).
 
 ## Stratégies et véhicules disponibles
 Le livre peut tenir, en plus des marchés directionnels :

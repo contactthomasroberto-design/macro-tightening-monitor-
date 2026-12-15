@@ -1684,6 +1684,7 @@ def portfolio_bundle(force: bool = False) -> dict:
             "mu": tg["mu"],
             "pi": tg["pi"],
             "w_eq": tg["w_eq"],
+            "cov": tg["cov"],
             "view_contribution": pd.DataFrame(contrib),
             "micro_table": pf.micro_table(
                 r.loc[:t],
