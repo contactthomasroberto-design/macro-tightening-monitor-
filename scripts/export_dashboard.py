@@ -25,6 +25,7 @@ import pandas as pd
 
 import _bootstrap  # noqa: F401
 from macro import portfolio as pf
+from macro import portfolio_live as pl
 from macro import site_panels as sp
 from macro.config import ROOT
 from macro.pipeline import portfolio_bundle
@@ -207,6 +208,38 @@ def bundles():
     return get
 
 
+def attribution_table(px: pd.DataFrame, pos: pd.DataFrame) -> pd.DataFrame:
+    """What each line of the paper book added to its NAV since the first rebalance, over the last month
+    (21 trading days) and the last week (5), in share of NAV; reconciles exactly with paper.csv."""
+    book = pl.read_book()
+    if book.empty:
+        return pd.DataFrame()
+    nav, _ = pl.paper_nav(book, px)
+    c = pl.contributions(book, px)
+    if c.empty:
+        return pd.DataFrame()
+    meta = pos.set_index("asset") if "asset" in pos else pd.DataFrame()
+    out = pd.DataFrame(
+        {
+            "since_start": pl.attribution(c, nav),
+            "m1": pl.attribution(c, nav, 21),
+            "w1": pl.attribution(c, nav, 5),
+        }
+    )
+    out["sleeve"] = [meta["sleeve"].get(a, "") if "sleeve" in meta else "" for a in out.index]
+    out["name"] = [meta["name"].get(a, "") if "name" in meta else "" for a in out.index]
+    out = out.rename_axis("asset").reset_index().sort_values("since_start", ascending=False)
+    total = {
+        "asset": "TOTAL",
+        "since_start": out["since_start"].sum(),
+        "m1": out["m1"].sum(),
+        "w1": out["w1"].sum(),
+        "sleeve": "",
+        "name": f"rendement du livre papier depuis le {nav.index[0]:%d/%m/%Y}",
+    }
+    return pd.concat([out, pd.DataFrame([total])], ignore_index=True).round(6)
+
+
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     print("feeds:", sp.recent_feeds(OUT, ROOT / "archive"))
@@ -216,10 +249,11 @@ def main() -> int:
 
         cfg = b["config"]
         ids = sorted(set(b["target"].index) | set(b.get("current", pd.Series(dtype=float)).index))
-        rets = pf.asset_returns(pf.usd_prices(try_series, cfg), ids)
+        usd = pf.usd_prices(try_series, cfg)
+        rets = pf.asset_returns(usd, ids)
     except Exception as e:  # noqa: BLE001  (positions still export without returns)
         print(f"asset returns skipped: {e}")
-        rets = None
+        rets, usd = None, None
     pos = positions(b, rets)
     files = {
         "headline.csv": headline(b),
@@ -234,6 +268,11 @@ def main() -> int:
         files["strategies.csv"] = strategies_nav(price_date(b))
     except Exception as e:  # noqa: BLE001  (the dashboard shows the rest)
         print(f"strategies.csv skipped: {e}")
+    if usd is not None:
+        try:
+            files["attribution.csv"] = attribution_table(usd, pos)
+        except Exception as e:  # noqa: BLE001
+            print(f"attribution.csv skipped: {e}")
     for name, df in files.items():
         df.to_csv(OUT / name, index=False)
     site = sp.Site(OUT)

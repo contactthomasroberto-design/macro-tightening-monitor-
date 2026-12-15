@@ -223,3 +223,77 @@ def test_bulletin_json_has_no_nan():
     spec.loader.exec_module(mb)
     out = json.dumps(mb._clean({"a": [float("nan"), np.float64(1.5)], "b": {"c": np.inf}}), allow_nan=False)
     assert out == '{"a": [null, 1.5], "b": {"c": null}}'
+
+
+# ------------------------------------------------------------------ attribution and bet marks
+def test_contributions_reconcile_with_paper_nav():
+    from macro import portfolio_live as pl
+
+    idx = pd.bdate_range("2026-01-01", periods=40)
+    rng = np.random.default_rng(3)
+    px = pd.DataFrame(100 * np.exp(np.cumsum(rng.normal(0, 0.01, (40, 3)), axis=0)), idx, columns=list("ABC"))
+    book = pd.DataFrame(
+        {
+            "date": [idx[0]] * 3 + [idx[20]] * 3,
+            "asset": list("ABC") * 2,
+            "weight": [0.5, 0.3, 0.2, 0.2, 0.2, 0.6],
+        }
+    )
+    nav, _ = pl.paper_nav(book, px)
+    c = pl.contributions(book, px)
+    assert np.isclose(pl.attribution(c, nav).sum(), nav.iloc[-1] - 1)
+    assert np.isclose(pl.attribution(c, nav, 10).sum(), nav.iloc[-1] / nav.iloc[-11] - 1)
+
+
+def test_mark_open_level_and_return():
+    from macro import fund_process as fp
+
+    idx = pd.bdate_range("2026-11-02", periods=30)
+    s = pd.Series(np.linspace(100, 110, 30), idx)
+    df = pd.DataFrame(
+        [
+            {
+                "id": "a",
+                "agent": "x",
+                "claim": "c",
+                "target": "T",
+                "metric": "return",
+                "direction": "above",
+                "threshold": 0.05,
+                "probability": 0.6,
+                "date": idx[0],
+                "horizon": "2026-12-31",
+                "status": "open",
+            },
+            {
+                "id": "b",
+                "agent": "y",
+                "claim": "c",
+                "target": "T",
+                "metric": "level",
+                "direction": "below",
+                "threshold": 105,
+                "probability": 0.6,
+                "date": idx[0],
+                "horizon": "2026-12-31",
+                "status": "open",
+            },
+            {
+                "id": "c",
+                "agent": "y",
+                "claim": "c",
+                "target": "NONE",
+                "metric": "level",
+                "direction": "below",
+                "threshold": 1,
+                "probability": 0.6,
+                "date": idx[0],
+                "horizon": "2026-12-31",
+                "status": "open",
+            },
+        ]
+    )
+    m = fp.mark_open(df, lambda k: s if k == "T" else None, pd.Timestamp("2026-12-15")).set_index("id")
+    assert np.isclose(m.loc["a", "now"], 0.10) and m.loc["a", "on_side"]
+    assert m.loc["b", "on_side"] is False or not m.loc["b", "on_side"]
+    assert m.loc["c", "on_side"] is None and m.loc["a", "days_left"] == 16

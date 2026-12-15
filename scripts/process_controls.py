@@ -53,7 +53,21 @@ def main() -> int:
                     fp.bet_post_mortem_markdown(d), encoding="utf-8"
                 )
         print(f"decisions: {len(new)} on record, {n} resolved today")
-        print(fp.brier_table(new).round(3).to_string())
+        bt = fp.brier_table(new)
+        print(bt.round(3).to_string())
+        if not is_demo():
+            dash = ROOT / "docs" / "dashboard"
+            dash.mkdir(parents=True, exist_ok=True)
+            marks = fp.mark_open(new, get, today)
+            on = (
+                marks.assign(o=marks["on_side"].map({True: 1.0, False: 0.0})).groupby("agent")["o"].mean()
+                if not marks.empty
+                else pd.Series(dtype=float)
+            )
+            board = bt.rename_axis("agent").reset_index()
+            board["on_side_now"] = board["agent"].map(on)
+            board.to_csv(dash / "analyst_scoreboard.csv", index=False)
+            marks.to_csv(dash / "bets_live.csv", index=False)
     else:
         print("decisions: none on record yet")
 

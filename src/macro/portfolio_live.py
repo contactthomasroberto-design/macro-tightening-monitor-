@@ -56,6 +56,43 @@ def paper_nav(book: pd.DataFrame, px: pd.DataFrame) -> tuple[pd.Series, pd.Serie
     return pd.Series(out), w
 
 
+def contributions(book: pd.DataFrame, px: pd.DataFrame) -> pd.DataFrame:
+    """Daily contribution of each asset to the paper NAV, in NAV units (start = 1), computed exactly as
+    paper_nav does: the columns of a day sum to that day's NAV change, so the cumulative sum of all
+    columns equals NAV - 1 (attribution reconciles with the published NAV, nothing is left over)."""
+    h = holdings_at(book)
+    if h.empty:
+        return pd.DataFrame()
+    p = px.reindex(columns=h.columns).ffill()
+    p = p.loc[h.index[0] :]
+    rets = p.pct_change(fill_method=None).fillna(0.0)
+    nav, rows = 1.0, {}
+    w = h.iloc[0][h.iloc[0] != 0]
+    for d in p.index:
+        if d in h.index:
+            w = h.loc[d]
+            w = w[w != 0]
+            rows[d] = pd.Series(0.0, index=h.columns)
+            continue
+        rn = rets.loc[d, w.index]
+        c = nav * w * rn
+        g = float((w * rn).sum())
+        w = w * (1 + rn) / (1 + g)
+        nav *= 1 + g
+        rows[d] = c.reindex(h.columns).fillna(0.0)
+    return pd.DataFrame(rows).T
+
+
+def attribution(contrib: pd.DataFrame, nav: pd.Series, days: int | None = None) -> pd.Series:
+    """Contribution of each asset to the NAV return over the last `days` trading days (all if None),
+    as a share of the NAV at the start of the window: the values sum to the NAV return of the window."""
+    if contrib.empty:
+        return pd.Series(dtype=float)
+    c = contrib if days is None else contrib.iloc[-days:]
+    start = nav.loc[: c.index[0]].iloc[-2] if days is not None and len(nav.loc[: c.index[0]]) > 1 else 1.0
+    return c.sum() / start
+
+
 def stale_assets(px: pd.DataFrame, assets, today: pd.Timestamp, max_days: int) -> list[str]:
     """Assets whose last price is more than `max_days` business days old."""
     out = []

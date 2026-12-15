@@ -71,6 +71,7 @@
       <div class="grid">
         <div class="card c12"><h2>Positions et signaux qui les portent<span class="r" id="poscount"></span></h2><p class="sub">Cible du modèle, poids actuel du livre, ordre à passer, puis le score de chaque famille de signaux sur l'instrument (de −1 à +1 ; vert = haussier, rouge = baissier). Black-Litterman transforme ces scores en rendements attendus.</p><div class="scroll tall" id="positions"></div></div>
       </div>
+      <div class="grid"><div class="card c12"><h2>D'où vient la performance du livre papier<span class="r" id="attrtotal"></span></h2><p class="sub">Contribution de chaque ligne au rendement du livre papier, en part de la valeur liquidative. Les contributions s'additionnent exactement au rendement publié (ligne TOTAL).</p><div class="scroll tall" id="attr"></div></div></div>
       <div class="grid" id="pfgrid"></div>
     </section>
 
@@ -102,6 +103,8 @@
         <div class="card c5"><h2>Journal du comité</h2><p class="sub">Chaque étape de la séance, en temps réel pendant qu'elle a lieu.</p><ul class="feed scroll" id="journal" style="max-height:720px"></ul></div>
       </div>
       <div class="grid">
+        <div class="card c12"><h2>Tableau des analystes</h2><p class="sub">Score de Brier des paris échus (0 = parfait, 0,25 = toujours 50 %), compétence contre le taux de réussite de base, et part des paris en cours du bon côté aujourd'hui (calculé chaque jour par GitHub sur les données, sans jugement).</p><div class="scroll" id="board"></div></div>
+        <div class="card c12"><h2>Paris en cours, valorisés au dernier chiffre</h2><p class="sub">Valeur actuelle de la cible (niveau, ou rendement depuis la date du pari) contre le seuil du pari. Un instantané, pas un résultat : le pari est noté à son échéance.</p><div class="scroll" id="betslive"></div></div>
         <div class="card c12"><h2>Tous les paris</h2><div class="scroll" id="bets"></div></div>
       </div>
     </section>
