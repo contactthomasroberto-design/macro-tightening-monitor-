@@ -223,3 +223,118 @@ def test_bulletin_json_has_no_nan():
     spec.loader.exec_module(mb)
     out = json.dumps(mb._clean({"a": [float("nan"), np.float64(1.5)], "b": {"c": np.inf}}), allow_nan=False)
     assert out == '{"a": [null, 1.5], "b": {"c": null}}'
+
+
+# ------------------------------------------------------------------ attribution and bet marks
+def test_contributions_reconcile_with_paper_nav():
+    from macro import portfolio_live as pl
+
+    idx = pd.bdate_range("2026-01-01", periods=40)
+    rng = np.random.default_rng(3)
+    px = pd.DataFrame(100 * np.exp(np.cumsum(rng.normal(0, 0.01, (40, 3)), axis=0)), idx, columns=list("ABC"))
+    book = pd.DataFrame(
+        {
+            "date": [idx[0]] * 3 + [idx[20]] * 3,
+            "asset": list("ABC") * 2,
+            "weight": [0.5, 0.3, 0.2, 0.2, 0.2, 0.6],
+        }
+    )
+    nav, _ = pl.paper_nav(book, px)
+    c = pl.contributions(book, px)
+    assert np.isclose(pl.attribution(c, nav).sum(), nav.iloc[-1] - 1)
+    assert np.isclose(pl.attribution(c, nav, 10).sum(), nav.iloc[-1] / nav.iloc[-11] - 1)
+
+
+def test_mark_open_level_and_return():
+    from macro import fund_process as fp
+
+    idx = pd.bdate_range("2026-11-02", periods=30)
+    s = pd.Series(np.linspace(100, 110, 30), idx)
+    df = pd.DataFrame(
+        [
+            {
+                "id": "a",
+                "agent": "x",
+                "claim": "c",
+                "target": "T",
+                "metric": "return",
+                "direction": "above",
+                "threshold": 0.05,
+                "probability": 0.6,
+                "date": idx[0],
+                "horizon": "2026-12-31",
+                "status": "open",
+            },
+            {
+                "id": "b",
+                "agent": "y",
+                "claim": "c",
+                "target": "T",
+                "metric": "level",
+                "direction": "below",
+                "threshold": 105,
+                "probability": 0.6,
+                "date": idx[0],
+                "horizon": "2026-12-31",
+                "status": "open",
+            },
+            {
+                "id": "c",
+                "agent": "y",
+                "claim": "c",
+                "target": "NONE",
+                "metric": "level",
+                "direction": "below",
+                "threshold": 1,
+                "probability": 0.6,
+                "date": idx[0],
+                "horizon": "2026-12-31",
+                "status": "open",
+            },
+        ]
+    )
+    m = fp.mark_open(df, lambda k: s if k == "T" else None, pd.Timestamp("2026-12-15")).set_index("id")
+    assert np.isclose(m.loc["a", "now"], 0.10) and m.loc["a", "on_side"]
+    assert m.loc["b", "on_side"] is False or not m.loc["b", "on_side"]
+    assert m.loc["c", "on_side"] is None and m.loc["a", "days_left"] == 16
+
+
+# ------------------------------------------------------------------ regime stress and IC by asset class
+def test_regime_stress_renormalises_missing_assets():
+    from macro import regime_stress as rs
+
+    m = pd.date_range("2010-01-01", periods=24, freq="MS")
+    monthly = pd.DataFrame({"A": 0.01, "B": 0.02}, index=m)
+    monthly.loc[m[:12], "B"] = np.nan  # B starts in year 2
+    reg = pd.Series(["X"] * 12 + ["Y"] * 12, m)
+    t = rs.regime_stress(pd.Series({"A": 0.5, "B": 0.5}), monthly, reg, min_cover=0.4).set_index("regime")
+    assert np.isclose(t.loc["X", "mean"], 0.01) and np.isclose(t.loc["X", "cover"], 0.5)
+    assert np.isclose(t.loc["Y", "mean"], 0.015) and t.loc["Y", "hit"] == 1.0
+
+
+def test_monthly_regimes_labels():
+    from macro import regime_stress as rs
+
+    q = pd.date_range("2000-01-01", periods=40, freq="QS")
+    gdp = pd.Series(100 * 1.01 ** np.arange(40), q)  # about 4 % a year
+    pot = pd.Series(100 * 1.005 ** np.arange(40), q)  # about 2 %
+    core = pd.Series(
+        100 * 1.002 ** np.arange(120), pd.date_range("2000-01-01", periods=120, freq="MS")
+    )  # 2.4 %
+    r = rs.monthly_regimes(gdp, pot, core).dropna()
+    assert set(r) == {"Goldilocks (growth ≥ trend, inflation ≤ target)"}
+
+
+def test_ic_by_group_within_class():
+    from macro import regime_stress as rs
+
+    a = list("ABCDEF")
+    groups = dict(zip(a, ["eq", "eq", "eq", "bd", "bd", "bd"], strict=True))
+    scores, fwd = {}, {}
+    for k in range(20):
+        t = pd.Timestamp("2026-01-02") + pd.Timedelta(weeks=k)
+        scores[t] = {"trend": pd.Series([1.0, 2.0, 3.0, 1.0, 2.0, 3.0], a)}
+        fwd[t] = pd.Series([0.01, 0.02, 0.03, 0.03, 0.02, 0.01], a)  # works on equities, inverted on bonds
+    ic = rs.ic_by_group(scores, fwd, groups)
+    tab = rs.ic_group_table(ic).set_index("group")
+    assert np.isclose(tab.loc["eq", "IC full"], 1.0) and np.isclose(tab.loc["bd", "IC full"], -1.0)

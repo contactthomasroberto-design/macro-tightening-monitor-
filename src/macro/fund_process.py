@@ -140,6 +140,47 @@ def resolve(df: pd.DataFrame, get, today: pd.Timestamp) -> pd.DataFrame:
     return df
 
 
+def mark_open(df: pd.DataFrame, get, today: pd.Timestamp) -> pd.DataFrame:
+    """Open bets marked to the latest data, the way `resolve` will score them at the horizon: current
+    value (level, or return since the bet's date), whether it is on the bet's side today, and the days
+    left. A snapshot for the scoreboard, never an outcome."""
+    rows = []
+    for _, d in df[df["status"] == "open"].iterrows():
+        s = get(str(d["target"]))
+        x: float | None = None
+        if s is not None and not s.dropna().empty:
+            s = s.dropna()
+            end = float(s.iloc[-1])
+            if d["metric"] == "return":
+                start = _value(s, pd.Timestamp(d["date"]))
+                x = end / start - 1 if start not in (None, 0) else None
+            else:
+                x = end
+        side = (
+            None
+            if x is None
+            else (x > float(d["threshold"]) if d["direction"] == "above" else x < float(d["threshold"]))
+        )
+        rows.append(
+            {
+                "id": d["id"],
+                "agent": d["agent"],
+                "claim": d["claim"],
+                "target": d["target"],
+                "metric": d["metric"],
+                "direction": d["direction"],
+                "threshold": float(d["threshold"]),
+                "probability": float(d["probability"]),
+                "date": pd.Timestamp(d["date"]).date().isoformat(),
+                "horizon": pd.Timestamp(d["horizon"]).date().isoformat(),
+                "now": x,
+                "on_side": side,
+                "days_left": int((pd.Timestamp(d["horizon"]) - today).days),
+            }
+        )
+    return pd.DataFrame(rows)
+
+
 def write_decisions(df: pd.DataFrame, path: Path = DECISIONS) -> None:
     out = df.copy()
     for c in ("date", "horizon", "resolved_on"):

@@ -65,6 +65,9 @@ jobs:
       - name: Dashboard files (docs/dashboard, read by the claude.ai dashboard)
         continue-on-error: true
         run: python scripts/export_dashboard.py
+      - name: Regime stress (today's target book in each past macro regime; no AI tokens)
+        continue-on-error: true
+        run: python scripts/regime_stress.py
       - name: GitHub desk (computed analyst notes across all markets, no AI tokens)
         continue-on-error: true
         run: python scripts/desk_run.py
