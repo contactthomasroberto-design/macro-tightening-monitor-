@@ -4,6 +4,7 @@
   "attribution.csv",
   "backtest.csv",
   "headline.csv",
+  "live_vs_backtest.csv",
   "metrics.csv",
   "paper.csv",
   "positions.csv",

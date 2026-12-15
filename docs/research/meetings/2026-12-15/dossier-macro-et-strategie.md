@@ -34,7 +34,7 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Pente 10 ans - 2 ans | 0,14 | 14/12 | +0 pb | -8 pb | -10 pb |
 | Taux réel 10 ans (TIPS) | 2,79 | 11/12 | -1 pb | -11 pb | +1 pb |
 | Point mort d'inflation 10 ans | 2,08 | 14/12 | -1 pb | -4 pb | -16 pb |
-| Prime de terme 10 ans (ACM) | 0,56 | 11/12 | -4 pb | -7 pb | -9 pb |
+| Prime de terme 10 ans (ACM) | 0,54 | 14/12 | -2 pb | -14 pb | -14 pb |
 | BCE, taux de dépôt | 2,50 | 15/12 | +0 pb | +0 pb | +0 pb |
 | Zone euro AAA 2 ans | 2,94 | 14/12 | +2 pb | -7 pb | -13 pb |
 | Zone euro AAA 10 ans | 3,16 | 14/12 | -1 pb | -10 pb | -26 pb |
@@ -59,12 +59,12 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,85 | 14/12/2026 | 98 | +2,5 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,47 | 14/12/2026 | 27 | -0,6 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,14 | 14/12/2026 | 16 | -0,9 | -1,08 / 2,91 | 2006 |
-| Prime de terme 10 ans (ACM) | 0,56 | 11/12/2026 | 60 | +0,2 | -1,67 / 3,56 | 2006 |
+| Prime de terme 10 ans (ACM) | 0,54 | 14/12/2026 | 59 | +0,1 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,09 | 14/12/2026 | 28 | -0,4 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,79 | 11/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 24,69 | 15/12/2026 | 81 | +0,6 | 9,14 / 82,69 | 2006 |
-| MOVE | 92,16 | 15/12/2026 | 65 | +0,2 | 36,62 / 264,60 | 2006 |
+| VIX | 24,88 | 15/12/2026 | 82 | +0,6 | 9,14 / 82,69 | 2006 |
+| MOVE | 92,18 | 15/12/2026 | 65 | +0,2 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

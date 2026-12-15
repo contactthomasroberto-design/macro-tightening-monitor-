@@ -21,7 +21,7 @@ Note du desk : [docs/research/desk/high-yield-credit-analyst.md](desk/high-yield
 
 Note du desk : [docs/research/desk/macro-strategist.md](desk/macro-strategist.md)
 
-- desk : [Equities] S&P 500 : 6,962 (-599 sur un mois, z -2.9 ; percentile 5 ans 86 %) ⚠.
+- desk : [Equities] S&P 500 : 6,931 (-631 sur un mois, z -3.1 ; percentile 5 ans 85 %) ⚠.
 - desk : [Rates] Japan 10Y : 2.59 (-0.31 sur un mois, z -2.9 ; percentile 5 ans 88 %) ⚠.
 - desk : [Credit] US HY OAS : 3.85 (+0.65 sur un mois, z +2.1 ; percentile 5 ans 98 %) ⚠.
 - jamais au comité
@@ -31,8 +31,8 @@ Note du desk : [docs/research/desk/macro-strategist.md](desk/macro-strategist.md
 Note du desk : [docs/research/desk/metals-analyst.md](desk/metals-analyst.md)
 
 - desk : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- desk : Silver : corrélation au S&P 500 en rupture (+0.31 sur 3 mois).
-- desk : Copper : mouvement d'un mois à z -2.1.
+- desk : Silver : corrélation au S&P 500 en rupture (+0.30 sur 3 mois).
+- desk : Copper : mouvement d'un mois à z -2.0.
 - jamais au comité
 
 ### `financials-analyst` — score 5.0
@@ -60,7 +60,7 @@ Note du desk : [docs/research/desk/cta-trend-strategist.md](desk/cta-trend-strat
 | `macro-strategist` | 3 | 0 | 14 | 5.0 |
 | `metals-analyst` | 3 | 0 | 14 | 5.0 |
 | `financials-analyst` | 3 | 0 | 14 | 5.0 |
-| `us-equity-analyst` | 9 | 0 | 1 | 4.1 |
+| `us-equity-analyst` | 10 | 0 | 1 | 4.1 |
 | `rates-credit-analyst` | 8 | 0 | 1 | 4.1 |
 | `energy-commodities-analyst` | 4 | 0 | 1 | 4.1 |
 | `europe-analyst` | 2 | 0 | 14 | 4.0 |

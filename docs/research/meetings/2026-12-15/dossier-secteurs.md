@@ -26,18 +26,18 @@
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| XOP | Secteurs US | hors univers | -1,7 % | -17,2 % | +22,7 % | -0,94 |
-| KRE | Secteurs US | hors univers | -1,3 % | -16,5 % | -4,7 % | -1,22 |
-| COPX | Thématiques | hors univers | +0,3 % | -15,1 % | -17,9 % | -1,03 |
-| SMH | Secteurs US | hors univers | +0,4 % | -14,4 % | +15,7 % | -0,65 |
-| CPER | Matières premières | détenu | +0,3 % | -13,6 % | -9,7 % | -1,00 |
-| USO | Matières premières | hors univers | -1,8 % | -12,6 % | +84,1 % | +0,04 |
-| XLRE | Secteurs US | hors univers | +0,1 % | -1,7 % | +10,7 % | +0,21 |
-| SOYB | Matières premières | hors univers | -0,7 % | -0,1 % | +18,7 % | +0,01 |
-| XLC | Secteurs US | hors univers | +0,1 % | +0,3 % | -6,6 % | -0,20 |
-| ITA | Secteurs US | univers | -0,9 % | +0,9 % | +1,0 % | +0,12 |
-| IBB | Secteurs US | hors univers | -0,6 % | +1,7 % | +28,1 % | +0,71 |
-| UNG | Matières premières | hors univers | -1,1 % | +7,1 % | -11,3 % | +0,11 |
+| XOP | Secteurs US | hors univers | -1,9 % | -17,4 % | +22,5 % | -0,95 |
+| KRE | Secteurs US | hors univers | -1,2 % | -16,4 % | -4,6 % | -1,22 |
+| COPX | Thématiques | hors univers | +0,4 % | -15,0 % | -17,7 % | -1,02 |
+| SMH | Secteurs US | hors univers | -0,2 % | -14,9 % | +15,0 % | -0,67 |
+| CPER | Matières premières | détenu | +0,4 % | -13,5 % | -9,6 % | -0,99 |
+| USO | Matières premières | hors univers | -1,9 % | -12,7 % | +83,8 % | +0,03 |
+| XLRE | Secteurs US | hors univers | +0,3 % | -1,5 % | +10,9 % | +0,24 |
+| SOYB | Matières premières | hors univers | -0,9 % | -0,3 % | +18,5 % | -0,02 |
+| XLC | Secteurs US | hors univers | -0,3 % | -0,1 % | -6,9 % | -0,25 |
+| ITA | Secteurs US | univers | -1,4 % | +0,3 % | +0,5 % | +0,06 |
+| IBB | Secteurs US | hors univers | -0,5 % | +1,8 % | +28,2 % | +0,72 |
+| UNG | Matières premières | hors univers | -2,6 % | +5,5 % | -12,6 % | +0,06 |
 
 ## Extraits du bulletin macro
 
@@ -45,11 +45,11 @@
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 105,87 | 15/12 | -0,1 % | +1,1 % | +2,4 % |
-| EUR/USD | 1,08 | 15/12 | -0,2 % | -1,0 % | -2,4 % |
-| USD/JPY | 161,91 | 15/12 | +0,3 % | +1,0 % | +1,3 % |
-| Brent | 81,55 | 15/12 | -3,8 % | -10,1 % | -14,9 % |
-| Or | 3714,20 | 15/12 | +0,7 % | -2,2 % | -4,4 % |
+| Dollar (DXY) | 105,69 | 15/12 | -0,2 % | +0,9 % | +2,2 % |
+| EUR/USD | 1,08 | 15/12 | -0,1 % | -0,9 % | -2,2 % |
+| USD/JPY | 161,73 | 15/12 | +0,2 % | +0,9 % | +1,2 % |
+| Brent | 81,66 | 15/12 | -3,7 % | -10,0 % | -14,8 % |
+| Or | 3740,60 | 15/12 | +1,4 % | -1,5 % | -3,7 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

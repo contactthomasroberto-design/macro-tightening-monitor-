@@ -1,26 +1,26 @@
 asset,since_start,m1,w1,sleeve,name
-SPY,0.005554,0.005554,-0.008022,equity,US equities (S&P 500)
-MU,0.003447,0.003447,0.002459,semis,Micron Technology
-EEM,0.0016,0.0016,-0.001739,equity,Emerging-market equities (broad)
-VGK,0.001318,0.001318,-0.003001,equity,European equities
-EWJ,0.001196,0.001196,-0.00122,equity,Japanese equities
+SPY,0.004346,0.004346,-0.009188,equity,US equities (S&P 500)
+MU,0.003254,0.003254,0.002272,semis,Micron Technology
+EEM,0.00151,0.00151,-0.001826,equity,Emerging-market equities (broad)
+AGG,0.001451,0.001451,0.002142,bond,US aggregate bonds
+VGK,0.001209,0.001209,-0.003106,equity,European equities
 HYNIX,0.001112,0.001112,-0.001585,semis,SK Hynix
-UUP,0.001069,0.001069,0.000391,fx,US dollar index (long)
-AGG,0.001006,0.001006,0.001713,bond,US aggregate bonds
-TSM,0.00055,0.00055,-0.00027,semis,TSMC (ADR)
-EWZ,0.000486,0.000486,-0.000397,equity,Brazilian equities
-NVDA,0.000329,0.000329,0.000371,semis,NVIDIA
+EWJ,0.001108,0.001108,-0.001305,equity,Japanese equities
+UUP,0.000955,0.000955,0.00028,fx,US dollar index (long)
+NVDA,0.000528,0.000528,0.000563,semis,NVIDIA
+EWZ,0.000474,0.000474,-0.000409,equity,Brazilian equities
+TSM,0.000467,0.000467,-0.00035,semis,TSMC (ADR)
 SOXX,0.00025,0.00025,6.5e-05,,
-INDA,9.1e-05,9.1e-05,1.5e-05,equity,Indian equities
-ASML,7.7e-05,7.7e-05,7.4e-05,semis,ASML
-VNQ,4.9e-05,4.9e-05,4.8e-05,real,US real estate (REITs)
-EWY,-2.4e-05,-2.4e-05,-0.001481,equity,Korean equities
-CPER,-4e-05,-4e-05,-5.9e-05,real,Copper
-KMLM,-5.4e-05,-5.4e-05,-5.7e-05,alt,Managed futures (KFA Mount Lucas)
-EWT,-0.000214,-0.000214,-0.001952,equity,Taiwanese equities
-XLV,-0.000421,-0.000421,-0.001258,sector,US health-care sector
+INDA,9.9e-05,9.9e-05,2.3e-05,equity,Indian equities
+VNQ,6.3e-05,6.3e-05,6.1e-05,real,US real estate (REITs)
+ASML,4.8e-05,4.8e-05,4.7e-05,semis,ASML
+CPER,-2.4e-05,-2.4e-05,-4.3e-05,real,Copper
+KMLM,-5.9e-05,-5.9e-05,-6.3e-05,alt,Managed futures (KFA Mount Lucas)
+EWY,-6.9e-05,-6.9e-05,-0.001524,equity,Korean equities
+EWT,-0.000265,-0.000265,-0.002001,equity,Taiwanese equities
 SAMSUNG,-0.000493,-0.000493,-0.001044,semis,Samsung Electronics
-SLV,-0.000829,-0.000829,-0.0008,real,Silver
-XLE,-0.002069,-0.002069,-0.003499,sector,US energy sector
-BNO,-0.003292,-0.003292,-0.003439,real,Brent crude oil
-TOTAL,0.010697,0.010697,-0.024689,,rendement du livre papier depuis le 20/11/2026
+XLV,-0.000526,-0.000526,-0.001359,sector,US health-care sector
+SLV,-0.00095,-0.00095,-0.000917,real,Silver
+XLE,-0.002257,-0.002257,-0.00368,sector,US energy sector
+BNO,-0.003248,-0.003248,-0.003396,real,Brent crude oil
+TOTAL,0.008983,0.008983,-0.026343,,rendement du livre papier depuis le 20/11/2026

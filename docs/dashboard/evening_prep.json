@@ -5,49 +5,49 @@
    "id": "REM",
    "label": "REM (Immobilier)",
    "date": "2026-12-15",
-   "change": -0.06047,
+   "change": -0.06077,
    "pct": true,
-   "z": -3.438642680471611
+   "z": -3.452610296841098
   },
   {
    "id": "EWY",
    "label": "EWY (Actions émergentes)",
    "date": "2026-12-15",
-   "change": -0.13924,
+   "change": -0.14318,
    "pct": true,
-   "z": -3.271854101448853
+   "z": -3.3484760180753526
   },
   {
    "id": "KSA",
    "label": "KSA (Actions émergentes)",
    "date": "2026-12-15",
-   "change": -0.02739,
+   "change": -0.02941,
    "pct": true,
-   "z": -3.009223963321716
+   "z": -3.1975157615948064
   },
   {
    "id": "EWS",
    "label": "EWS (Actions monde)",
    "date": "2026-12-15",
-   "change": -0.02983,
+   "change": -0.03166,
    "pct": true,
-   "z": -2.801825747910422
+   "z": -2.9527461315423866
   },
   {
    "id": "TUR",
    "label": "TUR (Actions émergentes)",
    "date": "2026-12-15",
-   "change": -0.05072,
+   "change": -0.05141,
    "pct": true,
-   "z": -2.6662528610609186
+   "z": -2.698682085284824
   },
   {
    "id": "EWT",
    "label": "EWT (Actions émergentes)",
    "date": "2026-12-15",
-   "change": -0.11046,
+   "change": -0.11394,
    "pct": true,
-   "z": -2.539902863526128
+   "z": -2.611712405308204
   }
  ],
  "analogs": [

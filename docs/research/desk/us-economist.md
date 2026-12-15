@@ -1,6 +1,6 @@
 # Activité, emploi et inflation US (calcul GitHub)
 
-*`us-economist` — 15/12/2026 17:05 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`us-economist` — 15/12/2026 18:48 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Nowcast du PIB (2026Q4) : 2.7 % annualisé (68 % : 0.8 à 4.7).
 
