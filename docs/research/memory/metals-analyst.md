@@ -4,13 +4,15 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 
 ## Thèses ouvertes
 
-_(thèse, date, ce qui la ferait abandonner)_
+- 15/12/2026 (rôle baissier imposé) : cuivre encore exposé à une liquidation (COMEX net long, percentile 36 ; dollar large z +1,8). Abandon si dollar large sous 122, position CFTC cuivre sous le percentile 10 ou données chinoises de décembre en hausse.
 
 ## Erreurs passées et leçons
 
-_(date, erreur, leçon)_
+- 15/12/2026 : mes paris « stabilisation » sont sous l'histoire : GLD > −2 % à 0,55 contre 0,77 (−22 points, fortement baissier) et CPER > 0 à 0,55 contre 0,57. Leçon : le libellé doit refléter l'écart à la naïve, pas l'intention.
 
 ## Sources fiables et pièges
+
+- Fiable : CFTC désagrégé et LME (prix officiels). Piège : soutien du modèle au cuivre surtout par value (IC complet négatif) ; articles de presse sur le cuivre aux dates incohérentes (vérifier la date de publication).
 
 <!-- auto:start (GitHub, ne pas modifier) -->
 
