@@ -10,8 +10,8 @@ jamais dans un dossier temporaire. Elle est lue par le CIO, débattue en comité
 - Notes quant : `docs/research/quant/notes/<AAAA-MM-JJ>-<agent>.md`
 
 ## Longueur
-- Recherche approfondie : 1 500 à 3 000 mots, tableaux compris.
-- Note de comité : 800 à 1 500 mots.
+- Recherche approfondie : 1 500 mots au moins, sans plafond, tableaux compris.
+- Note de comité : 800 mots au moins, sans plafond.
 - Note quant : sans limite, code et chiffres à l'appui.
 La longueur ne remplace pas la matière : chaque paragraphe apporte un fait, un chiffre ou un argument.
 
@@ -56,6 +56,16 @@ La longueur ne remplace pas la matière : chaque paragraphe apporte un fait, un 
 11. **Vues publiées** (bloc YAML `views:`) : seulement des positions explicites d'institutions identifiables,
     datées de moins de 30 jours, avec le lien.
 12. **Sources** : la liste des liens datés.
+
+## Lectures obligatoires avant le comité (calculées par GitHub, sans IA)
+- **Bulletin macro du jour** : `docs/research/macro/latest.md` (nouvelles publications, taux, crédit,
+  volatilité, devises, matières premières, croissance et inflation, prochaines publications estimées).
+- **Scanner de tout le marché** : `docs/research/scanner/latest.md` et `docs/dashboard/scan_universe.csv`
+  (environ 155 ETF dans toutes les classes d'actifs, détenus ou non) et `docs/dashboard/scan_diversification.csv`.
+- Le comité regarde **d'abord ce qui n'est pas dans le livre** : une classe d'actifs ou un instrument jamais
+  cité peut être proposé, et une classe présente peut être proposée au retrait. Une telle proposition va au
+  propriétaire : elle n'entre dans le modèle qu'après un test walk-forward du laboratoire quant et sa décision.
+  Le comité ne change jamais lui-même les paramètres du modèle.
 
 ## Stratégies et véhicules disponibles
 Le livre peut tenir, en plus des marchés directionnels :

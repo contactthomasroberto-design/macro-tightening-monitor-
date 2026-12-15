@@ -1,0 +1,18 @@
+# Wide universe scanned every refresh (scripts/scan_universe.py), held or not, to see the whole market and
+# avoid a home bias in the instruments we look at. Listed US ETFs as liquid, free-data proxies of each market.
+# Prices: Yahoo chart API (personal-use terms), 3 years of daily closes, adjusted when available.
+# A ticker here is NOT in the investable universe (config/portfolio.yaml): adding one there is an owner
+# decision after a lab test.
+classes:
+  Actions US: [SPY, RSP, QQQ, IWM, MDY, DIA, MTUM, QUAL, USMV, VLUE, IWD, IWF, SCHD]
+  Secteurs US: [XLK, XLF, XLE, XLV, XLI, XLY, XLP, XLU, XLB, XLRE, XLC, SMH, IBB, KRE, XHB, ITA, XOP]
+  Thématiques: [GDX, GDXJ, URA, TAN, ICLN, COPX, LIT, PAVE, IGF]
+  Actions monde: [ACWI, VT, ACWX, EFA, VGK, EWJ, EWG, EWU, EWQ, EWL, EWI, EWP, EWN, EWD, EWA, EWC, EWH, EWS]
+  Actions émergentes: [EEM, VWO, FXI, MCHI, KWEB, INDA, EWZ, EWW, EWT, EWY, EZA, TUR, EIDO, THD, EPHE, VNM, ARGT, EPOL, KSA, QAT, ECH, EPU]
+  Obligations d'État: [BIL, SHY, IEI, IEF, TLT, EDV, TIP, VTIP, STIP, BWX, IGOV, BNDX]
+  Crédit: [AGG, BND, LQD, VCIT, HYG, JNK, BKLN, SRLN, MUB, MBB, FLOT, EMB, EMLC, PCY, CWB, PFF]
+  Devises: [UUP, UDN, FXE, FXY, FXF, FXB, FXA, FXC, CEW]
+  Matières premières: [DBC, GSG, PDBC, USO, BNO, UNG, GLD, IAU, SLV, PPLT, PALL, CPER, DBB, DBA, CORN, WEAT, SOYB, URNM]
+  Immobilier: [VNQ, VNQI, REM]
+  Stratégies alternatives: [DBMF, KMLM, CTA, WTMF, QAI, MNA, RPAR, BTAL, TAIL, VIXM, VIXY, AMLP, MLPX, BIZD, PSP]
+  Crypto: [IBIT, ETHA, BITO]

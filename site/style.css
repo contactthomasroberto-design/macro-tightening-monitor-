@@ -214,3 +214,6 @@ td.wrap { white-space: normal; min-width: 240px; }
 .prose h1, .prose h2, .prose h3 { color: var(--ink); font-size: 14px; margin: 16px 0 6px; }
 .prose table { font-size: 12px; }
 footer { color: var(--dim); font-size: 11.5px; padding: 0 22px 24px; }
+
+/* Univers view filters */
+.card h2 select { background: var(--panel2); color: var(--ink2); border: 1px solid var(--line2); border-radius: 6px; font: 500 11.5px Inter, sans-serif; padding: 3px 6px; max-width: 46vw; }

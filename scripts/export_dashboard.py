@@ -24,6 +24,7 @@ import numpy as np
 import pandas as pd
 
 import _bootstrap  # noqa: F401
+from macro import portfolio as pf
 from macro import site_panels as sp
 from macro.config import ROOT
 from macro.pipeline import portfolio_bundle
@@ -77,8 +78,10 @@ def headline(b: dict) -> pd.DataFrame:
     return pd.DataFrame([row])
 
 
-def positions(b: dict) -> pd.DataFrame:
+def positions(b: dict, rets: pd.DataFrame | None = None) -> pd.DataFrame:
+    """Target and current weights per instrument, with its day and year-to-date return (USD)."""
     uni = b["config"]["universe"]
+    rets = rets if rets is not None else pd.DataFrame(columns=["d1", "ytd", "asof"])
     tgt = b["target"]
     cur = b.get("current", pd.Series(dtype=float))
     ids = sorted(set(tgt.index[tgt.abs() > 1e-5]) | set(cur.index[cur.abs() > 1e-5]))
@@ -95,6 +98,9 @@ def positions(b: dict) -> pd.DataFrame:
                 "current": round(c, 5),
                 "trade": round(t - c, 5),
                 "in_house": bool(u.get("synthetic", False)),
+                "d1": _f(rets["d1"].get(a)) if a in rets.index else None,
+                "ytd": _f(rets["ytd"].get(a)) if a in rets.index else None,
+                "price_date": rets["asof"].get(a) if a in rets.index else None,
             }
         )
     return pd.DataFrame(rows).sort_values("target", key=abs, ascending=False)
@@ -205,7 +211,16 @@ def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     print("feeds:", sp.recent_feeds(OUT, ROOT / "archive"))
     b = portfolio_bundle()
-    pos = positions(b)
+    try:
+        from macro.pipeline import try_series
+
+        cfg = b["config"]
+        ids = sorted(set(b["target"].index) | set(b.get("current", pd.Series(dtype=float)).index))
+        rets = pf.asset_returns(pf.usd_prices(try_series, cfg), ids)
+    except Exception as e:  # noqa: BLE001  (positions still export without returns)
+        print(f"asset returns skipped: {e}")
+        rets = None
+    pos = positions(b, rets)
     files = {
         "headline.csv": headline(b),
         "positions.csv": pos,
