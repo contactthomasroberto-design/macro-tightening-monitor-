@@ -114,3 +114,112 @@ def test_spread_aligns_daily_and_monthly():
     m = pd.Series([2.5, 2.6, 2.7], pd.date_range("2026-01-01", periods=3, freq="MS"))
     s = br.spread(d, m)
     assert list(s.round(2)) == [1.5, 1.4, 1.3]
+
+
+# ------------------------------------------------------------------ extra free sources (macro.extra_sources)
+from macro import extra_sources as xs  # noqa: E402
+
+
+def test_parse_snb_and_boe():
+    snb = '﻿"CubeId";"snboffzisa"\n"PublishingDate";"2026-11-23 09:00"\n\n"Date";"D0";"Value"\n"2026-09";"LZ";"0.25"\n"2026-09";"SRF";"2.9"\n"2026-10";"LZ";"0"\n'
+    s = xs.parse_snb(snb)
+    assert list(s.values) == [0.25, 0.0] and s.index[-1] == pd.Timestamp("2026-10-01")
+    b = xs.parse_boe("DATE,IUDBEDR\n11 Dec 2026,3.75\n14 Dec 2026,4\n")
+    assert b.iloc[-1] == 4 and b.index[-1] == pd.Timestamp("2026-12-14")
+
+
+def test_parse_oecd_wide():
+    t = "REF_AREA,TIME_PERIOD,OBS_VALUE\nUSA,2026-10,100.9\nDEU,2026-10,101.0\nUSA,2026-11,101.0\n"
+    df = xs.parse_oecd(t)
+    assert df.loc["2026-11-01", "USA"] == 101.0 and np.isnan(df.loc["2026-11-01", "DEU"])
+
+
+def test_auctions_types_terms_and_comparison():
+    rows = [
+        {
+            "auction_date": f"2026-{m:02d}-10",
+            "security_type": "Note",
+            "security_term": t,
+            "offering_amt": "39000000000",
+            "bid_to_cover_ratio": str(b),
+            "high_yield": "4.5",
+            "high_investment_rate": "null",
+            "indirect_bidder_accepted": "20",
+            "primary_dealer_accepted": "10",
+            "total_accepted": "40",
+            "inflation_index_security": "No",
+            "floating_rate": "No",
+        }
+        for m, t, b in [(7, "10-Year", 2.4), (8, "9-Year 11-Month", 2.6), (9, "9-Year 10-Month", 2.9)]
+    ]
+    rows.append(
+        {
+            **rows[0],
+            "auction_date": "2026-12-20",
+            "bid_to_cover_ratio": "null",
+            "inflation_index_security": "Yes",
+        }
+    )
+    df = xs.parse_auctions(rows)
+    assert set(df["security_term"]) == {"10-Year"} and (df["security_type"] == "TIPS").sum() == 1
+    t = xs.auction_table(df)
+    last = t.iloc[0]
+    assert last["btc"] == 2.9 and np.isclose(last["btc_prev"], 2.5) and np.isclose(last["indirect"], 0.5)
+    up = xs.upcoming_auctions(df, pd.Timestamp("2026-12-15"))
+    assert list(up["type"]) == ["TIPS"]
+
+
+def test_positioning_percentile_and_seasonal_gap():
+    d = pd.date_range("2024-01-02", periods=60, freq="W-TUE")
+    c = pd.DataFrame({"date": d, "code": "088691", "net": np.arange(60.0), "oi": 100.0})
+    t = xs.positioning_table(c, {"088691": "Or"})
+    assert t.iloc[0]["pct"] == 1.0 and t.iloc[0]["d1w"] == 1.0 and np.isclose(t.iloc[0]["share_oi"], 0.59)
+    w = pd.date_range("2019-01-04", "2026-12-04", freq="W-FRI")
+    s = pd.Series(100.0, w)
+    s.iloc[-1] = 110.0
+    g = xs.seasonal_gap(s)
+    assert np.isclose(g["gap"], 0.10) and g["d1w"] == 10.0
+
+
+def test_release_dates_keep_watched_releases_only():
+    js = {
+        "release_dates": [
+            {"release_id": 10, "release_name": "Consumer Price Index", "date": "2026-12-17"},
+            {"release_id": 999, "release_name": "Other", "date": "2026-12-16"},
+        ]
+    }
+    df = xs.parse_release_dates(js, {10: "Inflation (CPI)"})
+    assert list(df["name"]) == ["Inflation (CPI)"]
+
+
+def test_nominal_term():
+    assert xs.nominal_term("29-Year 10-Month") == "30-Year"
+    assert xs.nominal_term("17-Week") == "17-Week"
+
+
+def test_surprise_index_sign_and_decay():
+    m = pd.date_range("2010-01-01", periods=200, freq="MS")
+    rng = np.random.default_rng(1)
+    level = pd.Series(100 + np.cumsum(rng.normal(0.2, 0.1, 200)), m)
+    level.iloc[-1] = level.iloc[-2] + 2.0  # a big jump in the last print
+    sur = br.surprises(level, "index")
+    assert sur["z"].iloc[-1] > 3
+    asof = m[-1] + pd.offsets.MonthEnd(0) + pd.Timedelta(days=15)
+    up, d = br.surprise_index({"X": (sur, 15)}, asof)
+    down, _ = br.surprise_index({"UNRATE": (sur, 15)}, asof)
+    assert up > 0 and down == -up and d.iloc[0]["id"] == "X"
+
+
+def test_bulletin_json_has_no_nan():
+    import importlib.util
+    import json
+    import sys
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1]
+    sys.path.insert(0, str(root / "scripts"))
+    spec = importlib.util.spec_from_file_location("macro_briefing", root / "scripts" / "macro_briefing.py")
+    mb = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mb)
+    out = json.dumps(mb._clean({"a": [float("nan"), np.float64(1.5)], "b": {"c": np.inf}}), allow_nan=False)
+    assert out == '{"a": [null, 1.5], "b": {"c": null}}'

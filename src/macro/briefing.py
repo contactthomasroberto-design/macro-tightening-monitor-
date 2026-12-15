@@ -170,5 +170,58 @@ def spread(a: pd.Series | None, b: pd.Series | None, freq: str = "MS") -> pd.Ser
     return (j.iloc[:, 0] - j.iloc[:, 1]) if len(j) else None
 
 
+# Series where a higher print is worse news for activity (their surprise sign is flipped).
+WORSE_WHEN_UP = ("UNRATE", "EA_UNRATE", "ICSA", "CCSA")
+
+
+def surprises(s: pd.Series, units: str, window: int = 6, scale_years: int = 10) -> pd.DataFrame:
+    """Statistical surprise of each monthly print: the change actually published (month-on-month % for an
+    index or an amount, change in points for a rate or a survey) against the average of the `window`
+    previous changes, divided by the typical (median) size of that gap over `scale_years`. The benchmark is the
+    series' own recent trend, not economists' consensus (which is not free): a "surprise" here means a
+    break from the trend."""
+    s = s.dropna()
+    payroll_like = units.lower().startswith("thousands") and "SAAR" not in units
+    x = s.diff() if is_level(units) or payroll_like else 100 * s.pct_change()
+    x = x.replace([np.inf, -np.inf], np.nan).dropna()
+    gap = x - x.shift(1).rolling(window).mean()
+    # robust scale (1.4826 x median absolute gap): one 2020-sized print must not flatten every later surprise
+    sd = 1.4826 * gap.abs().rolling(12 * scale_years, min_periods=36).median().shift(1)
+    z = (gap / sd).replace([np.inf, -np.inf], np.nan)
+    return pd.DataFrame({"change": x, "expected": x - gap, "z": z}).dropna()
+
+
+def surprise_index(
+    parts: dict[str, tuple[pd.DataFrame, int]], asof: pd.Timestamp, half_life: int = 30, horizon: int = 90
+) -> tuple[float, pd.DataFrame]:
+    """Decay-weighted average of the surprises published in the last `horizon` days. `parts`: series id ->
+    (surprises frame indexed by reference period, publication lag in days). Returns the index and the
+    contributing prints. Positive = data stronger than their trend (after flipping WORSE_WHEN_UP)."""
+    rows = []
+    for sid, (df, lag) in parts.items():
+        if df.empty:
+            continue
+        pub = df.index + pd.offsets.MonthEnd(0) + pd.Timedelta(days=int(lag))
+        sign = -1.0 if sid in WORSE_WHEN_UP else 1.0
+        for period, p, (_, r) in zip(df.index, pub, df.iterrows(), strict=True):
+            age = (asof - p).days
+            if 0 <= age <= horizon:
+                rows.append(
+                    {
+                        "id": sid,
+                        "period": period,
+                        "published": p,
+                        "z": sign * float(np.clip(r["z"], -4, 4)),
+                        "change": float(r["change"]),
+                        "expected": float(r["expected"]),
+                        "w": 0.5 ** (age / half_life),
+                    }
+                )
+    d = pd.DataFrame(rows)
+    if d.empty:
+        return np.nan, d
+    return float((d["z"] * d["w"]).sum() / d["w"].sum()), d.sort_values("published", ascending=False)
+
+
 def finite(x: float) -> bool:
     return x is not None and bool(np.isfinite(x))
