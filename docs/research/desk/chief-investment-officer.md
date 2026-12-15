@@ -1,6 +1,6 @@
 # Synthèse du desk GitHub (calcul GitHub)
 
-*`chief-investment-officer` — 15/12/2026 08:26 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`chief-investment-officer` — 15/12/2026 11:03 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : 47 point(s) à arbitrer au comité de ce soir.
 

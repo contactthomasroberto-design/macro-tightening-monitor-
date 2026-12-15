@@ -1,7 +1,7 @@
 asset,name,sleeve,target,current,trade,in_house
-AGG,US aggregate bonds,bond,0.29107,0.29107,0.0,False
+AGG,US aggregate bonds,bond,0.29106,0.29106,0.0,False
 SPY,US equities (S&P 500),equity,0.24065,0.24065,0.0,False
-UUP,US dollar index (long),fx,0.0758,0.0758,0.0,False
+UUP,US dollar index (long),fx,0.07579,0.07579,0.0,False
 VGK,European equities,equity,0.06882,0.06882,0.0,False
 XLV,US health-care sector,sector,0.06007,0.06007,0.0,False
 XLE,US energy sector,sector,0.05382,0.05382,0.0,False
@@ -12,7 +12,7 @@ MU,Micron Technology,semis,0.03032,0.03032,0.0,False
 SLV,Silver,real,-0.03004,-0.03004,0.0,False
 VNQ,US real estate (REITs),real,0.02874,0.02874,0.0,False
 NVDA,NVIDIA,semis,-0.02448,-0.02448,0.0,False
-SAMSUNG,Samsung Electronics,semis,0.01633,0.01633,0.0,False
+SAMSUNG,Samsung Electronics,semis,0.01634,0.01634,0.0,False
 HYNIX,SK Hynix,semis,0.01513,0.01513,0.0,False
 EWT,Taiwanese equities,equity,0.01305,0.01305,0.0,False
 INDA,Indian equities,equity,0.01186,0.01186,0.0,False
