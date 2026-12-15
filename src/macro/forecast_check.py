@@ -177,3 +177,35 @@ def consensus(
             }
         )
     return pd.DataFrame(rows)
+
+
+def proposals_naive(
+    props: pd.DataFrame, get: Callable[[str], pd.Series | None], min_edge: float = 0.05
+) -> pd.DataFrame:
+    """Desk proposals with their naive probability and edge, computed by GitHub so that no meeting or
+    committee spends tokens recomputing them. A proposal's target is its `target` field, else its ticker;
+    its metric is `metric`, else a return from the proposal date. `low_edge` marks proposals within
+    `min_edge` of the naive forecast: they add nothing (docs/research/STANDARDS.md)."""
+    if props.empty:
+        return props.assign(naive=pd.Series(dtype=float), edge=pd.Series(dtype=float), low_edge=False)
+    d = props.copy()
+    d["target"] = [
+        t if isinstance(t, str) and t.strip() else k for t, k in zip(d["target"], d["ticker"], strict=True)
+    ]
+    d["metric"] = [m if m in ("level", "return") else "return" for m in d["metric"]]
+    ok = (
+        pd.to_numeric(d["threshold"], errors="coerce").notna()
+        & pd.to_numeric(d["probability"], errors="coerce").notna()
+        & pd.to_datetime(d["horizon"], errors="coerce").notna()
+        & d["direction"].isin(["above", "below"])
+    )
+    d["naive"] = np.nan
+    if ok.any():
+        v = d[ok].copy()
+        v["horizon"] = pd.to_datetime(v["horizon"])
+        v["probability"] = v["probability"].astype(float)
+        d.loc[ok, "naive"] = add_naive(v, get)["naive"].to_numpy()
+    d["naive"] = pd.to_numeric(d["naive"], errors="coerce")
+    d["edge"] = pd.to_numeric(d["probability"], errors="coerce") - d["naive"]
+    d["low_edge"] = d["edge"].abs() < min_edge
+    return d

@@ -98,6 +98,29 @@ les mouvements inhabituels du jour (`docs/research/alerts/latest.md`), les dates
 - **Le comité du soir** part des synthèses : il ne relance pas de notes d'analystes, il arbitre, désigne
   l'avocat du diable et enregistre les décisions.
 
+### Budget de tokens (décision du propriétaire, 15/12/2026)
+
+Ce que GitHub sait calculer ne se recalcule pas en séance ; le contenu et les bornes de longueur ne changent pas.
+
+- **Un seul fichier d'entrée par desk** : le dossier contient la qualité des données, ce que pense le modèle
+  (why.csv), les maisons publiées des six derniers mois sur les lignes du desk, le contrôle de consensus,
+  les paris en cours avec leur probabilité naïve, la mémoire rédigée des membres, le scanner et les extraits du
+  bulletin. Un autre fichier ne s'ouvre que pour trancher un point précis.
+- **Qualité des données d'abord** : une clôture absente ou une cote à plus de 3 écarts-types y est signalée ;
+  on la note comme telle, on ne la cherche pas ailleurs.
+- **Pas de tableaux recopiés** : le PV et la synthèse renvoient au dossier pour les chiffres et n'écrivent
+  que le raisonnement.
+- **Probabilités naïves calculées par GitHub** : après les réunions, `python scripts/check_proposals.py`
+  écrit `docs/dashboard/proposals_check.csv` (probabilité naïve, écart, `low_edge` sous 5 points, nombre de
+  voix). Pour un pari relatif ou sur une série, la proposition renseigne `target:` (identifiant de la série)
+  et `metric:` (`return` ou `level`).
+- **Jours ouvrés seulement** : réunions et comité du lundi au vendredi ; pas de séance le week-end, marchés
+  fermés.
+- **Une session neuve par séance** : la mémoire vit dans le dépôt (mémoires, synthèses, notes), pas dans
+  l'historique d'une conversation.
+- **Pas d'attente de CI pour la recherche** : une PR qui ne touche que `docs/`, `archive/` ou `snapshot/`
+  ne relance pas les tests ; elle se fusionne dès son ouverture.
+
 ## Limites de l'équipe, et contre-mesures
 Tous les analystes sont un seul modèle d'IA dans des rôles différents : ils partagent les mêmes biais et les
 mêmes angles morts. Le débat structure la réflexion ; il ne vaut pas des avis indépendants. D'où :

@@ -6,7 +6,9 @@ Writes:
 - docs/research/analogs/latest.md           past months closest to today's macro state, and what followed
 - docs/research/postmortems/upcoming/*.md   bets reaching their horizon within 3 days, prepared
 - docs/research/memory/<agent>.md           automatic block of each analyst's memory (the rest is kept)
-- docs/research/meetings/<date>/dossier-<desk>.md  one dossier per desk
+- docs/research/meetings/<date>/dossier-<desk>.md  one dossier per desk, self-contained: the meeting
+  agent reads this one file (model, houses, bets, consensus, members' memory, data quality) instead of
+  a dozen (token budget, owner decision 2026-12-15)
 - docs/dashboard/evening_prep.json          the same, for the site
 """
 
@@ -39,6 +41,9 @@ DESKS = {
     "Stratégies alternatives": (["3", "4 bis"], ["Stratégies alternatives", "Crypto", "Immobilier"]),
     "Quant et risque": (["3", "4 bis"], []),
 }
+# Book sleeves followed by a desk on top of its scanner classes.
+DESK_SLEEVES = {"Secteurs": ("semis", "sector"), "Stratégies alternatives": ("alt",)}
+STALE_DAYS = 4  # calendar days without a close before an instrument is flagged (a weekend is 3)
 ALERT_CATS = {
     "rates": False,
     "credit": False,
@@ -207,6 +212,114 @@ def comparable_dates() -> tuple[list[str], list[dict]]:
     return L, rows
 
 
+def desk_assets(desk: str, classes: list[str], scan: pd.DataFrame, assets: dict) -> list[str]:
+    """Book instruments a desk follows: its scanner classes plus its sleeves. Desks without classes
+    (macro, quant) follow the whole book."""
+    if not classes:
+        return list(assets)
+    mine = set(scan.loc[scan["classe"].isin(classes), "ticker"]) if not scan.empty else set()
+    sl = DESK_SLEEVES.get(desk, ())
+    return [a for a, m in assets.items() if a in mine or m.get("sleeve") in sl]
+
+
+def _p(x: float) -> str:
+    return f"{100 * x:.1f} %".replace(".", ",")
+
+
+def model_lines(why: pd.DataFrame, tickers: list[str], n: int = 8) -> list[str]:
+    """What the model thinks of the desk's lines (why.csv), largest active weights first."""
+    if why.empty:
+        return ["why.csv absent."]
+    w = why[why["asset"].isin(tickers)] if tickers else why
+    w = w.reindex(w["active"].abs().sort_values(ascending=False).index).head(n)
+    if w.empty:
+        return ["Aucune ligne du desk dans le livre."]
+    fam = [c for c in w.columns if c.startswith("pour_")]
+    L = ["| Ligne | Poids | 60/40 | Actif | Porté par | Contre |", "|---|---|---|---|---|---|"]
+    for _, r in w.iterrows():
+        top = sorted(((float(r[c]), c[5:]) for c in fam if float(r[c]) > 0.1), reverse=True)[:2]
+        L.append(
+            f"| {r['asset']} | {_p(r['target'])} | {_p(r['benchmark'])} | {_n(100 * r['active'], 1)} pts | "
+            + (", ".join(f"{f} {100 * v:.0f} %" for v, f in top) or "contraintes")
+            + f" | {r['against'] if isinstance(r['against'], str) else '—'} |"
+        )
+    return L
+
+
+def house_lines(views: list[dict], tickers: list[str], today: pd.Timestamp, months: int = 6) -> list[str]:
+    """Published stances of the last six months on the desk's lines (config/house_views.yaml)."""
+    cut = today - pd.DateOffset(months=months)
+    L = []
+    for v in sorted(views, key=lambda v: str(v.get("date")), reverse=True):
+        d = pd.Timestamp(v.get("date"))
+        st = {k: x for k, x in (v.get("stances") or {}).items() if not tickers or k in tickers}
+        if d >= cut and st:
+            L.append(
+                f"- {v.get('institution')} ({d:%d/%m/%Y}) : "
+                + ", ".join(f"{k} {x:+g}".replace(".", ",") for k, x in st.items())
+                + f" — {v.get('url', '')}"
+            )
+    return L or ["Aucune vue publiée de moins de six mois sur ces lignes."]
+
+
+def data_quality(tickers: list[str], scan: pd.DataFrame, today: pd.Timestamp) -> list[str]:
+    """Say what is missing instead of letting the meeting look for it: stale closes in the store and
+    scanner moves too large to trust without a cross-check."""
+    L = []
+    for t in tickers:
+        s = get(t)
+        if s is None:
+            L.append(f"- {t} : **aucune donnée** dans le dépôt.")
+        elif (today - s.index[-1]).days >= STALE_DAYS:
+            L.append(
+                f"- {t} : dernière clôture au {s.index[-1]:%d/%m} : **séance(s) absente(s)**, ne pas chercher plus loin."
+            )
+    if not scan.empty:
+        z = scan["d1"] / (scan["vol"] / np.sqrt(252))
+        big = scan[(z.abs() >= 3) & scan["ticker"].isin(tickers or scan["ticker"])]
+        for _, r in big.iterrows():
+            L.append(
+                f"- {r['ticker']} : {_n(100 * r['d1'], 1)} % le {r['date']} (plus de 3 écarts-types) : "
+                "**cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit."
+            )
+    return L or ["Rien à signaler : toutes les clôtures du desk sont à jour."]
+
+
+def memory_text(agent: str) -> str:
+    """The analyst-written part of a member's memory (the automatic block is in the bets section)."""
+    f = R / "memory" / f"{agent}.md"
+    if not f.exists():
+        return "_(pas de mémoire)_"
+    t = f.read_text(encoding="utf-8")
+    if prep.AUTO_START in t:
+        t = t[: t.index(prep.AUTO_START)]
+    body = [ln.replace("## ", "#### ") for ln in t.splitlines()[3:]]
+    out = "\n".join(body).strip()
+    while "\n\n\n" in out:
+        out = out.replace("\n\n\n", "\n\n")
+    return out or "_(vide)_"
+
+
+def consensus_line() -> str:
+    f = DASH / "consensus_check.csv"
+    if not f.exists():
+        return "Contrôle de consensus absent."
+    c = pd.read_csv(f)
+    if c.empty:
+        return "Contrôle de consensus vide."
+    r = c.iloc[-1]
+    flag = str(r["flag"]) == "True"
+    return (
+        f"Dernière séance ({r['date']}) : {int(r['bets'])} paris, {int(r['risk_off'])} défensifs, "
+        f"{int(r['risk_on'])} offensifs. "
+        + (
+            "**Alerte : 80 % ou plus du même côté.** La synthèse dit en une ligne si le desk penche pareil et pourquoi ce n'est pas un biais commun."
+            if flag
+            else "Pas d'alerte."
+        )
+    )
+
+
 def main() -> int:
     today = pd.Timestamp.now(tz="UTC").tz_localize(None).normalize()
     out: dict = {"date": today.date().isoformat()}
@@ -258,6 +371,11 @@ def main() -> int:
     scan = (
         pd.read_csv(DASH / "scan_universe.csv") if (DASH / "scan_universe.csv").exists() else pd.DataFrame()
     )
+    why = pd.read_csv(DASH / "why.csv") if (DASH / "why.csv").exists() else pd.DataFrame()
+    hv = ROOT / "config" / "house_views.yaml"
+    views = (yaml.safe_load(hv.read_text(encoding="utf-8")) or {}).get("views", []) if hv.exists() else []
+    uni = yaml.safe_load((ROOT / "config" / "portfolio.yaml").read_text(encoding="utf-8"))["universe"]
+    assets = {a: m for a, m in uni.items() if not m.get("synthetic")}
     day = R / "meetings" / today.date().isoformat()
     day.mkdir(parents=True, exist_ok=True)
     out["dossiers"] = []
@@ -267,18 +385,24 @@ def main() -> int:
         L = [
             f"# Dossier de réunion — {desk} — {today:%d/%m/%Y}",
             "",
-            "*Préparé par GitHub sans IA. Membres : " + ", ".join(f"`{m}`" for m in members) + ".*",
-            "",
-            "## À lire aussi",
-            "",
-            *[
-                f"- Note calculée du desk : docs/research/desk/{m}.md ; mémoire : docs/research/memory/{m}.md"
-                for m in members
-            ],
-            "- Mouvements inhabituels : docs/research/alerts/latest.md",
-            "- Dates comparables : docs/research/analogs/latest.md",
+            "*Préparé par GitHub sans IA. Membres : " + ", ".join(f"`{m}`" for m in members) + ". ",
+            "Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, mémoire des membres, "
+            "qualité des données et extraits du bulletin y sont. N'ouvrir un autre fichier que pour trancher un "
+            "point précis (notes calculées : docs/research/desk/<agent>.md ; alertes : docs/research/alerts/latest.md ; "
+            "dates comparables : docs/research/analogs/latest.md). Ne pas recopier les tableaux dans le PV ni la "
+            "synthèse : y renvoyer.*",
             "",
         ]
+        tick = desk_assets(desk, classes, scan, assets)
+        L += ["## Qualité des données (à lire d'abord)", "", *data_quality(tick, scan, today), ""]
+        L += ["## Ce que pense le modèle (why.csv)", "", *model_lines(why, tick if classes else []), ""]
+        L += [
+            "## Maisons publiées (6 derniers mois)",
+            "",
+            *house_lines(views, tick if classes else [], today),
+            "",
+        ]
+        L += ["## Contrôle de consensus", "", consensus_line(), ""]
         mine = dec[(dec["agent"].isin(members)) & (dec["status"] == "open")] if not dec.empty else dec
         L += ["## Paris en cours du desk", ""]
         if mine.empty:
@@ -289,7 +413,9 @@ def main() -> int:
                 on = mk.get("on_side")
                 L.append(
                     f"- `{d['agent']}` · échéance {pd.Timestamp(d['horizon']).date()} · p={float(d['probability']):.2f} · "
-                    f"{'du bon côté' if on is True or on == 'True' else 'contre' if on is False or on == 'False' else 'n.d.'} · {d['claim']}"
+                    f"{'du bon côté' if on is True or on == 'True' else 'contre' if on is False or on == 'False' else 'n.d.'} · "
+                    + (f"naïve {float(mk['naive']):.2f} · " if pd.notna(mk.get("naive")) else "")
+                    + f"{d['claim']}"
                 )
         due_desk = [b for b in out["bets_due"] if b["agent"] in members]
         if due_desk:
@@ -313,6 +439,9 @@ def main() -> int:
                     f"| {r['ticker']} | {r['classe']} | {r['statut']} | {_n(100 * r['d1'], 1)} % | {_n(100 * r['m1'], 1)} % | "
                     f"{_n(100 * r['ytd'], 1)} % | {_n(r['trend'], 2)} |"
                 )
+        L += ["", "## Mémoire des membres (partie rédigée)", ""]
+        for m in members:
+            L += [f"### `{m}`", "", memory_text(m), ""]
         L += ["", "## Extraits du bulletin macro", ""]
         L += [secs[k] + "\n" for k in keys if k in secs]
         (day / f"dossier-{slug}.md").write_text("\n".join(L) + "\n", encoding="utf-8")
