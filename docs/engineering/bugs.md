@@ -18,3 +18,18 @@ test de non-régression. La détection automatique tourne à chaque rafraîchiss
 | 2026-12-15 | Prime de terme ACMTP10 mensuelle (écart médian 31 j) | Lecture du premier onglet NY Fed contenant la colonne, l'onglet mensuel | Onglet avec le plus d'observations retenu | test_excel_column_prefers_densest_sheet |
 | 2026-12-15 | Rapport quotidien et page santé figés au 21/11 | Boucle sur tout l'univers avec try_series, plantage sur TREND (stratégie maison sans série) | portfolio.listed() exclut les stratégies synthétiques | test_listed_excludes_in_house_strategies |
 | 2026-12-15 | Flux en direct figé sur PC, animé sur téléphone | L'option système « réduire les animations » arrêtait tous les événements | Les événements avancent toujours, seules les particules décoratives sont coupées | — (affichage, vérifié dans Chromium avec reducedMotion=reduce) |
+
+## À traiter (signalé par le comité du 15/12/2026)
+
+| Signalé par | Symptôme | Piste |
+|---|---|---|
+| financials-analyst | Rapport, section 4 : « Goldman Sachs → US financials + » renvoie à un article sur les banques chinoises (ICBC) ; « Citi » à un article sur Jefferies et l'Inde ; « Amundi » à un article coréen sans recommandation | Attribution institution / instrument du collecteur de publications ; le consensus XLF +1,0 en dépend |
+| rates-credit-analyst | IEF : vues publiées +0,1 (4 vues) dans le desk, consensus −1,0 dans le rapport | Deux agrégations différentes des mêmes vues |
+| metals-analyst | Vues publiées « +0,5 » sur l'or alors que BofA et Goldman ont baissé leurs cibles | Le signe vient de cible > spot, pas de la révision ; horizons mélangés (cibles 2027-28 contre signaux à une semaine) |
+| metals-analyst | Corrélations au S&P 500 du desk (GLD +0,23) non retrouvées sur les rendements quotidiens à 63 séances (0,54) | Fenêtre ou fréquence du desk à documenter |
+| us-equity-analyst | z du mouvement d'un mois : S&P 500 −3,0 contre SPY −2,5 pour −8,0 % et −7,9 % | Méthode du z à documenter et unifier |
+| metals-, rates-credit-analyst | « Livre papier depuis l'origine +27 % annualisé » sur un mois | Ne pas annualiser sous 6 mois |
+| rates-credit-analyst | OAS HY +0,50 sur un mois dans le desk, +0,60 dans le rapport | Fenêtres différentes |
+| rates-credit-analyst | IC 13 semaines de carry à +0,308 contre +0,077 sur 52 semaines | Vérifier le nombre de semaines et les valeurs extrêmes |
+| volatility-tail-strategist | VIX du desk à la clôture du 11/12, S&P 500 du desk à une autre date | Aligner les dates du desk ; afficher la date de chaque série |
+| financials-analyst | Desk : « −0.0 pt/an » pour LQD | Arrondi signé |

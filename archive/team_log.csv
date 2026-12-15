@@ -42,3 +42,10 @@ date,agent,status,task,summary,link
 2026-11-19,risk-manager,en cours,Suivre l'ordre initial du 20/11 et la liquidité de BNO,,
 2026-11-19,central-bank-watcher,en cours,Révision du PIB japonais (8/12) et préparation de la Fed du 9/12,,
 2026-11-19,research-librarian,en cours,Règle de conversion d'un objectif de prix sur une matière première en position,,
+2026-12-15,chief-investment-officer,terminé,"Comité du 15/12 : 3 décisions, derisk ×0,90 au 29/12, 2 débats",Dépassement du stress crédit corrigé par le derisk ; pas de pari directionnel fort.,docs/research/daily/2026-12-15.md
+2026-12-15,risk-manager,terminé,Note du comité du 15/12,"Derisk ×0,90 recommandé ; SPY < −3 % à 0,37",docs/research/notes/2026-12-15/risk-manager.md
+2026-12-15,metals-analyst,terminé,Note du comité du 15/12,"Or : écart d'horizon avec les vues ; GLD et CPER à 0,55 (rejetés)",docs/research/notes/2026-12-15/metals-analyst.md
+2026-12-15,financials-analyst,terminé,Note du comité du 15/12,"XLF et LQD sous 0,5 ; avocat du diable sur SPY",docs/research/notes/2026-12-15/financials-analyst.md
+2026-12-15,us-equity-analyst,terminé,Note du comité du 15/12,"SPY > −3 % à 0,60 (adoptée)",docs/research/notes/2026-12-15/us-equity-analyst.md
+2026-12-15,rates-credit-analyst,terminé,Note du comité du 15/12,"SHY > +0,25 % (adoptée) ; abstention sur LQD",docs/research/notes/2026-12-15/rates-credit-analyst.md
+2026-12-15,volatility-tail-strategist,terminé,Note du comité du 15/12,VIXM < 0 (adoptée) ; overlay à 35 % renvoyé au propriétaire,docs/research/notes/2026-12-15/volatility-tail-strategist.md
