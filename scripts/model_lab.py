@@ -25,11 +25,13 @@ import pandas as pd
 import _bootstrap  # noqa: F401
 from macro import pipeline
 from macro import portfolio as pf
+from macro import regime_stress as rs
 from macro.config import ROOT
 
 OUT = ROOT / "docs" / "research" / "quant" / "models.md"
 JSON = ROOT / "archive" / "quant_lab" / "models.json"
 SCORECARD = ROOT / "archive" / "quant_lab" / "family_scorecard.csv"
+BY_CLASS = ROOT / "archive" / "quant_lab" / "family_by_class.csv"
 STRATEGIES = ROOT / "archive" / "quant_lab" / "strategies.json"
 FLOORS = {"TREND": 0.10, "CRISIS": 0.05}
 RECENT = "2019-01-01"
@@ -103,6 +105,20 @@ def main() -> int:
     ic_conf = pf.ic_confidence(ic, base_conf, cfg["model"].get("ic_confidence"))
     card["confidence (set)"] = [float(base_conf.get(f, np.nan)) for f in card.index]
     card["confidence (IC rule)"] = [float(ic_conf.get(f, np.nan)) for f in card.index]
+
+    # 1b. the same IC inside each asset class (sleeve): a family can work on one class and not another
+    weeks_idx = r.index[r.index <= t_last]
+    pairs = list(zip(weeks_idx[-n_weeks - 1 : -1], weeks_idx[-n_weeks:], strict=False))
+    scores = {s_: pf._views_cached(inp, s_, assets, cfg) for s_, _ in pairs}
+    fwd = {s_: r.loc[n_, assets] for s_, n_ in pairs}
+    sleeves = {a: cfg["universe"][a].get("sleeve", "") for a in assets}
+    by_class = rs.ic_group_table(
+        rs.ic_by_group(
+            {k: {f: v[f] for f in pf.IC_FAMILIES if f in v} for k, v in scores.items()}, fwd, sleeves
+        )
+    )
+    BY_CLASS.parent.mkdir(parents=True, exist_ok=True)
+    by_class.round(4).to_csv(BY_CLASS, index=False)
 
     # 2-4. the full model and the candidates, walk-forward, same costs
     runs: dict[str, pd.Series] = {"Modèle actuel": pf.backtest(inp, cfg)["returns"]}
@@ -182,6 +198,16 @@ def main() -> int:
         "« confiance (IC rule) » = ce que la règle H60 donnerait aujourd'hui.",
         "",
         md(sc),
+        "",
+        "### Par classe d'actifs",
+        "",
+        "Le même IC calculé à l'intérieur de chaque poche (au moins 3 instruments par semaine) : une famille peut "
+        "fonctionner sur une classe et pas sur une autre. Information pour le comité et le propriétaire ; les "
+        "confiances du modèle ne changent pas.",
+        "",
+        md(by_class.set_index(["family", "group"]))
+        if not by_class.empty
+        else "Pas assez d'instruments par poche.",
         "",
         "## 2. Le modèle actuel et les variantes (walk-forward, mêmes coûts, mêmes semaines)",
         "",

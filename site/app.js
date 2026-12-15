@@ -138,7 +138,7 @@ function wbar(target, current, mx) {
 const DASH = 'docs/dashboard/';
 async function loadCore() {
   const csv = (p) => safe(rawCsv(p));
-  const [head, pos, slv, bt, pap, met, scn, str, man, news, research, dec, team, desk, status, agenda, health, book, record, teamYaml, famIc, scan, scanDiv, brief, board, betsLive, attr] = await Promise.all([
+  const [head, pos, slv, bt, pap, met, scn, str, man, news, research, dec, team, desk, status, agenda, health, book, record, teamYaml, famIc, scan, scanDiv, brief, board, betsLive, attr, regStress, famClass] = await Promise.all([
     csv(DASH + 'headline.csv'), csv(DASH + 'positions.csv'), csv(DASH + 'sleeves.csv'), csv(DASH + 'backtest.csv'), csv(DASH + 'paper.csv'),
     csv(DASH + 'metrics.csv'), csv(DASH + 'scenarios.csv'), csv(DASH + 'strategies.csv'), safe(rawJson(DASH + 'panels.json')),
     csv(DASH + 'news_recent.csv'), csv(DASH + 'research_recent.csv'),
@@ -147,8 +147,9 @@ async function loadCore() {
     safe(rawText('config/team.yaml')), csv('archive/quant_lab/family_scorecard.csv'),
     csv(DASH + 'scan_universe.csv'), csv(DASH + 'scan_diversification.csv'), safe(rawJson(DASH + 'macro_brief.json')),
     csv(DASH + 'analyst_scoreboard.csv'), csv(DASH + 'bets_live.csv'), csv(DASH + 'attribution.csv'),
+    csv(DASH + 'regime_stress.csv'), csv('archive/quant_lab/family_by_class.csv'),
   ]);
-  Object.assign(D, {head: head && head[0], pos, slv, bt, pap, met, scn, str, man, news: news || [], research: research || [], dec: dec || [], team: team || [], desk: desk || [], status: status || [], agenda, health, book: book || [], record: record || [], famIc: famIc || [], scan: scan || [], scanDiv: scanDiv || [], brief, board: board || [], betsLive: betsLive || [], attr: attr || []});
+  Object.assign(D, {head: head && head[0], pos, slv, bt, pap, met, scn, str, man, news: news || [], research: research || [], dec: dec || [], team: team || [], desk: desk || [], status: status || [], agenda, health, book: book || [], record: record || [], famIc: famIc || [], scan: scan || [], scanDiv: scanDiv || [], brief, board: board || [], betsLive: betsLive || [], attr: attr || [], regStress: regStress || [], famClass: famClass || []});
   if (teamYaml) {
     try {
       const y = jsyaml.load(teamYaml);
@@ -614,6 +615,22 @@ function renderBoard() {
       on_side: (v) => { const b = v === true || v === 'True' ? true : v === false || v === 'False' ? false : null; return el('span', {class: 'tag ' + (b === true ? 'pos' : b === false ? 'neg' : ''), text: b === true ? 'du bon côté' : b === false ? 'contre' : 'n.d.'}); }, days_left: (v) => String(v)},
     cls: {probability: 'n', threshold: 'n', now: 'n', days_left: 'n'}, wrap: ['claim']});
 }
+function renderFamClass() {
+  const box = document.getElementById('famclass'); if (!box) return;
+  const nm = (v, d = 3) => ok(v) ? fr.num(+v, d) : '—', sg = (v) => 'n ' + (ok(v) ? signCls(+v) : '');
+  table(box, D.famClass || [], {cols: ['family', 'group', 'weeks', 'assets', 'IC full', 't full', 'IC 52w', 't 52w'],
+    heads: {family: 'Famille', group: 'Poche', weeks: 'Semaines', assets: 'Instruments', 'IC full': 'IC (tout)', 't full': 't', 'IC 52w': 'IC 52 sem.', 't 52w': 't'},
+    fmt: {family: (v) => FAMILY[v] || v, group: (v) => sl(v), weeks: (v) => String(v), assets: (v) => nm(v, 1), 'IC full': (v) => nm(v), 't full': (v) => nm(v, 1), 'IC 52w': (v) => nm(v), 't 52w': (v) => nm(v, 1)},
+    cls: {weeks: 'n', assets: 'n', 'IC full': sg, 't full': 'n', 'IC 52w': sg, 't 52w': 'n'}});
+}
+function renderRegimeStress() {
+  const pc = (v) => ok(v) ? fr.spct(+v, 2) : '—', p0 = (v) => ok(v) ? fr.pct(+v, 0) : '—', sg = (v) => 'n ' + (ok(v) ? signCls(+v) : '');
+  const cur = (v) => v === true || v === 'True';
+  table(document.getElementById('regstress'), D.regStress || [], {cols: ['regime', 'months', 'mean', 'bench_mean', 'vol', 'worst', 'bench_worst', 'hit', 'cover'],
+    heads: {regime: 'Régime', months: 'Mois', mean: 'Moyenne mensuelle', bench_mean: '60/40', vol: 'Volatilité annuelle', worst: 'Pire mois', bench_worst: '60/40', hit: 'Mois positifs', cover: 'Couverture'},
+    fmt: {regime: (v, r) => el('span', {}, v, cur(r.current) ? el('span', {class: 'tag acc', style: {marginLeft: '6px'}, text: 'régime actuel'}) : null), months: (v) => String(v), mean: pc, bench_mean: pc, vol: p0, worst: pc, bench_worst: pc, hit: p0, cover: p0},
+    cls: {months: 'n', mean: sg, bench_mean: sg, vol: 'n', worst: sg, bench_worst: sg, hit: 'n', cover: 'n'}, wrap: ['regime']});
+}
 function renderAttribution() {
   const rows = D.attr || [];
   const tot = rows.find((r) => r.asset === 'TOTAL');
@@ -628,7 +645,7 @@ function renderAttribution() {
 async function refresh(withApi) {
   await Promise.all([loadCore(), withApi ? loadApi() : null]);
   renderShell();
-  for (const f of [renderCockpit, renderPortfolio, renderSignals, renderTeam, renderSections, renderBrief, renderUniverse, renderBoard, renderAttribution]) { try { await f(); } catch (e) { console.error(f.name, e); } }
+  for (const f of [renderCockpit, renderPortfolio, renderSignals, renderTeam, renderSections, renderBrief, renderUniverse, renderBoard, renderAttribution, renderRegimeStress, renderFamClass]) { try { await f(); } catch (e) { console.error(f.name, e); } }
   window.dispatchEvent(new Event('fund:data'));
 }
 route();

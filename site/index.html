@@ -71,6 +71,7 @@
       <div class="grid">
         <div class="card c12"><h2>Positions et signaux qui les portent<span class="r" id="poscount"></span></h2><p class="sub">Cible du modèle, poids actuel du livre, ordre à passer, puis le score de chaque famille de signaux sur l'instrument (de −1 à +1 ; vert = haussier, rouge = baissier). Black-Litterman transforme ces scores en rendements attendus.</p><div class="scroll tall" id="positions"></div></div>
       </div>
+      <div class="grid"><div class="card c12"><h2>Le portefeuille d'aujourd'hui dans chaque régime macro passé</h2><p class="sub">Poids cibles actuels appliqués aux rendements mensuels depuis 2003, mois classés par croissance (PIB contre potentiel) et inflation sous-jacente (contre 2,5 %). Une description de l'histoire, pas une prévision ; « couverture » = part du livre dont l'historique existe.</p><div class="scroll" id="regstress"></div></div></div>
       <div class="grid"><div class="card c12"><h2>D'où vient la performance du livre papier<span class="r" id="attrtotal"></span></h2><p class="sub">Contribution de chaque ligne au rendement du livre papier, en part de la valeur liquidative. Les contributions s'additionnent exactement au rendement publié (ligne TOTAL).</p><div class="scroll tall" id="attr"></div></div></div>
       <div class="grid" id="pfgrid"></div>
     </section>
@@ -82,6 +83,7 @@
       </div>
       <div class="grid">
         <div class="card c12"><h2>Bulletin des familles de signaux<span class="r" id="famicdate"></span></h2><p class="sub">IC = corrélation de rang, chaque semaine, entre les scores d'une famille et les rendements de la semaine suivante. Un IC de 0,02 à 0,05 tenu dans la durée est utile ; t &gt; 2 = significatif. « Confiance règle H60 » = ce que donnerait la calibration par l'IC, en test (pas encore appliquée).</p><div class="scroll" id="famic"></div></div>
+        <div class="card c12"><h2>Les mêmes familles, par classe d'actifs</h2><p class="sub">IC calculé à l'intérieur de chaque poche (au moins 3 instruments) : une famille peut marcher sur une classe et pas sur une autre. Calculé chaque semaine par le laboratoire du modèle ; information pour le comité, les confiances du modèle ne changent pas.</p><div class="scroll" id="famclass"></div></div>
       </div>
       <div class="grid">
         <div class="card c7"><h2>News notées par FinBERT<span class="r" id="newscount"></span></h2><p class="sub">Ton de −1 (négatif) à +1 (positif), nouveauté de 0 à 1. Elles alimentent la famille « news » quand le test de signal est ouvert.</p><div class="seg" id="newsseg" style="margin-bottom:8px"></div><ul class="feed scroll" id="news" style="max-height:620px"></ul></div>

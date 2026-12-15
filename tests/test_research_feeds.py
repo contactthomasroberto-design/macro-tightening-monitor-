@@ -297,3 +297,44 @@ def test_mark_open_level_and_return():
     assert np.isclose(m.loc["a", "now"], 0.10) and m.loc["a", "on_side"]
     assert m.loc["b", "on_side"] is False or not m.loc["b", "on_side"]
     assert m.loc["c", "on_side"] is None and m.loc["a", "days_left"] == 16
+
+
+# ------------------------------------------------------------------ regime stress and IC by asset class
+def test_regime_stress_renormalises_missing_assets():
+    from macro import regime_stress as rs
+
+    m = pd.date_range("2010-01-01", periods=24, freq="MS")
+    monthly = pd.DataFrame({"A": 0.01, "B": 0.02}, index=m)
+    monthly.loc[m[:12], "B"] = np.nan  # B starts in year 2
+    reg = pd.Series(["X"] * 12 + ["Y"] * 12, m)
+    t = rs.regime_stress(pd.Series({"A": 0.5, "B": 0.5}), monthly, reg, min_cover=0.4).set_index("regime")
+    assert np.isclose(t.loc["X", "mean"], 0.01) and np.isclose(t.loc["X", "cover"], 0.5)
+    assert np.isclose(t.loc["Y", "mean"], 0.015) and t.loc["Y", "hit"] == 1.0
+
+
+def test_monthly_regimes_labels():
+    from macro import regime_stress as rs
+
+    q = pd.date_range("2000-01-01", periods=40, freq="QS")
+    gdp = pd.Series(100 * 1.01 ** np.arange(40), q)  # about 4 % a year
+    pot = pd.Series(100 * 1.005 ** np.arange(40), q)  # about 2 %
+    core = pd.Series(
+        100 * 1.002 ** np.arange(120), pd.date_range("2000-01-01", periods=120, freq="MS")
+    )  # 2.4 %
+    r = rs.monthly_regimes(gdp, pot, core).dropna()
+    assert set(r) == {"Goldilocks (growth ≥ trend, inflation ≤ target)"}
+
+
+def test_ic_by_group_within_class():
+    from macro import regime_stress as rs
+
+    a = list("ABCDEF")
+    groups = dict(zip(a, ["eq", "eq", "eq", "bd", "bd", "bd"], strict=True))
+    scores, fwd = {}, {}
+    for k in range(20):
+        t = pd.Timestamp("2026-01-02") + pd.Timedelta(weeks=k)
+        scores[t] = {"trend": pd.Series([1.0, 2.0, 3.0, 1.0, 2.0, 3.0], a)}
+        fwd[t] = pd.Series([0.01, 0.02, 0.03, 0.03, 0.02, 0.01], a)  # works on equities, inverted on bonds
+    ic = rs.ic_by_group(scores, fwd, groups)
+    tab = rs.ic_group_table(ic).set_index("group")
+    assert np.isclose(tab.loc["eq", "IC full"], 1.0) and np.isclose(tab.loc["bd", "IC full"], -1.0)
