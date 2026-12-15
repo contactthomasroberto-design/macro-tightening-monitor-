@@ -1,2 +1,2 @@
 as_of,version,target_status,gross,net_equity,overlay_state,rebalance_due,volatility,benchmark_volatility,tracking_error,var95_1w,es95_1w,paper_return,paper_drawdown,paper_start,deflated_sharpe,stale_assets
-2026-12-15,0.4.0,optimal,1.110392,0.533721,0,False,0.080547,0.089871,0.047155,0.01639,0.02758,0.010057,-0.038969,2026-11-20,0.030249,
+2026-12-15,0.4.0,optimal,1.110563,0.533656,0,False,0.080419,0.089813,0.047094,0.016368,0.027533,0.010697,-0.03836,2026-11-20,0.029195,

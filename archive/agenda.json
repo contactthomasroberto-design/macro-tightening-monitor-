@@ -2,10 +2,10 @@
  "date": "2026-12-15",
  "mode": "séance courte",
  "analysts": [
+  "high-yield-credit-analyst",
+  "macro-strategist",
   "metals-analyst",
   "financials-analyst",
-  "us-equity-analyst",
-  "rates-credit-analyst",
   "cta-trend-strategist"
  ],
  "always": [

@@ -55,22 +55,22 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
 | Baa moins Treasury 10 ans | 1,60 | 11/12/2026 | 8 | -1,1 | 1,36 / 6,16 | 2006 |
-| Spread IG (OAS ICE BofA) | 0,99 | 11/12/2026 | 90 | +1,3 | 0,73 / 1,21 | 2023 |
-| Spread haut rendement (OAS ICE BofA) | 3,80 | 11/12/2026 | 98 | +2,3 | 2,59 / 4,61 | 2023 |
+| Spread IG (OAS ICE BofA) | 1,01 | 14/12/2026 | 92 | +1,5 | 0,73 / 1,21 | 2023 |
+| Spread haut rendement (OAS ICE BofA) | 3,85 | 14/12/2026 | 98 | +2,5 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,47 | 14/12/2026 | 27 | -0,6 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,14 | 14/12/2026 | 16 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,56 | 11/12/2026 | 60 | +0,2 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,09 | 14/12/2026 | 28 | -0,4 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,79 | 11/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 24,96 | 15/12/2026 | 82 | +0,6 | 9,14 / 82,69 | 2006 |
+| VIX | 24,69 | 15/12/2026 | 81 | +0,6 | 9,14 / 82,69 | 2006 |
 | MOVE | 92,16 | 15/12/2026 | 65 | +0,2 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
 | États-Unis - Japon 10 ans | 2,29 | 01/12/2026 | 62 | +0,2 | 0,53 / 3,93 | 2006 |
-| Haut rendement - IG (OAS) | 2,81 | 01/12/2026 | 97 | +2,4 | 1,83 / 2,85 | 2023 |
+| Haut rendement - IG (OAS) | 2,84 | 01/12/2026 | 97 | +2,5 | 1,83 / 2,85 | 2023 |
 
 ## 5. Croissance et inflation en un coup d'œil
 

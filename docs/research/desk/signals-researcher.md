@@ -1,10 +1,10 @@
 # Contribution et cohérence des familles de signaux (calcul GitHub)
 
-*`signals-researcher` — 15/12/2026 16:15 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`signals-researcher` — 15/12/2026 17:05 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
-**En bref** : Poids de chaque famille dans les rendements attendus (somme des |contributions|, pt/an) : trend 31.1, macro 8.0, regime 6.3, value 6.0, house 5.3, carry 2.2, micro 1.0, committee 0.0, news 0.0.
+**En bref** : Poids de chaque famille dans les rendements attendus (somme des |contributions|, pt/an) : trend 31.1, macro 8.0, regime 6.3, value 6.0, house 5.2, carry 2.2, micro 1.0, committee 0.0, news 0.0.
 
-- Poids de chaque famille dans les rendements attendus (somme des |contributions|, pt/an) : trend 31.1, macro 8.0, regime 6.3, value 6.0, house 5.3, carry 2.2, micro 1.0, committee 0.0, news 0.0.
+- Poids de chaque famille dans les rendements attendus (somme des |contributions|, pt/an) : trend 31.1, macro 8.0, regime 6.3, value 6.0, house 5.2, carry 2.2, micro 1.0, committee 0.0, news 0.0.
 - trend : 60 instruments notés, moyenne +0.18, top BIL +1.00, bas MCHI -0.83.
 - macro : 59 instruments notés, moyenne +0.10, top BNO +0.56, bas TLT -0.61.
 - regime : 60 instruments notés, moyenne +0.11, top MU +0.60, bas TREND -0.50.
