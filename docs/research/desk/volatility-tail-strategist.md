@@ -1,6 +1,6 @@
 # Volatilité, couverture et protection en baisse (calcul GitHub)
 
-*`volatility-tail-strategist` — 15/12/2026 11:03 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`volatility-tail-strategist` — 15/12/2026 11:56 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Downturn protection (in-house crisis offset) (-0.2 pt/an) ; le moins attractif : Long volatility (mid-term VIX futures, VIXM) (-1.2 pt/an). 1 désaccord(s) avec les vues publiées.
 
@@ -12,7 +12,7 @@
 - Anti-beta market neutral (BTAL) : 1 mois +3,1 %, 12 mois -3,9 %, -7 % du plus haut, vol 26 % ; familles trend -0.1, macro -0.2, regime -0.0 → **negative** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - Gold : 1 mois -5,5 %, 12 mois -15,2 %, -32 % du plus haut, vol 27 % ; familles trend -0.6, macro +0.2, regime -0.3, value -0.5, house +0.5 → **negative** (accord 60 %) ; vues publiées +0.5 (3) ; poids +0,0 % (+0,0 % vs 60/40).
 - Tail-risk ETF (Treasuries + puts) : 1 mois +7,2 %, 12 mois -5,8 %, -10 % du plus haut, vol 21 % ; familles trend -0.2, macro -0.3, regime -0.0 → **negative** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
-- Long volatility (mid-term VIX futures, VIXM) : 1 mois +11,8 %, 12 mois -5,1 %, -17 % du plus haut, vol 34 % ; familles trend +0.1, macro -0.2, regime -0.0 → **negative** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
+- Long volatility (mid-term VIX futures, VIXM) : 1 mois +11,8 %, 12 mois -5,1 %, -17 % du plus haut, vol 34 % ; familles trend +0.1, macro -0.2, regime -0.0, committee -0.2 → **negative** (accord 75 %) ; poids +0,7 % (+0,7 % vs 60/40).
 - **Marché au sens large**
 - VIX : 23.25 (+4.55 sur un mois, z +0.9 ; percentile 5 ans 80 %).
 - VIX 3 mois : 24.22 (+4.98 sur un mois, z +1.4 ; percentile 5 ans 77 %).
@@ -32,4 +32,4 @@
 | BTAL | Anti-beta market neutral (BTAL) | +3.1% | +9.4% | -3.9% | -6.6% | +25.8% | -0.7 | negative | +100.0% |  | 0 | +0.0% | +0.0% | -4% | +0.74 | +13% | -0.89 | -0.66 | -0.08 |
 | GLD | Gold | -5.5% | -14.4% | -15.2% | -32.4% | +26.9% | -0.8 | negative | +60.0% | +0.5 | 3 | +0.0% | +0.0% | -10% | -1.28 | +76% | +0.33 | +0.23 | +0.30 |
 | TAIL | Tail-risk ETF (Treasuries + puts) | +7.2% | +6.3% | -5.8% | -10.0% | +20.9% | -0.8 | negative | +100.0% |  | 0 | +0.0% | +0.0% | -12% | +2.24 | +14% | -0.75 | -0.81 | -0.10 |
-| VIXM | Long volatility (mid-term VIX futures, VIXM) | +11.8% | +10.9% | -5.1% | -16.6% | +33.7% | -1.2 | negative | +66.7% |  | 0 | +0.0% | +0.0% | -15% | +1.91 | +20% | -1.41 | -0.71 | -0.11 |
+| VIXM | Long volatility (mid-term VIX futures, VIXM) | +11.8% | +10.9% | -5.1% | -16.6% | +33.7% | -1.2 | negative | +75.0% |  | 0 | +0.7% | +0.7% | -15% | +1.91 | +20% | -1.41 | -0.71 | -0.11 |
