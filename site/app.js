@@ -678,7 +678,10 @@ function renderSimple() {
   const box = document.getElementById('simple'); if (!box) return;
   document.getElementById('simpledate').textContent = M.date ? 'au ' + fr.date(M.date) : '';
   const LBL = {'Modèle actuel': 'Modèle complet', 'H62 tendance seule': 'Tendance seule', 'H62 tendance + macro': 'Tendance + macro', 'H62 parité de risque (ERC)': 'Parité de risque, sans vue', '60/40': '60/40 (référence)'};
-  const rows = (M.models || []).filter((r) => LBL[r.index]).map((r) => ({...r, index: LBL[r.index]}));
+  // models.json stores one record per measure (index = measure, one key per model): turn it to one row per model
+  const byMeasure = Object.fromEntries((M.models || []).map((r) => [r.index, r]));
+  const rows = Object.keys(LBL).filter((k) => Object.values(byMeasure).some((r) => k in r))
+    .map((k) => ({index: LBL[k], ...Object.fromEntries(Object.entries(byMeasure).map(([m, r]) => [m, r[k]]))}));
   table(box, rows, {cols: ['index', 'annual return', 'volatility', 'Sharpe', 'Sharpe since 2019', 'max drawdown', '2022'],
     heads: {index: 'Modèle', 'annual return': 'Rendement annuel', volatility: 'Volatilité', Sharpe: 'Sharpe', 'Sharpe since 2019': 'Sharpe depuis 2019', 'max drawdown': 'Perte maximale', '2022': '2022'},
     fmt: {index: (v) => el('b', {text: v}), 'annual return': (v) => fr.pct(+v), volatility: (v) => fr.pct(+v), Sharpe: (v) => fr.num(+v, 2), 'Sharpe since 2019': (v) => fr.num(+v, 2), 'max drawdown': (v) => fr.pct(+v), '2022': (v) => fr.spct(+v)},
