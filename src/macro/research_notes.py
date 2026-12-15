@@ -32,6 +32,8 @@ COLUMNS = [
     "market",
     "houses",
     "model",
+    "target",
+    "metric",
 ]
 VOICES = ("market", "houses", "model")  # the three voices that are not the AI (docs/research/STANDARDS.md)
 

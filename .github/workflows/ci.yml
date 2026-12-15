@@ -6,7 +6,11 @@ on:
   push:
     branches: [main]
     paths-ignore: ["archive/**", "docs/**", "snapshot/**", "README.md"]
+  # Same on pull requests: the evening desk meetings and committee publish only research files (docs/,
+  # archive/); waiting 20 minutes for a suite their files cannot break cost Claude turns every night
+  # (owner decision 2026-12-15). A PR that touches code, config or tests still runs everything.
   pull_request:
+    paths-ignore: ["archive/**", "docs/**", "snapshot/**", "README.md"]
 jobs:
   test:
     runs-on: ubuntu-latest

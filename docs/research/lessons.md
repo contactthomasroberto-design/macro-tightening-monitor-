@@ -16,3 +16,12 @@ Le comité la relit au début de chaque séance et y ajoute au plus 3 leçons pa
   même arithmétique de volatilité, et deux sur LQD avec le même article Reuters : compter une seule vue, pas trois.
 - **Une probabilité sous 0,5 n'est pas un pari contre le modèle** (15/12/2026). « LQD sous 0 à 0,45 » dit que le
   modèle a raison sur le signe : enregistrer pour le Brier, ne pas agir.
+
+## 2026-12-15 (séance du soir)
+- **Enregistrer une décision du côté où sa probabilité dépasse 0,5.** Le modèle lit une décision du CIO comme
+  `direction × (2p − 1)` sans regarder le seuil ni la naïve (`committee_scores`, src/macro/portfolio.py) :
+  « VIXM sous −5 % à 0,38 » y entrerait comme une vue positive sur VIXM, et « IEF au-dessus de +1 % à 0,46 »
+  comme une vue négative sur IEF, à l'inverse de l'intention. Toute proposition sous 0,5 est donc reformulée
+  (seuil déplacé, probabilité recalculée et comparée à sa propre naïve) avant d'être adoptée ; le pari de
+  l'auteur reste enregistré tel quel. Source : débat 2 du soir, décisions 2026-12-15-chief-investment-officer-4
+  et -5, hypothèse H64 (docs/research_log.md).

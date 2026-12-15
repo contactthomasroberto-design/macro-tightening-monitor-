@@ -30,6 +30,43 @@ from macro.utils import is_demo
 STATE = ROOT / "archive" / "process_alerts.json"
 
 
+PROPOSALS_CHECK = ROOT / "docs" / "dashboard" / "proposals_check.csv"
+
+
+def proposals_check(today: pd.Timestamp, get, days: int = 30) -> pd.DataFrame | None:
+    """Proposals of the last `days` days with the three voices, the naive probability and the edge,
+    written to docs/dashboard/proposals_check.csv (also run by scripts/check_proposals.py right after
+    the desk meetings, so the committee reads the numbers instead of recomputing them)."""
+    props = rn.proposals()
+    if props.empty:
+        return None
+    recent = props[props["date"] >= today - pd.Timedelta(days=days)].copy()
+    if recent.empty:
+        return None
+    recent = fc.proposals_naive(recent, get)
+    recent["date"] = recent["date"].dt.date
+    cols = [
+        "date",
+        "agent",
+        "ticker",
+        "direction",
+        "threshold",
+        "horizon",
+        "probability",
+        "naive",
+        "edge",
+        "low_edge",
+        "voices",
+        "market",
+        "houses",
+        "model",
+        "source",
+    ]
+    PROPOSALS_CHECK.parent.mkdir(parents=True, exist_ok=True)
+    recent[cols].round({"naive": 3, "edge": 3}).to_csv(PROPOSALS_CHECK, index=False)
+    return recent
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--issue", action="store_true")
@@ -87,24 +124,11 @@ def main() -> int:
     # 1b. proposals of the last 30 days: do they place themselves against the market, the published
     # houses and the model (docs/research/STANDARDS.md)?
     if not is_demo():
-        props = rn.proposals()
-        if not props.empty:
-            recent = props[props["date"] >= today - pd.Timedelta(days=30)].copy()
-            recent["date"] = recent["date"].dt.date
-            cols = [
-                "date",
-                "agent",
-                "ticker",
-                "direction",
-                "probability",
-                "voices",
-                "market",
-                "houses",
-                "model",
-            ]
-            recent[cols].to_csv(ROOT / "docs" / "dashboard" / "proposals_check.csv", index=False)
+        recent = proposals_check(today, lambda k: px[k] if k in px else try_series(k))
+        if recent is not None:
             print(
-                f"proposals (30 days): {len(recent)}, {int((recent['voices'] < 3).sum())} without the three voices"
+                f"proposals (30 days): {len(recent)}, {int((recent['voices'] < 3).sum())} without the three voices, "
+                f"{int(recent['low_edge'].sum())} within 5 points of the naive forecast"
             )
 
     # 2. post-mortems
