@@ -18,9 +18,10 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 
 ## Mes paris (mis à jour par GitHub)
 
-2 en cours, 0 notés.
+3 en cours, 0 notés.
 
 - 2026-12-15 → 2027-01-22 · p=0.42 · **en cours** · XLF gagne plus de 2 % d'ici le 22/01 (rebond après z −2,3, allègement du capital bancaire). Invalidation : XLF sous 50,50 $ ou OAS HY au-dessus de 4,50 %.
 - 2026-12-15 → 2027-01-22 · p=0.45 · **en cours** · LQD finit négatif (rendement total) au 22/01. Invalidation : OAS IG sous 0,90 % avec un 10 ans sous 4,60 %, ou LQD au-dessus de 106,50 $.
+- 2026-12-15 → 2027-01-22 · p=0.27 · **en cours** · XLF perd plus de 3 % d'ici le 22/01 (pente 3 mois-10 ans comprimée, prime obligataire excédentaire). Invalidation : XLF au-dessus de 55,50 $ en clôture, ou OAS HY sous 3,50 %, ou pente 3 mois-10 ans au-dessus de 0,80.
 
 <!-- auto:end -->

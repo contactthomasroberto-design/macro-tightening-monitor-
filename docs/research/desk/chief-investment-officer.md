@@ -1,11 +1,11 @@
 # Synthèse du desk GitHub (calcul GitHub)
 
-*`chief-investment-officer` — 15/12/2026 21:58 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`chief-investment-officer` — 15/12/2026 23:17 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
-**En bref** : 58 point(s) à arbitrer au comité de ce soir.
+**En bref** : 57 point(s) à arbitrer au comité de ce soir.
 
-- Livre : US aggregate bonds +29,5 %, US equities (S&P 500) +21,3 %, US dollar index (long) +8,0 %, European equities +6,9 %, US health-care sector +6,0 %, US energy sector +5,3 %, US Treasuries 1-3y +4,8 %, Brent crude oil +4,0 %.
-- 58 point(s) à arbitrer au comité de ce soir.
+- Livre : US aggregate bonds +29,5 %, US equities (S&P 500) +21,2 %, US dollar index (long) +8,0 %, European equities +6,9 %, US health-care sector +6,0 %, US energy sector +5,3 %, US Treasuries 1-3y +5,0 %, Brent crude oil +4,0 %.
+- 57 point(s) à arbitrer au comité de ce soir.
 
 **À surveiller / à débattre**
 
@@ -45,7 +45,6 @@
 - defense-industrials-analyst : Global infrastructure : mouvement d'un mois à z -2.3.
 - defense-industrials-analyst : Copper : mouvement d'un mois à z -2.1.
 - rates-credit-analyst : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
-- rates-credit-analyst : US Treasuries 7-10y : nos signaux (negative) contredisent les vues publiées (+0.1) — à débattre.
 - rates-credit-analyst : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - rates-credit-analyst : Mouvement anormal : HY OAS : 3.85 (+0.65 sur un mois, z +2.1 ; percentile 5 ans 98 %) ⚠.
 - rates-credit-analyst : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.34 sur 3 mois).

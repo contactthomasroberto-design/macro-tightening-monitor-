@@ -76,18 +76,18 @@
 
 ## Diversification : une tranche de 5 % sur 3 ans (non détenus)
 
-Sharpe du livre seul sur la période : 1.18. Sans coûts, période choisie après coup : à tester dans le labo avant toute décision.
+Sharpe du livre seul sur la période : 1.17. Sans coûts, période choisie après coup : à tester dans le labo avant toute décision.
 
 | Code | Classe | Statut | Δ Sharpe | Δ perte max | Corrélation au livre |
 |---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | +0.272 | +2,62 % | -0,80 |
+| VIXY | Stratégies alternatives | hors univers | +0.271 | +2,52 % | -0,80 |
 | USO | Matières premières | hors univers | +0.124 | +0,04 % | -0,02 |
 | VIXM | Stratégies alternatives | univers | +0.109 | +1,39 % | -0,73 |
 | MLPX | Stratégies alternatives | hors univers | +0.064 | +0,28 % | +0,33 |
-| GSG | Matières premières | hors univers | +0.063 | -0,04 % | +0,09 |
+| GSG | Matières premières | hors univers | +0.063 | -0,03 % | +0,09 |
 | IAU | Matières premières | hors univers | +0.060 | -0,32 % | +0,35 |
 | GLD | Matières premières | univers | +0.059 | -0,32 % | +0,35 |
-| GDX | Thématiques | hors univers | +0.054 | -0,64 % | +0,46 |
+| GDX | Thématiques | hors univers | +0.055 | -0,64 % | +0,46 |
 | EPU | Actions émergentes | hors univers | +0.052 | -0,62 % | +0,63 |
 | EWP | Actions monde | hors univers | +0.052 | +0,25 % | +0,58 |
 

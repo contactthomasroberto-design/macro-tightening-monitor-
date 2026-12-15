@@ -1,23 +1,47 @@
 # Dossier de réunion — Actions par zone — 15/12/2026
 
-*Préparé par GitHub sans IA. Membres : `us-equity-analyst`, `europe-analyst`, `japan-asia-analyst`, `emerging-markets-analyst`.*
+*Préparé par GitHub sans IA. Membres : `us-equity-analyst`, `europe-analyst`, `japan-asia-analyst`, `emerging-markets-analyst`. 
+Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, mémoire des membres, qualité des données et extraits du bulletin y sont. N'ouvrir un autre fichier que pour trancher un point précis (notes calculées : docs/research/desk/<agent>.md ; alertes : docs/research/alerts/latest.md ; dates comparables : docs/research/analogs/latest.md). Ne pas recopier les tableaux dans le PV ni la synthèse : y renvoyer.*
 
-## À lire aussi
+## Qualité des données (à lire d'abord)
 
-- Note calculée du desk : docs/research/desk/us-equity-analyst.md ; mémoire : docs/research/memory/us-equity-analyst.md
-- Note calculée du desk : docs/research/desk/europe-analyst.md ; mémoire : docs/research/memory/europe-analyst.md
-- Note calculée du desk : docs/research/desk/japan-asia-analyst.md ; mémoire : docs/research/memory/japan-asia-analyst.md
-- Note calculée du desk : docs/research/desk/emerging-markets-analyst.md ; mémoire : docs/research/memory/emerging-markets-analyst.md
-- Mouvements inhabituels : docs/research/alerts/latest.md
-- Dates comparables : docs/research/analogs/latest.md
+- EWY : -14,4 % le 2026-12-15 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+
+## Ce que pense le modèle (why.csv)
+
+| Ligne | Poids | 60/40 | Actif | Porté par | Contre |
+|---|---|---|---|---|---|
+| SPY | 21,2 % | 38,4 % | -17,2 pts | value 55 %, trend 30 % | — |
+| VGK | 6,9 % | 9,0 % | -2,1 pts | value 88 % | tendance, macro |
+| MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
+| EWJ | 2,0 % | 3,3 % | -1,3 pts | regime 86 %, micro 11 % | macro, portage |
+
+## Maisons publiées (6 derniers mois)
+
+- Goldman Sachs Research (16/11/2026) : SPY +1, EWJ +1, VGK -1, EEM +0, MCHI +0, EWT +0, EWY +0 — https://www.goldmansachs.com/insights/articles/global-stocks-expected-to-rally-in-2027-as-earnings-growth-slows
+- Morgan Stanley Research (16/11/2026) : SPY +1, VGK +1, EWJ +1, EEM +0, EWY +1, EWT +0, MCHI +0, INDA +0 — https://www.cnbc.com/2026/11/16/goldman-sachs-morgan-stanley-2027-outlook-markets.html
+- Goldman Sachs Research (Asia equity strategy) (15/11/2026) : EWY +1, EWJ +1, EWT +0, INDA +1, MCHI +0,5 — https://www.businesstoday.in/markets/story/earnings-growth-to-drive-19-asian-equity-rally-in-2027-despite-ai-volatility-risks-goldman-sachs-567505-2026-11-15
+- UBS Research (US equity strategy) (13/11/2026) : SPY +0,5 — https://stocktwits.com/news-articles/markets/equity/can-the-s-and-p-500-keep-rising-in-2027-ubs-bets-on-8-900-but-bof-a-warns-of-crowded-trades/cNGDJNcR9Jn
+- BofA Global Research (US equity strategy) (13/11/2026) : SPY +0 — https://stocktwits.com/news-articles/markets/equity/can-the-s-and-p-500-keep-rising-in-2027-ubs-bets-on-8-900-but-bof-a-warns-of-crowded-trades/cNGDJNcR9Jn
+- UBS Investment Bank (European equity strategy) (10/11/2026) : VGK +0,5 — https://capital.com/en-eu/news/live-markets-europe-s-earnings-engine-has-room-to-run
+- BlackRock Investment Institute (09/11/2026) : SPY +0, EEM +1 — https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary
+- Merrill (Bank of America) CIO (09/11/2026) : SPY +0,5, QUAL +1 — https://olui2.fs.ml.com/publish/content/application/pdf/gwmol/me-cio-weekly-letter.pdf
+- Citi Research (global equity strategy) (09/11/2026) : SPY +0 — https://www.thestandard.com.hk/finance/article/347976/Citigroup-downgrades-US-equities-to-neutral-on-AI-concerns
+- Amundi Investment Institute (05/11/2026) : SPY +1, EWJ +1, VGK +0, EEM +0,5 — https://research-center.amundi.com/article/global-investment-views-november-2026
+- HSBC Global Research (20/10/2026) : EWT +1, MCHI +1, EWZ +1, INDA -1 — https://uk.investing.com/news/stock-market-news/8-emerging-markets-to-consider-in-2027-hsbc-4904131
+- J.P. Morgan Asset Management (19/10/2026) : EEM -0,5 — https://am.jpmorgan.com/us/en/asset-management/institutional/about-us/media/press-releases/jp-morgan-releases-2027-long-term-capital-market-assumptions/
+
+## Contrôle de consensus
+
+Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte : 80 % ou plus du même côté.** La synthèse dit en une ligne si le desk penche pareil et pourquoi ce n'est pas un biais commun.
 
 ## Paris en cours du desk
 
-- `us-equity-analyst` · échéance 2027-01-15 · p=0.72 · contre · Le S&P 500 tient au-dessus de 7 000 mi-janvier malgré le choc IA.
-- `us-equity-analyst` · échéance 2027-01-15 · p=0.60 · du bon côté · SPY au-dessus de −3 % au 15/01 (probabilité finale après débat). Invalidation : S&P 500 sous 6 910 ou OAS HY au-dessus de 4,2.
-- `us-equity-analyst` · échéance 2027-01-15 · p=0.12 · contre · Pari de queue : SPY perd plus de 8 % d'ici le 15/01. Invalidation : S&P 500 au-dessus de 7 400.
-- `emerging-markets-analyst` · échéance 2027-01-29 · p=0.25 · contre · Avis minoritaire : EWZ tombe sous 28 $ fin janvier (choc post-électoral non digéré).
-- `europe-analyst` · échéance 2027-02-17 · p=0.55 · contre · Les actions européennes (VGK) finissent positives d'ici mi-février malgré le risque France.
+- `us-equity-analyst` · échéance 2027-01-15 · p=0.72 · contre · naïve 0.94 · Le S&P 500 tient au-dessus de 7 000 mi-janvier malgré le choc IA.
+- `us-equity-analyst` · échéance 2027-01-15 · p=0.60 · du bon côté · naïve 0.85 · SPY au-dessus de −3 % au 15/01 (probabilité finale après débat). Invalidation : S&P 500 sous 6 910 ou OAS HY au-dessus de 4,2.
+- `us-equity-analyst` · échéance 2027-01-15 · p=0.12 · contre · naïve 0.04 · Pari de queue : SPY perd plus de 8 % d'ici le 15/01. Invalidation : S&P 500 au-dessus de 7 400.
+- `emerging-markets-analyst` · échéance 2027-01-29 · p=0.25 · contre · naïve 0.20 · Avis minoritaire : EWZ tombe sous 28 $ fin janvier (choc post-électoral non digéré).
+- `europe-analyst` · échéance 2027-02-17 · p=0.55 · contre · naïve 0.69 · Les actions européennes (VGK) finissent positives d'ici mi-février malgré le risque France.
 
 ## Scanner : instruments du desk (classés par 1 mois)
 
@@ -35,6 +59,64 @@
 | ECH | Actions émergentes | hors univers | +0,3 % | -1,7 % | -12,2 % | -0,54 |
 | INDA | Actions émergentes | détenu | -0,1 % | +3,5 % | -1,5 % | +0,81 |
 | QAT | Actions émergentes | hors univers | -0,2 % | +4,4 % | +1,2 % | +0,75 |
+
+## Mémoire des membres (partie rédigée)
+
+### `us-equity-analyst`
+
+#### Thèses ouvertes
+
+_(thèse, date, ce qui la ferait abandonner)_
+
+#### Erreurs passées et leçons
+
+_(date, erreur, leçon)_
+
+#### Sources fiables et pièges
+
+### `europe-analyst`
+
+#### Thèses ouvertes
+
+_(thèse, date, ce qui la ferait abandonner)_
+
+#### Erreurs passées et leçons
+
+_(date, erreur, leçon)_
+
+#### Sources fiables et pièges
+
+### `japan-asia-analyst`
+
+#### Thèses ouvertes
+
+- 15/12/2026 (rôle baissier imposé) : faiblesse de l'Asie du Nord liée au pari IA (EWT −26,4 % et EWY −15,9 % sur un mois ; indicateur avancé OCDE de la Corée −0,89 sur 3 mois). Abandon si EWY revient à environ 133 $ ou plus en clôture et que USD/KRW repasse sous 1 320.
+
+#### Erreurs passées et leçons
+
+- 15/12/2026 : risque de bâtir un argument baissier sur un −13,9 % d'EWY qui était un artefact (sous-jacents à environ −4 %, ADR TSMC à −0,4 %). Leçon : vérifier la cohérence ETF / sous-jacents et change avant de citer un mouvement du jour.
+
+#### Sources fiables et pièges
+
+- Piège : z-scores des alertes calculés sur le cours, pas sur le rendement total, donc faussés par les détachements de dividende de décembre.
+- Recouper EWT avec l'ADR TSMC (TSM), et EWY avec SAMSUNG, HYNIX et USD/KRW (snapshot/live/data.parquet).
+
+### `emerging-markets-analyst`
+
+#### Thèses ouvertes
+
+- EWZ sous 28 $ au 29/01/2027 (p=0,25 ; probabilité naïve 0,20), maintenu le 15/12/2026. Abandon si EWZ clôture au-dessus de 31 $.
+- 15/12/2026 : complexe émergent hétérogène, pas en capitulation (INDA +3,6 % sur un mois, tendance +0,83). Abandon si INDA tombe sous sa moyenne mobile 50 jours en même temps qu'EEM.
+
+#### Erreurs passées et leçons
+
+- 15/12/2026 : le scanner affichait EWY −13,9 % et EWT −11,0 % (cours Yahoo en séance), alors que les sous-jacents impliquaient environ −4 %. Leçon : avant toute alerte |z| > 3 sur un ETF pays, recouper avec les sous-jacents et le change, et vérifier les dates de détachement de dividende (EWY le 15/12).
+
+#### Sources fiables et pièges
+
+- Piège : cours Yahoo en séance sur les ETF pays, dont le chiffre varie au cours de la journée (−13,9 % puis −18,1 %). Utiliser une clôture.
+- Market Chameleon et Dividendmax donnent les dates de détachement des ETF iShares (vérifié le 15/12/2026). Aucune clôture du KOSPI datée trouvée en recherche web : chercher plutôt sur le site de la Bourse de Corée.
+
 
 ## Extraits du bulletin macro
 

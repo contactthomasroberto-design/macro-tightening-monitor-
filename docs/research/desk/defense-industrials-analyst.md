@@ -1,6 +1,6 @@
 # Défense et infrastructures (calcul GitHub)
 
-*`defense-industrials-analyst` — 15/12/2026 21:58 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`defense-industrials-analyst` — 15/12/2026 23:17 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Global infrastructure (+0.6 pt/an) ; le moins attractif : US aerospace and defence (+0.2 pt/an).
 
@@ -10,7 +10,7 @@
 - **Marché au sens large**
 - US industrial production : +1,7 % sur un an (précédent +1,7 %, au 10/2026).
 - Philly Fed activity : 6.30 (-14.60 sur un mois, z -0.9 ; percentile 5 ans 60 %).
-- Valeur relative candidate : long Global infrastructure / short US aerospace and defence — écart de vues +0.3 pt/an, corrélation 1 an +0.43, ratio à z +0.4 sur un an .
+- Valeur relative candidate : long Global infrastructure / short US aerospace and defence — écart de vues +0.4 pt/an, corrélation 1 an +0.43, ratio à z +0.4 sur un an .
 
 **À surveiller / à débattre**
 

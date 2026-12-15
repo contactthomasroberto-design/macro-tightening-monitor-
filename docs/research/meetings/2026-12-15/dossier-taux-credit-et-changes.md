@@ -1,21 +1,41 @@
 # Dossier de réunion — Taux, crédit et changes — 15/12/2026
 
-*Préparé par GitHub sans IA. Membres : `rates-credit-analyst`, `high-yield-credit-analyst`, `em-debt-analyst`, `fx-strategist`.*
+*Préparé par GitHub sans IA. Membres : `rates-credit-analyst`, `high-yield-credit-analyst`, `em-debt-analyst`, `fx-strategist`. 
+Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, mémoire des membres, qualité des données et extraits du bulletin y sont. N'ouvrir un autre fichier que pour trancher un point précis (notes calculées : docs/research/desk/<agent>.md ; alertes : docs/research/alerts/latest.md ; dates comparables : docs/research/analogs/latest.md). Ne pas recopier les tableaux dans le PV ni la synthèse : y renvoyer.*
 
-## À lire aussi
+## Qualité des données (à lire d'abord)
 
-- Note calculée du desk : docs/research/desk/rates-credit-analyst.md ; mémoire : docs/research/memory/rates-credit-analyst.md
-- Note calculée du desk : docs/research/desk/high-yield-credit-analyst.md ; mémoire : docs/research/memory/high-yield-credit-analyst.md
-- Note calculée du desk : docs/research/desk/em-debt-analyst.md ; mémoire : docs/research/memory/em-debt-analyst.md
-- Note calculée du desk : docs/research/desk/fx-strategist.md ; mémoire : docs/research/memory/fx-strategist.md
-- Mouvements inhabituels : docs/research/alerts/latest.md
-- Dates comparables : docs/research/analogs/latest.md
+Rien à signaler : toutes les clôtures du desk sont à jour.
+
+## Ce que pense le modèle (why.csv)
+
+| Ligne | Poids | 60/40 | Actif | Porté par | Contre |
+|---|---|---|---|---|---|
+| AGG | 29,5 % | 40,0 % | -10,5 pts | macro 84 %, value 12 % | tendance |
+| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
+| SHY | 5,0 % | 0,0 % | +5,0 pts | trend 84 % | — |
+
+## Maisons publiées (6 derniers mois)
+
+- Goldman Sachs Research (16/11/2026) : HYG -1, LQD -0,5, IEF +0,5 — https://www.goldmansachs.com/insights/articles/global-stocks-expected-to-rally-in-2027-as-earnings-growth-slows
+- Morgan Stanley Research (16/11/2026) : AGG +0, IEF +0, LQD +0, BWX +0,5, UUP +0,5, FXY -1 — https://www.cnbc.com/2026/11/16/goldman-sachs-morgan-stanley-2027-outlook-markets.html
+- Commerzbank (FX strategy) (13/11/2026) : FXE -1 — https://www.mitrade.com/insights/news/live-news/article-1-2253380-20261113
+- ING (FX strategy) (10/11/2026) : UUP +0 — https://www.fxstreet.com/news/us-dollar-supported-near-term-softer-later-ing-202611101056
+- BlackRock Investment Institute (09/11/2026) : SHY +1, TLT -0,5 — https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary
+- Merrill (Bank of America) CIO (09/11/2026) : AGG -0,5 — https://olui2.fs.ml.com/publish/content/application/pdf/gwmol/me-cio-weekly-letter.pdf
+- ING (FX strategy) (04/11/2026) : FXF +0 — https://www.fxstreet.com/news/swiss-franc-franc-supported-by-hawkish-snb-risk-ing-202611040935
+- ING (rates strategy) (04/11/2026) : IEF -0,5 — https://www.fxstreet.com/analysis/us-rates-and-a-triple-whammy-of-obstacles-to-overcome-202611041129
+- J.P. Morgan Asset Management (19/10/2026) : AGG +0,5, IEF +0,5 — https://am.jpmorgan.com/us/en/asset-management/institutional/about-us/media/press-releases/jp-morgan-releases-2027-long-term-capital-market-assumptions/
+
+## Contrôle de consensus
+
+Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte : 80 % ou plus du même côté.** La synthèse dit en une ligne si le desk penche pareil et pourquoi ce n'est pas un biais commun.
 
 ## Paris en cours du desk
 
-- `fx-strategist` · échéance 2027-01-15 · p=0.65 · du bon côté · USD/JPY reste sous 162 mi-janvier (BoJ et risque d'intervention).
-- `rates-credit-analyst` · échéance 2027-01-15 · p=0.58 · contre · SHY gagne plus de 0,25 % d'ici le 15/01. Invalidation : DGS2 au-dessus de 5,05 %.
-- `rates-credit-analyst` · échéance 2027-01-22 · p=0.43 · contre · LQD finit négatif (rendement total) au 22/01 (probabilité finale après débat). Invalidation : OAS IG sous 0,90 ou 10 ans sous 4,70 %.
+- `fx-strategist` · échéance 2027-01-15 · p=0.65 · du bon côté · naïve 0.69 · USD/JPY reste sous 162 mi-janvier (BoJ et risque d'intervention).
+- `rates-credit-analyst` · échéance 2027-01-15 · p=0.58 · contre · naïve 0.36 · SHY gagne plus de 0,25 % d'ici le 15/01. Invalidation : DGS2 au-dessus de 5,05 %.
+- `rates-credit-analyst` · échéance 2027-01-22 · p=0.43 · contre · naïve 0.40 · LQD finit négatif (rendement total) au 22/01 (probabilité finale après débat). Invalidation : OAS IG sous 0,90 ou 10 ans sous 4,70 %.
 
 ## Scanner : instruments du desk (classés par 1 mois)
 
@@ -34,6 +54,66 @@
 | TLT | Obligations d'État | univers | -0,0 % | +4,1 % | -1,4 % | +0,52 |
 | EDV | Obligations d'État | hors univers | -0,2 % | +6,4 % | -3,1 % | +0,49 |
 
+## Mémoire des membres (partie rédigée)
+
+### `rates-credit-analyst`
+
+#### Thèses ouvertes
+
+- 15/12/2026 : portage court (SHY) soutenu par un taux réel 10 ans au percentile 99 ; abandon si DGS2 > 5,05 %.
+- 15/12/2026 : relative long LQD / short HYG proposée au comité (p=0,48, naïve 0,42) ; abandon si OAS HY < 3,50 ou HYG/LQD > 0,745.
+
+#### Erreurs passées et leçons
+
+- 15/12/2026 : risque de lire les OAS ICE BofA (depuis 2023) comme des extrêmes historiques. Leçon : toujours croiser avec Baa − 10 ans et GZ sur 20 ans avant de parler de « spreads extrêmes ».
+
+#### Sources fiables et pièges
+
+- Piège : sources web de plus de 72 h ou non datées (CME FedWatch de seconde main) ; ne pas les utiliser comme chiffre d'appui.
+- Piège : calendrier macro du 15/12 affichant un communiqué du FOMC chaque jour (anomalie à signaler).
+
+### `high-yield-credit-analyst`
+
+#### Thèses ouvertes
+
+- 15/12/2026 (rôle imposé : statu quo) : le portage amortit l'élargissement (HYG −0,6 % pour +62 pb en un mois) ; abandon si OAS HY > 4,20 ou HY − IG > 3,00.
+
+#### Erreurs passées et leçons
+
+- 15/12/2026 : base conditionnelle « après +50 pb en un mois » calculée sur 36 points depuis 2023 seulement. Leçon : une naïve conditionnelle sur une seule phase de marché ne vaut pas preuve ; « HYG > 0 » à 0,70 contre 0,665 n'est pas une idée.
+
+#### Sources fiables et pièges
+
+- Fiables : mesures larges du dépôt (stress St. Louis, NFCI, EBP) pour distinguer queue CCC et crise d'indice.
+- Piège : percentiles d'OAS HY sur 3 ans seulement.
+
+### `em-debt-analyst`
+
+#### Thèses ouvertes
+
+_(thèse, date, ce qui la ferait abandonner)_
+
+#### Erreurs passées et leçons
+
+_(date, erreur, leçon)_
+
+#### Sources fiables et pièges
+
+### `fx-strategist`
+
+#### Thèses ouvertes
+
+- 15/12/2026 (rôle imposé : baissier) : dollar fort et yen à 162 comme catalyseurs d'élargissement des spreads ; abandon si USD/JPY < 158 sans intervention avec OAS HY < 3,60.
+
+#### Erreurs passées et leçons
+
+- 15/12/2026 : défendu un rebond brutal du yen alors que mon pari USD/JPY < 162 (p=0,65) est sous sa naïve (0,69). Leçon : vérifier la cohérence avec mes paris ouverts avant d'argumenter ; en juillet-août 2026 l'intervention n'a pas fait bouger l'OAS HY (2,60-2,87).
+
+#### Sources fiables et pièges
+
+- Piège : chiffres d'intervention contradictoires selon les sources (163 ou 164 en juillet) ; rien de vérifiable à moins de 72 h le 15/12.
+
+
 ## Extraits du bulletin macro
 
 ## 2. Taux et banques centrales (variations en points de base)
@@ -45,9 +125,9 @@
 | Treasury 2 ans | 4,72 | 14/12 | -2 pb | -7 pb | -14 pb |
 | Treasury 10 ans | 4,86 | 14/12 | -2 pb | -15 pb | -24 pb |
 | Treasury 30 ans | 5,24 | 14/12 | -2 pb | -13 pb | -19 pb |
-| Pente 10 ans - 2 ans | 0,14 | 14/12 | +0 pb | -8 pb | -10 pb |
+| Pente 10 ans - 2 ans | 0,17 | 15/12 | +3 pb | -1 pb | -10 pb |
 | Taux réel 10 ans (TIPS) | 2,78 | 14/12 | -1 pb | -11 pb | -8 pb |
-| Point mort d'inflation 10 ans | 2,08 | 14/12 | -1 pb | -4 pb | -16 pb |
+| Point mort d'inflation 10 ans | 2,07 | 15/12 | -1 pb | -6 pb | -17 pb |
 | Prime de terme 10 ans (ACM) | 0,54 | 14/12 | -2 pb | -14 pb | -14 pb |
 | BCE, taux de dépôt | 2,50 | 15/12 | +0 pb | +0 pb | +0 pb |
 | Zone euro AAA 2 ans | 2,94 | 14/12 | +2 pb | -7 pb | -13 pb |
@@ -72,11 +152,11 @@
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 105,77 | 15/12 | -0,1 % | +1,0 % | +2,3 % |
+| Dollar (DXY) | 105,80 | 15/12 | -0,1 % | +1,0 % | +2,3 % |
 | EUR/USD | 1,08 | 15/12 | -0,2 % | -1,0 % | -2,3 % |
-| USD/JPY | 161,79 | 15/12 | +0,2 % | +0,9 % | +1,3 % |
-| Brent | 81,82 | 15/12 | -3,5 % | -9,8 % | -14,6 % |
-| Or | 3729,80 | 15/12 | +1,1 % | -1,8 % | -4,0 % |
+| USD/JPY | 161,77 | 15/12 | +0,2 % | +0,9 % | +1,2 % |
+| Brent | 81,90 | 15/12 | -3,4 % | -9,8 % | -14,5 % |
+| Or | 3724,90 | 15/12 | +1,0 % | -1,9 % | -4,2 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -90,13 +170,13 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
-| Baa moins Treasury 10 ans | 1,60 | 11/12/2026 | 8 | -1,1 | 1,36 / 6,16 | 2006 |
+| Baa moins Treasury 10 ans | 1,62 | 14/12/2026 | 10 | -1,1 | 1,36 / 6,16 | 2006 |
 | Spread IG (OAS ICE BofA) | 1,01 | 14/12/2026 | 92 | +1,5 | 0,73 / 1,21 | 2023 |
 | Spread haut rendement (OAS ICE BofA) | 3,85 | 14/12/2026 | 98 | +2,5 | 2,59 / 4,61 | 2023 |
-| Pente 10 ans - 3 mois | 0,47 | 14/12/2026 | 27 | -0,6 | -1,89 / 3,83 | 2006 |
-| Pente 10 ans - 2 ans | 0,14 | 14/12/2026 | 16 | -0,9 | -1,08 / 2,91 | 2006 |
+| Pente 10 ans - 3 mois | 0,45 | 15/12/2026 | 27 | -0,6 | -1,89 / 3,83 | 2006 |
+| Pente 10 ans - 2 ans | 0,17 | 15/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,54 | 14/12/2026 | 59 | +0,1 | -1,67 / 3,56 | 2006 |
-| Inflation anticipée 5 ans dans 5 ans | 2,09 | 14/12/2026 | 28 | -0,4 | 0,43 / 3,05 | 2006 |
+| Inflation anticipée 5 ans dans 5 ans | 2,11 | 15/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,78 | 14/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
 | VIX | 25,40 | 15/12/2026 | 83 | +0,7 | 9,14 / 82,69 | 2006 |

@@ -23,6 +23,8 @@ _(date, erreur, leçon)_
 
 ## Mes paris (mis à jour par GitHub)
 
-Aucun pari enregistré.
+1 en cours, 0 notés.
+
+- 2026-12-15 → 2027-01-15 · p=0.38 · **en cours** · VIXM perd plus de 5 % d'ici le 15/01 (retour à la moyenne après +10,5 % en un mois, contango). Invalidation : VIX au-dessus de 30 en clôture, ou VIX/VIX3M au-dessus de 1,00 deux clôtures de suite, ou OAS HY au-dessus de 4,20.
 
 <!-- auto:end -->

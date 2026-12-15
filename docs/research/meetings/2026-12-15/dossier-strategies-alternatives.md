@@ -1,19 +1,31 @@
 # Dossier de réunion — Stratégies alternatives — 15/12/2026
 
-*Préparé par GitHub sans IA. Membres : `cta-trend-strategist`, `volatility-tail-strategist`, `multi-strategy-analyst`.*
+*Préparé par GitHub sans IA. Membres : `cta-trend-strategist`, `volatility-tail-strategist`, `multi-strategy-analyst`. 
+Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, mémoire des membres, qualité des données et extraits du bulletin y sont. N'ouvrir un autre fichier que pour trancher un point précis (notes calculées : docs/research/desk/<agent>.md ; alertes : docs/research/alerts/latest.md ; dates comparables : docs/research/analogs/latest.md). Ne pas recopier les tableaux dans le PV ni la synthèse : y renvoyer.*
 
-## À lire aussi
+## Qualité des données (à lire d'abord)
 
-- Note calculée du desk : docs/research/desk/cta-trend-strategist.md ; mémoire : docs/research/memory/cta-trend-strategist.md
-- Note calculée du desk : docs/research/desk/volatility-tail-strategist.md ; mémoire : docs/research/memory/volatility-tail-strategist.md
-- Note calculée du desk : docs/research/desk/multi-strategy-analyst.md ; mémoire : docs/research/memory/multi-strategy-analyst.md
-- Mouvements inhabituels : docs/research/alerts/latest.md
-- Dates comparables : docs/research/analogs/latest.md
+Rien à signaler : toutes les clôtures du desk sont à jour.
+
+## Ce que pense le modèle (why.csv)
+
+| Ligne | Poids | 60/40 | Actif | Porté par | Contre |
+|---|---|---|---|---|---|
+| VNQ | 2,9 % | 0,0 % | +2,9 pts | trend 87 %, macro 11 % | régime |
+
+## Maisons publiées (6 derniers mois)
+
+- J.P. Morgan Asset Management (19/10/2026) : DBMF +0,5 — https://am.jpmorgan.com/us/en/asset-management/institutional/about-us/media/press-releases/jp-morgan-releases-2027-long-term-capital-market-assumptions/
+
+## Contrôle de consensus
+
+Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte : 80 % ou plus du même côté.** La synthèse dit en une ligne si le desk penche pareil et pourquoi ce n'est pas un biais commun.
 
 ## Paris en cours du desk
 
-- `volatility-tail-strategist` · échéance 2027-01-15 · p=0.70 · du bon côté · SPY reste au-dessus de −4 % au 15/01. Invalidation : S&P 500 sous 6 800 ou VIX au-dessus de 30 deux jours de suite.
-- `volatility-tail-strategist` · échéance 2027-01-15 · p=0.58 · contre · VIXM finit négatif au 15/01. Invalidation : VIX au-dessus de 30 en clôture ou inversion durable de la courbe.
+- `volatility-tail-strategist` · échéance 2027-01-15 · p=0.70 · du bon côté · naïve 0.88 · SPY reste au-dessus de −4 % au 15/01. Invalidation : S&P 500 sous 6 800 ou VIX au-dessus de 30 deux jours de suite.
+- `volatility-tail-strategist` · échéance 2027-01-15 · p=0.58 · contre · naïve 0.60 · VIXM finit négatif au 15/01. Invalidation : VIX au-dessus de 30 en clôture ou inversion durable de la courbe.
+- `cta-trend-strategist` · échéance 2027-01-15 · p=0.38 · contre · naïve 0.29 · VIXM perd plus de 5 % d'ici le 15/01 (retour à la moyenne après +10,5 % en un mois, contango). Invalidation : VIX au-dessus de 30 en clôture, ou VIX/VIX3M au-dessus de 1,00 deux clôtures de suite, ou OAS HY au-dessus de 4,20.
 
 ## Scanner : instruments du desk (classés par 1 mois)
 
@@ -31,6 +43,57 @@
 | TAIL | Stratégies alternatives | univers | +1,3 % | +8,6 % | -4,1 % | +0,91 |
 | VIXM | Stratégies alternatives | univers | +1,5 % | +11,6 % | -2,2 % | +0,64 |
 | VIXY | Stratégies alternatives | hors univers | +2,2 % | +24,4 % | -12,9 % | +0,51 |
+
+## Mémoire des membres (partie rédigée)
+
+### `cta-trend-strategist`
+
+#### Thèses ouvertes
+
+_(thèse, date, ce qui la ferait abandonner)_
+
+- 15/12/2026 — TREND (+10,2 % sur 3 mois, au plus haut de 3 ans) court actions et long dollar : signal réel mais mûr, risque de marché haché (retournements sur 4 semaines sur les actions européennes et les Treasuries). Abandon si le S&P casse 6 910 et que les fonds (DBMF, KMLM) rattrapent TREND.
+
+#### Erreurs passées et leçons
+
+_(date, erreur, leçon)_
+
+- 15/12/2026 — IC hebdomadaire de la tendance sur les obligations négatif (−0,030) : ne jamais fonder un pari TLT ou IEF sur les seuls signaux de tendance. Un pari fonds managed futures « positif » qui suit le modèle et J.P. Morgan n'est pas une idée.
+
+#### Sources fiables et pièges
+
+- 15/12/2026 — Les recherches web sur les CTA et le VIX ne remontent rien de moins de 72 h (le plus récent : 02-11/12) : partir des chiffres du dépôt.
+
+### `volatility-tail-strategist`
+
+#### Thèses ouvertes
+
+_(thèse, date, ce qui la ferait abandonner)_
+
+- 15/12/2026 — Volatilité en pic, pas en régime : VIXM < −5 % au 15/01 à 0,38 (naïve 0,29). Abandon si le VIX dépasse 30, si VIX/VIX3M dépasse 1,00 deux jours de suite ou si l'OAS haut rendement dépasse 4,20.
+
+#### Erreurs passées et leçons
+
+_(date, erreur, leçon)_
+
+- 15/12/2026 — Mon pari « VIXM négatif » à 0,58 était à −2 pts de la naïve (0,60) : ce n'était pas une opinion. Toujours calculer la naïve, puis la fréquence conditionnelle au régime de VIX, avant de proposer. Les échantillons conditionnels qui se chevauchent surestiment la confiance.
+
+#### Sources fiables et pièges
+
+- 15/12/2026 — Les recherches web sur les CTA et le VIX ne remontent rien de moins de 72 h (le plus récent : 02-11/12) : partir des chiffres du dépôt.
+
+### `multi-strategy-analyst`
+
+#### Thèses ouvertes
+
+_(thèse, date, ce qui la ferait abandonner)_
+
+#### Erreurs passées et leçons
+
+_(date, erreur, leçon)_
+
+#### Sources fiables et pièges
+
 
 ## Extraits du bulletin macro
 
@@ -58,13 +121,13 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
-| Baa moins Treasury 10 ans | 1,60 | 11/12/2026 | 8 | -1,1 | 1,36 / 6,16 | 2006 |
+| Baa moins Treasury 10 ans | 1,62 | 14/12/2026 | 10 | -1,1 | 1,36 / 6,16 | 2006 |
 | Spread IG (OAS ICE BofA) | 1,01 | 14/12/2026 | 92 | +1,5 | 0,73 / 1,21 | 2023 |
 | Spread haut rendement (OAS ICE BofA) | 3,85 | 14/12/2026 | 98 | +2,5 | 2,59 / 4,61 | 2023 |
-| Pente 10 ans - 3 mois | 0,47 | 14/12/2026 | 27 | -0,6 | -1,89 / 3,83 | 2006 |
-| Pente 10 ans - 2 ans | 0,14 | 14/12/2026 | 16 | -0,9 | -1,08 / 2,91 | 2006 |
+| Pente 10 ans - 3 mois | 0,45 | 15/12/2026 | 27 | -0,6 | -1,89 / 3,83 | 2006 |
+| Pente 10 ans - 2 ans | 0,17 | 15/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,54 | 14/12/2026 | 59 | +0,1 | -1,67 / 3,56 | 2006 |
-| Inflation anticipée 5 ans dans 5 ans | 2,09 | 14/12/2026 | 28 | -0,4 | 0,43 / 3,05 | 2006 |
+| Inflation anticipée 5 ans dans 5 ans | 2,11 | 15/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,78 | 14/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
 | VIX | 25,40 | 15/12/2026 | 83 | +0,7 | 9,14 / 82,69 | 2006 |

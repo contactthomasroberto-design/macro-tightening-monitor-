@@ -61,7 +61,7 @@ Note du desk : [docs/research/desk/cta-trend-strategist.md](desk/cta-trend-strat
 | `japan-asia-analyst` | 3 | 0 | 14 | 5.0 |
 | `financials-analyst` | 3 | 0 | 14 | 5.0 |
 | `us-equity-analyst` | 10 | 0 | 1 | 4.1 |
-| `rates-credit-analyst` | 8 | 0 | 1 | 4.1 |
+| `rates-credit-analyst` | 7 | 0 | 1 | 4.1 |
 | `energy-commodities-analyst` | 4 | 0 | 1 | 4.1 |
 | `europe-analyst` | 2 | 0 | 14 | 4.0 |
 | `emerging-markets-analyst` | 2 | 0 | 14 | 4.0 |

@@ -1,6 +1,6 @@
 # Actions US : indices, styles, secteurs (calcul GitHub)
 
-*`us-equity-analyst` — 15/12/2026 21:58 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`us-equity-analyst` — 15/12/2026 23:17 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US energy sector (+2.6 pt/an) ; le moins attractif : US aerospace and defence (+0.2 pt/an).
 
@@ -9,7 +9,7 @@
 - US momentum factor : 1 mois -7,9 %, 12 mois +1,5 %, -27 % du plus haut, vol 38 % ; familles trend -0.1, macro +0.3, regime +0.4, value -1.0 → **negative** (accord 50 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - US health-care sector : 1 mois -6,9 %, 12 mois +14,6 %, -7 % du plus haut, vol 20 % ; familles trend +0.7, macro -0.2, regime +0.1, value +1.0, house +0.5 → **positive** (accord 80 %) ; vues publiées +0.5 (1) ; poids +6,0 % (+6,0 % vs 60/40).
 - US equal-weight S&P 500 : 1 mois -6,2 %, 12 mois +8,8 %, -7 % du plus haut, vol 16 % ; familles trend +0.6, macro +0.3, regime +0.2, value +0.5 → **positive** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
-- US equities (S&P 500) : 1 mois -8,7 %, 12 mois +2,2 %, -12 % du plus haut, vol 21 % ; familles trend +0.1, macro +0.3, regime +0.1, value -0.8, house +0.5, committee +0.2 → **positive** (accord 83 %) ; vues publiées +0.5 (8) ; poids +21,3 % (-17,1 % vs 60/40).
+- US equities (S&P 500) : 1 mois -8,7 %, 12 mois +2,2 %, -12 % du plus haut, vol 21 % ; familles trend +0.1, macro +0.3, regime +0.1, value -0.8, house +0.5, committee +0.2 → **positive** (accord 83 %) ; vues publiées +0.5 (8) ; poids +21,2 % (-17,2 % vs 60/40).
 - US quality factor : 1 mois -9,2 %, 12 mois +2,8 %, -11 % du plus haut, vol 18 % ; familles trend +0.3, macro -0.1, regime +0.3, value -0.5, house +1.0 → **positive** (accord 60 %) ; vues publiées +1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - US minimum volatility factor : 1 mois -5,9 %, 12 mois +4,9 %, -6 % du plus haut, vol 14 % ; familles trend +0.4, macro -0.1, regime +0.3, value +1.0 → **positive** (accord 75 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - US utilities sector : 1 mois -4,9 %, 12 mois -0,3 %, -10 % du plus haut, vol 16 % ; familles trend +0.2, macro -0.3, regime +0.1, value +0.6 → **positive** (accord 75 %) ; poids +0,0 % (+0,0 % vs 60/40).
@@ -48,7 +48,7 @@
 | MTUM | US momentum factor | -7.9% | -18.2% | +1.5% | -27.3% | +37.9% | +1.2 | negative | +50.0% |  | 0 | +0.0% | +0.0% | +10% | -1.52 | +80% | +1.31 | +0.84 | +0.03 |
 | XLV | US health-care sector | -6.9% | +4.6% | +14.6% | -7.3% | +19.7% | +0.9 | positive | +80.0% | +0.5 | 1 | +6.0% | +6.0% | +25% | -2.06 | +97% | +0.42 | +0.44 | -0.06 |
 | RSP | US equal-weight S&P 500 | -6.2% | -2.4% | +8.8% | -7.1% | +15.9% | +0.9 | positive | +100.0% |  | 0 | +0.0% | +0.0% | +16% | -2.23 | +90% | +0.75 | +0.86 | -0.03 |
-| SPY | US equities (S&P 500) | -8.7% | -9.5% | +2.2% | -11.6% | +21.0% | +0.6 | positive | +83.3% | +0.5 | 8 | +21.3% | -17.1% | +12% | -2.71 | +86% |  |  |  |
+| SPY | US equities (S&P 500) | -8.7% | -9.5% | +2.2% | -11.6% | +21.0% | +0.6 | positive | +83.3% | +0.5 | 8 | +21.2% | -17.2% | +12% | -2.71 | +86% |  |  |  |
 | QUAL | US quality factor | -9.2% | -7.1% | +2.8% | -10.7% | +18.3% | +0.6 | positive | +60.0% | +1.0 | 1 | +0.0% | +0.0% | +13% | -3.01 | +86% | +0.90 | +0.96 | -0.02 |
 | USMV | US minimum volatility factor | -5.9% | -0.9% | +4.9% | -6.3% | +13.6% | +0.5 | positive | +75.0% |  | 0 | +0.0% | +0.0% | +12% | -2.95 | +93% | +0.47 | +0.71 | +0.08 |
 | XLU | US utilities sector | -4.9% | +1.2% | -0.3% | -10.4% | +16.1% | +0.5 | positive | +75.0% |  | 0 | +0.0% | +0.0% | +6% | -1.48 | +79% | +0.31 | +0.31 | +0.01 |
