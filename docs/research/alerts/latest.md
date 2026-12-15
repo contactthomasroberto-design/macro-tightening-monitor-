@@ -8,4 +8,7 @@ Aucun mouvement inhabituel.
 
 ## Instruments du scanner (|z| ≥ 2,5 sur le jour, volatilité 3 mois)
 
-Aucun.
+| Instrument | Classe | Statut | Jour | z |
+|---|---|---|---|---|
+| EWY | Actions émergentes | détenu | -13,5 % | **-3,2** |
+| TUR | Actions émergentes | hors univers | -5,3 % | **-2,8** |

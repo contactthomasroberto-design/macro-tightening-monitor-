@@ -21,18 +21,18 @@
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| FXA | Devises | hors univers | -1,0 % | -5,0 % | -2,0 % | -1,40 |
-| CWB | Crédit | hors univers | -0,7 % | -4,5 % | +0,6 % | -0,97 |
+| FXA | Devises | hors univers | -0,2 % | -4,8 % | -2,2 % | -1,36 |
 | FXF | Devises | univers | -0,4 % | -3,7 % | -9,1 % | -1,33 |
-| PFF | Crédit | hors univers | -0,4 % | -3,2 % | -8,4 % | -1,40 |
+| CWB | Crédit | hors univers | +0,5 % | -3,4 % | +1,1 % | -0,82 |
 | FXB | Devises | hors univers | -0,5 % | -2,8 % | -2,8 % | -1,01 |
-| FXE | Devises | univers | -0,3 % | -2,8 % | -7,8 % | -1,52 |
-| BNDX | Obligations d'État | hors univers | +0,2 % | +1,9 % | +2,2 % | +1,42 |
-| MBB | Crédit | hors univers | +0,3 % | +2,0 % | +0,5 % | +0,71 |
-| IEF | Obligations d'État | univers | +0,3 % | +2,4 % | -0,7 % | +0,69 |
-| UUP | Devises | détenu | +0,4 % | +3,0 % | +12,1 % | +1,93 |
-| TLT | Obligations d'État | univers | +0,7 % | +3,7 % | -1,4 % | +0,47 |
-| EDV | Obligations d'État | hors univers | +1,2 % | +5,8 % | -2,9 % | +0,46 |
+| FXE | Devises | univers | +0,0 % | -2,4 % | -7,8 % | -1,41 |
+| UDN | Devises | hors univers | +0,0 % | -2,4 % | -6,0 % | -1,24 |
+| BNDX | Obligations d'État | hors univers | -0,1 % | +2,0 % | +2,1 % | +1,39 |
+| MBB | Crédit | hors univers | -0,1 % | +2,0 % | +0,4 % | +0,71 |
+| IEF | Obligations d'État | univers | -0,1 % | +2,4 % | -0,8 % | +0,71 |
+| UUP | Devises | détenu | +0,0 % | +2,7 % | +12,1 % | +1,81 |
+| TLT | Obligations d'État | univers | -0,3 % | +3,8 % | -1,8 % | +0,46 |
+| EDV | Obligations d'État | hors univers | -0,6 % | +5,9 % | -3,4 % | +0,44 |
 
 ## Extraits du bulletin macro
 
@@ -40,8 +40,8 @@
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Fed, borne haute | 4,25 | 14/12 | +0 pb | +25 pb | +25 pb |
-| SOFR | 4,13 | 11/12 | -2 pb | +22 pb | +24 pb |
+| Fed, borne haute | 4,25 | 15/12 | +0 pb | +0 pb | +25 pb |
+| SOFR | 4,14 | 14/12 | +1 pb | +23 pb | +24 pb |
 | Treasury 2 ans | 4,74 | 11/12 | -4 pb | -5 pb | +1 pb |
 | Treasury 10 ans | 4,88 | 11/12 | -5 pb | -13 pb | -10 pb |
 | Treasury 30 ans | 5,26 | 11/12 | -4 pb | -11 pb | -9 pb |
@@ -62,9 +62,9 @@
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,99 | 11/12 | +2 pb | +5 pb | +10 pb |
 | Spread haut rendement (OAS) | 3,80 | 11/12 | +4 pb | +25 pb | +60 pb |
-| VIX | 23,43 | 15/12 | -1,18 pt | +1,60 pt | +0,52 pt |
+| VIX | 23,61 | 15/12 | -1,00 pt | +1,78 pt | +0,70 pt |
 | VIX 3 mois | 24,22 | 11/12 | -1,61 pt | +1,68 pt | +4,98 pt |
-| MOVE (volatilité des taux) | 92,36 | 14/12 | +4,77 pt | -1,89 pt | -6,07 pt |
+| MOVE (volatilité des taux) | 92,33 | 15/12 | -0,03 pt | -1,18 pt | -6,46 pt |
 | Conditions financières (Chicago Fed) | -0,42 | 04/12 | +0,00 pt | +0,03 pt | +0,10 pt |
 | Stress financier (St. Louis Fed) | -0,45 | 04/12 | -0,31 pt | +0,07 pt | +0,43 pt |
 
@@ -72,11 +72,11 @@
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,03 | 15/12 | +0,1 % | +1,2 % | +2,5 % |
+| Dollar (DXY) | 106,02 | 15/12 | +0,1 % | +1,2 % | +2,5 % |
 | EUR/USD | 1,07 | 15/12 | -0,4 % | -1,2 % | -2,6 % |
-| USD/JPY | 162,06 | 15/12 | +0,4 % | +1,1 % | +1,4 % |
-| Brent | 82,91 | 15/12 | -2,2 % | -8,6 % | -13,5 % |
-| Or | 3730,90 | 15/12 | +1,1 % | -1,7 % | -4,0 % |
+| USD/JPY | 162,02 | 15/12 | +0,4 % | +1,1 % | +1,4 % |
+| Brent | 82,51 | 15/12 | -2,7 % | -9,1 % | -13,9 % |
+| Or | 3701,10 | 15/12 | +0,3 % | -2,5 % | -4,8 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -99,8 +99,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,09 | 14/12/2026 | 28 | -0,4 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,79 | 11/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 23,43 | 15/12/2026 | 78 | +0,4 | 9,14 / 82,69 | 2006 |
-| MOVE | 92,36 | 14/12/2026 | 65 | +0,2 | 36,62 / 264,60 | 2006 |
+| VIX | 23,61 | 15/12/2026 | 78 | +0,4 | 9,14 / 82,69 | 2006 |
+| MOVE | 92,33 | 15/12/2026 | 65 | +0,2 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

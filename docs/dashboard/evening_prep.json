@@ -1,6 +1,23 @@
 {
  "date": "2026-12-15",
- "alerts": [],
+ "alerts": [
+  {
+   "id": "EWY",
+   "label": "EWY (Actions émergentes)",
+   "date": "2026-12-15",
+   "change": -0.13487,
+   "pct": true,
+   "z": -3.1855776398096802
+  },
+  {
+   "id": "TUR",
+   "label": "TUR (Actions émergentes)",
+   "date": "2026-12-15",
+   "change": -0.05346,
+   "pct": true,
+   "z": -2.7940973579727983
+  }
+ ],
  "analogs": [
   {
    "date": "2006-06-01",
