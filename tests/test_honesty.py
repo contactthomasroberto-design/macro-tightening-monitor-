@@ -150,3 +150,34 @@ def test_a_tilt_the_views_explain_only_in_part_says_so():
     }
     s = ex.sentence(row)
     assert "Porté par : valeur 60 %, tendance 40 %." in s and "qu'une partie de l'écart" in s
+
+
+def test_survivorship_free_universe_drops_the_owner_picks():
+    cfg = pf.load_config()
+    clean = pf.survivorship_free(cfg)
+    assert not set(pf.OWNER_PICKS) & set(clean["universe"])
+    assert clean["sleeves"]["semis"]["min"] == 0.0 and clean["universe"]["SOXX"]["min"] == 0.0
+    assert set(pf.OWNER_PICKS) <= set(cfg["universe"])  # the live config is untouched
+
+
+def test_house_views_are_reading_not_a_signal_family():
+    assert float(pf.load_config()["model"]["confidence"]["house"]) == 0.0
+
+
+def test_live_book_against_the_backtest_rebases_on_the_first_week():
+    import sys
+    from pathlib import Path
+
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+    import export_dashboard as ed
+
+    days = pd.bdate_range("2026-11-20", "2026-12-11")
+    nav = pd.Series(np.linspace(1.0, 1.03, len(days)), index=days)
+    weeks = pd.date_range("2026-11-13", "2026-12-11", freq="W-FRI")
+    rets = pd.Series(0.01, index=weeks)
+    b = {"paper_nav": nav, "backtests": {"full model": {"returns": rets}}, "benchmark": rets / 2}
+    out = ed.live_vs_backtest(b)
+    assert out.iloc[0][["paper book", "backtested model", "benchmark 60/40"]].tolist() == [1.0, 1.0, 1.0]
+    assert abs(out.iloc[-1]["backtested model"] - 1.01**3) < 1e-9  # three weeks after the start
+    assert abs(out.iloc[-1]["gap"] - (1.03 - 1.01**3)) < 1e-6
+    assert ed.live_vs_backtest({"paper_nav": nav.iloc[:1]}).empty

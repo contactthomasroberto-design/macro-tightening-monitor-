@@ -1513,6 +1513,23 @@ def hierarchical_risk_parity(cov: pd.DataFrame) -> pd.Series:
     return pd.Series(w / w.sum(), index=cov.index)
 
 
+OWNER_PICKS = ("HYNIX", "SAMSUNG", "MU", "TSM", "NVDA", "ASML")  # chosen by the owner in 2026
+
+
+def survivorship_free(cfg: dict) -> dict:
+    """The universe without the names the owner picked in 2026 (research log H39): semiconductors through
+    SOXX only, no semiconductor floor. A backtest from 2005 holding stocks chosen in 2026 knows they rose."""
+    import copy
+
+    clean = copy.deepcopy(cfg)
+    for a in OWNER_PICKS:
+        clean["universe"].pop(a, None)
+    clean.setdefault("sleeves", {}).setdefault("semis", {})["min"] = 0.0
+    if "SOXX" in clean["universe"]:
+        clean["universe"]["SOXX"]["min"] = 0.0
+    return clean
+
+
 ALTERNATIVES = {
     "equal weight": lambda cov: pd.Series(1 / len(cov), index=cov.index),
     "minimum variance": min_variance,

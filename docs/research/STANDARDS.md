@@ -65,7 +65,7 @@ La longueur ne remplace pas la matière : chaque paragraphe apporte un fait, un 
    10 ans, à la date du pari) : l'écart entre la probabilité de l'analyste et la naïve est sa vraie opinion. Un
    « S&P au-dessus de −3 % » à 70 % est baissier si l'histoire dit 80 %.
 11. **Vues publiées** (bloc YAML `views:`) : seulement des positions explicites d'institutions identifiables,
-    datées de moins de 30 jours, avec le lien.
+    datées de moins de 30 jours, avec le lien. Elles servent au raisonnement (champ `houses` des propositions) ; depuis le 15/12/2026 elles ne sont plus une famille de signaux du modèle.
 12. **Sources** : la liste des liens datés.
 
 ## Lectures obligatoires avant le comité (calculées par GitHub, sans IA)

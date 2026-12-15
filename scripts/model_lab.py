@@ -132,11 +132,18 @@ def main() -> int:
     runs["H62 tendance seule"] = pf.backtest(inp, cfg, families=("trend",))["returns"]
     runs["H62 tendance + macro"] = pf.backtest(inp, cfg, families=("trend", "macro"))["returns"]
     runs["H62 parité de risque (ERC)"] = pf.backtest_rule(inp, cfg, pf.equal_risk_contribution)
-    # H63: leave one family out (the views and covariances are cached, only the optimiser runs again)
+    # the same models without the owner's 2026 picks (H39): the honest comparison, shown first on the site
+    clean = pf.survivorship_free(cfg)
+    runs["Sans sélection : modèle complet"] = pf.backtest(inp, clean)["returns"]
+    runs["Sans sélection : tendance seule"] = pf.backtest(inp, clean, families=("trend",))["returns"]
+    runs["Sans sélection : tendance + macro"] = pf.backtest(inp, clean, families=("trend", "macro"))[
+        "returns"
+    ]
+    # H63: leave one family out, on the universe without the owner's picks
     conf = cfg["model"]["confidence"]
     used = [f for f in pf.FAMILIES if float(conf.get(f, 0.0)) > 0]
     for fam in [f for f in pf.IC_FAMILIES if f in used]:
-        runs[f"H63 sans {fam}"] = pf.backtest(inp, cfg, families=tuple(f for f in pf.FAMILIES if f != fam))[
+        runs[f"H63 sans {fam}"] = pf.backtest(inp, clean, families=tuple(f for f in pf.FAMILIES if f != fam))[
             "returns"
         ]
     common = runs["Modèle actuel"].index
@@ -168,14 +175,15 @@ def main() -> int:
     winners = [c for c in reduced if g(c, full) >= g(base, full) - 0.03 and g(c, rec) >= g(base, rec)]
     h62 = bool(winners)
     loo = [c for c in table.columns if c.startswith("H63 sans ")]
-    cut = [c[len("H63 sans ") :] for c in loo if g(c, full) >= g(base, full) and g(c, rec) >= g(base, rec)]
+    b63 = "Sans sélection : modèle complet"
+    cut = [c[len("H63 sans ") :] for c in loo if g(c, full) >= g(b63, full) and g(c, rec) >= g(b63, rec)]
     ablation = pd.DataFrame(
         {
             "family": [c[len("H63 sans ") :] for c in loo],
-            "d_sharpe": [g(c, full) - g(base, full) for c in loo],
-            "d_sharpe_recent": [g(c, rec) - g(base, rec) for c in loo],
-            "d_max_drawdown": [g(c, "max drawdown") - g(base, "max drawdown") for c in loo],
-            "d_2022": [g(c, "2022") - g(base, "2022") for c in loo],
+            "d_sharpe": [g(c, full) - g(b63, full) for c in loo],
+            "d_sharpe_recent": [g(c, rec) - g(b63, rec) for c in loo],
+            "d_max_drawdown": [g(c, "max drawdown") - g(b63, "max drawdown") for c in loo],
+            "d_2022": [g(c, "2022") - g(b63, "2022") for c in loo],
         }
     )
     ablation["verdict"] = ["à couper" if f in cut else "garde sa place" for f in ablation["family"]]
@@ -216,7 +224,12 @@ def main() -> int:
         f"- **H63** (une famille dont le retrait ne dégrade ni le Sharpe 2005-2026 ni celui depuis {RECENT[:4]} "
         "n'a pas sa place) : "
         + (f"à couper : {', '.join(cut)}" if cut else "toutes les familles testées gardent leur place")
-        + f". Budget de complexité : {len(used)} familles actives pour un maximum de {budget or 'n.d.'}.",
+        + f". Budget de complexité : {len(used)} familles actives pour un maximum de {budget or 'n.d.'}. "
+        "Mesuré sans la sélection 2026 du propriétaire.",
+        f"- **Sans la sélection 2026 du propriétaire** (semi-conducteurs par SOXX seul) : Sharpe {g(b63, full):.2f} "
+        f"contre {g(base, full):.2f} avec la sélection et {g('60/40', full):.2f} pour le 60/40 ; depuis {RECENT[:4]} "
+        f"{g(b63, rec):.2f} contre {g(base, rec):.2f} et {g('60/40', rec):.2f}. C'est la comparaison honnête : "
+        "un backtest qui tient depuis 2005 des titres choisis en 2026 sait déjà qu'ils ont monté.",
         "",
         "## 1. Bulletin des familles de signaux",
         "",
@@ -267,6 +280,7 @@ def main() -> int:
                 "H62": h62,
                 "H62_winners": winners,
                 "H63_cut": cut,
+                "clean_model": "Sans sélection : modèle complet",
                 "families_active": used,
                 "families_budget": budget,
                 "scorecard": card.round(4).reset_index().to_dict("records"),
