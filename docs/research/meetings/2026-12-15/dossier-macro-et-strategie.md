@@ -20,7 +20,7 @@
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent (premier bulletin : l'état des séries est enregistré).
+Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -63,7 +63,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,09 | 14/12/2026 | 28 | -0,4 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,79 | 11/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 23,25 | 11/12/2026 | 77 | +0,4 | 9,14 / 82,69 | 2006 |
+| VIX | 23,67 | 15/12/2026 | 78 | +0,5 | 9,14 / 82,69 | 2006 |
+| MOVE | 92,36 | 14/12/2026 | 65 | +0,2 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
@@ -153,7 +154,38 @@ Sources : BNS (data.snb.ch), Banque d'Angleterre (base IADB).
 | Brésil | 102,10 | 11/2026 | -0,09 | -0,27 |
 | Corée | 101,28 | 11/2026 | -0,31 | -0,89 |
 
-## 7. Prochaines publications estimées (10 jours)
+## 7. Calendrier officiel des publications (FRED, 14 jours)
+
+| Date | Publication |
+|---|---|
+| Tue 15/12 | Fed (communiqué du FOMC) |
+| Tue 15/12 | Prix à la production (PPI) |
+| Wed 16/12 | Fed (communiqué du FOMC) |
+| Wed 16/12 | Production industrielle |
+| Wed 16/12 | Ventes au détail |
+| Thu 17/12 | Fed (communiqué du FOMC) |
+| Thu 17/12 | Inscriptions au chômage |
+| Thu 17/12 | Mises en chantier |
+| Fri 18/12 | Fed (communiqué du FOMC) |
+| Fri 18/12 | Sentiment des consommateurs (Michigan) |
+| Sat 19/12 | Fed (communiqué du FOMC) |
+| Sun 20/12 | Fed (communiqué du FOMC) |
+| Mon 21/12 | Fed (communiqué du FOMC) |
+| Tue 22/12 | Fed (communiqué du FOMC) |
+| Wed 23/12 | Commandes de biens durables |
+| Wed 23/12 | Fed (communiqué du FOMC) |
+| Wed 23/12 | Mises en chantier |
+| Wed 23/12 | PIB |
+| Wed 23/12 | Revenus et dépenses des ménages (PCE) |
+| Thu 24/12 | Fed (communiqué du FOMC) |
+| Thu 24/12 | Inscriptions au chômage |
+| Fri 25/12 | Fed (communiqué du FOMC) |
+| Sat 26/12 | Fed (communiqué du FOMC) |
+| Sun 27/12 | Fed (communiqué du FOMC) |
+| Mon 28/12 | Fed (communiqué du FOMC) |
+| Tue 29/12 | Fed (communiqué du FOMC) |
+
+## 8. Prochaines publications estimées (10 jours)
 
 Estimation à partir de la dernière période publiée et du délai habituel de chaque série : ce n'est pas un calendrier officiel.
 

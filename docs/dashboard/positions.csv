@@ -1,26 +1,26 @@
 asset,name,sleeve,target,current,trade,in_house,d1,ytd,price_date
-AGG,US aggregate bonds,bond,0.29037,0.29107,-0.0007,False,0.002391,0.00214,2026-12-14
-SPY,US equities (S&P 500),equity,0.20377,0.24065,-0.03688,False,-0.011144,0.030733,2026-12-14
+AGG,US aggregate bonds,bond,0.29039,0.29108,-0.00069,False,0.002391,0.00214,2026-12-14
+SPY,US equities (S&P 500),equity,0.20378,0.24066,-0.03689,False,-0.011144,0.030733,2026-12-14
 UUP,US dollar index (long),fx,0.07981,0.0758,0.00401,False,0.004309,0.120977,2026-12-14
-VGK,European equities,equity,0.06063,0.06882,-0.00819,False,-0.008914,0.018212,2026-12-14
+VGK,European equities,equity,0.0606,0.06883,-0.00823,False,-0.008914,0.018212,2026-12-14
 XLV,US health-care sector,sector,0.05993,0.06008,-0.00014,False,-0.005907,0.166744,2026-12-14
-XLE,US energy sector,sector,0.05369,0.05382,-0.00013,False,-0.009181,0.329345,2026-12-14
-SHY,US Treasuries 1-3y,bond,0.04334,0.0,0.04334,False,0.000246,0.016189,2026-12-14
-BNO,Brent crude oil,real,0.03995,0.04005,-0.0001,False,0.000721,0.959393,2026-12-14
-EEM,Emerging-market equities (broad),equity,0.03383,0.04178,-0.00796,False,-0.01466,0.037351,2026-12-14
+XLE,US energy sector,sector,0.0537,0.05383,-0.00013,False,-0.009181,0.329345,2026-12-14
+SHY,US Treasuries 1-3y,bond,0.04333,0.0,0.04333,False,0.000246,0.016189,2026-12-14
+BNO,Brent crude oil,real,0.03996,0.04005,-0.0001,False,0.000721,0.959393,2026-12-14
+EEM,Emerging-market equities (broad),equity,0.03384,0.04178,-0.00794,False,-0.01466,0.037351,2026-12-14
 EWJ,Japanese equities,equity,0.03382,0.0339,-8e-05,False,-0.009974,0.075418,2026-12-14
-MU,Micron Technology,semis,0.03025,0.03032,-7e-05,False,-0.022597,1.59343,2026-12-14
+MU,Micron Technology,semis,0.03025,0.03032,-7e-05,False,-0.022597,1.593431,2026-12-14
 SLV,Silver,real,-0.02997,-0.03004,7e-05,False,-0.039929,-0.414002,2026-12-14
 VNQ,US real estate (REITs),real,0.02867,0.02874,-7e-05,False,-0.000422,0.102009,2026-12-14
 NVDA,NVIDIA,semis,-0.02442,-0.02448,6e-05,False,-0.030659,-0.334545,2026-12-14
-SAMSUNG,Samsung Electronics,semis,0.01628,0.01632,-4e-05,False,-0.034184,0.564202,2026-12-15
-HYNIX,SK Hynix,semis,0.01509,0.01512,-4e-05,False,-0.042648,0.939979,2026-12-15
-EWT,Taiwanese equities,equity,0.01301,0.01305,-3e-05,False,-0.02209,0.26822,2026-12-14
+SAMSUNG,Samsung Electronics,semis,0.01627,0.01631,-4e-05,False,-0.035299,0.562395,2026-12-15
+HYNIX,SK Hynix,semis,0.01507,0.01511,-4e-05,False,-0.043754,0.937738,2026-12-15
+EWT,Taiwanese equities,equity,0.01302,0.01305,-3e-05,False,-0.02209,0.26822,2026-12-14
 INDA,Indian equities,equity,0.01183,0.01186,-3e-05,False,-0.000188,-0.013876,2026-12-14
 EWY,Korean equities,equity,0.00914,0.00916,-2e-05,False,-0.020507,0.434581,2026-12-14
 TSM,TSMC (ADR),semis,0.0072,0.00722,-2e-05,False,-0.023476,0.075243,2026-12-14
-VIXM,"Long volatility (mid-term VIX futures, VIXM)",alt,0.00707,0.0,0.00707,False,0.016926,-0.036018,2026-12-14
+VIXM,"Long volatility (mid-term VIX futures, VIXM)",alt,0.00708,0.0,0.00708,False,0.016926,-0.036018,2026-12-14
 EWZ,Brazilian equities,equity,0.0064,0.00642,-2e-05,False,-0.013558,-0.052125,2026-12-14
-ASML,ASML,semis,0.00429,0.00431,-1e-05,False,-0.031635,0.195824,2026-12-14
+ASML,ASML,semis,0.0043,0.00431,-1e-05,False,-0.031635,0.195824,2026-12-14
 KMLM,Managed futures (KFA Mount Lucas),alt,0.00301,0.00302,-1e-05,False,0.008371,0.114065,2026-12-14
 CPER,Copper,real,0.003,0.003,-1e-05,False,-0.031394,-0.099828,2026-12-14
