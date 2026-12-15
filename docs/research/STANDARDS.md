@@ -67,6 +67,26 @@ La longueur ne remplace pas la matière : chaque paragraphe apporte un fait, un 
   propriétaire : elle n'entre dans le modèle qu'après un test walk-forward du laboratoire quant et sa décision.
   Le comité ne change jamais lui-même les paramètres du modèle.
 
+## Réunions de desk (19h, avant le comité)
+GitHub prépare l'après-midi, sans IA : un dossier par desk (`docs/research/meetings/<date>/dossier-<desk>.md`),
+les mouvements inhabituels du jour (`docs/research/alerts/latest.md`), les dates comparables
+(`docs/research/analogs/latest.md`), les fiches des paris à échéance sous 3 jours
+(`docs/research/postmortems/upcoming/`) et le bloc automatique de la mémoire de chaque analyste
+(`docs/research/memory/<agent>.md`).
+
+- **Qui se réunit** : seuls les desks dont au moins un membre est à l'ordre du jour du soir
+  (`archive/agenda.json`), plus tout desk concerné par un mouvement inhabituel ou un pari à échéance.
+- **Déroulé, court** : chaque membre lit son dossier et sa mémoire puis écrit une position de 250 à 400 mots
+  (2 recherches web au plus, sources de moins de 72 h) ; un seul tour de critique croisée (150 mots au plus
+  par membre) ; le responsable du desk écrit la synthèse pour le CIO, 400 à 700 mots :
+  accords, désaccords, propositions au format standard (bloc `proposals:`), fiches de paris complétées.
+  Un desk sans rien de neuf écrit une synthèse de 5 lignes.
+- **Où** : procès-verbal `docs/research/meetings/<date>/pv-<desk>.md`, synthèse `synthese-<desk>.md`.
+- **Mémoire** : chaque membre met à jour ses sections (thèses ouvertes, erreurs et leçons) sans toucher au
+  bloc automatique.
+- **Le comité du soir** part des synthèses : il ne relance pas de notes d'analystes, il arbitre, désigne
+  l'avocat du diable et enregistre les décisions.
+
 ## Stratégies et véhicules disponibles
 Le livre peut tenir, en plus des marchés directionnels :
 - **TREND**, le CTA maison (global trend, 17 marchés, cible de volatilité 10 %) et les fonds de managed futures

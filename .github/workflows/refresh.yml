@@ -82,6 +82,9 @@ jobs:
       - name: Macro bulletin (new releases, rates, credit, FX, scanner; computed, no AI tokens)
         continue-on-error: true
         run: python scripts/macro_briefing.py
+      - name: Evening preparation (unusual moves, comparable dates, bets due, analyst memory, desk dossiers; no AI tokens)
+        continue-on-error: true
+        run: python scripts/evening_prep.py
       - name: Health check (automatic bug detection; opens an issue per new failure)
         continue-on-error: true
         env:
@@ -120,7 +123,7 @@ jobs:
           git config user.name "macro-monitor-bot"
           git config user.email "actions@users.noreply.github.com"
           git add archive/forecasts.csv README.md docs/figures snapshot/live
-          for f in archive/forecast_book.csv archive/signposts_state.json archive/portfolio_book.csv archive/portfolio_daily docs/reports/daily archive/decisions.csv archive/process_alerts.json docs/research/postmortems docs/research/desk archive/desk_log.csv docs/research/agenda.md archive/agenda.json archive/agenda_log.csv archive/strategy_metrics.csv docs/factsheets archive/health.json docs/engineering docs/dashboard docs/research/scanner docs/research/macro archive/macro_brief_state.json archive/extra; do
+          for f in archive/forecast_book.csv archive/signposts_state.json archive/portfolio_book.csv archive/portfolio_daily docs/reports/daily archive/decisions.csv archive/process_alerts.json docs/research/postmortems docs/research/desk archive/desk_log.csv docs/research/agenda.md archive/agenda.json archive/agenda_log.csv archive/strategy_metrics.csv docs/factsheets archive/health.json docs/engineering docs/dashboard docs/research/scanner docs/research/macro archive/macro_brief_state.json archive/extra docs/research/alerts docs/research/analogs docs/research/memory docs/research/meetings; do
             if [ -e "$f" ]; then git add "$f"; fi
           done
           if ! git diff --cached --quiet; then
