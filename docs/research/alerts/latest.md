@@ -10,9 +10,10 @@ Aucun mouvement inhabituel.
 
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
-| REM | Immobilier | hors univers | -6,1 % | **-3,5** |
-| EWY | Actions émergentes | détenu | -14,3 % | **-3,3** |
-| KSA | Actions émergentes | hors univers | -2,9 % | **-3,2** |
-| EWS | Actions monde | hors univers | -3,2 % | **-3,0** |
-| TUR | Actions émergentes | hors univers | -5,1 % | **-2,7** |
-| EWT | Actions émergentes | détenu | -11,4 % | **-2,6** |
+| REM | Immobilier | hors univers | -7,2 % | **-4,0** |
+| KSA | Actions émergentes | hors univers | -3,2 % | **-3,4** |
+| EWY | Actions émergentes | détenu | -14,4 % | **-3,4** |
+| EWS | Actions monde | hors univers | -3,4 % | **-3,1** |
+| IGF | Thématiques | univers | -2,4 % | **-2,8** |
+| TUR | Actions émergentes | hors univers | -5,3 % | **-2,8** |
+| EWT | Actions émergentes | détenu | -12,0 % | **-2,7** |

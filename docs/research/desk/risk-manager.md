@@ -1,10 +1,10 @@
 # Risque du livre (calcul GitHub)
 
-*`risk-manager` — 15/12/2026 18:48 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`risk-manager` — 15/12/2026 21:58 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Volatilité ex ante +8,1 % (60/40 +9,0 %), tracking error +4,7 %.
 
 - Volatilité ex ante +8,1 % (60/40 +9,0 %), tracking error +4,7 %.
 - VaR 95 % à 1 semaine +1,6 %, expected shortfall +2,8 %.
 - Plus grosses contributions au risque : US equities (S&P 500) +33 %, Micron Technology +16 %, European equities +9 %, SK Hynix +7 %, US energy sector +7 %.
-- Drawdown du carnet papier +4,0 % ; overlay niveau 0.
+- Drawdown du carnet papier +4,4 % ; overlay niveau 0.
