@@ -329,8 +329,10 @@
   function step(t) {
     const dt = Math.min(64, t - S.last); S.last = t;
     if ((F().view || '') !== 'flux' || !nodes.room || !S.all) return;
+    // The OS "reduce motion" setting (often off-by-default animations on Windows PCs) used to freeze
+    // the whole flow; the real events keep moving, only the decorative drift is dropped.
     const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (S.playing && !reduce) {
+    if (S.playing) {
       if (S.mode === 'replay' && S.events.length) {
         S.now += dt * S.speed * 1000 / 1000 * 1;
         while (S.idx < S.events.length && +S.events[S.idx].t <= S.now) queue.push(S.events[S.idx++]);
@@ -346,7 +348,7 @@
         if (fresh.length) { S.lastLiveTs = Math.max(...fresh.map((e) => +e.t)); queue.push(...fresh); }
       }
       drain(dt);
-      ambient(dt);
+      if (!reduce) ambient(dt);
     }
     drawStatic(t); drawPackets(S.playing ? dt : 0);
   }
