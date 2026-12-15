@@ -33,3 +33,4 @@ test de non-régression. La détection automatique tourne à chaque rafraîchiss
 | rates-credit-analyst | IC 13 semaines de carry à +0,308 contre +0,077 sur 52 semaines | Vérifier le nombre de semaines et les valeurs extrêmes |
 | volatility-tail-strategist | VIX du desk à la clôture du 11/12, S&P 500 du desk à une autre date | Aligner les dates du desk ; afficher la date de chaque série |
 | financials-analyst | Desk : « −0.0 pt/an » pour LQD | Arrondi signé |
+| desk (réunions du 15/12) | Scanner : EWY −13,9 % et EWT −11,0 % le 15/12 (cours Yahoo en séance), alors que SK Hynix −3,0 %, Samsung −2,2 % et USD/KRW +1,2 % le même jour ; volatilité annuelle affichée 67-69 % | Probable cotation en séance aberrante ; ne pas traiter comme un mouvement réel tant que la clôture ne le confirme pas ; filtrer les variations du scanner contre une seconde source |
