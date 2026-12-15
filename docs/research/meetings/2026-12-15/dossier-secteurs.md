@@ -20,24 +20,24 @@
 - `metals-analyst` · échéance 2027-01-15 · p=0.55 · contre · CPER finit positif au 15/01 (rebond après z −2,3). Invalidation : CPER sous 29,5 $ ou SPY sous 660 $.
 - `financials-analyst` · échéance 2027-01-22 · p=0.42 · contre · XLF gagne plus de 2 % d'ici le 22/01 (rebond après z −2,3, allègement du capital bancaire). Invalidation : XLF sous 50,50 $ ou OAS HY au-dessus de 4,50 %.
 - `financials-analyst` · échéance 2027-01-22 · p=0.45 · contre · LQD finit négatif (rendement total) au 22/01. Invalidation : OAS IG sous 0,90 % avec un 10 ans sous 4,60 %, ou LQD au-dessus de 106,50 $.
-- `oil-gas-analyst` · échéance 2027-01-29 · p=0.40 · contre · BNO perd plus de 5 % d'ici fin janvier : la prime physique a disparu, l'excédent AIE arrive.
+- `oil-gas-analyst` · échéance 2027-01-29 · p=0.40 · du bon côté · BNO perd plus de 5 % d'ici fin janvier : la prime physique a disparu, l'excédent AIE arrive.
 
 ## Scanner : instruments du desk (classés par 1 mois)
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| XOP | Secteurs US | hors univers | -0,3 % | -16,0 % | +24,5 % | -0,84 |
-| KRE | Secteurs US | hors univers | +0,1 % | -15,3 % | -3,3 % | -1,12 |
-| COPX | Thématiques | hors univers | +0,6 % | -14,8 % | -17,6 % | -1,02 |
-| CPER | Matières premières | détenu | -0,5 % | -14,3 % | -10,4 % | -1,06 |
-| SMH | Secteurs US | hors univers | +1,3 % | -13,6 % | +16,7 % | -0,61 |
-| SLV | Matières premières | détenu | +1,7 % | -13,0 % | -40,4 % | -1,07 |
-| XLRE | Secteurs US | hors univers | +1,0 % | -0,9 % | +11,6 % | +0,32 |
-| SOYB | Matières premières | hors univers | -0,6 % | +0,1 % | +18,9 % | +0,04 |
-| XLC | Secteurs US | hors univers | +0,7 % | +0,8 % | -6,1 % | -0,14 |
-| ITA | Secteurs US | univers | +0,3 % | +2,1 % | +2,3 % | +0,25 |
-| IBB | Secteurs US | hors univers | -0,1 % | +2,3 % | +28,9 % | +0,78 |
-| UNG | Matières premières | hors univers | -0,0 % | +8,3 % | -10,3 % | +0,16 |
+| XOP | Secteurs US | hors univers | -1,3 % | -16,9 % | +23,3 % | -0,91 |
+| KRE | Secteurs US | hors univers | -1,0 % | -16,2 % | -4,3 % | -1,20 |
+| COPX | Thématiques | hors univers | +0,4 % | -15,0 % | -17,8 % | -1,03 |
+| SMH | Secteurs US | hors univers | -0,1 % | -14,8 % | +15,1 % | -0,67 |
+| CPER | Matières premières | détenu | +0,2 % | -13,7 % | -9,8 % | -1,01 |
+| USO | Matières premières | hors univers | -1,3 % | -12,2 % | +84,8 % | +0,06 |
+| XLRE | Secteurs US | hors univers | +0,5 % | -1,4 % | +11,0 % | +0,26 |
+| SOYB | Matières premières | hors univers | -0,8 % | -0,2 % | +18,6 % | +0,00 |
+| XLC | Secteurs US | hors univers | +0,1 % | +0,2 % | -6,6 % | -0,21 |
+| ITA | Secteurs US | univers | -0,2 % | +1,6 % | +1,8 % | +0,20 |
+| IBB | Secteurs US | hors univers | -0,4 % | +1,9 % | +28,4 % | +0,73 |
+| UNG | Matières premières | hors univers | -0,2 % | +8,2 % | -10,4 % | +0,15 |
 
 ## Extraits du bulletin macro
 
@@ -45,11 +45,11 @@
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,02 | 15/12 | +0,1 % | +1,2 % | +2,5 % |
-| EUR/USD | 1,07 | 15/12 | -0,4 % | -1,2 % | -2,6 % |
-| USD/JPY | 162,02 | 15/12 | +0,4 % | +1,1 % | +1,4 % |
-| Brent | 82,51 | 15/12 | -2,7 % | -9,1 % | -13,9 % |
-| Or | 3701,10 | 15/12 | +0,3 % | -2,5 % | -4,8 % |
+| Dollar (DXY) | 105,93 | 15/12 | +0,0 % | +1,1 % | +2,4 % |
+| EUR/USD | 1,07 | 15/12 | -0,4 % | -1,1 % | -2,5 % |
+| USD/JPY | 161,98 | 15/12 | +0,4 % | +1,0 % | +1,4 % |
+| Brent | 82,09 | 15/12 | -3,2 % | -9,5 % | -14,3 % |
+| Or | 3708,40 | 15/12 | +0,5 % | -2,3 % | -4,6 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

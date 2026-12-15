@@ -31,9 +31,9 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,99 | 11/12 | +2 pb | +5 pb | +10 pb |
 | Spread haut rendement (OAS) | 3,80 | 11/12 | +4 pb | +25 pb | +60 pb |
-| VIX | 23,61 | 15/12 | -1,00 pt | +1,78 pt | +0,70 pt |
-| VIX 3 mois | 24,22 | 11/12 | -1,61 pt | +1,68 pt | +4,98 pt |
-| MOVE (volatilité des taux) | 92,33 | 15/12 | -0,03 pt | -1,18 pt | -6,46 pt |
+| VIX | 25,21 | 15/12 | +0,60 pt | +3,38 pt | +2,30 pt |
+| VIX 3 mois | 25,06 | 14/12 | +0,84 pt | +1,26 pt | +5,00 pt |
+| MOVE (volatilité des taux) | 92,16 | 15/12 | -0,20 pt | -1,35 pt | -6,63 pt |
 | Conditions financières (Chicago Fed) | -0,42 | 04/12 | +0,00 pt | +0,03 pt | +0,10 pt |
 | Stress financier (St. Louis Fed) | -0,45 | 04/12 | -0,31 pt | +0,07 pt | +0,43 pt |
 
@@ -58,8 +58,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,09 | 14/12/2026 | 28 | -0,4 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,79 | 11/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 23,61 | 15/12/2026 | 78 | +0,4 | 9,14 / 82,69 | 2006 |
-| MOVE | 92,33 | 15/12/2026 | 65 | +0,2 | 36,62 / 264,60 | 2006 |
+| VIX | 25,21 | 15/12/2026 | 83 | +0,6 | 9,14 / 82,69 | 2006 |
+| MOVE | 92,16 | 15/12/2026 | 65 | +0,2 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

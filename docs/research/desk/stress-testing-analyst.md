@@ -1,17 +1,17 @@
 # Stress tests prospectifs et crises rejouées (calcul GitHub)
 
-*`stress-testing-analyst` — 15/12/2026 14:33 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`stress-testing-analyst` — 15/12/2026 15:57 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
-**En bref** : Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-13,8 %) ; 0 hors limite.
+**En bref** : Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-13,7 %) ; 0 hors limite.
 
-- Crise de crédit (2008 atténuée ; HY −20 %) : livre -13,8 % (dont couverture +3,3 %), 60/40 -20,8 % ; pertes : SPY -6.1%, VGK -2.3%, MU -1.9%.
-- Taux et actions ensemble (2022 rejoué ; 03/01-14/10/2022, corrélation actions-obligations positive) : livre -11,9 % (dont couverture +2,5 %), 60/40 -22,7 % ; pertes : SPY -4.9%, AGG -4.6%, VGK -2.0%.
-- Choc de taux (2022 ; 10 ans +150 pb) : livre -7,6 % (dont couverture +1,3 %), 60/40 -12,3 % ; pertes : SPY -3.1%, AGG -2.4%, MU -1.1%.
-- Krach IA / semis (2000, 2022 ; SOX −45 %) : livre -6,7 % (dont couverture +1,7 %), 60/40 -10,2 % ; pertes : SPY -3.7%, MU -1.4%, VGK -0.8%.
-- Stagflation (1970s compressée ; CPI 6 %, Fed en retard) : livre -6,3 % (dont couverture +2,0 %), 60/40 -11,8 % ; pertes : SPY -4.1%, AGG -1.5%, MU -1.2%.
-- Tension Chine-Taïwan (blocus, choc géopolitique) : livre -6,1 % (dont couverture +0,9 %), 60/40 -7,5 % ; pertes : SPY -2.4%, MU -1.3%, EEM -0.7%.
+- Crise de crédit (2008 atténuée ; HY −20 %) : livre -13,7 % (dont couverture +3,3 %), 60/40 -20,8 % ; pertes : SPY -6.1%, VGK -2.3%, MU -1.7%.
+- Taux et actions ensemble (2022 rejoué ; 03/01-14/10/2022, corrélation actions-obligations positive) : livre -11,9 % (dont couverture +2,5 %), 60/40 -22,7 % ; pertes : SPY -4.9%, AGG -4.7%, VGK -2.0%.
+- Choc de taux (2022 ; 10 ans +150 pb) : livre -7,5 % (dont couverture +1,3 %), 60/40 -12,3 % ; pertes : SPY -3.1%, AGG -2.4%, MU -1.0%.
+- Krach IA / semis (2000, 2022 ; SOX −45 %) : livre -6,7 % (dont couverture +1,7 %), 60/40 -10,2 % ; pertes : SPY -3.7%, MU -1.3%, VGK -0.8%.
+- Stagflation (1970s compressée ; CPI 6 %, Fed en retard) : livre -6,3 % (dont couverture +2,0 %), 60/40 -11,8 % ; pertes : SPY -4.1%, AGG -1.5%, MU -1.1%.
+- Tension Chine-Taïwan (blocus, choc géopolitique) : livre -6,0 % (dont couverture +0,9 %), 60/40 -7,5 % ; pertes : SPY -2.5%, MU -1.2%, EEM -0.7%.
 - Envolée du dollar (2014-15, DXY +12 %) : livre -4,2 % (dont couverture +0,5 %), 60/40 -8,7 % ; pertes : SPY -1.7%, VGK -1.2%, AGG -1.0%.
-- Retournement du cycle mémoire (2018-19 ; DRAM −50 %) : livre -4,0 % (dont couverture +0,0 %), 60/40 -2,6 % ; pertes : MU -1.2%, SPY -0.8%, HYNIX -0.6%.
-- Débouclage du carry yen (août 2024, ×1,5) : livre -3,8 % (dont couverture +0,4 %), 60/40 -3,9 % ; pertes : SPY -1.6%, MU -0.9%, EWJ -0.6%.
-- Choc pétrolier (Brent +50 %, 2022) : livre -2,3 % (dont couverture +0,7 %), 60/40 -7,9 % ; pertes : SPY -2.0%, AGG -1.2%, MU -0.7%.
+- Retournement du cycle mémoire (2018-19 ; DRAM −50 %) : livre -3,9 % (dont couverture +0,0 %), 60/40 -2,6 % ; pertes : MU -1.1%, SPY -0.9%, HYNIX -0.6%.
+- Débouclage du carry yen (août 2024, ×1,5) : livre -3,8 % (dont couverture +0,4 %), 60/40 -3,9 % ; pertes : SPY -1.6%, MU -0.8%, EWJ -0.6%.
+- Choc pétrolier (Brent +50 %, 2022) : livre -2,3 % (dont couverture +0,7 %), 60/40 -7,9 % ; pertes : SPY -2.0%, AGG -1.2%, VGK -0.6%.
 - Crises passées rejouées : le livre actuel fait pire que le 60/40 dans 4 sur 8 (2015 renminbi devaluation, 2020 Covid crash, 2023 regional banks, 2024 yen carry unwind).

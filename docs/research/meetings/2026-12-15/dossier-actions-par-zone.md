@@ -23,18 +23,18 @@
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| EWT | Actions émergentes | détenu | -10,5 % | -25,9 % | +13,5 % | -1,42 |
-| EWY | Actions émergentes | détenu | -13,5 % | -15,5 % | +24,1 % | -0,65 |
-| TUR | Actions émergentes | hors univers | -5,3 % | -14,8 % | -19,3 % | -1,52 |
-| EPOL | Actions émergentes | hors univers | -2,3 % | -12,6 % | +10,4 % | -0,71 |
-| EWW | Actions émergentes | hors univers | -2,2 % | -11,7 % | -0,4 % | -0,78 |
-| EWS | Actions monde | hors univers | -2,5 % | -11,7 % | -1,5 % | -1,52 |
-| MDY | Actions US | hors univers | +0,6 % | -4,3 % | +7,5 % | -0,28 |
-| KWEB | Actions émergentes | hors univers | +0,0 % | -4,0 % | -35,3 % | -0,68 |
-| EPHE | Actions émergentes | hors univers | -0,9 % | -3,3 % | -12,3 % | -0,79 |
-| ECH | Actions émergentes | hors univers | +0,0 % | -2,0 % | -12,4 % | -0,56 |
-| INDA | Actions émergentes | détenu | +0,1 % | +3,7 % | -1,3 % | +0,84 |
-| QAT | Actions émergentes | hors univers | +0,1 % | +4,4 % | +1,4 % | +0,72 |
+| EWT | Actions émergentes | détenu | -11,6 % | -26,8 % | +12,2 % | -1,48 |
+| EWY | Actions émergentes | détenu | -14,1 % | -16,1 % | +23,3 % | -0,68 |
+| TUR | Actions émergentes | hors univers | -5,1 % | -14,6 % | -19,2 % | -1,50 |
+| EPOL | Actions émergentes | hors univers | -2,7 % | -12,9 % | +10,0 % | -0,74 |
+| EWS | Actions monde | hors univers | -2,8 % | -11,9 % | -1,7 % | -1,56 |
+| EWW | Actions émergentes | hors univers | -2,1 % | -11,7 % | -0,3 % | -0,77 |
+| ARGT | Actions émergentes | hors univers | +1,9 % | -5,0 % | -23,1 % | -0,92 |
+| KWEB | Actions émergentes | hors univers | -0,5 % | -4,5 % | -35,7 % | -0,71 |
+| EPHE | Actions émergentes | hors univers | -0,1 % | -2,6 % | -12,4 % | -0,68 |
+| ECH | Actions émergentes | hors univers | +0,7 % | -1,4 % | -11,8 % | -0,51 |
+| INDA | Actions émergentes | détenu | -0,1 % | +3,5 % | -1,5 % | +0,82 |
+| QAT | Actions émergentes | hors univers | -0,2 % | +4,3 % | +1,1 % | +0,74 |
 
 ## Extraits du bulletin macro
 
@@ -45,7 +45,7 @@ Chaque publication mensuelle est comparée à la moyenne de ses 6 variations pr�
 | Panier | Aujourd'hui | Il y a 1 mois | Il y a 3 mois | Publications |
 |---|---|---|---|---|
 | Activité, États-Unis | **-0,17** | -0,12 | +0,03 | 28 |
-| Inflation, États-Unis | **+0,28** | +0,66 | -0,55 | 35 |
+| Inflation, États-Unis | **+0,16** | +0,62 | -0,55 | 36 |
 | Activité, zone euro | **-0,16** | -0,48 | -0,04 | 3 |
 | Inflation, zone euro | **+0,28** | +0,19 | -0,67 | 18 |
 
@@ -59,12 +59,12 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 | Activité, États-Unis | Dallas Fed Texas manufacturing outlook, current general business activity (replaces the Empire State survey, no longer on FRED) | 11/2026 | -6,60 | +2,62 | -1,1 |
 | Activité, États-Unis | Real personal consumption expenditures | 10/2026 | -0,03 | +0,33 | -1,1 |
 | Activité, États-Unis | Philadelphia Fed manufacturing current activity | 11/2026 | -14,60 | -0,97 | -1,0 |
-| Inflation, États-Unis | CPI commodities less food and energy (core goods) SA | 11/2026 | -0,11 | +0,09 | -0,9 |
-| Inflation, États-Unis | CPI all items SA | 11/2026 | -0,08 | +0,25 | -1,7 |
-| Inflation, États-Unis | Atlanta Fed sticky-price core CPI | 11/2026 | +0,16 | +0,00 | +1,3 |
-| Inflation, États-Unis | CPI less food and energy SA | 11/2026 | +0,24 | +0,22 | +0,2 |
-| Inflation, États-Unis | Cleveland Fed 16% trimmed-mean CPI | 11/2026 | -1,50 | -0,12 | -1,2 |
+| Inflation, États-Unis | PPI final demand | 11/2026 | -0,13 | +0,41 | -1,7 |
 | Inflation, États-Unis | CPI energy SA | 11/2026 | -4,56 | +0,78 | -2,5 |
+| Inflation, États-Unis | Cleveland Fed 16% trimmed-mean CPI | 11/2026 | -1,50 | -0,12 | -1,2 |
+| Inflation, États-Unis | CPI commodities less food and energy (core goods) SA | 11/2026 | -0,11 | +0,09 | -0,9 |
+| Inflation, États-Unis | CPI services SA | 11/2026 | +0,33 | +0,25 | +0,8 |
+| Inflation, États-Unis | CPI food SA | 11/2026 | +0,52 | +0,18 | +1,9 |
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 10/2026 | +0,00 | +0,02 | +0,2 |
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 09/2026 | +0,10 | +0,00 | -1,0 |
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 08/2026 | +0,00 | +0,02 | +0,2 |
@@ -97,17 +97,17 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
 | Obligations d'État | 12 | +0,4 % | +0,9 % | -0,2 % |
-| Crédit | 16 | -0,1 % | -0,2 % | -0,3 % |
-| Immobilier | 3 | -0,1 % | -1,8 % | -6,7 % |
-| Stratégies alternatives | 15 | -0,8 % | -2,2 % | -1,7 % |
-| Devises | 9 | -1,1 % | -2,4 % | -3,6 % |
-| Secteurs US | 17 | -3,0 % | -3,7 % | +7,5 % |
-| Actions US | 13 | -3,4 % | -6,3 % | +6,4 % |
-| Actions émergentes | 22 | -3,9 % | -7,0 % | -6,9 % |
-| Actions monde | 18 | -4,5 % | -7,3 % | +2,2 % |
-| Thématiques | 9 | -2,9 % | -7,6 % | -15,9 % |
-| Matières premières | 18 | -3,6 % | -7,8 % | -5,9 % |
-| Crypto | 3 | -5,4 % | -34,8 % | -50,4 % |
+| Crédit | 16 | -0,1 % | -0,2 % | -0,4 % |
+| Immobilier | 3 | -0,8 % | -2,0 % | -6,9 % |
+| Devises | 9 | -1,1 % | -2,3 % | -3,6 % |
+| Stratégies alternatives | 15 | -0,8 % | -2,6 % | -2,0 % |
+| Secteurs US | 17 | -3,6 % | -4,7 % | +6,7 % |
+| Actions US | 13 | -4,3 % | -7,1 % | +5,8 % |
+| Actions émergentes | 22 | -3,8 % | -7,4 % | -7,2 % |
+| Matières premières | 18 | -3,7 % | -7,6 % | -5,9 % |
+| Actions monde | 18 | -5,2 % | -7,8 % | +1,8 % |
+| Thématiques | 9 | -3,6 % | -7,9 % | -16,2 % |
+| Crypto | 3 | -5,1 % | -34,6 % | -50,2 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

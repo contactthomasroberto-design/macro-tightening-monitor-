@@ -4,7 +4,9 @@ Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/s
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
+| Série | Période | Lecture | Dernier | Précédent | Région |
+|---|---|---|---|---|---|
+| PPI final demand (`PPIFIS`) | 11/2026 | sur un an | **+5,7 %** | +6,3 % | US |
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -32,9 +34,9 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,99 | 11/12 | +2 pb | +5 pb | +10 pb |
 | Spread haut rendement (OAS) | 3,80 | 11/12 | +4 pb | +25 pb | +60 pb |
-| VIX | 23,61 | 15/12 | -1,00 pt | +1,78 pt | +0,70 pt |
-| VIX 3 mois | 24,22 | 11/12 | -1,61 pt | +1,68 pt | +4,98 pt |
-| MOVE (volatilité des taux) | 92,33 | 15/12 | -0,03 pt | -1,18 pt | -6,46 pt |
+| VIX | 25,21 | 15/12 | +0,60 pt | +3,38 pt | +2,30 pt |
+| VIX 3 mois | 25,06 | 14/12 | +0,84 pt | +1,26 pt | +5,00 pt |
+| MOVE (volatilité des taux) | 92,16 | 15/12 | -0,20 pt | -1,35 pt | -6,63 pt |
 | Conditions financières (Chicago Fed) | -0,42 | 04/12 | +0,00 pt | +0,03 pt | +0,10 pt |
 | Stress financier (St. Louis Fed) | -0,45 | 04/12 | -0,31 pt | +0,07 pt | +0,43 pt |
 
@@ -42,11 +44,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,02 | 15/12 | +0,1 % | +1,2 % | +2,5 % |
-| EUR/USD | 1,07 | 15/12 | -0,4 % | -1,2 % | -2,6 % |
-| USD/JPY | 162,02 | 15/12 | +0,4 % | +1,1 % | +1,4 % |
-| Brent | 82,51 | 15/12 | -2,7 % | -9,1 % | -13,9 % |
-| Or | 3701,10 | 15/12 | +0,3 % | -2,5 % | -4,8 % |
+| Dollar (DXY) | 105,93 | 15/12 | +0,0 % | +1,1 % | +2,4 % |
+| EUR/USD | 1,07 | 15/12 | -0,4 % | -1,1 % | -2,5 % |
+| USD/JPY | 161,98 | 15/12 | +0,4 % | +1,0 % | +1,4 % |
+| Brent | 82,09 | 15/12 | -3,2 % | -9,5 % | -14,3 % |
+| Or | 3708,40 | 15/12 | +0,5 % | -2,3 % | -4,6 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -69,8 +71,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,09 | 14/12/2026 | 28 | -0,4 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,79 | 11/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 23,61 | 15/12/2026 | 78 | +0,4 | 9,14 / 82,69 | 2006 |
-| MOVE | 92,33 | 15/12/2026 | 65 | +0,2 | 36,62 / 264,60 | 2006 |
+| VIX | 25,21 | 15/12/2026 | 83 | +0,6 | 9,14 / 82,69 | 2006 |
+| MOVE | 92,16 | 15/12/2026 | 65 | +0,2 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
@@ -104,7 +106,7 @@ Chaque publication mensuelle est comparée à la moyenne de ses 6 variations pr�
 | Panier | Aujourd'hui | Il y a 1 mois | Il y a 3 mois | Publications |
 |---|---|---|---|---|
 | Activité, États-Unis | **-0,17** | -0,12 | +0,03 | 28 |
-| Inflation, États-Unis | **+0,28** | +0,66 | -0,55 | 35 |
+| Inflation, États-Unis | **+0,16** | +0,62 | -0,55 | 36 |
 | Activité, zone euro | **-0,16** | -0,48 | -0,04 | 3 |
 | Inflation, zone euro | **+0,28** | +0,19 | -0,67 | 18 |
 
@@ -118,12 +120,12 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 | Activité, États-Unis | Dallas Fed Texas manufacturing outlook, current general business activity (replaces the Empire State survey, no longer on FRED) | 11/2026 | -6,60 | +2,62 | -1,1 |
 | Activité, États-Unis | Real personal consumption expenditures | 10/2026 | -0,03 | +0,33 | -1,1 |
 | Activité, États-Unis | Philadelphia Fed manufacturing current activity | 11/2026 | -14,60 | -0,97 | -1,0 |
-| Inflation, États-Unis | CPI commodities less food and energy (core goods) SA | 11/2026 | -0,11 | +0,09 | -0,9 |
-| Inflation, États-Unis | CPI all items SA | 11/2026 | -0,08 | +0,25 | -1,7 |
-| Inflation, États-Unis | Atlanta Fed sticky-price core CPI | 11/2026 | +0,16 | +0,00 | +1,3 |
-| Inflation, États-Unis | CPI less food and energy SA | 11/2026 | +0,24 | +0,22 | +0,2 |
-| Inflation, États-Unis | Cleveland Fed 16% trimmed-mean CPI | 11/2026 | -1,50 | -0,12 | -1,2 |
+| Inflation, États-Unis | PPI final demand | 11/2026 | -0,13 | +0,41 | -1,7 |
 | Inflation, États-Unis | CPI energy SA | 11/2026 | -4,56 | +0,78 | -2,5 |
+| Inflation, États-Unis | Cleveland Fed 16% trimmed-mean CPI | 11/2026 | -1,50 | -0,12 | -1,2 |
+| Inflation, États-Unis | CPI commodities less food and energy (core goods) SA | 11/2026 | -0,11 | +0,09 | -0,9 |
+| Inflation, États-Unis | CPI services SA | 11/2026 | +0,33 | +0,25 | +0,8 |
+| Inflation, États-Unis | CPI food SA | 11/2026 | +0,52 | +0,18 | +1,9 |
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 10/2026 | +0,00 | +0,02 | +0,2 |
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 09/2026 | +0,10 | +0,00 | -1,0 |
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 08/2026 | +0,00 | +0,02 | +0,2 |
@@ -210,17 +212,17 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
 | Obligations d'État | 12 | +0,4 % | +0,9 % | -0,2 % |
-| Crédit | 16 | -0,1 % | -0,2 % | -0,3 % |
-| Immobilier | 3 | -0,1 % | -1,8 % | -6,7 % |
-| Stratégies alternatives | 15 | -0,8 % | -2,2 % | -1,7 % |
-| Devises | 9 | -1,1 % | -2,4 % | -3,6 % |
-| Secteurs US | 17 | -3,0 % | -3,7 % | +7,5 % |
-| Actions US | 13 | -3,4 % | -6,3 % | +6,4 % |
-| Actions émergentes | 22 | -3,9 % | -7,0 % | -6,9 % |
-| Actions monde | 18 | -4,5 % | -7,3 % | +2,2 % |
-| Thématiques | 9 | -2,9 % | -7,6 % | -15,9 % |
-| Matières premières | 18 | -3,6 % | -7,8 % | -5,9 % |
-| Crypto | 3 | -5,4 % | -34,8 % | -50,4 % |
+| Crédit | 16 | -0,1 % | -0,2 % | -0,4 % |
+| Immobilier | 3 | -0,8 % | -2,0 % | -6,9 % |
+| Devises | 9 | -1,1 % | -2,3 % | -3,6 % |
+| Stratégies alternatives | 15 | -0,8 % | -2,6 % | -2,0 % |
+| Secteurs US | 17 | -3,6 % | -4,7 % | +6,7 % |
+| Actions US | 13 | -4,3 % | -7,1 % | +5,8 % |
+| Actions émergentes | 22 | -3,8 % | -7,4 % | -7,2 % |
+| Matières premières | 18 | -3,7 % | -7,6 % | -5,9 % |
+| Actions monde | 18 | -5,2 % | -7,8 % | +1,8 % |
+| Thématiques | 9 | -3,6 % | -7,9 % | -16,2 % |
+| Crypto | 3 | -5,1 % | -34,6 % | -50,2 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 
@@ -261,7 +263,6 @@ Estimation à partir de la dernière période publiée et du délai habituel de 
 
 | Série | Période attendue | Vers le |
 |---|---|---|
-| PPI final demand (`PPIFIS`) | 11/2026 | 15/12 |
 | Advance retail sales (`RSAFS`) | 11/2026 | 15/12 |
 | Industrial production (`INDPRO`) | 11/2026 | 16/12 |
 | Housing starts (`HOUST`) | 11/2026 | 17/12 |
