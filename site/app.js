@@ -384,11 +384,11 @@ function renderPortfolio() {
   const mx = d3.max(D.pos || [], (p) => Math.max(Math.abs(p.target), Math.abs(p.current))) || 1;
   const rows = (D.pos || []).map((p) => ({...p, ...Object.fromEntries(fams.map((f) => ['f_' + f, views[p.asset] ? views[p.asset][f] : null]))}));
   document.getElementById('poscount').textContent = `${rows.length} lignes`;
-  table(document.getElementById('positions'), rows, {cols: ['asset', 'name', 'sleeve', 'bar', 'target', 'current', 'trade', ...fams.map((f) => 'f_' + f)],
-    heads: {asset: 'Code', name: 'Instrument', sleeve: 'Poche', bar: 'Cible / actuel', target: 'Cible', current: 'Actuel', trade: 'Ordre', ...Object.fromEntries(fams.map((f) => ['f_' + f, FAMILY[f]]))},
+  table(document.getElementById('positions'), rows, {cols: ['asset', 'name', 'sleeve', 'bar', 'target', 'current', 'trade', 'd1', 'ytd', ...fams.map((f) => 'f_' + f)],
+    heads: {asset: 'Code', name: 'Instrument', sleeve: 'Poche', bar: 'Cible / actuel', target: 'Cible', current: 'Actuel', trade: 'Ordre', d1: 'Jour', ytd: 'Depuis le 1er janv.', ...Object.fromEntries(fams.map((f) => ['f_' + f, FAMILY[f]]))},
     fmt: {asset: (v) => el('b', {class: 'mono', text: v}), name: (v, r) => el('span', {}, v, r.in_house === true || r.in_house === 'True' ? el('span', {class: 'tag acc', style: {marginLeft: '6px'}, text: 'maison'}) : null), sleeve: sl, bar: (v, r) => wbar(r.target, r.current, mx),
-      target: (v) => fr.pct(v), current: (v) => fr.pct(v), trade: (v) => Math.abs(v) < 5e-4 ? '—' : fr.spct(v), ...Object.fromEntries(fams.map((f) => ['f_' + f, (v) => ok(v) ? fr.num(v, 2) : '']))},
-    cls: {target: 'n', current: 'n', trade: (v) => 'n ' + signCls(v), ...Object.fromEntries(fams.map((f) => ['f_' + f, () => 'heat']))}});
+      target: (v) => fr.pct(v), current: (v) => fr.pct(v), trade: (v) => Math.abs(v) < 5e-4 ? '—' : fr.spct(v), d1: (v, r) => ok(v) ? el('span', {title: r.price_date ? 'cours du ' + r.price_date : ''}, fr.spct(+v)) : '—', ytd: (v) => ok(v) ? fr.spct(+v) : '—', ...Object.fromEntries(fams.map((f) => ['f_' + f, (v) => ok(v) ? fr.num(v, 2) : '']))},
+    cls: {target: 'n', current: 'n', trade: (v) => 'n ' + signCls(v), d1: (v) => 'n ' + (ok(v) ? signCls(+v) : ''), ytd: (v) => 'n ' + (ok(v) ? signCls(+v) : ''), ...Object.fromEntries(fams.map((f) => ['f_' + f, () => 'heat']))}});
   document.querySelectorAll('#positions td.heat').forEach((td) => { const v = parseFloat(td.textContent.replace(',', '.').replace('−', '-')); const c = heatColor(v); if (c) td.style.background = c; });
   const g = document.getElementById('pfgrid'); g.replaceChildren();
   const card = (cls, title, sub, body) => { const c = el('div', {class: 'card ' + cls}, el('h2', {text: title}), sub ? el('p', {class: 'sub', text: sub}) : null, body); g.append(c); return body; };

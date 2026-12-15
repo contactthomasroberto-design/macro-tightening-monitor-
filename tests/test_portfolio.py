@@ -597,3 +597,15 @@ def test_listed_excludes_in_house_strategies():
     cat = catalogue()
     for a in ids:
         cat.get(a)  # raises KeyError for an id without a series
+
+
+def test_asset_returns_day_and_ytd():
+    idx = pd.to_datetime(["2025-12-30", "2025-12-31", "2026-01-02", "2026-12-14", "2026-12-15"])
+    px = pd.DataFrame({"A": [100, 100, 101, 110, 99], "B": [None, None, None, 50, 55]}, index=idx)
+    out = pf.asset_returns(px, ["A", "B", "MISSING"])
+    assert out.loc["A", "d1"] == pytest.approx(99 / 110 - 1)
+    assert out.loc["A", "ytd"] == pytest.approx(99 / 100 - 1)  # base: last close of 2025
+    assert out.loc["A", "asof"] == "2026-12-15"
+    assert out.loc["B", "d1"] == pytest.approx(0.1)
+    assert np.isnan(out.loc["B", "ytd"])  # started this year: no YTD
+    assert "MISSING" not in out.index

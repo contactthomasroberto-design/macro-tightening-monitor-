@@ -67,6 +67,27 @@ def listed(cfg: dict) -> list[str]:
     return [a for a, v in cfg["universe"].items() if not v.get("synthetic")]
 
 
+def asset_returns(px: pd.DataFrame, ids: list[str]) -> pd.DataFrame:
+    """Day and year-to-date price return of each instrument, in USD, at its own last price date: day =
+    last close over the previous close, YTD = last close over the last close of the previous year (no
+    value for an instrument that started trading this year). Columns d1, ytd, asof."""
+    rows = {}
+    for a in ids:
+        if a not in px:
+            continue
+        s = px[a].dropna()
+        if len(s) < 2:
+            continue
+        last, t = float(s.iloc[-1]), s.index[-1]
+        prev_year = s[s.index.year < t.year]
+        rows[a] = {
+            "d1": last / float(s.iloc[-2]) - 1,
+            "ytd": last / float(prev_year.iloc[-1]) - 1 if len(prev_year) else float("nan"),
+            "asof": t.date().isoformat(),
+        }
+    return pd.DataFrame.from_dict(rows, orient="index", columns=["d1", "ytd", "asof"])
+
+
 def usd_prices(get: Callable[[str], pd.Series | None], cfg: dict) -> pd.DataFrame:
     """Daily USD prices for the universe and the benchmark building blocks."""
     ids = listed(cfg) + [
