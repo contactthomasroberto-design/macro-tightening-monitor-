@@ -16,7 +16,7 @@ const signCls = (v) => (ok(v) ? (+v > 0 ? 'pos' : +v < 0 ? 'neg' : '') : '');
 const agentName = (id) => (D.agents && D.agents[id] && D.agents[id].title) || id;
 
 /* ------------------------------------------------------------ routing */
-const VIEWS = {cockpit: 'Cockpit', portefeuille: 'Portefeuille', signaux: 'Signaux et news', equipe: 'Équipe de recherche', flux: 'Flux en direct', macro: 'Macro', marches: 'Marchés', univers: 'Univers'};
+const VIEWS = {cockpit: 'Cockpit', portefeuille: 'Portefeuille', signaux: 'Signaux et news', equipe: 'Équipe de recherche', flux: 'Flux en direct', macro: 'Macro', marches: 'Marchés', univers: 'Univers', limites: 'Limites et contrôles'};
 function route() {
   let v = location.hash.slice(1);
   if (!VIEWS[v]) v = 'cockpit';
@@ -138,7 +138,7 @@ function wbar(target, current, mx) {
 const DASH = 'docs/dashboard/';
 async function loadCore() {
   const csv = (p) => safe(rawCsv(p));
-  const [head, pos, slv, bt, pap, met, scn, str, man, news, research, dec, team, desk, status, agenda, health, book, record, teamYaml, famIc, scan, scanDiv, brief, board, betsLive, attr, regStress, famClass, prepJ] = await Promise.all([
+  const [head, pos, slv, bt, pap, met, scn, str, man, news, research, dec, team, desk, status, agenda, health, book, record, teamYaml, famIc, scan, scanDiv, brief, board, betsLive, attr, regStress, famClass, prepJ, whyJ, whyT, modelsJ, ablation, consensus, propCheck] = await Promise.all([
     csv(DASH + 'headline.csv'), csv(DASH + 'positions.csv'), csv(DASH + 'sleeves.csv'), csv(DASH + 'backtest.csv'), csv(DASH + 'paper.csv'),
     csv(DASH + 'metrics.csv'), csv(DASH + 'scenarios.csv'), csv(DASH + 'strategies.csv'), safe(rawJson(DASH + 'panels.json')),
     csv(DASH + 'news_recent.csv'), csv(DASH + 'research_recent.csv'),
@@ -148,8 +148,10 @@ async function loadCore() {
     csv(DASH + 'scan_universe.csv'), csv(DASH + 'scan_diversification.csv'), safe(rawJson(DASH + 'macro_brief.json')),
     csv(DASH + 'analyst_scoreboard.csv'), csv(DASH + 'bets_live.csv'), csv(DASH + 'attribution.csv'),
     csv(DASH + 'regime_stress.csv'), csv('archive/quant_lab/family_by_class.csv'), safe(rawJson(DASH + 'evening_prep.json')),
+    safe(rawJson(DASH + 'why.json')), csv(DASH + 'why.csv'), safe(rawJson('archive/quant_lab/models.json')), csv('archive/quant_lab/family_ablation.csv'),
+    csv(DASH + 'consensus_check.csv'), csv(DASH + 'proposals_check.csv'),
   ]);
-  Object.assign(D, {head: head && head[0], pos, slv, bt, pap, met, scn, str, man, news: news || [], research: research || [], dec: dec || [], team: team || [], desk: desk || [], status: status || [], agenda, health, book: book || [], record: record || [], famIc: famIc || [], scan: scan || [], scanDiv: scanDiv || [], brief, board: board || [], betsLive: betsLive || [], attr: attr || [], regStress: regStress || [], famClass: famClass || [], prep: prepJ});
+  Object.assign(D, {head: head && head[0], pos, slv, bt, pap, met, scn, str, man, news: news || [], research: research || [], dec: dec || [], team: team || [], desk: desk || [], status: status || [], agenda, health, book: book || [], record: record || [], famIc: famIc || [], scan: scan || [], scanDiv: scanDiv || [], brief, board: board || [], betsLive: betsLive || [], attr: attr || [], regStress: regStress || [], famClass: famClass || [], prep: prepJ, why: whyJ, whyT: whyT || [], models: modelsJ, ablation: ablation || [], consensus: consensus || [], propCheck: propCheck || []});
   if (teamYaml) {
     try {
       const y = jsyaml.load(teamYaml);
@@ -617,17 +619,17 @@ function renderMeetings() {
 function renderBoard() {
   const nm = (v, d = 3) => ok(v) ? fr.num(+v, d) : '—';
   const rows = [...(D.board || [])].sort((a, b) => (a.agent === 'team') - (b.agent === 'team') || (ok(a.Brier) ? a.Brier : 9) - (ok(b.Brier) ? b.Brier : 9));
-  table(document.getElementById('board'), rows, {cols: ['agent', 'resolved', 'open', 'Brier', 'skill', 'mean probability', 'hit rate', 'on_side_now'],
-    heads: {agent: 'Analyste', resolved: 'Échus', open: 'En cours', Brier: 'Brier', skill: 'Compétence', 'mean probability': 'Probabilité moyenne', 'hit rate': 'Réussite', on_side_now: 'Du bon côté aujourd’hui'},
-    fmt: {agent: (v) => el('b', {text: v === 'team' ? 'Équipe' : agentName(v)}), resolved: (v) => String(v ?? 0), open: (v) => String(v ?? 0), Brier: (v) => nm(v), skill: (v) => nm(v, 2), 'mean probability': (v) => ok(v) ? fr.pct(+v, 0) : '—', 'hit rate': (v) => ok(v) ? fr.pct(+v, 0) : '—', on_side_now: (v) => ok(v) ? fr.pct(+v, 0) : '—'},
-    cls: {resolved: 'n', open: 'n', Brier: 'n', skill: (v) => 'n ' + (ok(v) ? signCls(+v) : ''), 'mean probability': 'n', 'hit rate': 'n', on_side_now: 'n'}});
+  table(document.getElementById('board'), rows, {cols: ['agent', 'resolved', 'open', 'Brier', 'skill', 'Brier naive', 'skill vs naive', 'mean abs edge', 'mean probability', 'hit rate', 'on_side_now'],
+    heads: {agent: 'Analyste', resolved: 'Échus', open: 'En cours', Brier: 'Brier', skill: 'Compétence', 'Brier naive': 'Brier naïf', 'skill vs naive': 'Compétence contre le naïf', 'mean abs edge': 'Écart moyen au naïf', 'mean probability': 'Probabilité moyenne', 'hit rate': 'Réussite', on_side_now: 'Du bon côté aujourd’hui'},
+    fmt: {agent: (v) => el('b', {text: v === 'team' ? 'Équipe' : agentName(v)}), resolved: (v) => String(v ?? 0), open: (v) => String(v ?? 0), Brier: (v) => nm(v), skill: (v) => nm(v, 2), 'Brier naive': (v) => nm(v), 'skill vs naive': (v) => nm(v, 2), 'mean abs edge': (v) => ok(v) ? fr.pct(+v, 0) : '—', 'mean probability': (v) => ok(v) ? fr.pct(+v, 0) : '—', 'hit rate': (v) => ok(v) ? fr.pct(+v, 0) : '—', on_side_now: (v) => ok(v) ? fr.pct(+v, 0) : '—'},
+    cls: {resolved: 'n', open: 'n', Brier: 'n', skill: (v) => 'n ' + (ok(v) ? signCls(+v) : ''), 'Brier naive': 'n', 'skill vs naive': (v) => 'n ' + (ok(v) ? signCls(+v) : ''), 'mean abs edge': 'n', 'mean probability': 'n', 'hit rate': 'n', on_side_now: 'n'}});
   const lv = [...(D.betsLive || [])].sort((a, b) => a.days_left - b.days_left);
   const val = (v, r) => !ok(v) ? '—' : r.metric === 'return' ? fr.spct(+v) : fr.num(+v, 2);
-  table(document.getElementById('betslive'), lv, {cols: ['agent', 'claim', 'probability', 'threshold', 'now', 'on_side', 'days_left'],
-    heads: {agent: 'Auteur', claim: 'Pari', probability: 'Probabilité', threshold: 'Seuil', now: 'Aujourd’hui', on_side: 'Côté', days_left: 'Jours restants'},
-    fmt: {agent: (v) => agentName(v), probability: (v) => fr.pct(+v, 0), threshold: (v, r) => (r.direction === 'above' ? '> ' : '< ') + val(v, r), now: val,
+  table(document.getElementById('betslive'), lv, {cols: ['agent', 'claim', 'probability', 'naive', 'edge', 'threshold', 'now', 'on_side', 'days_left'],
+    heads: {agent: 'Auteur', claim: 'Pari', probability: 'Probabilité', naive: 'Naïf (histoire)', edge: 'Opinion réelle', threshold: 'Seuil', now: 'Aujourd’hui', on_side: 'Côté', days_left: 'Jours restants'},
+    fmt: {agent: (v) => agentName(v), probability: (v) => fr.pct(+v, 0), naive: (v) => ok(v) ? fr.pct(+v, 0) : '—', edge: (v) => ok(v) ? (+v >= 0 ? '+' : '−') + fr.num(Math.abs(100 * v), 0) + ' pts' : '—', threshold: (v, r) => (r.direction === 'above' ? '> ' : '< ') + val(v, r), now: val,
       on_side: (v) => { const b = v === true || v === 'True' ? true : v === false || v === 'False' ? false : null; return el('span', {class: 'tag ' + (b === true ? 'pos' : b === false ? 'neg' : ''), text: b === true ? 'du bon côté' : b === false ? 'contre' : 'n.d.'}); }, days_left: (v) => String(v)},
-    cls: {probability: 'n', threshold: 'n', now: 'n', days_left: 'n'}, wrap: ['claim']});
+    cls: {probability: 'n', naive: 'n', edge: (v) => 'n ' + (ok(v) ? signCls(+v) : ''), threshold: 'n', now: 'n', days_left: 'n'}, wrap: ['claim']});
 }
 function renderFamClass() {
   const box = document.getElementById('famclass'); if (!box) return;
@@ -655,11 +657,94 @@ function renderAttribution() {
     fmt: {asset: (v) => el('b', {class: 'mono', text: v}), sleeve: (v) => v ? sl(v) : '', since_start: pc, m1: pc, w1: pc}, cls: {since_start: sg, m1: sg, w1: sg}});
 }
 
+/* ------------------------------------------------------------ why the book, simple models, consensus, limits */
+const FAMLOW = (f) => (FAMILY[f] || f).toLowerCase();
+function renderWhy() {
+  const W = D.why || {};
+  const box = document.getElementById('why'); if (!box) return;
+  document.getElementById('whydate').textContent = W.as_of ? 'au ' + fr.date(W.as_of) : '';
+  box.replaceChildren(...(W.sentences || ['Calculé au prochain passage du modèle.']).map((t) => el('p', {text: t})));
+  const sh = Object.entries(W.family_shares || {}).map(([f, v]) => ({f, v}));
+  bars(document.getElementById('whyfam'), sh, {label: (r) => FAMILY[r.f] || r.f, value: (r) => r.v, fmt: (v) => fr.pct(v, 0)});
+  const fams = Object.keys(D.whyT[0] || {}).filter((k) => k.startsWith('pour_')).map((k) => k.slice(5));
+  const pushed = (r) => fams.map((f) => [f, +r['pour_' + f]]).filter(([, v]) => v >= 0.1).sort((a, b) => b[1] - a[1]).map(([f, v]) => `${FAMLOW(f)} ${fr.pct(v, 0)}`).join(', ');
+  table(document.getElementById('whytable'), D.whyT, {cols: ['asset', 'name', 'target', 'benchmark', 'active', 'pushed', 'against'],
+    heads: {asset: 'Code', name: 'Instrument', target: 'Cible', benchmark: '60/40', active: 'Écart', pushed: 'Porté par', against: 'Freiné par'},
+    fmt: {asset: (v) => el('b', {class: 'mono', text: v}), target: (v) => fr.pct(+v), benchmark: (v) => fr.pct(+v), active: (v) => fr.spct(+v), pushed: (v, r) => pushed(r) || 'contraintes et budget de risque', against: (v) => v || '—'},
+    cls: {target: 'n', benchmark: 'n', active: (v) => 'n ' + signCls(+v)}, wrap: ['name', 'pushed']});
+}
+function renderSimple() {
+  const M = D.models || {};
+  const box = document.getElementById('simple'); if (!box) return;
+  document.getElementById('simpledate').textContent = M.date ? 'au ' + fr.date(M.date) : '';
+  const LBL = {'Modèle actuel': 'Modèle complet', 'H62 tendance seule': 'Tendance seule', 'H62 tendance + macro': 'Tendance + macro', 'H62 parité de risque (ERC)': 'Parité de risque, sans vue', '60/40': '60/40 (référence)'};
+  const rows = (M.models || []).filter((r) => LBL[r.index]).map((r) => ({...r, index: LBL[r.index]}));
+  table(box, rows, {cols: ['index', 'annual return', 'volatility', 'Sharpe', 'Sharpe since 2019', 'max drawdown', '2022'],
+    heads: {index: 'Modèle', 'annual return': 'Rendement annuel', volatility: 'Volatilité', Sharpe: 'Sharpe', 'Sharpe since 2019': 'Sharpe depuis 2019', 'max drawdown': 'Perte maximale', '2022': '2022'},
+    fmt: {index: (v) => el('b', {text: v}), 'annual return': (v) => fr.pct(+v), volatility: (v) => fr.pct(+v), Sharpe: (v) => fr.num(+v, 2), 'Sharpe since 2019': (v) => fr.num(+v, 2), 'max drawdown': (v) => fr.pct(+v), '2022': (v) => fr.spct(+v)},
+    cls: {'annual return': 'n', volatility: 'n', Sharpe: 'n', 'Sharpe since 2019': 'n', 'max drawdown': 'n neg', '2022': (v) => 'n ' + signCls(+v)}});
+  const ab = D.ablation || [];
+  const sg = (v) => 'n ' + (ok(v) ? signCls(+v) : '');
+  if (!ab.length) { document.getElementById('ablation').replaceChildren(el('p', {class: 'sub', text: 'Premier résultat au prochain laboratoire du modèle (mercredi et samedi matin).'})); return; }
+  table(document.getElementById('ablation'), ab, {cols: ['family', 'd_sharpe', 'd_sharpe_recent', 'd_max_drawdown', 'verdict'],
+    heads: {family: 'Sans la famille', d_sharpe: 'Δ Sharpe', d_sharpe_recent: 'Δ depuis 2019', d_max_drawdown: 'Δ perte max.', verdict: 'Verdict'},
+    fmt: {family: (v) => FAMILY[v] || v, d_sharpe: (v) => fr.num(+v, 3), d_sharpe_recent: (v) => fr.num(+v, 3), d_max_drawdown: (v) => fr.spct(+v), verdict: (v) => el('span', {class: 'tag ' + (v === 'à couper' ? 'neg' : 'pos'), text: v})},
+    cls: {d_sharpe: sg, d_sharpe_recent: sg, d_max_drawdown: sg}});
+}
+function renderConsensus() {
+  const box = document.getElementById('consensus'); if (!box) return;
+  const rows = [...(D.consensus || [])].reverse();
+  if (!rows.length) { box.replaceChildren(el('p', {class: 'sub', text: 'Calculé au prochain passage de GitHub.'})); return; }
+  table(box, rows, {cols: ['date', 'bets', 'risk_on', 'risk_off', 'share_same', 'flag'],
+    heads: {date: 'Séance', bets: 'Paris comptés', risk_on: 'Pro-risque', risk_off: 'Anti-risque', share_same: 'Même côté', flag: 'Alerte'},
+    fmt: {date: (v) => fr.date(v), bets: (v) => String(v), risk_on: (v) => String(v), risk_off: (v) => String(v), share_same: (v) => ok(v) ? fr.pct(+v, 0) : '—', flag: (v) => { const b = v === true || v === 'True'; return el('span', {class: 'tag ' + (b ? 'neg' : 'pos'), text: b ? 'consensus suspect' : 'opinions partagées'}); }},
+    cls: {bets: 'n', risk_on: 'n', risk_off: 'n', share_same: 'n'}});
+}
+function renderLimits() {
+  const box = document.getElementById('limits'); if (!box) return;
+  const h = D.head || {}, W = D.why || {}, M = D.models || {};
+  const team = (D.board || []).find((r) => r.agent === 'team') || {};
+  const resolved = (D.dec || []).filter((d) => d.status === 'resolved').length;
+  const first = (D.book || []).map((r) => iso(r.date)).filter(Boolean).sort()[0];
+  const lastC = (D.consensus || []).slice(-1)[0];
+  const flagged = lastC && (lastC.flag === true || lastC.flag === 'True');
+  kpiTiles(document.getElementById('lkpis'), [
+    ['Livre papier depuis', first ? fr.date(first) : '—', 'un historique réel se juge sur 6 à 12 mois au moins'],
+    ['Paris notés', String(resolved), 'le score de Brier devient fiable vers 30 paris'],
+    ['Sharpe dégonflé', fr.pct(h.deflated_sharpe, 0), 'probabilité que le Sharpe du backtest soit réel'],
+    ['Poids du comité', fr.pct(W.committee_weight, 0), 'dans Black-Litterman ; 0 % si son score devient négatif'],
+    ['Compétence contre le naïf', ok(team['skill vs naive']) ? fr.num(+team['skill vs naive'], 2) : 'pas encore', 'équipe, paris échus'],
+    ['Dernière séance', lastC ? (flagged ? 'consensus suspect' : 'opinions partagées') : '—', lastC ? `${lastC.risk_on} pro-risque, ${lastC.risk_off} anti-risque` : ''],
+  ]);
+  const P = (t) => el('p', {text: t});
+  const H = (t) => el('h3', {text: t});
+  const cut = (M.H63_cut || []).map(FAMLOW);
+  box.replaceChildren(
+    H('Un seul cerveau, plusieurs rôles'),
+    P('Tous les analystes et le CIO sont un même modèle d’IA (Claude) à qui l’on donne des rôles différents. Ils partagent les mêmes biais, les mêmes lectures et les mêmes angles morts : leur débat structure la réflexion, il ne vaut pas trente avis indépendants. Contre-mesures : chaque proposition doit se situer contre trois voix qui ne sont pas l’IA (ce que les prix de marché intègrent, les maisons publiées, les signaux du modèle) ; un membre défend toujours le scénario baissier et un autre le statu quo ; GitHub signale les séances où presque tous les paris penchent du même côté ; et chaque pari est comparé à la prévision naïve (la fréquence historique de l’événement), qui ne vient pas de l’IA.'),
+    H('Le comité pèse peu, et doit le mériter'),
+    P(`Les décisions du comité entrent dans le modèle comme une famille de signaux parmi ${W.families_active || 8}, avec un poids de ${fr.pct(W.committee_weight, 0)} aujourd’hui. Après 20 décisions notées, ce poids suit son score de Brier, plafonné à 15 %, et tombe à zéro si le comité fait moins bien qu’un taux de base (règle H52, fixée le 18/11/2026, que le comité ne peut pas modifier).`),
+    H('Pas encore d’historique'),
+    P(`Le livre papier existe depuis ${first ? fr.date(first) : 'peu'} et ${resolved} pari(s) seulement sont notés. Les chiffres longs du site sont des backtests : hypothétiques, ils ne prouvent rien sur l’avenir. Le Sharpe dégonflé (${fr.pct(h.deflated_sharpe, 0)}) dit à quel point le Sharpe du backtest survit au nombre de variantes essayées.`),
+    H('La complexité doit se payer'),
+    P(`Le modèle combine ${W.families_active || '—'} familles de signaux pour un budget fixé à ${W.families_budget || '—'} : une nouvelle famille doit en remplacer une. Deux fois par semaine, le laboratoire compare le modèle complet à des modèles simples (tendance seule, tendance et macro, parité de risque sans vue, 60/40) et retire chaque famille à tour de rôle. ${M.H62 ? 'Un modèle simple fait aussi bien : il est préféré par défaut, le propriétaire décide.' : 'Au dernier test, aucun modèle simple n’atteint les deux seuils fixés d’avance, mais l’écart est faible : à surveiller.'} ${cut.length ? 'Familles signalées à couper : ' + cut.join(', ') + '.' : ''}`),
+    H('Ce que le site n’est pas'),
+    P('Un projet d’étudiant : un portefeuille modèle sur papier, sans argent réel, sans client et sans conseil en investissement. Les données sont gratuites et publiques, chaque chiffre vient d’une source citée, et rien n’est une recommandation pour quiconque.'),
+  );
+  const rows = [...(D.propCheck || [])].reverse();
+  const v = (x) => x && String(x).trim() ? String(x) : el('span', {class: 'tag neg', text: 'manque'});
+  if (!rows.length) { document.getElementById('propcheck').replaceChildren(el('p', {class: 'sub', text: 'Aucune proposition sur 30 jours, ou calcul au prochain passage de GitHub.'})); return; }
+  table(document.getElementById('propcheck'), rows, {cols: ['date', 'agent', 'ticker', 'direction', 'probability', 'voices', 'market', 'houses', 'model'],
+    heads: {date: 'Date', agent: 'Auteur', ticker: 'Code', direction: 'Sens', probability: 'Probabilité', voices: 'Voix', market: 'Marché', houses: 'Maisons', model: 'Modèle'},
+    fmt: {date: (x) => fr.date(x), agent: (x) => agentName(String(x).replace('synthese-', 'desk ')), ticker: (x) => el('b', {class: 'mono', text: x}), direction: (x) => x === 'above' ? 'au-dessus' : x === 'below' ? 'en dessous' : x, probability: (x) => ok(x) ? fr.pct(+x, 0) : '—', voices: (x) => `${x}/3`, market: v, houses: v, model: v},
+    cls: {probability: 'n', voices: (x) => 'n ' + (+x >= 3 ? 'pos' : 'neg')}, wrap: ['market', 'houses', 'model']});
+}
+
 /* ------------------------------------------------------------ main loop */
 async function refresh(withApi) {
   await Promise.all([loadCore(), withApi ? loadApi() : null]);
   renderShell();
-  for (const f of [renderCockpit, renderPortfolio, renderSignals, renderTeam, renderSections, renderBrief, renderUniverse, renderBoard, renderAttribution, renderRegimeStress, renderFamClass, renderMeetings]) { try { await f(); } catch (e) { console.error(f.name, e); } }
+  for (const f of [renderCockpit, renderPortfolio, renderSignals, renderTeam, renderSections, renderBrief, renderUniverse, renderBoard, renderAttribution, renderRegimeStress, renderFamClass, renderMeetings, renderWhy, renderSimple, renderConsensus, renderLimits]) { try { await f(); } catch (e) { console.error(f.name, e); } }
   window.dispatchEvent(new Event('fund:data'));
 }
 route();

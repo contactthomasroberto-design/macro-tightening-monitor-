@@ -27,3 +27,16 @@ def test_proposals_and_follow_up(tmp_path):
     assert bool(f.loc["EWJ", "adopted"]) and not bool(f.loc["FXY", "adopted"])
     w = rn.word_counts(tmp_path)
     assert w["notes"].sum() == 2 and w["words"].sum() > 10
+
+
+def test_proposals_count_the_three_external_voices(tmp_path):
+    d = tmp_path / "meetings" / "2026-12-15"
+    d.mkdir(parents=True)
+    (d / "synthese-secteurs.md").write_text(
+        "```yaml\nproposals:\n  - ticker: XLF\n    direction: above\n    probability: 0.6\n"
+        "    market: 'prix : rien'\n    houses: 'UBS contre'\n    model: ''\n```\n"
+    )
+    (d / "pv-secteurs.md").write_text("```yaml\nproposals:\n  - {ticker: XLE, direction: above}\n```\n")
+    p = rn.proposals(tmp_path)
+    assert list(p["ticker"]) == ["XLF"]  # minutes are not proposals, only the desk's synthesis is
+    assert p.iloc[0]["agent"] == "synthese-secteurs" and p.iloc[0]["voices"] == 2

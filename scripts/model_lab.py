@@ -32,6 +32,7 @@ OUT = ROOT / "docs" / "research" / "quant" / "models.md"
 JSON = ROOT / "archive" / "quant_lab" / "models.json"
 SCORECARD = ROOT / "archive" / "quant_lab" / "family_scorecard.csv"
 BY_CLASS = ROOT / "archive" / "quant_lab" / "family_by_class.csv"
+ABLATION = ROOT / "archive" / "quant_lab" / "family_ablation.csv"
 STRATEGIES = ROOT / "archive" / "quant_lab" / "strategies.json"
 FLOORS = {"TREND": 0.10, "CRISIS": 0.05}
 RECENT = "2019-01-01"
@@ -131,6 +132,13 @@ def main() -> int:
     runs["H62 tendance seule"] = pf.backtest(inp, cfg, families=("trend",))["returns"]
     runs["H62 tendance + macro"] = pf.backtest(inp, cfg, families=("trend", "macro"))["returns"]
     runs["H62 parité de risque (ERC)"] = pf.backtest_rule(inp, cfg, pf.equal_risk_contribution)
+    # H63: leave one family out (the views and covariances are cached, only the optimiser runs again)
+    conf = cfg["model"]["confidence"]
+    used = [f for f in pf.FAMILIES if float(conf.get(f, 0.0)) > 0]
+    for fam in [f for f in pf.IC_FAMILIES if f in used]:
+        runs[f"H63 sans {fam}"] = pf.backtest(inp, cfg, families=tuple(f for f in pf.FAMILIES if f != fam))[
+            "returns"
+        ]
     common = runs["Modèle actuel"].index
     for k in runs:
         common = common.intersection(runs[k].index)
@@ -159,6 +167,21 @@ def main() -> int:
     reduced = [c for c in table.columns if c.startswith("H62")]
     winners = [c for c in reduced if g(c, full) >= g(base, full) - 0.03 and g(c, rec) >= g(base, rec)]
     h62 = bool(winners)
+    loo = [c for c in table.columns if c.startswith("H63 sans ")]
+    cut = [c[len("H63 sans ") :] for c in loo if g(c, full) >= g(base, full) and g(c, rec) >= g(base, rec)]
+    ablation = pd.DataFrame(
+        {
+            "family": [c[len("H63 sans ") :] for c in loo],
+            "d_sharpe": [g(c, full) - g(base, full) for c in loo],
+            "d_sharpe_recent": [g(c, rec) - g(base, rec) for c in loo],
+            "d_max_drawdown": [g(c, "max drawdown") - g(base, "max drawdown") for c in loo],
+            "d_2022": [g(c, "2022") - g(base, "2022") for c in loo],
+        }
+    )
+    ablation["verdict"] = ["à couper" if f in cut else "garde sa place" for f in ablation["family"]]
+    ablation.insert(0, "date", day)
+    ablation.round(4).to_csv(ABLATION, index=False)
+    budget = int(cfg["model"].get("max_families", 0) or 0)
 
     def v(ok: bool) -> str:
         return "**confirmée**" if ok else "**rejetée**"
@@ -190,6 +213,10 @@ def main() -> int:
         f"- **H62** (un modèle plus simple fait aussi bien) : {v(h62)}"
         + (f" — {', '.join(winners)}" if winners else " — aucun modèle réduit n'atteint les deux seuils")
         + ".",
+        f"- **H63** (une famille dont le retrait ne dégrade ni le Sharpe 2005-2026 ni celui depuis {RECENT[:4]} "
+        "n'a pas sa place) : "
+        + (f"à couper : {', '.join(cut)}" if cut else "toutes les familles testées gardent leur place")
+        + f". Budget de complexité : {len(used)} familles actives pour un maximum de {budget or 'n.d.'}.",
         "",
         "## 1. Bulletin des familles de signaux",
         "",
@@ -213,6 +240,15 @@ def main() -> int:
         "",
         md(table),
         "",
+        "## 3. Chaque famille mérite-t-elle sa place ? (H63, retrait d'une famille à la fois)",
+        "",
+        "Écart du modèle sans la famille contre le modèle actuel (Δ négatif = la famille aide). Une famille "
+        "« à couper » est signalée au propriétaire, qui décide ; le modèle ne change pas de lui-même.",
+        "",
+        md(ablation.drop(columns=["date"]).set_index("family"))
+        if not ablation.empty
+        else "Aucune famille testée.",
+        "",
     ]
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("\n".join(L), encoding="utf-8")
@@ -230,6 +266,9 @@ def main() -> int:
                 "H61_condition": h61_cond,
                 "H62": h62,
                 "H62_winners": winners,
+                "H63_cut": cut,
+                "families_active": used,
+                "families_budget": budget,
                 "scorecard": card.round(4).reset_index().to_dict("records"),
                 "models": table.round(4).reset_index().to_dict("records"),
                 "ic_confidence_today": {k: round(float(x), 4) for k, x in ic_conf.items()},

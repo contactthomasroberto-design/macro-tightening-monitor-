@@ -29,7 +29,11 @@ COLUMNS = [
     "rationale",
     "vehicle",
     "invalidation",
+    "market",
+    "houses",
+    "model",
 ]
+VOICES = ("market", "houses", "model")  # the three voices that are not the AI (docs/research/STANDARDS.md)
 
 
 def _blocks(text: str) -> list[str]:
@@ -38,8 +42,10 @@ def _blocks(text: str) -> list[str]:
 
 def proposals(root: Path = RESEARCH) -> pd.DataFrame:
     rows = []
-    for folder in ("notes", "committee"):
+    for folder in ("notes", "committee", "meetings"):
         for f in sorted((Path(root) / folder).glob("20*/*.md")):
+            if folder == "meetings" and not f.stem.startswith("synthese-"):
+                continue
             agent = f.stem.removeprefix("note-")
             for block in _blocks(f.read_text(encoding="utf-8")):
                 try:
@@ -61,6 +67,9 @@ def proposals(root: Path = RESEARCH) -> pd.DataFrame:
                     )
     df = pd.DataFrame(rows, columns=COLUMNS)
     df["date"] = pd.to_datetime(df["date"], errors="coerce")
+    df["voices"] = [
+        sum(1 for v in VOICES if isinstance(r[v], str) and r[v].strip()) for _, r in df.iterrows()
+    ]
     return df
 
 

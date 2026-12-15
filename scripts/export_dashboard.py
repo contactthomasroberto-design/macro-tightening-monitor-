@@ -24,6 +24,7 @@ import numpy as np
 import pandas as pd
 
 import _bootstrap  # noqa: F401
+from macro import explain as ex
 from macro import portfolio as pf
 from macro import portfolio_live as pl
 from macro import site_panels as sp
@@ -240,6 +241,32 @@ def attribution_table(px: pd.DataFrame, pos: pd.DataFrame) -> pd.DataFrame:
     return pd.concat([out, pd.DataFrame([total])], ignore_index=True).round(6)
 
 
+def positioning_why(b: dict) -> tuple[pd.DataFrame, dict]:
+    """Why the book is positioned as it is (src/macro/explain.py): each instrument's tilt against the
+    60/40 and the share of each signal family pushing it, plus the headline sentences."""
+    cfg = b["config"]
+    cov = b.get("cov")
+    if cov is None:
+        raise ValueError("bundle without covariance (computed again at the next model run)")
+    parts = ex.bl_parts(cov, b["w_eq"], b["views"], cfg)
+    tilts = ex.family_tilts(parts, cov, float(cfg["model"]["risk_aversion"]))
+    names = {a: v.get("name", a) for a, v in cfg["universe"].items()}
+    drv = ex.drivers(b["target"], b["w_eq"], tilts, names)
+    drv = drv[drv["active"].abs() >= 0.005].reset_index(drop=True)
+    shares = ex.book_shares(drv)
+    conf = {k: float(v) for k, v in cfg["model"]["confidence"].items() if float(v) > 0}
+    out = {
+        "as_of": str(price_date(b).date()),
+        "sentences": ex.summary(drv, shares),
+        "family_shares": {k: round(float(v), 4) for k, v in shares.items()},
+        "confidence": conf,
+        "committee_weight": float(b.get("committee_confidence", conf.get("committee", 0.0))),
+        "families_active": len(conf),
+        "families_budget": int(pf.load_config()["model"].get("max_families", 0)) or None,
+    }
+    return drv.round(5), out
+
+
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     print("feeds:", sp.recent_feeds(OUT, ROOT / "archive"))
@@ -273,6 +300,14 @@ def main() -> int:
             files["attribution.csv"] = attribution_table(usd, pos)
         except Exception as e:  # noqa: BLE001
             print(f"attribution.csv skipped: {e}")
+    try:
+        why, why_json = positioning_why(b)
+        files["why.csv"] = why
+        (OUT / "why.json").write_text(
+            json.dumps(why_json, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"
+        )
+    except Exception as e:  # noqa: BLE001
+        print(f"why.csv skipped: {e}")
     for name, df in files.items():
         df.to_csv(OUT / name, index=False)
     site = sp.Site(OUT)

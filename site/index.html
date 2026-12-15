@@ -26,6 +26,7 @@
     <a class="item" href="#macro"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></svg>Macro</a>
     <a class="item" href="#marches"><svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>Marchés</a>
     <a class="item" href="#univers"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8 11h6M11 8v6"/></svg>Univers</a>
+    <a class="item" href="#limites"><svg viewBox="0 0 24 24"><path d="M12 3 2.5 20h19z"/><path d="M12 10v4.5M12 17.2v.3"/></svg>Limites</a>
     <div class="grow"></div>
     <div class="sys" id="sys"><div class="h">Systèmes</div></div>
     <button class="themebtn" id="theme" type="button">Thème clair / sombre</button>
@@ -69,6 +70,15 @@
     <section class="view" id="v-portefeuille">
       <div class="kpis" id="pkpis"></div>
       <div class="grid">
+        <div class="card c7"><h2>Pourquoi ce positionnement<span class="r" id="whydate"></span></h2><p class="sub">Calculé par GitHub sans IA : l'écart de chaque ligne contre le 60/40 et la part de chaque famille de signaux qui le pousse (décomposition exacte de Black-Litterman). Ce que les signaux n'expliquent pas vient des contraintes et du budget de risque.</p><div class="prose" id="why"></div></div>
+        <div class="card c5"><h2>Ce qui porte le livre</h2><p class="sub">Part de chaque famille dans les écarts du livre contre le 60/40, pondérée par la taille des écarts.</p><div class="bars" id="whyfam"></div></div>
+        <div class="card c12"><h2>Écarts contre le 60/40, ligne par ligne</h2><div class="scroll" id="whytable" style="max-height:420px"></div></div>
+      </div>
+      <div class="grid">
+        <div class="card c7"><h2>Le modèle complet contre des modèles simples<span class="r" id="simpledate"></span></h2><p class="sub">Walk-forward 2005-2026, mêmes coûts, mêmes semaines (laboratoire du modèle, deux fois par semaine). Si un modèle simple fait aussi bien, la complexité ne se paie pas : on simplifie (règle H62, décision du propriétaire).</p><div class="scroll" id="simple"></div></div>
+        <div class="card c5"><h2>Chaque famille mérite-t-elle sa place ?</h2><p class="sub">Modèle sans la famille, contre le modèle actuel (Δ négatif = la famille aide). « À couper » si son retrait ne dégrade ni le Sharpe total ni celui depuis 2019 (règle H63 fixée d'avance).</p><div class="scroll" id="ablation"></div></div>
+      </div>
+      <div class="grid">
         <div class="card c12"><h2>Positions et signaux qui les portent<span class="r" id="poscount"></span></h2><p class="sub">Cible du modèle, poids actuel du livre, ordre à passer, puis le score de chaque famille de signaux sur l'instrument (de −1 à +1 ; vert = haussier, rouge = baissier). Black-Litterman transforme ces scores en rendements attendus.</p><div class="scroll tall" id="positions"></div></div>
       </div>
       <div class="grid"><div class="card c12"><h2>Le portefeuille d'aujourd'hui dans chaque régime macro passé</h2><p class="sub">Poids cibles actuels appliqués aux rendements mensuels depuis 2003, mois classés par croissance (PIB contre potentiel) et inflation sous-jacente (contre 2,5 %). Une description de l'histoire, pas une prévision ; « couverture » = part du livre dont l'historique existe.</p><div class="scroll" id="regstress"></div></div></div>
@@ -106,7 +116,8 @@
       </div>
       <div class="grid">
         <div class="card c12"><h2>Réunions de desk du jour</h2><p class="sub">GitHub prépare un dossier par desk dans l'après-midi ; les desks concernés par l'ordre du jour se réunissent à 19h (notes courtes, critique croisée, synthèse d'une page pour le CIO). La synthèse apparaît après la réunion.</p><div class="scroll" id="meetings"></div></div>
-        <div class="card c12"><h2>Tableau des analystes</h2><p class="sub">Score de Brier des paris échus (0 = parfait, 0,25 = toujours 50 %), compétence contre le taux de réussite de base, et part des paris en cours du bon côté aujourd'hui (calculé chaque jour par GitHub sur les données, sans jugement).</p><div class="scroll" id="board"></div></div>
+        <div class="card c12"><h2>Tableau des analystes</h2><p class="sub">Score de Brier des paris échus (0 = parfait, 0,25 = toujours 50 %), compétence contre le taux de réussite de base, compétence contre la prévision naïve (la fréquence historique de chaque événement : positive = l'analyste apporte plus que l'histoire), et part des paris en cours du bon côté aujourd'hui (calculé chaque jour par GitHub sur les données, sans jugement).</p><div class="scroll" id="board"></div></div>
+        <div class="card c12"><h2>L'équipe pense-t-elle toute pareil ?</h2><p class="sub">Pour chaque séance : les paris dont l'opinion est nette (au moins 5 points d'écart avec la prévision naïve) et dont la cible est liée au S&amp;P 500, classés pro-risque ou anti-risque. Alerte si 80 % ou plus penchent du même côté : tous les analystes sont un même modèle d'IA, un consensus est suspect.</p><div class="scroll" id="consensus"></div></div>
         <div class="card c12"><h2>Paris en cours, valorisés au dernier chiffre</h2><p class="sub">Valeur actuelle de la cible (niveau, ou rendement depuis la date du pari) contre le seuil du pari. Un instantané, pas un résultat : le pari est noté à son échéance.</p><div class="scroll" id="betslive"></div></div>
         <div class="card c12"><h2>Tous les paris</h2><div class="scroll" id="bets"></div></div>
       </div>
@@ -147,6 +158,13 @@
         <div class="card c12"><h2>Tout le marché, détenu ou non<span class="r"><select id="uclass" aria-label="Classe d'actifs"></select> <select id="usort" aria-label="Trier par"><option value="m1">Trier : 1 mois</option><option value="w1">1 semaine</option><option value="d1">Jour</option><option value="ytd">Depuis le 1er janv.</option><option value="y1">1 an</option><option value="trend">Tendance</option><option value="z_m1">Écart z (1 mois)</option><option value="corr_book">Corrélation au livre</option></select></span></h2><p class="sub" id="usub">Environ 155 ETF dans toutes les classes d'actifs, calculés chaque jour par GitHub sans IA (cours Yahoo). « hors univers » : jamais détenu par le modèle. Aucune recommandation : un instrument n'entre dans le modèle qu'après un test walk-forward et la décision du propriétaire.</p><div class="scroll tall" id="utable"></div></div>
         <div class="card c6"><h2>Médiane par classe</h2><p class="sub">Rendement médian des instruments de chaque classe.</p><div class="scroll" id="uclasses"></div></div>
         <div class="card c6"><h2>Ce qui diversifierait le livre</h2><p class="sub">Instruments non détenus : Sharpe et perte maximale du livre papier avec 5 % de l'instrument (pris au prorata, hebdomadaire, 3 ans). Un passé, pas une prévision.</p><div class="scroll" id="udiv"></div></div>
+      </div>
+    </section>
+    <section class="view" id="v-limites">
+      <div class="kpis" id="lkpis"></div>
+      <div class="grid">
+        <div class="card c12"><h2>Ce que ce fonds n'est pas, et comment on le contrôle</h2><div class="prose" id="limits"></div></div>
+        <div class="card c12"><h2>Propositions des 30 derniers jours : se situent-elles contre le marché, les maisons et le modèle ?</h2><p class="sub">Trois voix qui ne sont pas l'IA, obligatoires dans chaque proposition (docs/research/STANDARDS.md). Une proposition sans elles est rejetée par le CIO.</p><div class="scroll" id="propcheck"></div></div>
       </div>
     </section>
     <footer>Portefeuille modèle sur papier, sans conseil en investissement. Les chiffres sont lus directement dans le dépôt public <a id="repo">GitHub</a> et se mettent à jour à chaque calcul ; aucune donnée payante, sources citées dans chaque note.</footer>
