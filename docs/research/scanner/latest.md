@@ -70,7 +70,7 @@ Sharpe du livre seul sur la période : 1.21. Sans coûts, période choisie aprè
 
 | Code | Classe | Statut | Δ Sharpe | Δ perte max | Corrélation au livre |
 |---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | +0.276 | +2,87 % | -0,80 |
+| VIXY | Stratégies alternatives | hors univers | +0.276 | +2,90 % | -0,80 |
 | USO | Matières premières | hors univers | +0.127 | +0,22 % | -0,02 |
 | VIXM | Stratégies alternatives | univers | +0.109 | +1,39 % | -0,73 |
 | MLPX | Stratégies alternatives | hors univers | +0.066 | +0,28 % | +0,33 |

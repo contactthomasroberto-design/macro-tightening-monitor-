@@ -10,7 +10,7 @@ AGG,0.001175,0.001175,0.001876,bond,US aggregate bonds
 UUP,0.001107,0.001107,0.000427,fx,US dollar index (long)
 EWZ,0.000713,0.000713,-0.000178,equity,Brazilian equities
 TSM,0.000583,0.000583,-0.000239,semis,TSMC (ADR)
-HYNIX,0.000442,0.000442,-0.002231,semis,SK Hynix
+HYNIX,0.000427,0.000427,-0.002245,semis,SK Hynix
 SOXX,0.00025,0.00025,6.5e-05,,
 XLV,0.000249,0.000249,-0.000611,sector,US health-care sector
 INDA,9.3e-05,9.3e-05,1.8e-05,equity,Indian equities
@@ -20,7 +20,7 @@ SLV,0.0,0.0,0.0,real,Silver
 NVDA,-2.7e-05,-2.7e-05,2.8e-05,semis,NVIDIA
 KMLM,-3.4e-05,-3.4e-05,-3.8e-05,alt,Managed futures (KFA Mount Lucas)
 CPER,-4.1e-05,-4.1e-05,-6e-05,real,Copper
-SAMSUNG,-0.001064,-0.001064,-0.001595,semis,Samsung Electronics
+SAMSUNG,-0.00108,-0.00108,-0.001611,semis,Samsung Electronics
 XLE,-0.001224,-0.001224,-0.002684,sector,US energy sector
 BNO,-0.00242,-0.00242,-0.002596,real,Brent crude oil
-TOTAL,0.016247,0.016247,-0.019334,,rendement du livre papier depuis le 20/11/2026
+TOTAL,0.016216,0.016216,-0.019364,,rendement du livre papier depuis le 20/11/2026
