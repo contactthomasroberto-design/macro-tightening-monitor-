@@ -96,6 +96,114 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Japan CPI all items (BIS long CPI series; replaces the discontinued OECD MEI series on FRED; BIS republishes national CPI with a ~2-month delay) | 09/2026 | sur un an | **+2,1 %** | +1,9 % |
 | NY Fed Global Supply Chain Pressure Index | 11/2026 | niveau | **1,08** | 1,24 |
 
+## 5 bis. Indice de surprises économiques (par rapport à la tendance)
+
+Chaque publication mensuelle est comparée à la moyenne de ses 6 variations précédentes, en écarts-types robustes (médiane des écarts absolus) sur 10 ans (chômage et inscriptions inversés : une hausse est une mauvaise surprise). L'indice est la moyenne des 90 derniers jours, pondérée par l'ancienneté (demi-vie 30 jours). La référence est la tendance de la série, pas le consensus des économistes (payant) : positif = données plus fortes que leur tendance. Dates de publication estimées par le délai habituel ; données révisées.
+
+| Panier | Aujourd'hui | Il y a 1 mois | Il y a 3 mois | Publications |
+|---|---|---|---|---|
+| Activité, États-Unis | **-0,17** | -0,12 | +0,03 | 28 |
+| Inflation, États-Unis | **+0,28** | +0,66 | -0,55 | 35 |
+| Activité, zone euro | **-0,16** | -0,48 | -0,04 | 3 |
+| Inflation, zone euro | **+0,28** | +0,19 | -0,67 | 18 |
+
+Dernières publications qui font l'indice (variation publiée, tendance, surprise en écarts-types) :
+
+| Panier | Série | Période | Publié | Tendance | Surprise |
+|---|---|---|---|---|---|
+| Activité, États-Unis | Unemployment rate | 11/2026 | -0,10 | -0,03 | +0,4 |
+| Activité, États-Unis | Nonfarm payrolls | 11/2026 | -6,00 | +69,50 | -0,6 |
+| Activité, États-Unis | Exports of goods and services | 10/2026 | +2,81 | +0,08 | +1,4 |
+| Activité, États-Unis | Dallas Fed Texas manufacturing outlook, current general business activity (replaces the Empire State survey, no longer on FRED) | 11/2026 | -6,60 | +2,62 | -1,1 |
+| Activité, États-Unis | Real personal consumption expenditures | 10/2026 | -0,03 | +0,33 | -1,1 |
+| Activité, États-Unis | Philadelphia Fed manufacturing current activity | 11/2026 | -14,60 | -0,97 | -1,0 |
+| Inflation, États-Unis | CPI commodities less food and energy (core goods) SA | 11/2026 | -0,11 | +0,09 | -0,9 |
+| Inflation, États-Unis | CPI all items SA | 11/2026 | -0,08 | +0,25 | -1,7 |
+| Inflation, États-Unis | Atlanta Fed sticky-price core CPI | 11/2026 | +0,16 | +0,00 | +1,3 |
+| Inflation, États-Unis | CPI less food and energy SA | 11/2026 | +0,24 | +0,22 | +0,2 |
+| Inflation, États-Unis | Cleveland Fed 16% trimmed-mean CPI | 11/2026 | -1,50 | -0,12 | -1,2 |
+| Inflation, États-Unis | CPI energy SA | 11/2026 | -4,56 | +0,78 | -2,5 |
+| Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 10/2026 | +0,00 | +0,02 | +0,2 |
+| Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 09/2026 | +0,10 | +0,00 | -1,0 |
+| Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 08/2026 | +0,00 | +0,02 | +0,2 |
+| Inflation, zone euro | HICP non-energy industrial goods | 10/2026 | +0,58 | +0,15 | +0,6 |
+| Inflation, zone euro | HICP overall index | 10/2026 | +0,46 | +0,38 | +0,2 |
+| Inflation, zone euro | HICP excl. energy | 10/2026 | +0,34 | +0,31 | +0,0 |
+| Inflation, zone euro | HICP energy | 10/2026 | +1,48 | +1,60 | -0,1 |
+| Inflation, zone euro | HICP food incl. alcohol and tobacco | 10/2026 | +0,35 | -0,00 | +1,0 |
+| Inflation, zone euro | HICP services | 10/2026 | +0,20 | +0,40 | -0,2 |
+
+## 5 ter. Autres banques centrales
+
+Sources : BNS (data.snb.ch), Banque d'Angleterre (base IADB).
+
+| Banque | Taux | Au | Taux précédent | Dernier jour à ce taux précédent |
+|---|---|---|---|---|
+| BNS, taux directeur | 0,00 | 01/10/2026 | 0,25 | 01/05/2025 |
+| Banque d'Angleterre, taux directeur | 4,00 | 14/12/2026 | 3,75 | 04/11/2026 |
+
+## 5 quater. Indicateurs avancés de l'OCDE (CLI, amplitude ajustée)
+
+100 = tendance de long terme ; au-dessus et en hausse : croissance au-dessus de sa tendance qui accélère. Source : OCDE (sdmx.oecd.org).
+
+| Pays | Dernier | Mois | Variation 1 mois | Variation 3 mois |
+|---|---|---|---|---|
+| États-Unis | 100,94 | 11/2026 | +0,01 | +0,07 |
+| Allemagne | 101,05 | 11/2026 | +0,04 | +0,23 |
+| France | 100,80 | 11/2026 | +0,11 | +0,33 |
+| Italie | 99,59 | 11/2026 | -0,09 | -0,31 |
+| Royaume-Uni | 101,19 | 11/2026 | -0,06 | +0,03 |
+| Japon | 100,10 | 11/2026 | -0,06 | -0,15 |
+| Chine | 96,49 | 11/2026 | -0,42 | -1,22 |
+| Inde | 102,11 | 11/2026 | +0,19 | +0,56 |
+| Brésil | 102,10 | 11/2026 | -0,09 | -0,27 |
+| Corée | 101,28 | 11/2026 | -0,31 | -0,89 |
+
+## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
+
+Écart à la moyenne de la même semaine des 5 années précédentes. Source : U.S. Energy Information Administration.
+
+| Stock | Niveau | Semaine du | Variation sur la semaine | Écart à la moyenne 5 ans |
+|---|---|---|---|---|
+| Pétrole brut hors réserve stratégique (milliers de barils) | 424 555 | 04/12/2026 | +2 361 | -0,8 % |
+| Essence (milliers de barils) | 223 235 | 04/12/2026 | +4 415 | +1,2 % |
+| Distillats (milliers de barils) | 112 703 | 04/12/2026 | +5 894 | -5,4 % |
+| Gaz naturel en stock, 48 États (milliards de pieds cubes) | 3 811 | 04/12/2026 | -23 | +4,9 % |
+
+## 5 sexies. Positionnement des gérants spéculatifs sur les matières premières (CFTC)
+
+Position nette des « managed money » (contrats à terme seuls, rapport désagrégé du mardi), en part de l'intérêt ouvert, et son percentile sur 3 ans (0 = la plus vendeuse de la fenêtre). Source : CFTC.
+
+| Marché | Au | Net (contrats) | Variation semaine | Part de l'intérêt ouvert | Percentile 3 ans |
+|---|---|---|---|---|---|
+| Pétrole WTI (NYMEX) | 08/12 | -5 920 | -17 882 | -0,3 % | 6 |
+| Gaz naturel (NYMEX) | 08/12 | -257 478 | -6 829 | -16,5 % | 1 |
+| Or (COMEX) | 08/12 | +98 851 | +6 557 | +28,0 % | 18 |
+| Argent (COMEX) | 08/12 | -3 400 | -2 263 | -3,0 % | 3 |
+| Cuivre (COMEX) | 08/12 | +23 426 | +5 085 | +8,1 % | 36 |
+| Maïs (CBOT) | 08/12 | -113 738 | -28 313 | -6,3 % | 36 |
+| Soja (CBOT) | 08/12 | +133 904 | -12 443 | +13,4 % | 76 |
+| Blé (CBOT) | 08/12 | -76 629 | +7 290 | -15,0 % | 36 |
+
+## 5 septies. Adjudications du Trésor américain
+
+Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). Taux de couverture (offres / montant) et parts des enchérisseurs indirects (souvent étrangers) et des primary dealers (ce qu'ils doivent absorber), comparés aux 6 adjudications précédentes du même titre.
+
+| Date | Titre | Montant (Md$) | Taux | Couverture (moy. 6) | Indirects (moy. 6) | Dealers (moy. 6) |
+|---|---|---|---|---|---|---|
+| 08/10 | Bond 30-Year | 22 | 5,618 | 2,54 (2,41) | 70 % (62 %) | 7 % (9 %) |
+| 07/10 | Note 10-Year | 39 | 5,300 | 2,77 (2,54) | 78 % (66 %) | 2 % (8 %) |
+| 06/10 | Note 3-Year | 58 | 4,932 | 2,62 (2,65) | 55 % (58 %) | 10 % (11 %) |
+| 24/09 | Note 7-Year | 44 | 5,085 | 2,42 (2,49) | 49 % (57 %) | 11 % (11 %) |
+| 23/09 | FRN 2-Year | 28 | — | 2,63 (3,21) | 59 % (62 %) | 41 % (34 %) |
+| 23/09 | Note 5-Year | 70 | 5,033 | 2,21 (2,33) | 47 % (58 %) | 14 % (11 %) |
+| 22/09 | Note 2-Year | 69 | 4,787 | 2,63 (2,60) | 49 % (51 %) | 11 % (12 %) |
+| 17/09 | TIPS 10-Year | 19 | 2,653 | 2,24 (2,38) | 51 % (60 %) | 11 % (12 %) |
+| 15/09 | Bond 20-Year | 13 | 5,420 | 2,57 (2,65) | 52 % (63 %) | 17 % (10 %) |
+| 10/09 | Bond 30-Year | 22 | 5,308 | 2,61 (2,38) | 79 % (59 %) | 2 % (10 %) |
+| 09/09 | Note 10-Year | 39 | 4,834 | 2,71 (2,50) | 79 % (66 %) | 4 % (9 %) |
+| 08/09 | Note 3-Year | 58 | 4,474 | 2,72 (2,62) | 62 % (58 %) | 11 % (13 %) |
+
 ## 6. Tout le marché, détenu ou non (scanner, médiane par classe)
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
