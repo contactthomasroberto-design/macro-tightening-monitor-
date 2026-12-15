@@ -49,3 +49,18 @@ date,agent,status,task,summary,link
 2026-12-15,us-equity-analyst,terminé,Note du comité du 15/12,"SPY > −3 % à 0,60 (adoptée)",docs/research/notes/2026-12-15/us-equity-analyst.md
 2026-12-15,rates-credit-analyst,terminé,Note du comité du 15/12,"SHY > +0,25 % (adoptée) ; abstention sur LQD",docs/research/notes/2026-12-15/rates-credit-analyst.md
 2026-12-15,volatility-tail-strategist,terminé,Note du comité du 15/12,VIXM < 0 (adoptée) ; overlay à 35 % renvoyé au propriétaire,docs/research/notes/2026-12-15/volatility-tail-strategist.md
+2026-12-15,macro-strategist,terminé,Réunion du desk Macro et stratégie (19h),"Position, critique croisée, synthèse pour le CIO",docs/research/meetings/2026-12-15/synthese-macro-et-strategie.md
+2026-12-15,us-economist,terminé,Réunion du desk Macro et stratégie (19h),"Position, critique croisée, synthèse pour le CIO",docs/research/meetings/2026-12-15/synthese-macro-et-strategie.md
+2026-12-15,central-bank-watcher,terminé,Réunion du desk Macro et stratégie (19h),"Position, critique croisée, synthèse pour le CIO",docs/research/meetings/2026-12-15/synthese-macro-et-strategie.md
+2026-12-15,emerging-markets-analyst,terminé,Réunion du desk Actions par zone (19h),"Position, critique croisée, synthèse pour le CIO",docs/research/meetings/2026-12-15/synthese-actions-par-zone.md
+2026-12-15,japan-asia-analyst,terminé,Réunion du desk Actions par zone (19h),"Position, critique croisée, synthèse pour le CIO",docs/research/meetings/2026-12-15/synthese-actions-par-zone.md
+2026-12-15,financials-analyst,terminé,Réunion du desk Secteurs (19h),"Position, critique croisée, synthèse pour le CIO",docs/research/meetings/2026-12-15/synthese-secteurs.md
+2026-12-15,metals-analyst,terminé,Réunion du desk Secteurs (19h),"Position, critique croisée, synthèse pour le CIO",docs/research/meetings/2026-12-15/synthese-secteurs.md
+2026-12-15,semis-tech-analyst,terminé,Réunion du desk Secteurs (19h),"Position, critique croisée, synthèse pour le CIO",docs/research/meetings/2026-12-15/synthese-secteurs.md
+2026-12-15,rates-credit-analyst,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique croisée, synthèse pour le CIO",docs/research/meetings/2026-12-15/synthese-taux-credit-et-changes.md
+2026-12-15,high-yield-credit-analyst,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique croisée, synthèse pour le CIO",docs/research/meetings/2026-12-15/synthese-taux-credit-et-changes.md
+2026-12-15,fx-strategist,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique croisée, synthèse pour le CIO",docs/research/meetings/2026-12-15/synthese-taux-credit-et-changes.md
+2026-12-15,cta-trend-strategist,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique croisée, synthèse pour le CIO",docs/research/meetings/2026-12-15/synthese-strategies-alternatives.md
+2026-12-15,volatility-tail-strategist,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique croisée, synthèse pour le CIO",docs/research/meetings/2026-12-15/synthese-strategies-alternatives.md
+2026-12-15,risk-manager,terminé,Réunion du desk Quant et risque (19h),"Position, critique croisée, synthèse pour le CIO",docs/research/meetings/2026-12-15/synthese-quant-et-risque.md
+2026-12-15,stress-testing-analyst,terminé,Réunion du desk Quant et risque (19h),"Position, critique croisée, synthèse pour le CIO",docs/research/meetings/2026-12-15/synthese-quant-et-risque.md
