@@ -151,12 +151,7 @@ def main() -> int:
     soxh = copy.deepcopy(cfg)
     soxh["model"]["tail_hedge"]["underlying"] = "SOX"
     sox_hedge = pf.backtest(inp, soxh)
-    clean = copy.deepcopy(cfg)  # survivorship-free: no hand-picked names, semiconductors via SOXX only
-    for a in ("HYNIX", "SAMSUNG", "MU", "TSM", "NVDA", "ASML"):
-        clean["universe"].pop(a, None)
-    clean["sleeves"]["semis"]["min"] = 0.0
-    clean["universe"]["SOXX"]["min"] = 0.0
-    no_names = pf.backtest(inp, clean)
+    no_names = pf.backtest(inp, pf.survivorship_free(cfg))  # no hand-picked names, semis via SOXX only
     # H47: Michaud resampling; 25 draws a week keeps the lab within its time budget
     resampled = run_variant(inp, cfg, resample={"draws": 25, "seed": 0})
 

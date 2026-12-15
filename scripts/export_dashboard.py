@@ -263,8 +263,34 @@ def positioning_why(b: dict) -> tuple[pd.DataFrame, dict]:
         "committee_weight": float(b.get("committee_confidence", conf.get("committee", 0.0))),
         "families_active": len(conf),
         "families_budget": int(pf.load_config()["model"].get("max_families", 0)) or None,
+        # backtestable families (walk-forward since 2005) against those measured forward only
+        "tested_share": round(float(shares.reindex(list(pf.IC_FAMILIES)).fillna(0).sum()), 4)
+        if len(shares)
+        else None,
+        "untested": sorted(f for f in conf if f not in pf.IC_FAMILIES),
     }
     return drv.round(5), out
+
+
+def live_vs_backtest(b: dict) -> pd.DataFrame:
+    """The paper book against the backtested model over the same weeks, both rebased to 1 at the book's
+    first week: the gap is what the backtest does not cover (families without history, the committee's
+    actions, timing of trades and data revisions)."""
+    nav = b.get("paper_nav", pd.Series(dtype=float))
+    runs = b.get("backtests") or {}
+    if nav is None or len(nav) < 2 or "full model" not in runs:
+        return pd.DataFrame(columns=["date", "paper book", "backtested model", "benchmark 60/40", "gap"])
+    wk = nav.resample("W-FRI").last().dropna()
+    start = wk.index[0]
+    model = runs["full model"]["returns"].loc[start:]
+    bench = b.get("benchmark", pd.Series(dtype=float)).loc[start:]
+    model = model[model.index > start]
+    bench = bench[bench.index > start]
+    out = pd.DataFrame({"paper book": wk / wk.iloc[0]})
+    out["backtested model"] = (1 + model).cumprod().reindex(out.index).ffill().fillna(1.0)
+    out["benchmark 60/40"] = (1 + bench).cumprod().reindex(out.index).ffill().fillna(1.0)
+    out["gap"] = out["paper book"] - out["backtested model"]
+    return out.rename_axis("date").reset_index().assign(date=lambda d: d["date"].dt.date).round(6)
 
 
 def main() -> int:
@@ -308,6 +334,10 @@ def main() -> int:
         )
     except Exception as e:  # noqa: BLE001
         print(f"why.csv skipped: {e}")
+    try:
+        files["live_vs_backtest.csv"] = live_vs_backtest(b)
+    except Exception as e:  # noqa: BLE001
+        print(f"live_vs_backtest.csv skipped: {e}")
     for name, df in files.items():
         df.to_csv(OUT / name, index=False)
     site = sp.Site(OUT)

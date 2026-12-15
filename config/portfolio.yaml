@@ -156,7 +156,7 @@ model:
     value: 0.10
     carry: 0.15
     micro: 0.20
-    house: 0.10                     # dated views published by banks and asset managers (not backtestable)
+    house: 0.0                      # owner decision 2026-12-15: published views inform the analysts and the committee, not a signal family (no history to test them)
     news: 0.0                       # set each run by the pre-registered gate (H32)
     committee: 0.05                 # CIO decisions of the nightly committee (H52); set each run by its Brier gate
     valuation: 0.0                  # candidate (H48): country valuation proxy, tested in the quant lab
@@ -168,7 +168,7 @@ model:
     scale: 0.8                      # volatility budget (macro events) or sleeve maximum (company events)
     macro_kinds: [fomc, cpi]        # payrolls excluded a priori: with them most weeks would be de-risked
     sleeve_kinds: {nvda_earnings: semis}
-  max_families: 8                   # complexity budget: at most 8 view families with a non-zero confidence; a new one replaces an old one
+  max_families: 7                   # complexity budget: at most 7 view families with a non-zero confidence; a new one replaces an old one
   confidence_mode: fixed             # candidate (H60): "ic" sets the backtestable families' confidence from their own trailing IC
   ic_confidence: {window: 156, min_weeks: 52, cap: 0.6}
   vol_cap_vs_benchmark: 1.0         # ex-ante volatility ≤ benchmark's ex-ante volatility

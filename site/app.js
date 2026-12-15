@@ -138,7 +138,7 @@ function wbar(target, current, mx) {
 const DASH = 'docs/dashboard/';
 async function loadCore() {
   const csv = (p) => safe(rawCsv(p));
-  const [head, pos, slv, bt, pap, met, scn, str, man, news, research, dec, team, desk, status, agenda, health, book, record, teamYaml, famIc, scan, scanDiv, brief, board, betsLive, attr, regStress, famClass, prepJ, whyJ, whyT, modelsJ, ablation, consensus, propCheck] = await Promise.all([
+  const [head, pos, slv, bt, pap, met, scn, str, man, news, research, dec, team, desk, status, agenda, health, book, record, teamYaml, famIc, scan, scanDiv, brief, board, betsLive, attr, regStress, famClass, prepJ, whyJ, whyT, modelsJ, ablation, consensus, propCheck, lvb] = await Promise.all([
     csv(DASH + 'headline.csv'), csv(DASH + 'positions.csv'), csv(DASH + 'sleeves.csv'), csv(DASH + 'backtest.csv'), csv(DASH + 'paper.csv'),
     csv(DASH + 'metrics.csv'), csv(DASH + 'scenarios.csv'), csv(DASH + 'strategies.csv'), safe(rawJson(DASH + 'panels.json')),
     csv(DASH + 'news_recent.csv'), csv(DASH + 'research_recent.csv'),
@@ -149,9 +149,9 @@ async function loadCore() {
     csv(DASH + 'analyst_scoreboard.csv'), csv(DASH + 'bets_live.csv'), csv(DASH + 'attribution.csv'),
     csv(DASH + 'regime_stress.csv'), csv('archive/quant_lab/family_by_class.csv'), safe(rawJson(DASH + 'evening_prep.json')),
     safe(rawJson(DASH + 'why.json')), csv(DASH + 'why.csv'), safe(rawJson('archive/quant_lab/models.json')), csv('archive/quant_lab/family_ablation.csv'),
-    csv(DASH + 'consensus_check.csv'), csv(DASH + 'proposals_check.csv'),
+    csv(DASH + 'consensus_check.csv'), csv(DASH + 'proposals_check.csv'), csv(DASH + 'live_vs_backtest.csv'),
   ]);
-  Object.assign(D, {head: head && head[0], pos, slv, bt, pap, met, scn, str, man, news: news || [], research: research || [], dec: dec || [], team: team || [], desk: desk || [], status: status || [], agenda, health, book: book || [], record: record || [], famIc: famIc || [], scan: scan || [], scanDiv: scanDiv || [], brief, board: board || [], betsLive: betsLive || [], attr: attr || [], regStress: regStress || [], famClass: famClass || [], prep: prepJ, why: whyJ, whyT: whyT || [], models: modelsJ, ablation: ablation || [], consensus: consensus || [], propCheck: propCheck || []});
+  Object.assign(D, {head: head && head[0], pos, slv, bt, pap, met, scn, str, man, news: news || [], research: research || [], dec: dec || [], team: team || [], desk: desk || [], status: status || [], agenda, health, book: book || [], record: record || [], famIc: famIc || [], scan: scan || [], scanDiv: scanDiv || [], brief, board: board || [], betsLive: betsLive || [], attr: attr || [], regStress: regStress || [], famClass: famClass || [], prep: prepJ, why: whyJ, whyT: whyT || [], models: modelsJ, ablation: ablation || [], consensus: consensus || [], propCheck: propCheck || [], lvb: lvb || []});
   if (teamYaml) {
     try {
       const y = jsyaml.load(teamYaml);
@@ -665,19 +665,30 @@ function renderWhy() {
   document.getElementById('whydate').textContent = W.as_of ? 'au ' + fr.date(W.as_of) : '';
   box.replaceChildren(...(W.sentences || ['Calculé au prochain passage du modèle.']).map((t) => el('p', {text: t})));
   const sh = Object.entries(W.family_shares || {}).map(([f, v]) => ({f, v}));
-  bars(document.getElementById('whyfam'), sh, {label: (r) => FAMILY[r.f] || r.f, value: (r) => r.v, fmt: (v) => fr.pct(v, 0)});
+  const TESTED = new Set(['trend', 'macro', 'regime', 'value', 'carry', 'micro']);
+  bars(document.getElementById('whyfam'), sh, {label: (r) => (FAMILY[r.f] || r.f) + (TESTED.has(r.f) ? '' : ' (non testée)'), value: (r) => r.v, fmt: (v) => fr.pct(v, 0)});
+  document.getElementById('whytested').textContent = ok(W.tested_share) ? `${fr.pct(W.tested_share, 0)} testé depuis 2005` : '';
   const fams = Object.keys(D.whyT[0] || {}).filter((k) => k.startsWith('pour_')).map((k) => k.slice(5));
   const pushed = (r) => fams.map((f) => [f, +r['pour_' + f]]).filter(([, v]) => v >= 0.1).sort((a, b) => b[1] - a[1]).map(([f, v]) => `${FAMLOW(f)} ${fr.pct(v, 0)}`).join(', ');
   table(document.getElementById('whytable'), D.whyT, {cols: ['asset', 'name', 'target', 'benchmark', 'active', 'pushed', 'against'],
     heads: {asset: 'Code', name: 'Instrument', target: 'Cible', benchmark: '60/40', active: 'Écart', pushed: 'Porté par', against: 'Freiné par'},
     fmt: {asset: (v) => el('b', {class: 'mono', text: v}), target: (v) => fr.pct(+v), benchmark: (v) => fr.pct(+v), active: (v) => fr.spct(+v), pushed: (v, r) => pushed(r) || 'contraintes et budget de risque', against: (v) => v || '—'},
     cls: {target: 'n', benchmark: 'n', active: (v) => 'n ' + signCls(+v)}, wrap: ['name', 'pushed']});
+  const L = (D.lvb || []).map((r) => ({...r, date: toDate(r.date)}));
+  const box2 = document.getElementById('lvb');
+  if (L.length > 1) {
+    lineChart(box2, L, [{key: 'paper book', label: 'Livre papier'}, {key: 'backtested model', label: 'Modèle testé (backtest)'}, {key: 'benchmark 60/40', label: '60/40'}], {fmt: (v) => fr.num(v, 3)});
+    const last = L[L.length - 1];
+    document.getElementById('lvbtotal').textContent = `livre ${fr.spct(last['paper book'] - 1)} · modèle testé ${fr.spct(last['backtested model'] - 1)} · 60/40 ${fr.spct(last['benchmark 60/40'] - 1)}`;
+  } else box2.replaceChildren(el('p', {class: 'sub', text: 'Calculé au prochain passage de GitHub.'}));
 }
 function renderSimple() {
   const M = D.models || {};
   const box = document.getElementById('simple'); if (!box) return;
   document.getElementById('simpledate').textContent = M.date ? 'au ' + fr.date(M.date) : '';
-  const LBL = {'Modèle actuel': 'Modèle complet', 'H62 tendance seule': 'Tendance seule', 'H62 tendance + macro': 'Tendance + macro', 'H62 parité de risque (ERC)': 'Parité de risque, sans vue', '60/40': '60/40 (référence)'};
+  const LBL = {'Sans sélection : modèle complet': 'Modèle complet, sans la sélection 2026', 'Sans sélection : tendance seule': 'Tendance seule, sans la sélection', 'Sans sélection : tendance + macro': 'Tendance + macro, sans la sélection',
+    'H62 parité de risque (ERC)': 'Parité de risque, sans vue', '60/40': '60/40 (référence)',
+    'Modèle actuel': 'Modèle complet, avec la sélection 2026 du propriétaire', 'H62 tendance seule': 'Tendance seule, avec la sélection', 'H62 tendance + macro': 'Tendance + macro, avec la sélection'};
   // models.json stores one record per measure (index = measure, one key per model): turn it to one row per model
   const byMeasure = Object.fromEntries((M.models || []).map((r) => [r.index, r]));
   const rows = Object.keys(LBL).filter((k) => Object.values(byMeasure).some((r) => k in r))
@@ -727,6 +738,8 @@ function renderLimits() {
     P('Tous les analystes et le CIO sont un même modèle d’IA (Claude) à qui l’on donne des rôles différents. Ils partagent les mêmes biais, les mêmes lectures et les mêmes angles morts : leur débat structure la réflexion, il ne vaut pas trente avis indépendants. Contre-mesures : chaque proposition doit se situer contre trois voix qui ne sont pas l’IA (ce que les prix de marché intègrent, les maisons publiées, les signaux du modèle) ; un membre défend toujours le scénario baissier et un autre le statu quo ; GitHub signale les séances où presque tous les paris penchent du même côté ; et chaque pari est comparé à la prévision naïve (la fréquence historique de l’événement), qui ne vient pas de l’IA.'),
     H('Le comité pèse peu, et doit le mériter'),
     P(`Les décisions du comité entrent dans le modèle comme une famille de signaux parmi ${W.families_active || 8}, avec un poids de ${fr.pct(W.committee_weight, 0)} aujourd’hui. Après 20 décisions notées, ce poids suit son score de Brier, plafonné à 15 %, et tombe à zéro si le comité fait moins bien qu’un taux de base (règle H52, fixée le 18/11/2026, que le comité ne peut pas modifier).`),
+    H('Une partie discrétionnaire, et des familles sans historique'),
+    P(`Le propriétaire a choisi en 2026 six valeurs de semi-conducteurs (SK Hynix, Samsung, Micron, TSMC, NVIDIA, ASML) et une poche minimale de 5 %. Un backtest qui les tient depuis 2005 sait déjà qu’elles ont monté : le site montre donc d’abord le modèle sans cette sélection (semi-conducteurs par l’ETF SOXX seul). Seules six familles (tendance, macro, régime, valeur, portage, micro) sont testées depuis 2005 ; ${ok(W.tested_share) ? fr.pct(W.tested_share, 0) : '—'} des écarts actuels du livre viennent d’elles. Le comité est mesuré en direct seulement ; les vues publiées des banques et gérants ne sont plus une famille de signaux depuis le 15/12/2026 (décision du propriétaire) : elles nourrissent les analyses et le comité, sans bouger le livre. La carte « Le livre réel contre le modèle testé » suit l’écart semaine après semaine.`),
     H('Pas encore d’historique'),
     P(`Le livre papier existe depuis ${first ? fr.date(first) : 'peu'} et ${resolved} pari(s) seulement sont notés. Les chiffres longs du site sont des backtests : hypothétiques, ils ne prouvent rien sur l’avenir. Le Sharpe dégonflé (${fr.pct(h.deflated_sharpe, 0)}) dit à quel point le Sharpe du backtest survit au nombre de variantes essayées.`),
     H('La complexité doit se payer'),
