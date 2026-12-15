@@ -11,7 +11,15 @@ from collections.abc import Callable
 import numpy as np
 import pandas as pd
 
-LEVEL_UNITS = ("percent", "percentage points", "claims", "diffusion", "standard deviations", "0/1", "probability")
+LEVEL_UNITS = (
+    "percent",
+    "percentage points",
+    "claims",
+    "diffusion",
+    "standard deviations",
+    "0/1",
+    "probability",
+)
 PERIODS = {"M": 12, "Q": 4, "W": 52, "D": 252}
 
 
@@ -29,17 +37,37 @@ def reading(s: pd.Series, freq: str, units: str) -> dict | None:
         return None
     if units.lower().startswith("thousands") and freq == "M" and "SAAR" not in units:  # payrolls
         d = s.diff()
-        return {"date": s.index[-1], "kind": "variation", "value": float(d.iloc[-1]), "prev": float(d.iloc[-2]), "unit": "k"}
+        return {
+            "date": s.index[-1],
+            "kind": "variation",
+            "value": float(d.iloc[-1]),
+            "prev": float(d.iloc[-2]),
+            "unit": "k",
+        }
     if is_level(units):
-        return {"date": s.index[-1], "kind": "niveau", "value": float(s.iloc[-1]), "prev": float(s.iloc[-2]), "unit": "pt"}
+        return {
+            "date": s.index[-1],
+            "kind": "niveau",
+            "value": float(s.iloc[-1]),
+            "prev": float(s.iloc[-2]),
+            "unit": "pt",
+        }
     n = PERIODS.get(freq, 12)
     if len(s) <= n + 1:
         return None
     yoy = s / s.shift(n) - 1
-    return {"date": s.index[-1], "kind": "sur un an", "value": float(yoy.iloc[-1]), "prev": float(yoy.iloc[-2]), "unit": "%"}
+    return {
+        "date": s.index[-1],
+        "kind": "sur un an",
+        "value": float(yoy.iloc[-1]),
+        "prev": float(yoy.iloc[-2]),
+        "unit": "%",
+    }
 
 
-def new_releases(specs: list, get: Callable[[str], pd.Series | None], state: dict[str, str]) -> tuple[list[dict], dict[str, str]]:
+def new_releases(
+    specs: list, get: Callable[[str], pd.Series | None], state: dict[str, str]
+) -> tuple[list[dict], dict[str, str]]:
     """Released series (monthly, quarterly, weekly) whose latest observation is newer than in `state`
     (the previous bulletin). Returns the readings and the updated state. On the first run (empty state)
     nothing is called new: the state is only recorded."""
@@ -55,7 +83,9 @@ def new_releases(specs: list, get: Callable[[str], pd.Series | None], state: dic
             continue
         r = reading(s, sp.freq, sp.units)
         if r:
-            out.append({"id": sp.id, "description": sp.description, "freq": sp.freq, "region": sp.region, **r})
+            out.append(
+                {"id": sp.id, "description": sp.description, "freq": sp.freq, "region": sp.region, **r}
+            )
     return out, new_state
 
 
@@ -75,7 +105,9 @@ def moves(s: pd.Series | None, pct: bool) -> dict | None:
     return {"date": s.index[-1], "value": last, "d1": ch(1), "w1": ch(5), "m1": ch(21)}
 
 
-def next_releases(specs: list, get: Callable[[str], pd.Series | None], today: pd.Timestamp, days: int = 10) -> list[dict]:
+def next_releases(
+    specs: list, get: Callable[[str], pd.Series | None], today: pd.Timestamp, days: int = 10
+) -> list[dict]:
     """Estimated next publication of monthly and quarterly series: the period after the latest one, plus
     the series' usual publication lag. An estimate from the catalogue, not an official calendar."""
     out = []
@@ -95,6 +127,7 @@ def next_releases(specs: list, get: Callable[[str], pd.Series | None], today: pd
 
 def fmt_reading(r: dict) -> tuple[str, str]:
     """(value, previous) formatted in French."""
+
     def f(v: float) -> str:
         if r["unit"] == "%":
             return f"{100 * v:+.1f} %".replace(".", ",")
@@ -118,8 +151,15 @@ def history_position(s: pd.Series | None, years: int = 20) -> dict | None:
     w = s[s.index >= s.index[-1] - pd.DateOffset(years=years)]
     last = float(w.iloc[-1])
     sd = float(w.std())
-    return {"date": w.index[-1], "value": last, "start": w.index[0], "pct": float((w <= last).mean()),
-            "z": (last - float(w.mean())) / sd if sd > 0 else np.nan, "min": float(w.min()), "max": float(w.max())}
+    return {
+        "date": w.index[-1],
+        "value": last,
+        "start": w.index[0],
+        "pct": float((w <= last).mean()),
+        "z": (last - float(w.mean())) / sd if sd > 0 else np.nan,
+        "min": float(w.min()),
+        "max": float(w.max()),
+    }
 
 
 def spread(a: pd.Series | None, b: pd.Series | None, freq: str = "MS") -> pd.Series | None:

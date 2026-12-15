@@ -46,15 +46,53 @@ def summary(m: pd.DataFrame, div: pd.DataFrame, missed: list[str]) -> str:
         "## Par classe d'actifs (médiane)",
         "",
     ]
-    g = m.groupby("classe").agg(n=("ticker", "size"), w1=("w1", "median"), m1=("m1", "median"), ytd=("ytd", "median"),
-                                trend=("trend", "median"), held=("statut", lambda s: int((s == "détenu").sum())))
+    g = m.groupby("classe").agg(
+        n=("ticker", "size"),
+        w1=("w1", "median"),
+        m1=("m1", "median"),
+        ytd=("ytd", "median"),
+        trend=("trend", "median"),
+        held=("statut", lambda s: int((s == "détenu").sum())),
+    )
     g = g.sort_values("m1", ascending=False).reset_index()
-    L += _table(g, {"classe": "Classe", "n": "Instruments", "held": "Détenus", "w1": "1 semaine", "m1": "1 mois",
-                    "ytd": "Depuis le 1er janv.", "trend": "Tendance"},
-                {"n": str, "held": str, "w1": _pct, "m1": _pct, "ytd": _pct, "trend": lambda v: f"{v:+.2f}".replace(".", ",")})
-    cols = {"ticker": "Code", "classe": "Classe", "statut": "Statut", "w1": "1 semaine", "m1": "1 mois", "ytd": "Depuis le 1er janv.", "trend": "Tendance"}
-    fmt = {"w1": _pct, "m1": _pct, "ytd": _pct, "trend": lambda v: "n.d." if pd.isna(v) else f"{v:+.2f}".replace(".", ",")}
-    L += ["", "## Plus forts mouvements de la semaine", ""] + _table(m.reindex(m["w1"].abs().sort_values(ascending=False).index).head(12), cols, fmt)
+    L += _table(
+        g,
+        {
+            "classe": "Classe",
+            "n": "Instruments",
+            "held": "Détenus",
+            "w1": "1 semaine",
+            "m1": "1 mois",
+            "ytd": "Depuis le 1er janv.",
+            "trend": "Tendance",
+        },
+        {
+            "n": str,
+            "held": str,
+            "w1": _pct,
+            "m1": _pct,
+            "ytd": _pct,
+            "trend": lambda v: f"{v:+.2f}".replace(".", ","),
+        },
+    )
+    cols = {
+        "ticker": "Code",
+        "classe": "Classe",
+        "statut": "Statut",
+        "w1": "1 semaine",
+        "m1": "1 mois",
+        "ytd": "Depuis le 1er janv.",
+        "trend": "Tendance",
+    }
+    fmt = {
+        "w1": _pct,
+        "m1": _pct,
+        "ytd": _pct,
+        "trend": lambda v: "n.d." if pd.isna(v) else f"{v:+.2f}".replace(".", ","),
+    }
+    L += ["", "## Plus forts mouvements de la semaine", ""] + _table(
+        m.reindex(m["w1"].abs().sort_values(ascending=False).index).head(12), cols, fmt
+    )
     unusual = m[m["z_m1"].abs() >= 2].sort_values("z_m1")
     L += ["", f"## Mouvements inhabituels sur un mois (|z| ≥ 2) : {len(unusual)}", ""]
     if len(unusual):
@@ -64,14 +102,36 @@ def summary(m: pd.DataFrame, div: pd.DataFrame, missed: list[str]) -> str:
     L += _table(pd.concat([out_u.nlargest(8, "trend"), out_u.nsmallest(5, "trend")]), cols, fmt)
     if len(div):
         top = div.head(10).merge(m[["ticker", "classe", "statut"]], on="ticker", how="left")
-        L += ["", "## Diversification : une tranche de 5 % sur 3 ans (non détenus)", "",
-              f"Sharpe du livre seul sur la période : {top['sharpe_book'].iloc[0]:.2f}. Sans coûts, période choisie après coup : "
-              "à tester dans le labo avant toute décision.", ""]
-        L += _table(top, {"ticker": "Code", "classe": "Classe", "statut": "Statut", "d_sharpe": "Δ Sharpe", "d_dd": "Δ perte max", "corr_book": "Corrélation au livre"},
-                    {"d_sharpe": lambda v: f"{v:+.3f}", "d_dd": lambda v: _pct(v, 2), "corr_book": lambda v: f"{v:+.2f}".replace(".", ",")})
+        L += [
+            "",
+            "## Diversification : une tranche de 5 % sur 3 ans (non détenus)",
+            "",
+            f"Sharpe du livre seul sur la période : {top['sharpe_book'].iloc[0]:.2f}. Sans coûts, période choisie après coup : "
+            "à tester dans le labo avant toute décision.",
+            "",
+        ]
+        L += _table(
+            top,
+            {
+                "ticker": "Code",
+                "classe": "Classe",
+                "statut": "Statut",
+                "d_sharpe": "Δ Sharpe",
+                "d_dd": "Δ perte max",
+                "corr_book": "Corrélation au livre",
+            },
+            {
+                "d_sharpe": lambda v: f"{v:+.3f}",
+                "d_dd": lambda v: _pct(v, 2),
+                "corr_book": lambda v: f"{v:+.2f}".replace(".", ","),
+            },
+        )
     if missed:
         L += ["", f"Non récupérés ce jour ({len(missed)}) : {', '.join(missed)}."]
-    L += ["", "Source des prix : Yahoo Finance (API chart, usage personnel), clôtures ajustées, 3 ans. Portefeuille modèle sur papier, aucune recommandation."]
+    L += [
+        "",
+        "Source des prix : Yahoo Finance (API chart, usage personnel), clôtures ajustées, 3 ans. Portefeuille modèle sur papier, aucune recommandation.",
+    ]
     return "\n".join(L) + "\n"
 
 

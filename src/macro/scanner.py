@@ -45,7 +45,11 @@ def fetch_prices(tickers: list[str], years: int = 3, pause: float = 0.4) -> tupl
     from macro.data.sources import YAHOO_API
 
     now = pd.Timestamp.now(tz="UTC")
-    params = {"period1": int((now - pd.DateOffset(years=years)).timestamp()), "period2": int(now.timestamp()), "interval": "1d"}
+    params = {
+        "period1": int((now - pd.DateOffset(years=years)).timestamp()),
+        "period2": int(now.timestamp()),
+        "interval": "1d",
+    }
     cols, missed = {}, []
     for i, t in enumerate(tickers):
         try:
@@ -53,7 +57,9 @@ def fetch_prices(tickers: list[str], years: int = 3, pause: float = 0.4) -> tupl
             res = js["chart"]["result"][0]
             ind = res["indicators"]
             close = (ind.get("adjclose") or [{}])[0].get("adjclose") or ind["quote"][0]["close"]
-            s = pd.Series(np.array(close, dtype=float), index=pd.to_datetime(res["timestamp"], unit="s").normalize())
+            s = pd.Series(
+                np.array(close, dtype=float), index=pd.to_datetime(res["timestamp"], unit="s").normalize()
+            )
             cols[t] = s[~s.index.duplicated(keep="last")].dropna()
         except SourceError as exc:
             missed.append(t)
@@ -70,8 +76,13 @@ def _ret(s: pd.Series, n: int) -> float:
     return float(s.iloc[-1] / s.iloc[-1 - n] - 1) if len(s) > n else np.nan
 
 
-def metrics(px: pd.DataFrame, classes: dict[str, str], held: dict[str, float], universe: set[str],
-            book: pd.Series | None = None) -> pd.DataFrame:
+def metrics(
+    px: pd.DataFrame,
+    classes: dict[str, str],
+    held: dict[str, float],
+    universe: set[str],
+    book: pd.Series | None = None,
+) -> pd.DataFrame:
     """One row per ticker with a price. `held`: current weight of each held instrument; `universe`: the
     investable universe; `book`: the model book's NAV (any frequency), for the correlation column."""
     rows = []
@@ -89,12 +100,16 @@ def metrics(px: pd.DataFrame, classes: dict[str, str], held: dict[str, float], u
         vol_long = float(r.std() * np.sqrt(252))
         m1 = _ret(s, 21)
         # trend: average of the 1, 3 and 12-month returns, each scaled by the volatility over its horizon
-        parts = [_ret(s, n) / (vol_long * np.sqrt(n / 252)) for n in (21, 63, 252) if len(s) > n and vol_long > 0]
+        parts = [
+            _ret(s, n) / (vol_long * np.sqrt(n / 252)) for n in (21, 63, 252) if len(s) > n and vol_long > 0
+        ]
         hi = float(s.iloc[-252:].max())
         row = {
             "ticker": t,
             "classe": classes.get(t, ""),
-            "statut": "détenu" if abs(held.get(t, 0.0)) > 1e-5 else ("univers" if t in universe else "hors univers"),
+            "statut": "détenu"
+            if abs(held.get(t, 0.0)) > 1e-5
+            else ("univers" if t in universe else "hors univers"),
             "poids": held.get(t, 0.0),
             "date": last.date().isoformat(),
             "d1": _ret(s, 1),
@@ -104,7 +119,9 @@ def metrics(px: pd.DataFrame, classes: dict[str, str], held: dict[str, float], u
             "trend": float(np.mean(parts)) if parts else np.nan,
             "dd_1y": float(s.iloc[-1] / hi - 1),
             "z_m1": m1 / (vol_long * np.sqrt(21 / 252)) if vol_long > 0 else np.nan,
-            "corr_spy": float(r.iloc[-252:].corr(spy.reindex(r.index).iloc[-252:])) if spy is not None and t != "SPY" else (1.0 if t == "SPY" else np.nan),
+            "corr_spy": float(r.iloc[-252:].corr(spy.reindex(r.index).iloc[-252:]))
+            if spy is not None and t != "SPY"
+            else (1.0 if t == "SPY" else np.nan),
             "corr_book": np.nan,
         }
         if bookw is not None:
@@ -125,8 +142,9 @@ def _max_dd(r: pd.Series) -> float:
     return float((nav / nav.cummax() - 1).min())
 
 
-def diversification(px: pd.DataFrame, book: pd.Series, held: dict[str, float], slice_: float = 0.05,
-                    weeks: int = 156) -> pd.DataFrame:
+def diversification(
+    px: pd.DataFrame, book: pd.Series, held: dict[str, float], slice_: float = 0.05, weeks: int = 156
+) -> pd.DataFrame:
     """For each instrument not held: the book's Sharpe and max drawdown with a `slice_` weight in it
     (taken pro rata from the book, rebalanced weekly), against the book alone, over the last `weeks`."""
     bookw = book.dropna().resample("W-FRI").last().pct_change().dropna().iloc[-weeks:]
@@ -141,16 +159,18 @@ def diversification(px: pd.DataFrame, book: pd.Series, held: dict[str, float], s
         if rw.notna().sum() < 52:
             continue
         mix = ((1 - slice_) * bookw + slice_ * rw.fillna(0.0)).dropna()
-        rows.append({
-            "ticker": t,
-            "weeks": int(rw.notna().sum()),
-            "sharpe_book": base_s,
-            "sharpe_with": _sharpe(mix),
-            "d_sharpe": _sharpe(mix) - base_s,
-            "dd_book": base_dd,
-            "dd_with": _max_dd(mix),
-            "d_dd": _max_dd(mix) - base_dd,
-            "corr_book": float(rw.corr(bookw)),
-            "sharpe_alone": _sharpe(rw.dropna()),
-        })
+        rows.append(
+            {
+                "ticker": t,
+                "weeks": int(rw.notna().sum()),
+                "sharpe_book": base_s,
+                "sharpe_with": _sharpe(mix),
+                "d_sharpe": _sharpe(mix) - base_s,
+                "dd_book": base_dd,
+                "dd_with": _max_dd(mix),
+                "d_dd": _max_dd(mix) - base_dd,
+                "corr_book": float(rw.corr(bookw)),
+                "sharpe_alone": _sharpe(rw.dropna()),
+            }
+        )
     return pd.DataFrame(rows).sort_values("d_sharpe", ascending=False) if rows else pd.DataFrame()

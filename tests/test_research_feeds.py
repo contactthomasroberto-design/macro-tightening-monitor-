@@ -27,8 +27,12 @@ def test_scanner_config_loads_every_class():
 
 def test_metrics_returns_status_and_year_to_date():
     px = _px()
-    m = sc.metrics(px, {"SPY": "Actions US", "TLT": "Obligations d'État", "UP": "Test"},
-                   held={"SPY": 0.3}, universe={"SPY", "TLT"}).set_index("ticker")
+    m = sc.metrics(
+        px,
+        {"SPY": "Actions US", "TLT": "Obligations d'État", "UP": "Test"},
+        held={"SPY": 0.3},
+        universe={"SPY", "TLT"},
+    ).set_index("ticker")
     assert m.loc["SPY", "statut"] == "détenu"
     assert m.loc["TLT", "statut"] == "univers"
     assert m.loc["UP", "statut"] == "hors univers"
@@ -54,7 +58,7 @@ def test_reading_level_growth_and_payrolls():
     rate = br.reading(pd.Series(np.linspace(4, 5, 26), m), "M", "percent")
     assert rate["kind"] == "niveau" and np.isclose(rate["value"], 5.0)
     cpi = br.reading(pd.Series(100 * 1.003 ** np.arange(26), m), "M", "index 1982-84=100")
-    assert cpi["kind"] == "sur un an" and np.isclose(cpi["value"], 1.003 ** 12 - 1)
+    assert cpi["kind"] == "sur un an" and np.isclose(cpi["value"], 1.003**12 - 1)
     nfp = br.reading(pd.Series(150000 + 100 * np.arange(26.0), m), "M", "thousands of persons")
     assert nfp["kind"] == "variation" and np.isclose(nfp["value"], 100)
 
@@ -85,7 +89,9 @@ def test_next_releases_estimates_from_lag():
     s = pd.Series([1.0, 2.0], pd.to_datetime(["2026-10-01", "2026-11-01"]))
     spec = SimpleNamespace(id="X", description="x", freq="M", release_lag_days=15)
     out = br.next_releases([spec], lambda _: s, pd.Timestamp("2026-12-15"), days=40)
-    assert out and out[0]["period"] == pd.Timestamp("2026-12-01") and out[0]["eta"] == pd.Timestamp("2027-01-15")
+    assert (
+        out and out[0]["period"] == pd.Timestamp("2026-12-01") and out[0]["eta"] == pd.Timestamp("2027-01-15")
+    )
     assert br.next_releases([spec], lambda _: s, pd.Timestamp("2026-12-01")) == []
 
 
