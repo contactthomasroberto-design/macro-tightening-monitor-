@@ -30,8 +30,10 @@ jobs:
       FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
       SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+        with:
+          ref: main  # a queued run must not build on the commit that queued it
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
           cache: pip
@@ -109,6 +111,5 @@ jobs:
           done
           if ! git diff --cached --quiet; then
             git commit -m "chore(archive): daily forecast archive, README summary, figures and snapshot"
-            git pull --rebase origin main
-            git push
+            bash scripts/ci_push.sh
           fi

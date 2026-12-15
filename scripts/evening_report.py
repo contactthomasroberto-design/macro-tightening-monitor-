@@ -18,6 +18,7 @@ import pandas as pd
 import _bootstrap  # noqa: F401
 from macro import news
 from macro import news_scoring as ns
+from macro import portfolio as pf
 from macro import research_tracker as rt
 from macro.config import ROOT
 from macro.pipeline import portfolio_bundle
@@ -138,7 +139,7 @@ def main() -> int:
     from macro.signposts import evaluate
 
     px = pd.DataFrame(
-        {a: s.dropna() for a in cfg["universe"] if (s := try_series(a)) is not None and not s.dropna().empty}
+        {a: s.dropna() for a in pf.listed(cfg) if (s := try_series(a)) is not None and not s.dropna().empty}
     ).ffill()
     if len(px) > 6:
         d1 = (px.iloc[-1] / px.iloc[-2] - 1).dropna()
@@ -177,7 +178,6 @@ def main() -> int:
     # ---------------------------------------------------------------- macro analysis (computed)
     L += ["", "## 2 ter. Analyse macro (modèles du monitor, calculée dans GitHub)", ""]
     from macro import pipeline as pipe
-    from macro import portfolio as pf
 
     def safe(fn):
         try:

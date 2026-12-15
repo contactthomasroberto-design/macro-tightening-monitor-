@@ -61,9 +61,15 @@ def load_config(path=PATH) -> dict:
 
 
 # ------------------------------------------------------------------ data
+def listed(cfg: dict) -> list[str]:
+    """Universe assets with a price series of their own; in-house strategies (synthetic: true, e.g.
+    TREND, CRISIS) have none, their NAV is built in usd_prices."""
+    return [a for a, v in cfg["universe"].items() if not v.get("synthetic")]
+
+
 def usd_prices(get: Callable[[str], pd.Series | None], cfg: dict) -> pd.DataFrame:
     """Daily USD prices for the universe and the benchmark building blocks."""
-    ids = [a for a, v in cfg["universe"].items() if not v.get("synthetic")] + [
+    ids = listed(cfg) + [
         "ACWI",
         "AGG",
         "SPY",

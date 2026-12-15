@@ -59,7 +59,7 @@ def checks() -> list[dict]:
         )
     px = pf.usd_prices(try_series, cfg)
     raw_bad = []
-    for a in cfg["universe"]:
+    for a in pf.listed(cfg):
         s = try_series(a)
         if s is not None and (s.dropna() <= 0).any():
             raw_bad.append(a)
