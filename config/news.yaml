@@ -8,9 +8,34 @@ feeds:
   - {name: CNBC Economy, url: "https://www.cnbc.com/id/20910258/device/rss/rss.html"}
   - {name: Federal Reserve, url: "https://www.federalreserve.gov/feeds/press_all.xml"}
   - {name: ECB, url: "https://www.ecb.europa.eu/rss/press.html"}
-  - {name: Reuters (via Google News), url: "https://news.google.com/rss/search?q=site:reuters.com+(markets+OR+economy+OR+Fed+OR+chips)+when:2d&hl=en-US&gl=US&ceid=US:en"}
-  - {name: Bloomberg (via Google News), url: "https://news.google.com/rss/search?q=site:bloomberg.com+(markets+OR+economy+OR+Fed+OR+chips)+when:2d&hl=en-US&gl=US&ceid=US:en"}
+  - {name: Reuters (via Google News), url: "https://news.google.com/rss/search?q=site:reuters.com+(markets+OR+economy+OR+Fed)+when:2d&hl=en-US&gl=US&ceid=US:en"}
+  - {name: Bloomberg (via Google News), url: "https://news.google.com/rss/search?q=site:bloomberg.com+(markets+OR+economy+OR+Fed)+when:2d&hl=en-US&gl=US&ceid=US:en"}
+  # Whole-market coverage (owner request 2026-12-16: 70% of the headlines were memory chips). Public
+  # RSS of central banks and publishers, and one Google News search per asset class.
+  - {name: Bank of Japan, url: "https://www.boj.or.jp/en/rss/whatsnew.xml"}
+  - {name: Bank of England, url: "https://www.bankofengland.co.uk/rss/news"}
+  - {name: BIS, url: "https://www.bis.org/doclist/all_pressrels.rss"}
+  - {name: Financial Times markets, url: "https://www.ft.com/markets?format=rss"}
+  - {name: "Rates and bonds (Google News)", url: "https://news.google.com/rss/search?q=(%22Treasury+yields%22+OR+%22bond+market%22+OR+%22yield+curve%22)+when:2d&hl=en-US&gl=US&ceid=US:en"}
+  - {name: "Credit (Google News)", url: "https://news.google.com/rss/search?q=(%22credit+spreads%22+OR+%22high-yield%22+OR+%22junk+bonds%22+OR+%22corporate+bonds%22)+when:2d&hl=en-US&gl=US&ceid=US:en"}
+  - {name: "Currencies (Google News)", url: "https://news.google.com/rss/search?q=(dollar+OR+yen+OR+euro+OR+%22Swiss+franc%22)+currency+when:2d&hl=en-US&gl=US&ceid=US:en"}
+  - {name: "Oil and commodities (Google News)", url: "https://news.google.com/rss/search?q=(oil+OR+Brent+OR+OPEC+OR+copper+OR+commodities)+prices+when:2d&hl=en-US&gl=US&ceid=US:en"}
+  - {name: "Gold and metals (Google News)", url: "https://news.google.com/rss/search?q=(gold+OR+silver)+prices+when:2d&hl=en-US&gl=US&ceid=US:en"}
+  - {name: "China (Google News)", url: "https://news.google.com/rss/search?q=China+(economy+OR+stocks+OR+PBOC+OR+yuan)+when:2d&hl=en-US&gl=US&ceid=US:en"}
+  - {name: "Emerging markets (Google News)", url: "https://news.google.com/rss/search?q=%22emerging+markets%22+(stocks+OR+bonds+OR+currencies)+when:2d&hl=en-US&gl=US&ceid=US:en"}
+  - {name: "Europe markets (Google News)", url: "https://news.google.com/rss/search?q=(%22European+stocks%22+OR+Bund+OR+ECB+OR+%22euro+zone%22)+when:2d&hl=en-US&gl=US&ceid=US:en"}
+  - {name: "Japan and Asia markets (Google News)", url: "https://news.google.com/rss/search?q=(Nikkei+OR+%22Japanese+stocks%22+OR+KOSPI+OR+Taiex+OR+%22Asian+stocks%22)+when:2d&hl=en-US&gl=US&ceid=US:en"}
+  - {name: "US stocks (Google News)", url: "https://news.google.com/rss/search?q=(%22S%26P+500%22+OR+Nasdaq+OR+%22Wall+Street%22)+stocks+when:2d&hl=en-US&gl=US&ceid=US:en"}
   - {name: Memory chips (Google News), url: "https://news.google.com/rss/search?q=(%22SK+Hynix%22+OR+%22Samsung+Electronics%22+OR+Micron+OR+DRAM+OR+HBM)+when:2d&hl=en-US&gl=US&ceid=US:en"}
+
+# No feed may fill more than this share of a run's headlines (newest kept), so one theme cannot crowd
+# out the rest of the market; `min_keep` protects small feeds.
+quota: {max_share: 0.15, min_keep: 10}
+
+# Daily coverage check (scripts/score_news.py -> docs/dashboard/news_coverage.csv): share of the last
+# 24 hours' headlines per asset class; flagged when one class holds more than `max_share` or a class
+# has fewer than `min_headlines`.
+coverage: {max_share: 0.30, min_headlines: 3}
 
 # Tags: a headline is tagged when it contains one of the words (case-insensitive, whole words).
 tags:
@@ -29,6 +54,21 @@ tags:
   Recession and jobs: ["recession", "jobs", "payrolls", "unemployment", "layoffs"]
   Oil and energy: ["oil", "Brent", "OPEC", "crude", "energy"]
   Tariffs and trade: ["tariff", "tariffs", "export controls", "trade war"]
+  Rates: ["Treasury", "Treasuries", "yields", "bond market", "yield curve", "Bund", "Bunds", "gilts", "JGB"]
+  Credit: ["credit spreads", "high-yield", "high yield", "junk bonds", "corporate bonds", "default", "defaults", "private credit"]
+  Dollar: ["dollar", "greenback", "DXY"]
+  Yen: ["yen"]
+  Euro: ["euro"]
+  Swiss franc: ["Swiss franc", "franc", "SNB"]
+  Gold and silver: ["gold", "silver", "bullion"]
+  Copper and metals: ["copper", "aluminium", "aluminum", "metals"]
+  China: ["China", "Chinese", "PBOC", "yuan", "Beijing"]
+  Emerging markets: ["emerging markets", "emerging-market", "India", "Brazil", "Mexico"]
+  Europe: ["Europe", "European", "euro zone", "eurozone", "Stoxx", "DAX"]
+  Japan: ["Japan", "Japanese", "Nikkei", "Topix"]
+  Korea and Taiwan: ["Korea", "Korean", "KOSPI", "Taiwan", "Taiex"]
+  US stocks: ["S&P 500", "Nasdaq", "Wall Street", "Dow"]
+  Volatility: ["VIX", "volatility"]
 
 # Scoring (src/macro/news_scoring.py), in the spirit of commercial news analytics (RavenPack:
 # event weight ∝ relevance² × novelty²) and of the evidence that news is priced within about two
@@ -45,6 +85,10 @@ scoring:
     CNBC Economy: 0.8
     BBC Business: 0.8
     MarketWatch: 0.7
+    Bank of Japan: 1.0
+    Bank of England: 1.0
+    BIS: 1.0
+    Financial Times markets: 1.0
     other: 0.5
   # tag → assets it concerns and how directly (1 = the company itself, 0.6 its sector, 0.3 the market)
   entities:
@@ -58,6 +102,35 @@ scoring:
     Semiconductors: {assets: [HYNIX, SAMSUNG, MU, TSM, NVDA, ASML], relevance: 0.6}
     Fed: {assets: [MARKET], relevance: 0.3}
     ECB: {assets: [MARKET], relevance: 0.3}
-    BoJ: {assets: [MARKET], relevance: 0.3}
     Recession and jobs: {assets: [MARKET], relevance: 0.3}
     Tariffs and trade: {assets: [MARKET, HYNIX, SAMSUNG, TSM], relevance: 0.3}
+    Inflation: {assets: [TIP, IEF], relevance: 0.3}
+    Oil and energy: {assets: [BNO, XLE, DBC], relevance: 0.6}
+    Rates: {assets: [IEF, TLT, AGG, SHY], relevance: 0.6}
+    Credit: {assets: [HYG, LQD, EMB], relevance: 0.6}
+    Dollar: {assets: [UUP], relevance: 0.6}
+    Yen: {assets: [FXY], relevance: 0.6}
+    Euro: {assets: [FXE], relevance: 0.6}
+    Swiss franc: {assets: [FXF], relevance: 0.6}
+    Gold and silver: {assets: [GLD, SLV], relevance: 0.6}
+    Copper and metals: {assets: [CPER, DBC], relevance: 0.6}
+    China: {assets: [MCHI], relevance: 0.6}
+    Emerging markets: {assets: [EEM, INDA, EWZ, EMB, EMLC], relevance: 0.3}
+    Europe: {assets: [VGK], relevance: 0.3}
+    Japan: {assets: [EWJ], relevance: 0.3}
+    Korea and Taiwan: {assets: [EWY, EWT], relevance: 0.3}
+    US stocks: {assets: [SPY], relevance: 0.3}
+    BoJ: {assets: [MARKET, FXY, EWJ], relevance: 0.3}
+    Volatility: {assets: [VIXM, TAIL], relevance: 0.3}
+
+# Tag -> asset class, for the coverage check and the desk dossiers.
+classes:
+  Semis: [SK Hynix, Samsung, Micron, TSMC, NVIDIA, ASML, Memory chips, Semiconductors]
+  Banques centrales: [Fed, ECB, BoJ]
+  Macro: [Inflation, Recession and jobs, Tariffs and trade]
+  Taux: [Rates]
+  Crédit: [Credit]
+  Changes: [Dollar, Yen, Euro, Swiss franc]
+  Matières premières: [Oil and energy, Gold and silver, Copper and metals]
+  Actions US: [US stocks, Volatility]
+  Actions monde: [China, Emerging markets, Europe, Japan, Korea and Taiwan]

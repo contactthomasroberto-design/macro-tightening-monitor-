@@ -10,6 +10,7 @@ import re
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
+import numpy as np
 import pandas as pd
 import yaml
 
@@ -82,5 +83,29 @@ def headlines(cfg: dict | None = None, max_age_hours: int = 72) -> tuple[pd.Data
     df = df.drop_duplicates("title")
     cut = pd.Timestamp.now(tz="UTC") - pd.Timedelta(hours=max_age_hours)
     df = df[df["published"].isna() | (df["published"] >= cut)]
+    df = df.sort_values("published", ascending=False, na_position="last")
+    df = apply_quota(df, **cfg.get("quota", {}))
     df["tags"] = tag(df["title"], cfg["tags"])
-    return df.sort_values("published", ascending=False, na_position="last").reset_index(drop=True), failed
+    return df.reset_index(drop=True), failed
+
+
+def apply_quota(df: pd.DataFrame, max_share: float = 1.0, min_keep: int = 10) -> pd.DataFrame:
+    """At most `max_share` of the headlines from any one feed (its newest; `df` is sorted newest first),
+    and never fewer than `min_keep`: one theme cannot crowd out the rest of the market."""
+    if df.empty or max_share >= 1.0:
+        return df
+    cap = max(min_keep, int(np.ceil(max_share * len(df))))
+    return df[df.groupby("source").cumcount() < cap]
+
+
+def coverage(df: pd.DataFrame, classes: dict[str, list[str]]) -> pd.DataFrame:
+    """Headlines per asset class (a headline counts once per class it touches), and the share of the
+    tagged headlines each class holds."""
+    rows = {
+        c: int(df["tags"].map(lambda ts, tg=set(tags): bool(tg & set(ts))).sum()) if not df.empty else 0
+        for c, tags in classes.items()
+    }
+    out = pd.DataFrame({"headlines": rows})
+    tagged = int(df["tags"].map(bool).sum()) if not df.empty else 0
+    out["share"] = out["headlines"] / tagged if tagged else 0.0
+    return out

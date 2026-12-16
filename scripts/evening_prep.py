@@ -41,6 +41,15 @@ DESKS = {
     "Stratégies alternatives": (["3", "4 bis"], ["Stratégies alternatives", "Crypto", "Immobilier"]),
     "Quant et risque": (["3", "4 bis"], []),
 }
+# News classes (config/news.yaml, classes) read by each desk; the quant desk reads the whole feed.
+DESK_NEWS = {
+    "Macro et stratégie": ["Banques centrales", "Macro", "Taux"],
+    "Actions par zone": ["Actions US", "Actions monde"],
+    "Secteurs": ["Semis", "Matières premières"],
+    "Taux, crédit et changes": ["Taux", "Crédit", "Changes", "Banques centrales"],
+    "Stratégies alternatives": ["Actions US", "Crédit", "Matières premières"],
+    "Quant et risque": [],
+}
 # Book sleeves followed by a desk on top of its scanner classes.
 DESK_SLEEVES = {"Secteurs": ("semis", "sector"), "Stratégies alternatives": ("alt",)}
 STALE_DAYS = 4  # calendar days without a close before an instrument is flagged (a weekend is 3)
@@ -285,6 +294,34 @@ def data_quality(tickers: list[str], scan: pd.DataFrame, today: pd.Timestamp) ->
     return L or ["Rien à signaler : toutes les clôtures du desk sont à jour."]
 
 
+def news_lines(
+    arch: pd.DataFrame, cfg: dict, desk_classes: list[str], now: pd.Timestamp, n: int = 8
+) -> list[str]:
+    """The desk's most important headlines of the last 24 hours (impact = relevance x |sentiment| x
+    novelty x credibility x freshness, src/macro/news_scoring.py), with the class coverage of the feed."""
+    from macro import news_scoring as ns
+
+    if arch.empty:
+        return ["Archive des news vide."]
+    last = arch[arch["first_seen"] >= now - pd.Timedelta(hours=24)]
+    if desk_classes:
+        tags = {t for c in desk_classes for t in cfg.get("classes", {}).get(c, [])}
+        last = last[last["tags"].map(lambda ts: bool(tags & set(ts)))]
+    if last.empty:
+        return [
+            "Aucune news du desk sur 24 h : **classe peu couverte**, le signaler plutôt que d'en chercher."
+        ]
+    last = last.assign(
+        impact=ns.impact(last, cfg, now=now),
+        key=last["title"].str.replace(r"\s+-\s+[^-]+$", "", regex=True).str.lower().str.strip(),
+    )
+    last = last.sort_values("impact", ascending=False).drop_duplicates("key").head(n)
+    return [
+        f"- {_n(r['sentiment'], 2)} · {r['source']} · {r['title']} ({', '.join(r['tags'])}) — {r['link']}"
+        for _, r in last.iterrows()
+    ]
+
+
 def memory_text(agent: str) -> str:
     """The analyst-written part of a member's memory (the automatic block is in the bets section)."""
     f = R / "memory" / f"{agent}.md"
@@ -372,6 +409,12 @@ def main() -> int:
         pd.read_csv(DASH / "scan_universe.csv") if (DASH / "scan_universe.csv").exists() else pd.DataFrame()
     )
     why = pd.read_csv(DASH / "why.csv") if (DASH / "why.csv").exists() else pd.DataFrame()
+    from macro import news as nw
+    from macro import news_scoring as ns
+
+    ncfg = nw.load()
+    arch = ns.read_archive()
+    now = pd.Timestamp.now(tz="UTC")
     hv = ROOT / "config" / "house_views.yaml"
     views = (yaml.safe_load(hv.read_text(encoding="utf-8")) or {}).get("views", []) if hv.exists() else []
     uni = yaml.safe_load((ROOT / "config" / "portfolio.yaml").read_text(encoding="utf-8"))["universe"]
@@ -403,6 +446,12 @@ def main() -> int:
             "",
         ]
         L += ["## Contrôle de consensus", "", consensus_line(), ""]
+        L += [
+            "## News du desk (24 h, classées par impact)",
+            "",
+            *news_lines(arch, ncfg, DESK_NEWS.get(desk, []), now),
+            "",
+        ]
         mine = dec[(dec["agent"].isin(members)) & (dec["status"] == "open")] if not dec.empty else dec
         L += ["## Paris en cours du desk", ""]
         if mine.empty:
