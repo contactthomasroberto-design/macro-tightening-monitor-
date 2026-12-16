@@ -17,7 +17,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 63 %, value 37 % | — |
 | MU | 2,7 % | 0,0 % | +2,7 pts | trend 50 %, micro 25 % | — |
 | NVDA | -2,4 % | 0,0 % | -2,4 pts | trend 71 %, micro 24 % | — |
-| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 59 %, micro 15 % | — |
+| SAMSUNG | 1,6 % | 0,0 % | +1,6 pts | trend 59 %, micro 15 % | — |
 | HYNIX | 1,5 % | 0,0 % | +1,5 pts | trend 70 %, micro 15 % | — |
 
 ## Maisons publiées (6 derniers mois)
@@ -38,13 +38,13 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 ## News du desk (24 h, classées par impact)
 
 - -0,88 · CNBC · $200 million worth of Nvidia chips found in stolen tractor-trailers in California (NVIDIA, Semiconductors) — https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html
+- +0,88 · Financial Times markets · US extends $5bn loan to geothermal group with ties to energy secretary (Oil and energy) — https://www.ft.com/content/616c28ce-1be7-4025-b94b-0d6db58806f3?syn-25a6b1a6=1
+- +0,93 · Memory chips (Google News) · 'Lock In Committed Supply of a Critical Component,' Says Dan Ives. Micron Just Jumped 8% on an $8.5 Billion Memory Deal With Apple - 24/7 Wall St. (Micron) — https://news.google.com/rss/articles/CBMi_AFBVV95cUxQX19HMWYtbUxRdHY1Ymp3Z3BLbzVBM0luc2xWbHFOc3E2WDFabUZRQUcwaHRqdEJNLUFzWTBaUzRWYVJ5V3hTLTlaeGFNMnoyM281MmNmcUlCVXZ1cGNqM0U2d0oyQURKcG5BaTZScFMtM0lDeTFQUmkybkdPR3NPZFY1Ul9pYXZQX01hTjlWMVhEN3JhVkZKZ25GZXNJZ01zWnpmOUx5V1o0cW5UcE5jNVFOQmlmd1dwN3JUaDhucFp2Q3MzblZLamtucTczZjhrZjZRQU91N1ZTQ3R2eFhTMmw3TlZmQ0N5bF9KOGlSUHpvZUgzaTJobFhKWEo?oc=5
+- +0,92 · Memory chips (Google News) · Not Micron. Not Sandisk. This Artificial Intelligence (AI) Stock Will Surge 120% in 2027 Thanks to a Major Shortage - The Motley Fool (Micron) — https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTExNWXM3b1lGSWd6ZEdtM3ZYakRIVV8tZ18wbFNya0xrTndYeGZIdnExZTVSVS15MTl2OWszYTVFSUFhRHNKZ2txcXdZU1FHdVhCVHR1bUthTEdEQnpNX1ZuWlc2Q1hYZHgtVk5sbjFwNTVNejNQNHFOYnFKRXJTSFJSS2NzZTNYWXJ1VVM3N0UyY1F0MlJTQWhVb1otc05yU0tSN3VVWHVHLTlaektRRjZnU3g3cGU5Ykd6S2d0aE5Zd3I2bzZwMTgwZURTUEpwTktaUzg3SHZ1SVZZbFQzWFhxS19mMUpj?oc=5
 - -0,91 · Reuters (via Google News) · Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5
 - +0,65 · CNBC · Samsung ups Texas investment to $133 billion, will build three more chip fabs (Samsung, Semiconductors) — https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html
 - +0,93 · Memory chips (Google News) · Micron Technology climbs 6% alongside expanded Apple memory deal (MU) - Seeking Alpha (Micron) — https://news.google.com/rss/articles/CBMirgFBVV95cUxOOGc2eWFIU29STlBHSU9IdGV4UV9OYVd3bHN4M3VjUzhNSXMzbmswaW5wZU5wU2xKYlBRXzF0NFVUQ19mbmdCc1dCVTNyYlQ4cXdDUWRHSzh1RTgyMFNMeEVadDRLeTExeWJiQlNJNjZ2MHV5ejhsdkI5QW9PRlV6Y1Z1clV4OG5HVU5IMWJxRmZtUVA4UXBfaWRQeVpZODlJV1pPbXkzWS05VjRhMWc?oc=5
-- -0,84 · Reuters (via Google News) · Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters (Fed, Rates, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
-- +0,93 · Memory chips (Google News) · Micron’s memory pricing power faces next test as Q1 earnings approach (MU) - Seeking Alpha (Micron) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdUtmQUZfZVdYaVl0Yko3U0hMMTdwZUoyalItaUw4QTMzUnlkb1RwcGxhZ1cta1lqa0g1bXZMTjFSM2JiV3F6aUtZa2JCX1NLRUQ2SkUxaG5DMFJEOVhNekhWQndBYXk3RjNOR1F2Q1h1amJ6aWF1WDhvbmJoNmdXWWMtQW9IbEZKY1hqQ0lHMWVBdUhJeUdWU3BSeWdNaDAxZ3F3d0gyOUpYVnc?oc=5
-- -0,93 · Memory chips (Google News) · Apple Stock Falls Despite Micron Memory Deal - Benzinga (Micron) — https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlFldUp3MTl3OU1UVTktTG9yUTZMMm5iZWJCWWYycEg3RUw1UHphdEhHMGc3MTg0TldoeWJGeU5rSWFLQXRhUlV5eXkzaDcyb3JIOThGaEYzMFVUMUZ1dWpWN1h4RDgyNGNDTzdwWjdSTFpCZE5OeFhqb3phRGh5bFowYVZSY3ZIai1hUDcwd3VzY3NvalVlUFlnYUN4R2ZzNTBKNUN1VGo?oc=5
-- -0,96 · Reuters (via Google News) · India's November crude oil imports fall to lowest since August - Reuters (Oil and energy, Emerging markets) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUhqWFJ2bjFOSEtEY212Vm1tTHdldVd0c18tbWpuc190N2tYZGVwNTRGbDg5amoya0RYOW5oMmxHSmZuVWozbFQyaTJEcmtlNGVRaHpNdDVoSjcxUU4xX1hNYWRXVjZ4N3dVWFRONVkyUVBUMWJWY0txZXVKMmhqUW8ya0dWclZ0NHJIX01jcUxuSW9TcWRGMHVZZVNNUkJlWlVVclhHLXhIYTQ?oc=5
+- -0,76 · Bloomberg (via Google News) · Copper Rebounds From One-Year Low on Risks to Chinese Imports - Bloomberg (Copper and metals, China) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFVIeVQxU2kzbDdZOWhWcVdiRmJmVWdSYTJhR25CSWIxeFduRjFuUzBuSE9aWFVVcXk5OTNHV3ViTFN0djVXYWpDdFJxOFc4MzBfMUpMZkJWbnROczE2d0dUNUkwaGU2QXdJT252NFdQMnFTRHhHaktGbUhmb3FURWcyd1Y1cFFNVHVlTFdtLUlSc0Z5amI2VnRkaHBRSG40eVVrTlFKRFp4Qzg0aTRjenZ3?oc=5
 
 ## Paris en cours du desk
 
@@ -60,17 +60,17 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | +0,7 % | -16,0 % | -4,8 % | -1,21 |
-| XOP | Secteurs US | hors univers | +0,7 % | -14,9 % | +22,8 % | -0,83 |
-| CPER | Matières premières | détenu | +0,5 % | -12,1 % | -9,4 % | -1,00 |
-| PPLT | Matières premières | hors univers | -1,5 % | -10,5 % | -37,3 % | -1,07 |
-| XLE | Secteurs US | détenu | +0,4 % | -10,2 % | +30,5 % | -0,40 |
-| COPX | Thématiques | hors univers | +0,8 % | -10,0 % | -17,6 % | -0,92 |
-| XLRE | Secteurs US | hors univers | +0,7 % | -1,0 % | +11,2 % | +0,27 |
-| SOYB | Matières premières | hors univers | -0,1 % | +0,5 % | +18,5 % | +0,05 |
-| ITA | Secteurs US | univers | -1,4 % | +0,8 % | -1,6 % | +0,01 |
-| XLC | Secteurs US | hors univers | +0,8 % | +1,9 % | -6,7 % | -0,08 |
-| IBB | Secteurs US | hors univers | +1,5 % | +5,0 % | +29,5 % | +0,87 |
+| KRE | Secteurs US | hors univers | +0,5 % | -16,1 % | -5,0 % | -1,22 |
+| XOP | Secteurs US | hors univers | +0,5 % | -15,1 % | +22,6 % | -0,85 |
+| CPER | Matières premières | détenu | +0,4 % | -12,2 % | -9,5 % | -1,00 |
+| PPLT | Matières premières | hors univers | -1,7 % | -10,7 % | -37,5 % | -1,08 |
+| COPX | Thématiques | hors univers | +0,5 % | -10,2 % | -17,8 % | -0,93 |
+| XLE | Secteurs US | détenu | +0,4 % | -10,2 % | +30,4 % | -0,40 |
+| XLRE | Secteurs US | hors univers | +0,6 % | -1,1 % | +11,1 % | +0,26 |
+| SOYB | Matières premières | hors univers | +0,0 % | +0,6 % | +18,6 % | +0,07 |
+| ITA | Secteurs US | univers | -1,5 % | +0,7 % | -1,6 % | +0,00 |
+| XLC | Secteurs US | hors univers | +0,7 % | +1,9 % | -6,7 % | -0,09 |
+| IBB | Secteurs US | hors univers | +1,3 % | +4,8 % | +29,2 % | +0,85 |
 | UNG | Matières premières | hors univers | +0,8 % | +11,4 % | -10,8 % | +0,22 |
 
 ## Mémoire des membres (partie rédigée)
@@ -162,11 +162,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,62 | 16/12 | +0,9 % | +1,9 % | +3,0 % |
+| Dollar (DXY) | 106,58 | 16/12 | +0,8 % | +1,8 % | +2,9 % |
 | EUR/USD | 1,07 | 16/12 | -0,7 % | -1,8 % | -3,0 % |
-| USD/JPY | 162,23 | 16/12 | +0,3 % | +0,9 % | +1,7 % |
-| Brent | 84,92 | 16/12 | +2,1 % | -5,3 % | -8,1 % |
-| Or | 3666,00 | 16/12 | -1,9 % | -3,6 % | -4,9 % |
+| USD/JPY | 162,19 | 16/12 | +0,3 % | +0,9 % | +1,7 % |
+| Brent | 84,96 | 16/12 | +2,2 % | -5,3 % | -8,1 % |
+| Or | 3679,70 | 16/12 | -1,6 % | -3,2 % | -4,5 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 
@@ -185,12 +185,12 @@ Position nette des « managed money » (contrats à terme seuls, rapport désagr
 
 | Marché | Au | Net (contrats) | Variation semaine | Part de l'intérêt ouvert | Percentile 3 ans |
 |---|---|---|---|---|---|
-| Pétrole WTI (NYMEX) | 08/12 | -5 920 | -17 882 | -0,3 % | 6 |
-| Gaz naturel (NYMEX) | 08/12 | -257 478 | -6 829 | -16,5 % | 1 |
-| Or (COMEX) | 08/12 | +98 851 | +6 557 | +28,0 % | 18 |
-| Argent (COMEX) | 08/12 | -3 400 | -2 263 | -3,0 % | 3 |
-| Cuivre (COMEX) | 08/12 | +23 426 | +5 085 | +8,1 % | 36 |
-| Maïs (CBOT) | 08/12 | -113 738 | -28 313 | -6,3 % | 36 |
-| Soja (CBOT) | 08/12 | +133 904 | -12 443 | +13,4 % | 76 |
-| Blé (CBOT) | 08/12 | -76 629 | +7 290 | -15,0 % | 36 |
+| Pétrole WTI (NYMEX) | 14/12 | -7 675 | -1 755 | -0,4 % | 6 |
+| Gaz naturel (NYMEX) | 14/12 | -244 942 | +12 536 | -16,1 % | 2 |
+| Or (COMEX) | 14/12 | +107 629 | +8 778 | +29,5 % | 29 |
+| Argent (COMEX) | 14/12 | -4 428 | -1 028 | -3,9 % | 2 |
+| Cuivre (COMEX) | 14/12 | +23 183 | -243 | +7,9 % | 34 |
+| Maïs (CBOT) | 14/12 | -149 599 | -35 861 | -8,1 % | 29 |
+| Soja (CBOT) | 14/12 | +138 020 | +4 116 | +13,4 % | 76 |
+| Blé (CBOT) | 14/12 | -75 518 | +1 111 | -14,1 % | 38 |
 

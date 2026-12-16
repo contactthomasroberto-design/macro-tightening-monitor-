@@ -14,15 +14,15 @@ Note du desk : [docs/research/desk/rates-credit-analyst.md](desk/rates-credit-an
 - desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - desk : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - desk : Mouvement anormal : HY OAS : 3.91 (+0.68 sur un mois, z +2.2 ; percentile 5 ans 98 %) ⚠.
-- desk : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.37 sur 3 mois).
+- desk : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
 
 ### `us-equity-analyst` — score 4.3
 
 Note du desk : [docs/research/desk/us-equity-analyst.md](desk/us-equity-analyst.md)
 
 - desk : US equities (S&P 500) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- desk : Mouvement anormal : S&P 500 : 6,986 (-431 sur un mois, z -2.2 ; percentile 5 ans 87 %) ⚠.
-- desk : Mouvement anormal : Microsoft : 425 (-92 sur un mois, z -2.8 ; percentile 5 ans 72 %) ⚠.
+- desk : Mouvement anormal : S&P 500 : 6,974 (-443 sur un mois, z -2.2 ; percentile 5 ans 86 %) ⚠.
+- desk : Mouvement anormal : Microsoft : 422 (-95 sur un mois, z -2.9 ; percentile 5 ans 71 %) ⚠.
 - desk : US quality factor : mouvement d'un mois à z -2.1.
 
 ### `macro-strategist` — score 4.1
@@ -31,7 +31,7 @@ Note du desk : [docs/research/desk/macro-strategist.md](desk/macro-strategist.md
 
 - desk : VIX à 25 : régime de stress, surveiller les corrélations actions-obligations.
 - desk : [Rates] Japan 10Y : 2.62 (-0.31 sur un mois, z -2.9 ; percentile 5 ans 89 %) ⚠.
-- desk : [Equities] S&P 500 : 6,986 (-431 sur un mois, z -2.2 ; percentile 5 ans 87 %) ⚠.
+- desk : [Equities] S&P 500 : 6,974 (-443 sur un mois, z -2.2 ; percentile 5 ans 86 %) ⚠.
 - desk : [Credit] US HY OAS : 3.91 (+0.68 sur un mois, z +2.2 ; percentile 5 ans 98 %) ⚠.
 
 ### `financials-analyst` — score 4.1
@@ -41,14 +41,14 @@ Note du desk : [docs/research/desk/financials-analyst.md](desk/financials-analys
 - desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - desk : Mouvement anormal : St Louis financial stress : -0.22 (+0.64 sur un mois, z +2.4 ; percentile 5 ans 82 %) ⚠.
 - desk : US financials sector : mouvement d'un mois à z -2.4.
-- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.35 sur 3 mois).
+- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.34 sur 3 mois).
 
 ### `multi-strategy-analyst` — score 4.0
 
 Note du desk : [docs/research/desk/multi-strategy-analyst.md](desk/multi-strategy-analyst.md)
 
 - desk : Global trend (in-house CTA) : mouvement d'un mois à z +2.1.
-- desk : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +3.5.
+- desk : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +3.6.
 - jamais au comité
 
 ## Classement complet

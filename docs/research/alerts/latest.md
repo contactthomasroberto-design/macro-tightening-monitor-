@@ -6,7 +6,7 @@
 
 | Série | Date | Dernier | Variation | z |
 |---|---|---|---|---|
-| ICE US dollar index (`DXY`) | 16/12 | 106.62 | +0,85 % | **+2,5** |
+| ICE US dollar index (`DXY`) | 16/12 | 106.58 | +0,81 % | **+2,3** |
 
 ## Instruments du scanner (|z| ≥ 2,5 sur le jour, volatilité 3 mois)
 
