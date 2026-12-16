@@ -11,14 +11,14 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,6 % | 38,4 % | -17,8 pts | value 45 %, trend 26 % | — |
-| AGG | 29,4 % | 40,0 % | -10,6 pts | macro 82 %, value 12 % | tendance |
+| SPY | 20,8 % | 38,4 % | -17,6 pts | value 45 %, trend 26 % | — |
+| AGG | 29,1 % | 40,0 % | -10,9 pts | macro 82 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 70 %, value 29 % | — |
-| XLE | 5,3 % | 0,0 % | +5,3 pts | trend 48 %, macro 39 % | valeur |
-| SHY | 5,3 % | 0,0 % | +5,3 pts | trend 81 % | — |
-| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 58 %, macro 28 % | — |
-| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 63 %, value 37 % | — |
+| SHY | 5,5 % | 0,0 % | +5,5 pts | trend 81 % | — |
+| XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 38 % | valeur |
+| BNO | 4,1 % | 0,0 % | +4,1 pts | trend 58 %, macro 27 % | — |
+| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 63 %, value 37 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -49,6 +49,7 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 ## News du desk (24 h, classées par impact)
 
+- -0,84 · Reuters (via Google News) · Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters (Fed, Rates, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
 - +0,87 · Memory chips (Google News) · Morgan Stanley: Micron's HBM Long-Term Contracts Set for Renegotiation, Prices Could Nearly Double; Next Fiscal Year's Growth to Come From Price Hikes - BigGo Finance (Micron, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMidkFVX3lxTE1JcUZYQVpGZTNOWXpfX1VvMDBfbm01bWIzSUR1c1lacHEwQnBnLVVjRnZUU1JRQ0VrSkZzNHRBaVJ6MTdwTThSWTRZVmdRLUFoNzJQQVV0dTdkbTFGVlcxQ0R6UkZTNExLTGxpRGw0SFZMVktRemc?oc=5
 - -0,86 · Memory chips (Google News) · Omdia Sees DRAM Prices to “Fall 12% in 2028.” Micron’s CEO Calls 2028 Tighter. Who’s Right? - TIKR.com (Micron, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMirgFBVV95cUxOMjRCLXFLRVdIVnRBWEczeXZFNGc5TVV4b2MyMWhFRmxpUmxGTmFlZ0QzcTVOcEJhdDU2ZmxUNWd4dWY0MHo5UVBYenIzSU40ckFBVmNjQllKUDUzVkVmOVMxY2FveURmcmU0TWQxTjUtNEZxbnNselNJTExCVklObkVpckhqQUdSR0dOd3lfSzZkWkcwUHhIOURwQ0ZGc1ZidjZLT2F2UF9TSlNUdWc?oc=5
 - +0,89 · Memory chips (Google News) · Server DRAM and SSD prices to rise following HBM… Samsung Electronics and SK hynix poised for 'super boom' in 2026 - 머니투데이 (SK Hynix, Samsung, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMicEFVX3lxTE5sWENQaXprVmFaazY3Q2xGbTVpQzBoMTZjR0NscUV4V3p3Tm1DU1FBZl9qY2ZoSkt4SVRRNHlrQ2N2T2I4cHhlUElLVjQzOTVpd1ZMcGlSSncyb2o3Zk9KMFQ0WTlieVc3YTRUcEZWY3o?oc=5
@@ -56,7 +57,6 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 - +0,88 · Bloomberg (via Google News) · Foreign Holdings of US Treasuries Climb to Highest Since June - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXpMWC1wY3ZWMjQyWFJVMmc5QS1DN3J6S3h0ODVVZXVfUXY3MmZwaGFIbHI3T2liZDhGakMtSzNjaGFUeGUtWDRISWJPUXlYcGlxZ3RvdXh2VWlILUN6NUl2b21hNk5jOTdWTXQ4OFl0NDJMUnNOeFlpaDdHcXlsWGtfRkUyeFE3Mzh1VldXeGlHWjhUVUpEZ1ZhYVYzM29PN1JQT3h4TGVHRUFCUHJtdWNB?oc=5
 - -0,61 · Reuters (via Google News) · Gold falls on firm dollar as sticky inflation keeps Fed hikes in focus - Reuters (Fed, Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
 - -0,89 · Reuters (via Google News) · Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5
-- -0,81 · Bloomberg (via Google News) · Bond Traders Bet Big on December Rally Slashing 10-Year Yields - Bloomberg.com (Rates) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGNPUlE0MFY2Y09BQ2RHNVJYRzQ3amJYUm5DVFRwb1UzSFBBZjJBSV8xRkpYZTRvZlNuZUJTTVdOaWlDLVlaYkUtbXpVTnduMzZ3a1Zfbm9iVi1uTXpTQk1weW9KYTBEOVlXWkJTY2JZeDBqQnNxRmlzUC1GVDFCMW9wb3FRUV9xU0xma3JLSFgwcmRRTHVIbThHQXlwSGpsdTkzbFYxUWNYVHdBR05hVFZIZw?oc=5
 
 ## Paris en cours du desk
 
@@ -115,9 +115,7 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 | Série | Période | Lecture | Dernier | Précédent | Région |
 |---|---|---|---|---|---|
-| Industrial production (`INDPRO`) | 11/2026 | sur un an | **+1,8 %** | +1,8 % | US |
-| Chicago Fed National Financial Conditions Index (`NFCI`) | 11/12/2026 | sur un an | **-16,2 %** | -16,2 % | US |
-| Advance retail sales (`RSAFS`) | 11/2026 | sur un an | **+6,2 %** | +6,9 % | US |
+| St. Louis Fed Financial Stress Index (`STLFSI4`) | 11/12/2026 | sur un an | **-36,4 %** | +7,3 % | US |
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -146,28 +144,28 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Indicateur | Dernier | Date | Percentile | Écart z | Min. / max. | Depuis |
 |---|---|---|---|---|---|---|
 | Conditions financières (Chicago Fed, NFCI) | -0,43 | 11/12/2026 | 57 | -0,2 | -0,79 / 3,09 | 2006 |
-| Stress financier (St. Louis Fed) | -0,45 | 04/12/2026 | 38 | -0,4 | -1,13 / 9,68 | 2006 |
+| Stress financier (St. Louis Fed) | -0,22 | 11/12/2026 | 54 | -0,2 | -1,13 / 9,69 | 2006 |
 | Impulsion des conditions financières sur la croissance (Fed, FCI-G 1 an) | -0,05 | 01/10/2026 | 72 | +0,3 | -1,61 / 2,08 | 2006 |
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
 | Baa moins Treasury 10 ans | 1,62 | 14/12/2026 | 10 | -1,1 | 1,36 / 6,16 | 2006 |
-| Spread IG (OAS ICE BofA) | 1,01 | 14/12/2026 | 92 | +1,5 | 0,73 / 1,21 | 2023 |
-| Spread haut rendement (OAS ICE BofA) | 3,85 | 14/12/2026 | 98 | +2,5 | 2,59 / 4,61 | 2023 |
+| Spread IG (OAS ICE BofA) | 1,03 | 15/12/2026 | 94 | +1,7 | 0,73 / 1,21 | 2023 |
+| Spread haut rendement (OAS ICE BofA) | 3,91 | 15/12/2026 | 98 | +2,6 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,45 | 15/12/2026 | 27 | -0,6 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,17 | 15/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,54 | 14/12/2026 | 59 | +0,1 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 15/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,78 | 14/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 24,46 | 16/12/2026 | 81 | +0,5 | 9,14 / 82,69 | 2006 |
-| MOVE | 88,03 | 16/12/2026 | 60 | +0,1 | 36,62 / 264,60 | 2006 |
+| VIX | 24,96 | 16/12/2026 | 82 | +0,6 | 9,14 / 82,69 | 2006 |
+| MOVE | 87,96 | 16/12/2026 | 60 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
 | États-Unis - Japon 10 ans | 2,24 | 01/12/2026 | 61 | +0,2 | 0,53 / 3,93 | 2006 |
-| Haut rendement - IG (OAS) | 2,84 | 01/12/2026 | 97 | +2,5 | 1,83 / 2,85 | 2023 |
+| Haut rendement - IG (OAS) | 2,88 | 01/12/2026 | 100 | +2,6 | 1,83 / 2,88 | 2023 |
 
 ## 5. Croissance et inflation en un coup d'œil
 

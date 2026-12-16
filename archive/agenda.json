@@ -4,8 +4,8 @@
  "analysts": [
   "us-equity-analyst",
   "rates-credit-analyst",
-  "energy-commodities-analyst",
-  "high-yield-credit-analyst",
+  "macro-strategist",
+  "financials-analyst",
   "multi-strategy-analyst"
  ],
  "always": [

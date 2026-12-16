@@ -6,7 +6,7 @@
 - **Cible** : `AGG` (rendement depuis le 2026-11-18), en dessous de +0.00 %
 - **Probabilité annoncée** : 45 %
 - **Échéance** : 2026-12-18
-- **Aujourd'hui** : +1.34 % (contre le pari)
+- **Aujourd'hui** : +1.07 % (contre le pari)
 
 ## À compléter par l'auteur
 

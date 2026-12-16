@@ -4,7 +4,9 @@
 
 ## Séries macro et marchés
 
-Aucun mouvement inhabituel.
+| Série | Date | Dernier | Variation | z |
+|---|---|---|---|---|
+| ICE US dollar index (`DXY`) | 16/12 | 106.58 | +0,81 % | **+2,4** |
 
 ## Instruments du scanner (|z| ≥ 2,5 sur le jour, volatilité 3 mois)
 

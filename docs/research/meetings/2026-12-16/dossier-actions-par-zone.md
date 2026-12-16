@@ -11,10 +11,10 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,6 % | 38,4 % | -17,8 pts | value 45 %, trend 26 % | — |
-| VGK | 6,9 % | 9,0 % | -2,1 pts | value 88 % | tendance, macro |
+| SPY | 20,8 % | 38,4 % | -17,6 pts | value 45 %, trend 26 % | — |
+| VGK | 6,8 % | 9,0 % | -2,2 pts | value 88 % | tendance, macro |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
-| EWJ | 2,1 % | 3,3 % | -1,2 pts | regime 89 %, micro 11 % | macro, portage |
+| EWJ | 2,2 % | 3,3 % | -1,1 pts | regime 90 %, micro 10 % | macro, portage |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -38,13 +38,13 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 ## News du desk (24 h, classées par impact)
 
 - -0,91 · Bloomberg (via Google News) · HSBC Faces $8.5 Billion Equity Reduction on China Bank Stake - Bloomberg.com (China) — https://news.google.com/rss/articles/CBMirwFBVV95cUxOdmxGbXNyR3JnRHhBZEV5N3lmSDZ1Rl80VlVwNWcwX0EyZklDMHNhVnJ6WlA3ZEFMdE9XOUt0WExhbXQ3SjRrclJ6N3duNUFkZEVhZXdiUXJEUWxWamsxNTBPUEJDdkNMS1h6WWt5bkNWakhCc0pfNV9pREY4SWFHcEVXVE9pZzg4eTFkc0RVczFKTjBXdm01Wi14bTVKalBnaWhuLWYxaEtGd1prYkdv?oc=5
+- +0,89 · Memory chips (Google News) · Nasdaq 100: Nvidia and Micron Lead Tech Stocks Higher After Sell-Off - FXEmpire (Micron, NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjJrM0Fna1ZoWEdsZTNqRVUyNEp3MWtQUlJpQTR0QllHb2FFN1NpelM4Z0tqaDVXRDZyV1BsREJ5WllZS2wxd3hxN3VTQW9nU00xQkFsX3ZlcUkzTkVWWFpaT1pvMVBXUXhTbWRiSzAyV05weThlMEw4UmdQUGszWVM0NFhTdENxeHUzZUFaUFRCNU5IWTFJTTZ0ZzNJZEd1N2t5NmJ6WnVTNkZ0TnlUZU1wQQ?oc=5
+- -0,91 · US stocks (Google News) · Nvidia Stock Is Down 33% in 2026. Is It a Buy Before the New Year? - Nasdaq (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMifkFVX3lxTFA0MnJmOUx5SC1EenZhcDVLTVFpNTJEclJFUGxlZkhnS2xZNFRZT3lQS2JnOU1NRlRHbE5WR2VRcUVSQkdnNmxfMkdGVFZyRERWZk14OHV3aGJ3VVNySmdxcm5YbTllSklXYVAyOF92alpwRnhCd210VDVMN2NBQQ?oc=5
+- +0,86 · Memory chips (Google News) · Nasdaq opens higher as Nvidia, Micron lead tech stock recovery on Wall Street - Invezz (Micron, NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0RGSXZWS0tYUGVOZnRtS2FzLXlsR2pjWjNvMUVvbWl0am9oWW1zRGhVc0ZHSmF1UXBlX3J0VlRKVEFBQm81V1Btc3pSTDMwWk00UlJnejBtMjF0ZlJnWm5WbWV5alZpQlZNd2pTZU1sYkFHQlc1emQta1ZMMURuZ2VaQUNKNlJ1ZlFCT3dscWVlMVl1RE9oTlJFeTZuWnNsUEdzMjlYRU5jcUU2OHFpRnk3QmhPQQ?oc=5
 - -0,95 · Memory chips (Google News) · South Korea’s Manufacturing Operating Margin Hits Record High But Drops to One-Fifth without Samsung, SK Hynix - Businesskorea (SK Hynix, Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMidEFVX3lxTE52emIwMFRodXRpMEVyUzI5eWVtMUlYcEMxV2VKOWFVOXBXeGF5QmtBN0NxQVZTcW1LdFdVNzQ2Z0FGcEFLd09QRVBEQmdCek9FUENhUFpIcnVzb2VXSGRyaXhreU9xdHo3ZG5iWkthbHlsOWxx?oc=5
 - -0,85 · Bloomberg (via Google News) · Copper Rebounds From One-Year Low on Risks to Chinese Imports - Bloomberg.com (Copper and metals, China) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFVIeVQxU2kzbDdZOWhWcVdiRmJmVWdSYTJhR25CSWIxeFduRjFuUzBuSE9aWFVVcXk5OTNHV3ViTFN0djVXYWpDdFJxOFc4MzBfMUpMZkJWbnROczE2d0dUNUkwaGU2QXdJT252NFdQMnFTRHhHaktGbUhmb3FURWcyd1Y1cFFNVHVlTFdtLUlSc0Z5amI2VnRkaHBRSG40eVVrTlFKRFp4Qzg0aTRjenZ3?oc=5
 - +0,84 · Memory chips (Google News) · SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub — memory giant passed on a full wafer fab over tech-transfer concerns - Tom's Hardware (SK Hynix, Semiconductors, Japan) — https://news.google.com/rss/articles/CBMiwgJBVV95cUxPN21jajVWb3ZqSlBvY2dJRW5NSENvRXNtenkySU9aTm5nRVdzRXFZUTJVZUFMR25LM0hMVzAyUFhLQ0VMcXA1U2xEbFV5a2tfNHRvLXBYaXYzS2l6d09rZk1zZThoNWFCek5aMTZld2tpc1NwYVRJeWtCZFZQNGFNUTVsMlhQZHNwZGl5Wk1DdG9KUFE0U2dQUFlrUU1MSXdjVkNOUVdwOXkzY0RJTVNWU2VmNnM0ejRYTVIwMzNfNUJQRTRDajF5YTJfSnJ2Mm9IazBJaGNCS0xBaGU0Um52aXBkWWJzUy1vSmFQMUxrQk5SODVEdHhDTU0zcDJtdXgwS3pCb1FSaExWM282RWhCNDJBU19paEhCRWw0OFNjMlZ0Um4xOG93VUJ3ZlJsenVpajJZRjBWVGl5VzhiMFFwTWZR?oc=5
-- -0,92 · US stocks (Google News) · Nvidia Is Now Down More Than 50%. History Says This Is What Happens Next - Nasdaq (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMijwFBVV95cUxNRlE3aGRRYU1tWEdqSFdkUml3NnJTNGk0S0c0VnJTZjZXb3pyd2I3RmJnbzVvWmJubldqUm9WT09IRkJnalZRLXlXOWVmS3JLUVFXNzN4bFBwSVdkdkFwMllsUmtuUERNYUxrSHd0Y214aGNLU3o3NXJpSzhlQno1ZWN5YlFqZzJOY1RUZDAwYw?oc=5
-- +0,89 · China (Google News) · TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes - Stocktwits (TSMC, Semiconductors, China) — https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcGpLOW1xX1NrUGNLTzE1WVZNY2dRamVwck1jUFlNMEQ2ZUJHWDR3RkhYMmpFMHBKWjVkWkxiV0ZuWUs1ck9XLTB6Tm5NdW5iLW9sZGRWWDY1MTUzZzlBTjNkdGxlRTBhWUk2LUtTQ3Q2UTNLelJEZGVKeEJlTGdrOUF0cVRNd0FFcUZZRWE3ME1tUmlkWkVnZGRBMjNUZXp0NmdHbktXWGR3cE5MN3dycWlhMmRzZEQ5ZGljcmduZnRqU1l0dFpXYTJSZXhlOEJVTW01S3llMzRRcFlObnBTN0xMM3RBam5rdXRTS1VDc3hpOW92UlI4SWdZUGU5bGM?oc=5
-- -0,88 · China (Google News) · Chip Stocks Rise as China Signals Trump Open to More Exports; Nvidia Drops Out of BofA's Top Five for 2027 - BigGo Finance (NVIDIA, Semiconductors, China) — https://news.google.com/rss/articles/CBMidkFVX3lxTE9OYU1WXzhzdHJpSUs2MW80S3B4VzZIRExwVlhBbFFMSHZ0QmM4cnVOTXpxdHhDUkI1X2N2LS1ScVFNMV9OOEE5bG9Md25aRkI1SlRUTmxxSFdhUG5HSEZlMWhVMFZZVzdFaFBpSTJOUW5pZTgyZFE?oc=5
-- -0,95 · Japan and Asia markets (Google News) · Nikkei falls 1.9% and Kospi 2.4% as Nvidia's slide hits Asian chip stocks - MLQ.ai (NVIDIA, Semiconductors, Japan, Korea and Taiwan) — https://news.google.com/rss/articles/CBMikwFBVV95cUxPRUM1R3Bram50eEJjY0JUWHBsVjU0ZjQwZ25HYl9fM3JHYWJ3NTJDaUxsNFpveHJXMnhmVktETzhEQTRsU3ZmSjg2by1tMnVmMjRFT1N3czBidVozMEg2eWZKUGdYLXdnZlAtekxTOFdYRUltTWFkNHd0QlYzWWwwR2hiTW45bHNFQnN2djJSTDk0Ync?oc=5
+- -0,76 · US stocks (Google News) · Nvidia leads Wall Street higher, even though most of the US stock market is falling - ABC Columbia (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMivwFBVV95cUxOME41WWlsSXpvUk15WGhST09TcW9XMXpFRnRlZENtQmQwRTN3OFdKc1E1RnBzUEs1OGFwd0dQMi1hTFltVUI2VHVGb0ZKQmVoQUdsbjAwVnlad3dQQlZ0SjdURE5GZXBWMmVKRkpCQU5fb1hZa19MemhQMFhnS2VxZlNPOWJjcjhVZmNPbWo0WFhZZUlIMGpDMkkwWDNuTzZZcmh2ckE0N0FQR0xDWjJ1SHdmV1BPdnFSRUxMa0VTVQ?oc=5
 
 ## Paris en cours du desk
 
@@ -58,17 +58,17 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| EPOL | Actions émergentes | hors univers | -1,4 % | -12,1 % | +10,1 % | -0,76 |
-| TUR | Actions émergentes | hors univers | -1,5 % | -10,7 % | -15,7 % | -1,31 |
-| EWW | Actions émergentes | hors univers | -0,6 % | -10,2 % | +0,5 % | -0,72 |
-| EWT | Actions émergentes | détenu | +5,0 % | -9,7 % | +29,1 % | -0,53 |
-| EWA | Actions monde | hors univers | -1,9 % | -9,3 % | +0,4 % | -0,95 |
-| EWS | Actions monde | hors univers | +0,2 % | -9,0 % | -0,3 % | -1,32 |
-| EPHE | Actions émergentes | hors univers | -1,2 % | -0,3 % | -12,8 % | -0,61 |
-| ARGT | Actions émergentes | hors univers | +1,5 % | +0,1 % | -22,5 % | -0,72 |
-| EWY | Actions émergentes | détenu | +1,4 % | +0,2 % | +40,7 % | +0,01 |
-| ECH | Actions émergentes | hors univers | +0,6 % | +1,0 % | -11,0 % | -0,37 |
-| INDA | Actions émergentes | détenu | -0,9 % | +2,3 % | -2,4 % | +0,60 |
+| EPOL | Actions émergentes | hors univers | -1,5 % | -12,2 % | +10,0 % | -0,77 |
+| TUR | Actions émergentes | hors univers | -1,7 % | -10,9 % | -15,9 % | -1,32 |
+| EWT | Actions émergentes | détenu | +4,3 % | -10,2 % | +28,3 % | -0,57 |
+| EWW | Actions émergentes | hors univers | -0,5 % | -10,1 % | +0,6 % | -0,70 |
+| EWS | Actions monde | hors univers | +0,1 % | -9,2 % | -0,5 % | -1,34 |
+| EWA | Actions monde | hors univers | -1,8 % | -9,2 % | +0,5 % | -0,93 |
+| ARGT | Actions émergentes | hors univers | -0,1 % | -1,4 % | -23,6 % | -0,81 |
+| EPHE | Actions émergentes | hors univers | -1,2 % | -0,3 % | -12,8 % | -0,60 |
+| ECH | Actions émergentes | hors univers | -0,4 % | -0,0 % | -11,9 % | -0,46 |
+| EWY | Actions émergentes | détenu | +1,2 % | -0,0 % | +40,4 % | +0,00 |
+| INDA | Actions émergentes | détenu | -1,0 % | +2,2 % | -2,5 % | +0,59 |
 | QAT | Actions émergentes | hors univers | -0,2 % | +4,4 % | +1,2 % | +0,75 |
 
 ## Mémoire des membres (partie rédigée)
@@ -189,18 +189,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Obligations d'État | 12 | +0,2 % | +0,9 % | -0,2 % |
-| Crédit | 16 | -0,3 % | -0,1 % | -0,4 % |
-| Stratégies alternatives | 15 | -1,2 % | -2,0 % | -2,5 % |
-| Devises | 9 | -1,3 % | -2,4 % | -3,6 % |
-| Immobilier | 3 | -1,7 % | -2,7 % | -8,0 % |
-| Actions émergentes | 22 | -2,8 % | -4,7 % | -5,7 % |
-| Actions US | 13 | -4,9 % | -5,2 % | +5,5 % |
-| Thématiques | 9 | -4,5 % | -5,5 % | -15,5 % |
-| Matières premières | 18 | -4,2 % | -5,6 % | -5,8 % |
-| Secteurs US | 17 | -4,6 % | -5,7 % | +6,1 % |
-| Actions monde | 18 | -5,7 % | -6,7 % | +1,5 % |
-| Crypto | 3 | -13,4 % | -33,2 % | -52,0 % |
+| Obligations d'État | 12 | +0,2 % | +0,8 % | -0,3 % |
+| Crédit | 16 | -0,2 % | -0,1 % | -0,5 % |
+| Stratégies alternatives | 15 | -0,1 % | -1,6 % | -2,6 % |
+| Immobilier | 3 | -1,8 % | -2,7 % | -8,0 % |
+| Devises | 9 | -1,8 % | -2,7 % | -3,7 % |
+| Actions émergentes | 22 | -2,8 % | -4,8 % | -5,4 % |
+| Secteurs US | 17 | -4,0 % | -5,1 % | +7,6 % |
+| Actions US | 13 | -4,4 % | -5,3 % | +5,8 % |
+| Thématiques | 9 | -5,8 % | -5,4 % | -15,6 % |
+| Matières premières | 18 | -4,4 % | -5,9 % | -6,4 % |
+| Actions monde | 18 | -5,7 % | -6,6 % | +1,7 % |
+| Crypto | 3 | -14,5 % | -34,1 % | -52,6 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

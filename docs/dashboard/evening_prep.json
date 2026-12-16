@@ -1,6 +1,15 @@
 {
  "date": "2026-12-16",
- "alerts": [],
+ "alerts": [
+  {
+   "id": "DXY",
+   "label": "ICE US dollar index",
+   "date": "2026-12-16",
+   "change": 0.008144154853325425,
+   "pct": true,
+   "z": 2.351826330005179
+  }
+ ],
  "analogs": [
   {
    "date": "2006-06-01",
