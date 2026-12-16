@@ -1,6 +1,6 @@
 # Contribution et cohérence des familles de signaux (calcul GitHub)
 
-*`signals-researcher` — 16/12/2026 05:04 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`signals-researcher` — 16/12/2026 07:20 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Poids de chaque famille dans les rendements attendus (somme des |contributions|, pt/an) : trend 33.8, macro 8.9, regime 6.2, value 6.2, carry 2.3, micro 0.9, committee 0.1, house 0.0, news 0.0.
 

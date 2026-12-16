@@ -1,17 +1,17 @@
 # Synthèse du desk GitHub (calcul GitHub)
 
-*`chief-investment-officer` — 16/12/2026 05:04 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`chief-investment-officer` — 16/12/2026 07:20 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : 50 point(s) à arbitrer au comité de ce soir.
 
-- Livre : US aggregate bonds +29,1 %, US equities (S&P 500) +21,1 %, US dollar index (long) +8,0 %, European equities +6,9 %, US health-care sector +6,0 %, US Treasuries 1-3y +5,4 %, US energy sector +5,4 %, Brent crude oil +4,0 %.
+- Livre : US aggregate bonds +29,1 %, US equities (S&P 500) +21,0 %, US dollar index (long) +8,0 %, European equities +6,9 %, US health-care sector +6,0 %, US Treasuries 1-3y +5,4 %, US energy sector +5,4 %, Brent crude oil +4,0 %.
 - 50 point(s) à arbitrer au comité de ce soir.
 
 **À surveiller / à débattre**
 
 - us-economist : CPI core réaccélère (3 mois +3,6 % > 12 mois +2,9 %).
 - quant-researcher : Deflated Sharpe sous 0,5 : rester prudent sur les tailles.
-- us-equity-analyst : Mouvement anormal : S&P 500 : 6,893 (-668 sur un mois, z -3.2 ; percentile 5 ans 84 %) ⚠.
+- us-equity-analyst : Mouvement anormal : S&P 500 : 6,985 (-608 sur un mois, z -3.0 ; percentile 5 ans 87 %) ⚠.
 - us-equity-analyst : Mouvement anormal : Nvidia : 124 (-42 sur un mois, z -2.5 ; percentile 5 ans 59 %) ⚠.
 - us-equity-analyst : Mouvement anormal : Microsoft : 428 (-94 sur un mois, z -2.9 ; percentile 5 ans 73 %) ⚠.
 - us-equity-analyst : US equities (S&P 500) : mouvement d'un mois à z -2.5.
@@ -56,6 +56,6 @@
 - volatility-tail-strategist : Tail-risk ETF (Treasuries + puts) : mouvement d'un mois à z +2.2.
 - volatility-tail-strategist : Gold : corrélation au S&P 500 en rupture (+0.30 sur 3 mois).
 - multi-strategy-analyst : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +3.4.
-- macro-strategist : [Equities] S&P 500 : 6,893 (-668 sur un mois, z -3.2 ; percentile 5 ans 84 %) ⚠.
+- macro-strategist : [Equities] S&P 500 : 6,985 (-608 sur un mois, z -3.0 ; percentile 5 ans 87 %) ⚠.
 - macro-strategist : [Rates] Japan 10Y : 2.62 (-0.31 sur un mois, z -2.9 ; percentile 5 ans 89 %) ⚠.
 - macro-strategist : [Credit] US HY OAS : 3.85 (+0.65 sur un mois, z +2.1 ; percentile 5 ans 98 %) ⚠.

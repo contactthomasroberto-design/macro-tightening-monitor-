@@ -21,7 +21,7 @@ Note du desk : [docs/research/desk/metals-analyst.md](desk/metals-analyst.md)
 
 Note du desk : [docs/research/desk/us-equity-analyst.md](desk/us-equity-analyst.md)
 
-- desk : Mouvement anormal : S&P 500 : 6,893 (-668 sur un mois, z -3.2 ; percentile 5 ans 84 %) ⚠.
+- desk : Mouvement anormal : S&P 500 : 6,985 (-608 sur un mois, z -3.0 ; percentile 5 ans 87 %) ⚠.
 - desk : Mouvement anormal : Nvidia : 124 (-42 sur un mois, z -2.5 ; percentile 5 ans 59 %) ⚠.
 - desk : Mouvement anormal : Microsoft : 428 (-94 sur un mois, z -2.9 ; percentile 5 ans 73 %) ⚠.
 - desk : US equities (S&P 500) : mouvement d'un mois à z -2.5.
