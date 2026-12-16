@@ -25,3 +25,14 @@ Le comité la relit au début de chaque séance et y ajoute au plus 3 leçons pa
   (seuil déplacé, probabilité recalculée et comparée à sa propre naïve) avant d'être adoptée ; le pari de
   l'auteur reste enregistré tel quel. Source : débat 2 du soir, décisions 2026-12-15-chief-investment-officer-4
   et -5, hypothèse H64 (docs/research_log.md).
+
+## 2026-12-16 (séance du soir)
+- **Lire la probabilité contre la naïve avant de lire le récit.** Trois propositions sur sept disaient l'inverse
+  de leur thèse : « DXY au-dessus de 106 » à 0,55 pour une naïve de 0,63 est baissier sur le dollar, « OAS HY sous
+  4,20 » à 0,60 pour 0,847 donne 40 % de risque d'élargissement au lieu de 15 %, « MNA positif » à 0,60 pour
+  0,606 ne dit rien. Le comité commence donc par la colonne `edge` de docs/dashboard/proposals_check.csv.
+  Source : propositions du 16/12, débat 2 du soir.
+- **Le contrôle d'un biais commun se fait sur le facteur de risque, pas sur la phrase.** Les quatre synthèses
+  concluaient « pas un biais commun » avec la même formule ; AGG proposé le 16/12 et la décision IEF du 15/12 ont
+  une corrélation quotidienne de 0,98 : un seul pari. Avant d'adopter, mesurer la corrélation au livre des
+  décisions ouvertes. Source : avocat du diable du 16/12, décision 2026-12-15-chief-investment-officer-4.

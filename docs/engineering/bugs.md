@@ -19,6 +19,14 @@ test de non-régression. La détection automatique tourne à chaque rafraîchiss
 | 2026-12-15 | Rapport quotidien et page santé figés au 21/11 | Boucle sur tout l'univers avec try_series, plantage sur TREND (stratégie maison sans série) | portfolio.listed() exclut les stratégies synthétiques | test_listed_excludes_in_house_strategies |
 | 2026-12-15 | Flux en direct figé sur PC, animé sur téléphone | L'option système « réduire les animations » arrêtait tous les événements | Les événements avancent toujours, seules les particules décoratives sont coupées | — (affichage, vérifié dans Chromium avec reducedMotion=reduce) |
 
+## À traiter (signalé par le comité du 16/12/2026)
+
+| Signalé par | Symptôme | Piste |
+|---|---|---|
+| chief-investment-officer | La fiche `postmortems/upcoming/2026-11-18-risk-manager-1.md`, complétée par l'auteur en réunion de desk (fusion #65, 18:20 UTC), a été remise à blanc par le rafraîchissement de 18:27 ; le comité l'a restaurée depuis f5e773d | `scripts/evening_prep.py` l. 375-385 : `unlink()` puis réécriture de toutes les fiches à chaque passage ; ne pas réécrire une fiche dont la section « À compléter par l'auteur » est remplie |
+| chief-investment-officer | `proposals_check` : un `metric:` en texte libre est lu comme `return` sans avertissement (T10YIE à 2,00 : naïve 1,00 au lieu d'un niveau) ; `target:` sert de référence de paire chez les auteurs (QUAL → SPY, KRE → XLF) mais est lu comme la série scorée, d'où une naïve calculée sur SPY pour un pari QUAL − SPY | Refuser ou signaler un `metric` hors `level`/`return` ; prévoir un champ `versus:` pour les paris relatifs, ou les marquer « naïve non calculable » |
+| financials-analyst | KRE (scanner, z −2,1) n'a pas de série dans le magasin de données : la naïve du pari KRE − XLF est vide et le pari ne pourra pas être noté | Ajouter KRE au catalogue des séries ou interdire les paris hors magasin |
+
 ## À traiter (signalé par le comité du 15/12/2026)
 
 | Signalé par | Symptôme | Piste |
