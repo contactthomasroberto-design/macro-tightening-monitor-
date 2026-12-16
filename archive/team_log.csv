@@ -74,3 +74,11 @@ date,agent,status,task,summary,link
 2026-12-16,fx-strategist,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-16/synthese-taux-credit-et-changes.md
 2026-12-16,multi-strategy-analyst,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-16/synthese-strategies-alternatives.md
 2026-12-16,risk-manager,terminé,Réunion du desk Quant et risque (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-16/synthese-quant-et-risque.md
+2026-12-16,chief-investment-officer,terminé,"Comité du 16/12 : aucune décision, 7 propositions arbitrées, 5 paris d'auteur",Avocat du diable gagnant sur AGG (doublon d'IEF) ; trois propositions contredisent leur naïve.,docs/research/daily/2026-12-16.md
+2026-12-16,risk-manager,terminé,"Comité du 16/12 : AGG au-dessus de +0,5 % au 22/01","Proposition rejetée comme décision (doublon d'IEF), pari enregistré à 0,55",docs/research/meetings/2026-12-16/synthese-quant-et-risque.md
+2026-12-16,us-equity-analyst,terminé,Comité du 16/12 : avocat du diable contre AGG,"Probabilité juste 0,45 ; corrélation AGG-IEF 0,98",docs/research/committee/2026-12-16/avocat-du-diable.md
+2026-12-16,rates-credit-analyst,terminé,"Comité du 16/12 : débat 2, crédit HY","OAS HY sous 4,20 à 0,60 (naïve 0,847) : pari enregistré, pas de décision",docs/research/committee/2026-12-16/debat-2-credit-hy.md
+2026-12-16,fx-strategist,terminé,"Comité du 16/12 : débat 1, duration et dollar","DXY au-dessus de 106 à 0,55 (naïve 0,63) : pari enregistré, pas de décision",docs/research/committee/2026-12-16/debat-1-duration-agg.md
+2026-12-16,macro-strategist,terminé,"Comité du 16/12 : débat 1, duration","T10YIE sous 2,00 à 0,42 (naïve 0,204) : pari enregistré, hors univers",docs/research/committee/2026-12-16/debat-1-duration-agg.md
+2026-12-16,financials-analyst,terminé,Comité du 16/12 : KRE contre XLF,"Paire non notable (KRE absent du magasin) : non enregistrée, bug signalé",docs/research/meetings/2026-12-16/synthese-secteurs.md
+2026-12-16,multi-strategy-analyst,terminé,"Comité du 16/12 : débat 2, MNA","MNA positif à 0,60 (naïve 0,606) : aucune opinion, pari enregistré",docs/research/committee/2026-12-16/debat-2-credit-hy.md
