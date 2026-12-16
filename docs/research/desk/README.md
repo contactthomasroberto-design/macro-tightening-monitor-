@@ -1,4 +1,4 @@
-# Desk GitHub — 16/12/2026 09:53 UTC
+# Desk GitHub — 16/12/2026 11:05 UTC
 
 Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des familles de signaux sur tout l'univers, scans de tous les marchés suivis. Le comité du soir les débat.
 
@@ -14,8 +14,8 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-13,9 %) ; 0 hors limite. |
 | `execution-trading-analyst` | [Ordres et coûts (calcul GitHub)](execution-trading-analyst.md) | 60 ordres papier, rotation +6,4 % ; coût estimé 0.00 % de la VL (0 pb). |
 | `data-quality-engineer` | [Fraîcheur et anomalies des données (calcul GitHub)](data-quality-engineer.md) | Dernière date de prix : 16/12/2026 ; instruments en retard de plus de 3 jours : aucun. |
-| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 1748 titres notés (FinBERT) sur 3 jours. |
-| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 2501 publications relevées sur 3 jours, 48 institutions. |
+| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 1935 titres notés (FinBERT) sur 3 jours. |
+| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 2557 publications relevées sur 3 jours, 48 institutions. |
 | `us-equity-analyst` | [Actions US : indices, styles, secteurs (calcul GitHub)](us-equity-analyst.md) | Préféré : US energy sector (+2.6 pt/an) ; le moins attractif : US aerospace and defence (+0.2 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `europe-analyst` | [Europe : actions, euro, franc, obligations (calcul GitHub)](europe-analyst.md) | Préféré : European equities (+0.3 pt/an) ; le moins attractif : Swiss franc (-0.5 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `japan-asia-analyst` | [Japon et Asie développée (calcul GitHub)](japan-asia-analyst.md) | Préféré : Korean equities (+2.4 pt/an) ; le moins attractif : Japanese yen (-0.3 pt/an). |
@@ -49,7 +49,7 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 - `us-equity-analyst` : US minimum volatility factor : mouvement d'un mois à z -2.2.
 - `us-equity-analyst` : US financials sector : mouvement d'un mois à z -2.3.
 - `europe-analyst` : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- `europe-analyst` : Mouvement anormal : Euro Stoxx 50 : 5,983 (-365 sur un mois, z -2.0 ; percentile 5 ans 86 %) ⚠.
+- `europe-analyst` : Mouvement anormal : Euro Stoxx 50 : 5,958 (-390 sur un mois, z -2.1 ; percentile 5 ans 86 %) ⚠.
 - `japan-asia-analyst` : Mouvement anormal : JGB 10Y : 2.62 (-0.31 sur un mois, z -2.9 ; percentile 5 ans 89 %) ⚠.
 - `japan-asia-analyst` : Taiwanese equities : mouvement d'un mois à z -2.5.
 - `emerging-markets-analyst` : Indian equities : corrélation au S&P 500 en rupture (-0.42 sur 3 mois).
@@ -89,5 +89,5 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 - `multi-strategy-analyst` : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +3.4.
 - `macro-strategist` : [Equities] S&P 500 : 6,985 (-608 sur un mois, z -3.0 ; percentile 5 ans 87 %) ⚠.
 - `macro-strategist` : [Rates] Japan 10Y : 2.62 (-0.31 sur un mois, z -2.9 ; percentile 5 ans 89 %) ⚠.
+- `macro-strategist` : [Equities] Euro Stoxx 50 : 5,958 (-390 sur un mois, z -2.1 ; percentile 5 ans 86 %) ⚠.
 - `macro-strategist` : [Credit] US HY OAS : 3.85 (+0.65 sur un mois, z +2.1 ; percentile 5 ans 98 %) ⚠.
-- `macro-strategist` : [Equities] Euro Stoxx 50 : 5,983 (-365 sur un mois, z -2.0 ; percentile 5 ans 86 %) ⚠.

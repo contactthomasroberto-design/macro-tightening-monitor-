@@ -1,4 +1,4 @@
 label,value,fmt,note
 Régime de marché,Risk-off,text,depuis le 2026-12-09
-Indice de stress financier,-0.03257,num,"0 = calme, 1 = crise"
+Indice de stress financier,-0.008095,num,"0 = calme, 1 = crise"
 Probabilité de récession par la courbe,0.097215,pct,
