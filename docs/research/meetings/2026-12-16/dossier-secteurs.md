@@ -15,9 +15,9 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | XLE | 5,4 % | 0,0 % | +5,4 pts | trend 49 %, macro 38 % | valeur |
 | BNO | 4,0 % | 0,0 % | +4,0 pts | trend 58 %, macro 28 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 64 %, value 36 % | — |
-| MU | 2,7 % | 0,0 % | +2,7 pts | trend 50 %, micro 25 % | — |
+| MU | 2,6 % | 0,0 % | +2,6 pts | trend 50 %, micro 25 % | — |
 | NVDA | -2,4 % | 0,0 % | -2,4 pts | trend 70 %, micro 24 % | — |
-| SAMSUNG | 1,6 % | 0,0 % | +1,6 pts | trend 58 %, micro 15 % | — |
+| SAMSUNG | 1,6 % | 0,0 % | +1,6 pts | trend 59 %, micro 15 % | — |
 | HYNIX | 1,5 % | 0,0 % | +1,5 pts | trend 70 %, micro 15 % | — |
 
 ## Maisons publiées (6 derniers mois)
@@ -149,10 +149,10 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 105,97 | 16/12 | +0,0 % | +1,2 % | +2,5 % |
+| Dollar (DXY) | 106,01 | 16/12 | +0,1 % | +1,2 % | +2,5 % |
 | EUR/USD | 1,07 | 16/12 | +0,0 % | -1,1 % | -2,3 % |
-| USD/JPY | 161,90 | 16/12 | +0,1 % | +0,7 % | +1,5 % |
-| Brent | 82,50 | 16/12 | -0,8 % | -8,0 % | -10,8 % |
+| USD/JPY | 161,98 | 16/12 | +0,1 % | +0,8 % | +1,5 % |
+| Brent | 82,43 | 16/12 | -0,9 % | -8,1 % | -10,8 % |
 | Or | 3706,10 | 16/12 | -0,9 % | -2,5 % | -3,8 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)

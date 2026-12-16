@@ -1,6 +1,6 @@
 # Métaux précieux et industriels (calcul GitHub)
 
-*`metals-analyst` — 16/12/2026 03:17 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`metals-analyst` — 16/12/2026 05:04 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Copper (+0.6 pt/an) ; le moins attractif : Silver (-1.7 pt/an). 1 désaccord(s) avec les vues publiées.
 

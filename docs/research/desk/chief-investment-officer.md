@@ -1,10 +1,10 @@
 # Synthèse du desk GitHub (calcul GitHub)
 
-*`chief-investment-officer` — 16/12/2026 03:17 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`chief-investment-officer` — 16/12/2026 05:04 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : 50 point(s) à arbitrer au comité de ce soir.
 
-- Livre : US aggregate bonds +29,1 %, US equities (S&P 500) +21,0 %, US dollar index (long) +8,0 %, European equities +6,9 %, US health-care sector +6,0 %, US Treasuries 1-3y +5,4 %, US energy sector +5,4 %, Brent crude oil +4,0 %.
+- Livre : US aggregate bonds +29,1 %, US equities (S&P 500) +21,1 %, US dollar index (long) +8,0 %, European equities +6,9 %, US health-care sector +6,0 %, US Treasuries 1-3y +5,4 %, US energy sector +5,4 %, Brent crude oil +4,0 %.
 - 50 point(s) à arbitrer au comité de ce soir.
 
 **À surveiller / à débattre**

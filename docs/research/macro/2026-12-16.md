@@ -42,10 +42,10 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 105,97 | 16/12 | +0,0 % | +1,2 % | +2,5 % |
+| Dollar (DXY) | 106,01 | 16/12 | +0,1 % | +1,2 % | +2,5 % |
 | EUR/USD | 1,07 | 16/12 | +0,0 % | -1,1 % | -2,3 % |
-| USD/JPY | 161,90 | 16/12 | +0,1 % | +0,7 % | +1,5 % |
-| Brent | 82,50 | 16/12 | -0,8 % | -8,0 % | -10,8 % |
+| USD/JPY | 161,98 | 16/12 | +0,1 % | +0,8 % | +1,5 % |
+| Brent | 82,43 | 16/12 | -0,9 % | -8,1 % | -10,8 % |
 | Or | 3706,10 | 16/12 | -0,9 % | -2,5 % | -3,8 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire

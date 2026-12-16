@@ -1,6 +1,6 @@
 # Japon et Asie développée (calcul GitHub)
 
-*`japan-asia-analyst` — 16/12/2026 03:17 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`japan-asia-analyst` — 16/12/2026 05:04 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Korean equities (+2.4 pt/an) ; le moins attractif : Japanese yen (-0.3 pt/an).
 
@@ -9,9 +9,9 @@
 - Japanese equities : 1 mois -5,6 %, 12 mois +7,2 %, -13 % du plus haut, vol 25 % ; familles trend +0.2, macro +0.3, regime +0.0, house +1.0 → **positive** (accord 100 %) ; vues publiées +1.0 (4) ; poids +2,0 % (-1,3 % vs 60/40).
 - Japanese yen : 1 mois -1,1 %, 12 mois -4,0 %, -6 % du plus haut, vol 6 % ; familles trend -0.1, macro -0.2, regime +0.3, value +1.0, carry -1.0, house -1.0 → **negative** (accord 67 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
-- Nikkei 225 : 57,485 (-2,177 sur un mois, z -0.9 ; percentile 5 ans 86 %).
-- USD/JPY : 162 (+2 sur un mois, z +0.5 ; percentile 5 ans 98 %).
-- USD/KRW : 1,352 (+17 sur un mois, z +0.5 ; percentile 5 ans 50 %).
+- Nikkei 225 : 58,116 (-1,546 sur un mois, z -0.7 ; percentile 5 ans 87 %).
+- USD/JPY : 162 (+2 sur un mois, z +0.5 ; percentile 5 ans 99 %).
+- USD/KRW : 1,348 (+12 sur un mois, z +0.3 ; percentile 5 ans 48 %).
 - Japan CPI : +2,1 % sur un an (précédent +1,9 %, au 09/2026).
 - BoJ policy rate : 1.23 (+0.00 sur un mois, z -0.6 ; percentile 5 ans 100 %).
 - JGB 2Y : 1.82 (-0.06 sur un mois, z -1.3 ; percentile 5 ans 95 %).

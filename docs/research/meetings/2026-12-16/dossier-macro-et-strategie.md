@@ -11,7 +11,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 21,0 % | 38,4 % | -17,4 pts | value 54 %, trend 30 % | — |
+| SPY | 21,1 % | 38,4 % | -17,3 pts | value 54 %, trend 30 % | — |
 | AGG | 29,1 % | 40,0 % | -10,9 pts | macro 84 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 70 %, value 29 % | — |

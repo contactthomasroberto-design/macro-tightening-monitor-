@@ -1,6 +1,6 @@
 # Tour d'horizon cross-asset : tous les marchés suivis (calcul GitHub)
 
-*`macro-strategist` — 16/12/2026 03:17 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`macro-strategist` — 16/12/2026 05:04 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : 23 marchés ; 3 mouvement(s) d'un mois au-delà de 2 écarts-types.
 
@@ -16,16 +16,16 @@
 - [Credit] US Baa minus 10Y Treasury : 1.62 (+0.14 sur un mois, z +1.4 ; percentile 5 ans 31 %).
 - [Rates] Japan 2Y : 1.82 (-0.06 sur un mois, z -1.3 ; percentile 5 ans 95 %).
 - [FX] EUR/USD : 1.07 (-0.03 sur un mois, z -1.2 ; percentile 5 ans 30 %).
-- [Rates] US 10Y : 4.86 (-0.24 sur un mois, z -1.2 ; percentile 5 ans 95 %).
 - [Commodities] Brent (front month) : 82 (-11 sur un mois, z -1.2 ; percentile 5 ans 50 %).
+- [Rates] US 10Y : 4.86 (-0.24 sur un mois, z -1.2 ; percentile 5 ans 95 %).
 - [Rates] US 2s10s slope : 0.17 (-0.10 sur un mois, z -1.0 ; percentile 5 ans 51 %).
-- [Equities] Nikkei 225 : 57,485 (-2,177 sur un mois, z -0.9 ; percentile 5 ans 86 %).
 - [Commodities] Gold (front month) : 3,706 (-147 sur un mois, z -0.9 ; percentile 5 ans 76 %).
 - [Rates] Euro area 2Y (AAA) : 2.94 (-0.13 sur un mois, z -0.8 ; percentile 5 ans 84 %).
+- [Equities] Nikkei 225 : 58,116 (-1,546 sur un mois, z -0.7 ; percentile 5 ans 87 %).
 - [Rates] US 2Y : 4.72 (-0.14 sur un mois, z -0.6 ; percentile 5 ans 83 %).
 - [Rates] US 10Y real (TIPS) : 2.78 (-0.08 sur un mois, z -0.6 ; percentile 5 ans 97 %).
 - [Volatility] MOVE (rates vol) : 93 (-9 sur un mois, z -0.6 ; percentile 5 ans 34 %).
-- [FX] USD/JPY : 162 (+2 sur un mois, z +0.5 ; percentile 5 ans 98 %).
+- [FX] USD/JPY : 162 (+2 sur un mois, z +0.5 ; percentile 5 ans 99 %).
 - [Volatility] VIX (equity vol) : 25.40 (+2.49 sur un mois, z +0.4 ; percentile 5 ans 86 %).
 
 **À surveiller / à débattre**

@@ -11,7 +11,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 21,0 % | 38,4 % | -17,4 pts | value 54 %, trend 30 % | — |
+| SPY | 21,1 % | 38,4 % | -17,3 pts | value 54 %, trend 30 % | — |
 | VGK | 6,9 % | 9,0 % | -2,1 pts | value 88 % | tendance, macro |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
 | EWJ | 2,0 % | 3,3 % | -1,3 pts | regime 87 %, micro 10 % | macro, portage |

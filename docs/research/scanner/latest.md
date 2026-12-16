@@ -1,4 +1,4 @@
-# Scanner du marché entier — données au 2026-12-15
+# Scanner du marché entier — données au 2026-12-14
 
 155 instruments de 12 classes d'actifs, détenus ou non (config/scanner.yaml). Calcul GitHub, sans IA : rendements, tendance, mouvements inhabituels et apport de diversification. C'est un dépistage, pas une preuve : un instrument n'entre dans l'univers qu'après un test du labo et la décision du propriétaire.
 
@@ -70,13 +70,13 @@ Sharpe du livre seul sur la période : 1.20. Sans coûts, période choisie aprè
 
 | Code | Classe | Statut | Δ Sharpe | Δ perte max | Corrélation au livre |
 |---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | +0.275 | +2,88 % | -0,80 |
-| USO | Matières premières | hors univers | +0.128 | +0,19 % | -0,02 |
+| VIXY | Stratégies alternatives | hors univers | +0.273 | +2,85 % | -0,80 |
+| USO | Matières premières | hors univers | +0.127 | +0,20 % | -0,02 |
 | VIXM | Stratégies alternatives | univers | +0.108 | +1,39 % | -0,73 |
-| MLPX | Stratégies alternatives | hors univers | +0.066 | +0,28 % | +0,33 |
+| MLPX | Stratégies alternatives | hors univers | +0.067 | +0,28 % | +0,33 |
 | GSG | Matières premières | hors univers | +0.064 | -0,02 % | +0,09 |
-| IAU | Matières premières | hors univers | +0.057 | -0,32 % | +0,35 |
-| GLD | Matières premières | univers | +0.056 | -0,32 % | +0,35 |
+| IAU | Matières premières | hors univers | +0.057 | -0,32 % | +0,36 |
+| GLD | Matières premières | univers | +0.056 | -0,32 % | +0,36 |
 | EWP | Actions monde | hors univers | +0.055 | +0,25 % | +0,58 |
 | EPU | Actions émergentes | hors univers | +0.053 | -0,62 % | +0,62 |
 | GDX | Thématiques | hors univers | +0.051 | -0,64 % | +0,46 |
