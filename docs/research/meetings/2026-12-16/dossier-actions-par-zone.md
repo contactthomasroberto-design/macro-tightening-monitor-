@@ -11,10 +11,11 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,8 % | 38,4 % | -17,6 pts | value 45 %, trend 26 % | — |
+| SPY | 20,7 % | 38,4 % | -17,7 pts | value 45 %, trend 26 % | — |
 | VGK | 6,8 % | 9,0 % | -2,2 pts | value 88 % | tendance, macro |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
 | EWJ | 2,2 % | 3,3 % | -1,1 pts | regime 90 %, micro 10 % | macro, portage |
+| EEM | 3,5 % | 4,0 % | -0,5 pts | trend 68 %, micro 26 % | valeur |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -37,14 +38,14 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 ## News du desk (24 h, classées par impact)
 
+- -0,92 · Reuters (via Google News) · COMMENTARY: China's steel output to hit 8-year low, but it could be worse - Reuters (China) — https://news.google.com/rss/articles/CBMivgFBVV95cUxQbDRwNXhfaE1idXJVemlHMVBDWjNtbkxSYmViNFd2OG0xd3lhTW05S01LQ2E4QWl6UDM1Y01pUDZ2bjdIVlAwU0xUOHVfMkhneWZOTlVaQlhhbEUzS3BIakRaeG5nUEhOQ0x0b0szSFBrRFBXYU91anl1QVFvbTNWdE9sTGFxdU9zSjVjOExiNHV3T1V4OFN2QmpnNUVWOUJRY0ZMcVdNbGozYnNPSDJDRno5STVBOEhtamVBQkFn?oc=5
+- -0,96 · Reuters (via Google News) · India's November crude oil imports fall to lowest since August - Reuters (Oil and energy, Emerging markets) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUhqWFJ2bjFOSEtEY212Vm1tTHdldVd0c18tbWpuc190N2tYZGVwNTRGbDg5amoya0RYOW5oMmxHSmZuVWozbFQyaTJEcmtlNGVRaHpNdDVoSjcxUU4xX1hNYWRXVjZ4N3dVWFRONVkyUVBUMWJWY0txZXVKMmhqUW8ya0dWclZ0NHJIX01jcUxuSW9TcWRGMHVZZVNNUkJlWlVVclhHLXhIYTQ?oc=5
 - -0,91 · Bloomberg (via Google News) · HSBC Faces $8.5 Billion Equity Reduction on China Bank Stake - Bloomberg.com (China) — https://news.google.com/rss/articles/CBMirwFBVV95cUxOdmxGbXNyR3JnRHhBZEV5N3lmSDZ1Rl80VlVwNWcwX0EyZklDMHNhVnJ6WlA3ZEFMdE9XOUt0WExhbXQ3SjRrclJ6N3duNUFkZEVhZXdiUXJEUWxWamsxNTBPUEJDdkNMS1h6WWt5bkNWakhCc0pfNV9pREY4SWFHcEVXVE9pZzg4eTFkc0RVczFKTjBXdm01Wi14bTVKalBnaWhuLWYxaEtGd1prYkdv?oc=5
 - +0,89 · Memory chips (Google News) · Nasdaq 100: Nvidia and Micron Lead Tech Stocks Higher After Sell-Off - FXEmpire (Micron, NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjJrM0Fna1ZoWEdsZTNqRVUyNEp3MWtQUlJpQTR0QllHb2FFN1NpelM4Z0tqaDVXRDZyV1BsREJ5WllZS2wxd3hxN3VTQW9nU00xQkFsX3ZlcUkzTkVWWFpaT1pvMVBXUXhTbWRiSzAyV05weThlMEw4UmdQUGszWVM0NFhTdENxeHUzZUFaUFRCNU5IWTFJTTZ0ZzNJZEd1N2t5NmJ6WnVTNkZ0TnlUZU1wQQ?oc=5
 - -0,91 · US stocks (Google News) · Nvidia Stock Is Down 33% in 2026. Is It a Buy Before the New Year? - Nasdaq (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMifkFVX3lxTFA0MnJmOUx5SC1EenZhcDVLTVFpNTJEclJFUGxlZkhnS2xZNFRZT3lQS2JnOU1NRlRHbE5WR2VRcUVSQkdnNmxfMkdGVFZyRERWZk14OHV3aGJ3VVNySmdxcm5YbTllSklXYVAyOF92alpwRnhCd210VDVMN2NBQQ?oc=5
 - +0,86 · Memory chips (Google News) · Nasdaq opens higher as Nvidia, Micron lead tech stock recovery on Wall Street - Invezz (Micron, NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0RGSXZWS0tYUGVOZnRtS2FzLXlsR2pjWjNvMUVvbWl0am9oWW1zRGhVc0ZHSmF1UXBlX3J0VlRKVEFBQm81V1Btc3pSTDMwWk00UlJnejBtMjF0ZlJnWm5WbWV5alZpQlZNd2pTZU1sYkFHQlc1emQta1ZMMURuZ2VaQUNKNlJ1ZlFCT3dscWVlMVl1RE9oTlJFeTZuWnNsUEdzMjlYRU5jcUU2OHFpRnk3QmhPQQ?oc=5
 - -0,95 · Memory chips (Google News) · South Korea’s Manufacturing Operating Margin Hits Record High But Drops to One-Fifth without Samsung, SK Hynix - Businesskorea (SK Hynix, Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMidEFVX3lxTE52emIwMFRodXRpMEVyUzI5eWVtMUlYcEMxV2VKOWFVOXBXeGF5QmtBN0NxQVZTcW1LdFdVNzQ2Z0FGcEFLd09QRVBEQmdCek9FUENhUFpIcnVzb2VXSGRyaXhreU9xdHo3ZG5iWkthbHlsOWxx?oc=5
 - -0,85 · Bloomberg (via Google News) · Copper Rebounds From One-Year Low on Risks to Chinese Imports - Bloomberg.com (Copper and metals, China) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFVIeVQxU2kzbDdZOWhWcVdiRmJmVWdSYTJhR25CSWIxeFduRjFuUzBuSE9aWFVVcXk5OTNHV3ViTFN0djVXYWpDdFJxOFc4MzBfMUpMZkJWbnROczE2d0dUNUkwaGU2QXdJT252NFdQMnFTRHhHaktGbUhmb3FURWcyd1Y1cFFNVHVlTFdtLUlSc0Z5amI2VnRkaHBRSG40eVVrTlFKRFp4Qzg0aTRjenZ3?oc=5
-- +0,84 · Memory chips (Google News) · SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub — memory giant passed on a full wafer fab over tech-transfer concerns - Tom's Hardware (SK Hynix, Semiconductors, Japan) — https://news.google.com/rss/articles/CBMiwgJBVV95cUxPN21jajVWb3ZqSlBvY2dJRW5NSENvRXNtenkySU9aTm5nRVdzRXFZUTJVZUFMR25LM0hMVzAyUFhLQ0VMcXA1U2xEbFV5a2tfNHRvLXBYaXYzS2l6d09rZk1zZThoNWFCek5aMTZld2tpc1NwYVRJeWtCZFZQNGFNUTVsMlhQZHNwZGl5Wk1DdG9KUFE0U2dQUFlrUU1MSXdjVkNOUVdwOXkzY0RJTVNWU2VmNnM0ejRYTVIwMzNfNUJQRTRDajF5YTJfSnJ2Mm9IazBJaGNCS0xBaGU0Um52aXBkWWJzUy1vSmFQMUxrQk5SODVEdHhDTU0zcDJtdXgwS3pCb1FSaExWM282RWhCNDJBU19paEhCRWw0OFNjMlZ0Um4xOG93VUJ3ZlJsenVpajJZRjBWVGl5VzhiMFFwTWZR?oc=5
-- -0,76 · US stocks (Google News) · Nvidia leads Wall Street higher, even though most of the US stock market is falling - ABC Columbia (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMivwFBVV95cUxOME41WWlsSXpvUk15WGhST09TcW9XMXpFRnRlZENtQmQwRTN3OFdKc1E1RnBzUEs1OGFwd0dQMi1hTFltVUI2VHVGb0ZKQmVoQUdsbjAwVnlad3dQQlZ0SjdURE5GZXBWMmVKRkpCQU5fb1hZa19MemhQMFhnS2VxZlNPOWJjcjhVZmNPbWo0WFhZZUlIMGpDMkkwWDNuTzZZcmh2ckE0N0FQR0xDWjJ1SHdmV1BPdnFSRUxMa0VTVQ?oc=5
 
 ## Paris en cours du desk
 
@@ -58,18 +59,18 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| EPOL | Actions émergentes | hors univers | -1,6 % | -12,2 % | +9,9 % | -0,77 |
-| TUR | Actions émergentes | hors univers | -1,7 % | -10,9 % | -15,9 % | -1,32 |
-| EWW | Actions émergentes | hors univers | -0,8 % | -10,3 % | +0,3 % | -0,73 |
-| EWT | Actions émergentes | détenu | +4,4 % | -10,2 % | +28,4 % | -0,57 |
-| EWA | Actions monde | hors univers | -1,8 % | -9,2 % | +0,5 % | -0,94 |
-| EWS | Actions monde | hors univers | +0,1 % | -9,2 % | -0,5 % | -1,34 |
-| ARGT | Actions émergentes | hors univers | -0,7 % | -2,1 % | -24,1 % | -0,85 |
-| EPHE | Actions émergentes | hors univers | -1,2 % | -0,4 % | -12,8 % | -0,61 |
-| ECH | Actions émergentes | hors univers | -0,3 % | +0,1 % | -11,8 % | -0,45 |
-| EWY | Actions émergentes | détenu | +1,3 % | +0,1 % | +40,6 % | +0,01 |
-| INDA | Actions émergentes | détenu | -1,0 % | +2,2 % | -2,5 % | +0,59 |
-| QAT | Actions émergentes | hors univers | -0,6 % | +2,8 % | +0,6 % | +0,62 |
+| EPOL | Actions émergentes | hors univers | -1,0 % | -11,7 % | +10,6 % | -0,73 |
+| TUR | Actions émergentes | hors univers | -1,5 % | -10,7 % | -15,7 % | -1,31 |
+| EWW | Actions émergentes | hors univers | -1,1 % | -10,6 % | -0,0 % | -0,76 |
+| EWS | Actions monde | hors univers | +0,4 % | -8,8 % | -0,2 % | -1,30 |
+| EWA | Actions monde | hors univers | -1,4 % | -8,8 % | +0,9 % | -0,89 |
+| EWT | Actions émergentes | détenu | +6,2 % | -8,6 % | +30,6 % | -0,46 |
+| ARGT | Actions émergentes | hors univers | +0,3 % | -1,0 % | -23,3 % | -0,79 |
+| ECH | Actions émergentes | hors univers | -0,2 % | +0,1 % | -11,7 % | -0,45 |
+| EPHE | Actions émergentes | hors univers | -0,7 % | +0,2 % | -12,3 % | -0,55 |
+| EWY | Actions émergentes | détenu | +3,5 % | +2,2 % | +43,6 % | +0,12 |
+| INDA | Actions émergentes | détenu | -0,9 % | +2,3 % | -2,4 % | +0,60 |
+| QAT | Actions émergentes | hors univers | -1,0 % | +2,4 % | +0,1 % | +0,55 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -79,9 +80,15 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 _(thèse, date, ce qui la ferait abandonner)_
 
+- 16/12/2026 : sur un marché étroit (hausse menée par Nvidia et Micron), avec des surprises d'activité US négatives et le choc IA, la qualité (QUAL) devrait faire mieux que SPY d'ici le 15/01/2027 (proposé à p=0,56, pari relatif neutre sur le niveau du marché). Abandon si QUAL est en retard de plus de 2 points sur SPY en cumul depuis le 16/12, si le S&P 500 repasse au-dessus de 7 400, ou si les données du dépôt montrent que QUAL fait moins bien que SPY dans les replis récents.
+- 16/12/2026 : pas de quatrième pari directionnel sur SPY, puisque les trois paris au 15/01 portent déjà ce risque. Le S&P 500 à 6 984,58 le 14/12 (La Nacion/AP) est sous les 7 000 du pari du 18/11 et à environ 1,1 % de l'invalidation à 6 910 du pari du 15/12. À revoir si le S&P 500 clôture sous 6 910.
+
 #### Erreurs passées et leçons
 
 _(date, erreur, leçon)_
+
+- 16/12/2026 : la recherche web a mélangé des articles de décembre 2025 et de décembre 2026, et a remonté une clôture du 10/12 (7 046,57, page Kalshi citant FRED) incompatible avec les autres sources. Leçon : vérifier l'année dans l'URL ou la date de l'article, et ne citer qu'une clôture recoupée par deux sources.
+- 16/12/2026 : la sous-pondération de SPY par le modèle repose à 45 % sur value, famille à IC négatif sur actions (docs/research/quant/models.md). Leçon : regarder l'IC de la famille qui porte un signal avant de s'aligner sur ce signal.
 
 #### Sources fiables et pièges
 
@@ -190,17 +197,17 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
 | Obligations d'État | 12 | +0,2 % | +0,8 % | -0,3 % |
-| Crédit | 16 | -0,2 % | -0,1 % | -0,5 % |
-| Stratégies alternatives | 15 | -0,2 % | -1,6 % | -2,7 % |
-| Immobilier | 3 | -1,8 % | -2,8 % | -8,0 % |
+| Crédit | 16 | -0,2 % | -0,0 % | -0,4 % |
+| Stratégies alternatives | 15 | -0,7 % | -1,5 % | -2,6 % |
+| Immobilier | 3 | -1,5 % | -2,5 % | -7,8 % |
 | Devises | 9 | -1,9 % | -2,8 % | -3,7 % |
-| Actions émergentes | 22 | -2,9 % | -4,8 % | -5,6 % |
-| Secteurs US | 17 | -3,9 % | -5,2 % | +7,4 % |
-| Actions US | 13 | -4,4 % | -5,3 % | +5,8 % |
-| Thématiques | 9 | -5,9 % | -5,5 % | -15,8 % |
-| Matières premières | 18 | -4,1 % | -6,1 % | -6,4 % |
-| Actions monde | 18 | -5,8 % | -6,7 % | +1,6 % |
-| Crypto | 3 | -15,1 % | -34,5 % | -52,9 % |
+| Thématiques | 9 | -4,4 % | -4,1 % | -15,1 % |
+| Actions émergentes | 22 | -2,6 % | -4,3 % | -5,2 % |
+| Actions US | 13 | -4,1 % | -4,4 % | +6,2 % |
+| Secteurs US | 17 | -3,9 % | -4,9 % | +7,4 % |
+| Matières premières | 18 | -3,7 % | -5,4 % | -6,3 % |
+| Actions monde | 18 | -5,3 % | -6,3 % | +2,1 % |
+| Crypto | 3 | -12,8 % | -32,8 % | -51,7 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

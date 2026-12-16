@@ -6,23 +6,11 @@
 - **Cible** : `AGG` (rendement depuis le 2026-11-18), en dessous de +0.00 %
 - **Probabilité annoncée** : 45 %
 - **Échéance** : 2026-12-18
-- **Aujourd'hui** : +1.03 % (contre le pari)
+- **Aujourd'hui** : +1.05 % (contre le pari)
 
 ## À compléter par l'auteur
 
-*Complété par `risk-manager` en réunion de desk du 16/12/2026 (pv-quant-et-risque.md et synthese-quant-et-risque.md du même jour). Le pari enregistré n'est pas modifié.*
-
-1. **La thèse tient-elle encore, pour les raisons annoncées ?** Non. La Fed a bien monté le 09/12 (borne haute 4,25 %), mais le 10 ans a baissé (5,07 % le 18/11, 4,88 % au 15/12, vers 4,87 % le 14/12 selon goldsilver.com, source secondaire). La seconde prémisse, une corrélation actions-obligations positive sur 52 semaines, était fausse dès l'origine (−0,04 au 18/11). La remontée des taux du 16/12, rapportée par Reuters (News du desk), va dans le sens du pari, mais elle arrive trop tard et reste trop faible.
-2. **L'invalidation a-t-elle été touchée ?** Il n'y en avait pas d'écrite. AGG n'a jamais clôturé sous son niveau de départ, selon la synthèse du 15/12.
-3. **Probabilité aujourd'hui** : environ 2 %, comme le 15/12. AGG devrait perdre plus de 1,07 % en trois séances au plus.
-4. **Leçon provisoire.** Il faut parier sur les taux longs, pas sur la Fed. Une prémisse doit être vérifiée dans le dépôt avant le pari. Un écart de 4 pts à la naïve (45 % contre 41 %) n'est pas une opinion. Sans invalidation écrite, rien n'oblige à fermer le pari en cours de route.
-
-### Ce qu'on attend d'ici l'échéance (17/12 et 18/12)
-
-- La séance du 16/12 et les deux suivantes sur AGG, et le 10 ans face à 4,88 % puis 5,07 %.
-- Le crédit : l'OAS HY est à 3,91 au 15/12, et tout élargissement brutal peut entraîner les obligations d'entreprises d'AGG.
-
-### Ce qui ferait gagner / perdre
-
-- **Gagner** : AGG sous son niveau du 18/11 en clôture le 18/12, ce qui suppose une perte de plus de 1,07 % depuis aujourd'hui. Il faudrait pour cela une remontée brutale du 10 ans, nettement au-dessus de 5 %, ou un choc crédit qui entraîne les obligations d'entreprises.
-- **Perdre** : AGG au-dessus de 0 % depuis le 18/11 en clôture le 18/12. C'est le cas le plus probable : le 10 ans stable ou en baisse suffit, et le portage joue contre le pari.
+1. La thèse tient-elle encore, pour les raisons annoncées ?
+2. L'invalidation a-t-elle été touchée ?
+3. Avec ce qu'on sait aujourd'hui, quelle probabilité donnerais-tu ? (le pari enregistré ne change pas)
+4. Leçon provisoire.

@@ -11,11 +11,11 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,8 % | 38,4 % | -17,6 pts | value 45 %, trend 26 % | — |
-| AGG | 29,1 % | 40,0 % | -10,9 pts | macro 82 %, value 12 % | tendance |
+| SPY | 20,7 % | 38,4 % | -17,7 pts | value 45 %, trend 26 % | — |
+| AGG | 29,0 % | 40,0 % | -11,0 pts | macro 82 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
-| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 70 %, value 29 % | — |
-| SHY | 5,5 % | 0,0 % | +5,5 pts | trend 81 % | — |
+| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
+| SHY | 5,6 % | 0,0 % | +5,6 pts | trend 81 % | — |
 | XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 38 % | valeur |
 | BNO | 4,1 % | 0,0 % | +4,1 pts | trend 58 %, macro 27 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 63 %, value 37 % | — |
@@ -52,11 +52,11 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 - -0,84 · Reuters (via Google News) · Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters (Fed, Rates, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
 - +0,87 · Memory chips (Google News) · Morgan Stanley: Micron's HBM Long-Term Contracts Set for Renegotiation, Prices Could Nearly Double; Next Fiscal Year's Growth to Come From Price Hikes - BigGo Finance (Micron, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMidkFVX3lxTE1JcUZYQVpGZTNOWXpfX1VvMDBfbm01bWIzSUR1c1lacHEwQnBnLVVjRnZUU1JRQ0VrSkZzNHRBaVJ6MTdwTThSWTRZVmdRLUFoNzJQQVV0dTdkbTFGVlcxQ0R6UkZTNExLTGxpRGw0SFZMVktRemc?oc=5
 - -0,86 · Memory chips (Google News) · Omdia Sees DRAM Prices to “Fall 12% in 2028.” Micron’s CEO Calls 2028 Tighter. Who’s Right? - TIKR.com (Micron, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMirgFBVV95cUxOMjRCLXFLRVdIVnRBWEczeXZFNGc5TVV4b2MyMWhFRmxpUmxGTmFlZ0QzcTVOcEJhdDU2ZmxUNWd4dWY0MHo5UVBYenIzSU40ckFBVmNjQllKUDUzVkVmOVMxY2FveURmcmU0TWQxTjUtNEZxbnNselNJTExCVklObkVpckhqQUdSR0dOd3lfSzZkWkcwUHhIOURwQ0ZGc1ZidjZLT2F2UF9TSlNUdWc?oc=5
+- -0,63 · Bloomberg (via Google News) · Bond Market’s Go-To Recession Gauge Loses Sense of Menace - Bloomberg.com (Recession and jobs, Rates) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5
 - +0,89 · Memory chips (Google News) · Server DRAM and SSD prices to rise following HBM… Samsung Electronics and SK hynix poised for 'super boom' in 2026 - 머니투데이 (SK Hynix, Samsung, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMicEFVX3lxTE5sWENQaXprVmFaazY3Q2xGbTVpQzBoMTZjR0NscUV4V3p3Tm1DU1FBZl9qY2ZoSkt4SVRRNHlrQ2N2T2I4cHhlUElLVjQzOTVpd1ZMcGlSSncyb2o3Zk9KMFQ0WTlieVc3YTRUcEZWY3o?oc=5
 - -0,66 · Reuters (via Google News) · Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Reuters (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
 - +0,88 · Bloomberg (via Google News) · Foreign Holdings of US Treasuries Climb to Highest Since June - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXpMWC1wY3ZWMjQyWFJVMmc5QS1DN3J6S3h0ODVVZXVfUXY3MmZwaGFIbHI3T2liZDhGakMtSzNjaGFUeGUtWDRISWJPUXlYcGlxZ3RvdXh2VWlILUN6NUl2b21hNk5jOTdWTXQ4OFl0NDJMUnNOeFlpaDdHcXlsWGtfRkUyeFE3Mzh1VldXeGlHWjhUVUpEZ1ZhYVYzM29PN1JQT3h4TGVHRUFCUHJtdWNB?oc=5
-- -0,61 · Reuters (via Google News) · Gold falls on firm dollar as sticky inflation keeps Fed hikes in focus - Reuters (Fed, Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
-- -0,89 · Reuters (via Google News) · Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5
+- -0,93 · Gold and metals (Google News) · World gold prices fell by $90 per ounce due to the strengthening US dollar. - Vietnam.vn (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiigFBVV95cUxQenh2UWlLVDdEbXB3SDNQSnM0RkRyaXVQbWRENTlpZ3V0TGtFRy1Bd0p3VHpKd3EwY2VxSzVFU0dyeUh4QS1zY3FmUzBOOS1naVloNV90MVNWRWs1YWg0c1l4RkRqWV95WkpMR3dsSy12RkFJMkNGdjhJV3NXU1lWTnVKQjZuWmh3eGc?oc=5
 
 ## Paris en cours du desk
 
@@ -71,6 +71,8 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 #### Thèses ouvertes
 
+- 16/12/2026 · Le nominal baisse par le point mort, pas par le réel (10 ans −15 pb, point mort −6 pb sur une semaine ; réel 2,78 %, percentile 99), tiré par l'énergie (surprise CPI énergie −2,5, pétrole au plus bas de quatre mois selon Reuters). Proposition : T10YIE sous 2,00 % au 22/01, p=0,42, contre le modèle (long BNO/XLE par la tendance). Abandon si T10YIE clôture au-dessus de 2,20 % ou si le CPI core de décembre est à +0,4 % ou plus sur un mois. Même exposition que le pari IEF : ne pas les additionner.
+- 16/12/2026 · Mise à jour : la naïve GitHub du pari IEF est 0,30 (estimation de la veille ≈ 0,37) ; écart de 16 points, pari maintenu.
 - 15/12/2026 · Les taux longs US baissent d'ici le 22/01, par retrait partiel des +47 pb de hausses Fed intégrées (taux réel 10 ans 2,79 %, percentile 99 ; emplois −6 k). Proposition : IEF > +1 % au 22/01, p=0,46 contre une naïve estimée à ≈ 0,37. Abandon si le 10 ans clôture au-dessus de 5,05 % ou si le CPI core de décembre est à +0,4 % ou plus sur un mois.
 - 18/11/2026 · Taux réel 10 ans au-dessus de 2,70 % mi-février (p=0,65, naïve 0,74 : opinion en réalité légèrement baissière sur le taux réel). Cohérent avec la thèse précédente si la baisse du nominal passe par le point mort.
 
@@ -78,6 +80,9 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 - 15/12/2026 · Piège : le snapshot local s'arrête au 30/09 et ne permet pas de calculer la naïve exacte. Leçon : présenter l'écart à l'historique comme une estimation et retirer la proposition si la naïve de GitHub réduit l'écart sous 5 points.
 - 15/12/2026 · Leçon : en alerte de consensus, vérifier de quel côté du risque se range un pari d'obligations (selon la corrélation actions-obligations) avant de le présenter comme contraire.
+- 16/12/2026 · Erreur : ma naïve estimée pour IEF (≈ 0,37) était trop haute de 7 points face à celle de GitHub (0,30). Leçon : ne plus avancer de naïve chiffrée moi-même ; laisser GitHub la calculer.
+- 16/12/2026 · Piège : deux recherches web sans aucune source de moins de 72 h sur les taux US ; s'en tenir au dossier et le dire, plutôt que citer des articles de début décembre.
+- 16/12/2026 · Leçon : deux paris sur le même scénario (IEF et point mort) ne sont pas deux confirmations ; le signaler au comité comme une seule exposition.
 
 #### Sources fiables et pièges
 
@@ -156,8 +161,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 15/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,78 | 14/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 23,98 | 16/12/2026 | 79 | +0,5 | 9,14 / 82,69 | 2006 |
-| MOVE | 87,14 | 16/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 23,45 | 16/12/2026 | 78 | +0,4 | 9,14 / 82,69 | 2006 |
+| MOVE | 87,04 | 16/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

@@ -25,12 +25,12 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 - -0,91 · Reuters (via Google News) · Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5
 - -0,84 · Reuters (via Google News) · Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters (Fed, Rates, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
+- -0,96 · Reuters (via Google News) · India's November crude oil imports fall to lowest since August - Reuters (Oil and energy, Emerging markets) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUhqWFJ2bjFOSEtEY212Vm1tTHdldVd0c18tbWpuc190N2tYZGVwNTRGbDg5amoya0RYOW5oMmxHSmZuVWozbFQyaTJEcmtlNGVRaHpNdDVoSjcxUU4xX1hNYWRXVjZ4N3dVWFRONVkyUVBUMWJWY0txZXVKMmhqUW8ya0dWclZ0NHJIX01jcUxuSW9TcWRGMHVZZVNNUkJlWlVVclhHLXhIYTQ?oc=5
 - +0,89 · Memory chips (Google News) · Nasdaq 100: Nvidia and Micron Lead Tech Stocks Higher After Sell-Off - FXEmpire (Micron, NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjJrM0Fna1ZoWEdsZTNqRVUyNEp3MWtQUlJpQTR0QllHb2FFN1NpelM4Z0tqaDVXRDZyV1BsREJ5WllZS2wxd3hxN3VTQW9nU00xQkFsX3ZlcUkzTkVWWFpaT1pvMVBXUXhTbWRiSzAyV05weThlMEw4UmdQUGszWVM0NFhTdENxeHUzZUFaUFRCNU5IWTFJTTZ0ZzNJZEd1N2t5NmJ6WnVTNkZ0TnlUZU1wQQ?oc=5
 - -0,91 · US stocks (Google News) · Nvidia Stock Is Down 33% in 2026. Is It a Buy Before the New Year? - Nasdaq (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMifkFVX3lxTFA0MnJmOUx5SC1EenZhcDVLTVFpNTJEclJFUGxlZkhnS2xZNFRZT3lQS2JnOU1NRlRHbE5WR2VRcUVSQkdnNmxfMkdGVFZyRERWZk14OHV3aGJ3VVNySmdxcm5YbTllSklXYVAyOF92alpwRnhCd210VDVMN2NBQQ?oc=5
+- -0,70 · Financial Times markets · Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade (Oil and energy) — https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1
 - +0,86 · Memory chips (Google News) · Nasdaq opens higher as Nvidia, Micron lead tech stock recovery on Wall Street - Invezz (Micron, NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0RGSXZWS0tYUGVOZnRtS2FzLXlsR2pjWjNvMUVvbWl0am9oWW1zRGhVc0ZHSmF1UXBlX3J0VlRKVEFBQm81V1Btc3pSTDMwWk00UlJnejBtMjF0ZlJnWm5WbWV5alZpQlZNd2pTZU1sYkFHQlc1emQta1ZMMURuZ2VaQUNKNlJ1ZlFCT3dscWVlMVl1RE9oTlJFeTZuWnNsUEdzMjlYRU5jcUU2OHFpRnk3QmhPQQ?oc=5
 - -0,85 · Bloomberg (via Google News) · Copper Rebounds From One-Year Low on Risks to Chinese Imports - Bloomberg.com (Copper and metals, China) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFVIeVQxU2kzbDdZOWhWcVdiRmJmVWdSYTJhR25CSWIxeFduRjFuUzBuSE9aWFVVcXk5OTNHV3ViTFN0djVXYWpDdFJxOFc4MzBfMUpMZkJWbnROczE2d0dUNUkwaGU2QXdJT252NFdQMnFTRHhHaktGbUhmb3FURWcyd1Y1cFFNVHVlTFdtLUlSc0Z5amI2VnRkaHBRSG40eVVrTlFKRFp4Qzg0aTRjenZ3?oc=5
-- -0,76 · US stocks (Google News) · Nvidia leads Wall Street higher, even though most of the US stock market is falling - ABC Columbia (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMivwFBVV95cUxOME41WWlsSXpvUk15WGhST09TcW9XMXpFRnRlZENtQmQwRTN3OFdKc1E1RnBzUEs1OGFwd0dQMi1hTFltVUI2VHVGb0ZKQmVoQUdsbjAwVnlad3dQQlZ0SjdURE5GZXBWMmVKRkpCQU5fb1hZa19MemhQMFhnS2VxZlNPOWJjcjhVZmNPbWo0WFhZZUlIMGpDMkkwWDNuTzZZcmh2ckE0N0FQR0xDWjJ1SHdmV1BPdnFSRUxMa0VTVQ?oc=5
-- +0,75 · US stocks (Google News) · Nvidia leads Wall Street higher, even as most of the US stock market falls - Idaho State Journal (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZGx0Y0NfNjl5VjNvb1JROFA0aW1lTUhQa0w1LWNtSmkxQm1pd0M3ZkZvMzhyV1FaV3d6UHV1c1JxUXRTUEQ0QzV1SHh2eVMxb3R0c09zZmZ0aVo1S0oyVEpMYWJ1VmtfNmRId183bDhqdFVOVVpaRWdsTjZlTEZLb1NaTDNIRHhrME5wMU9Pc3FFTjkxNzRoTVhoeUtES0MxcW1FZzlwR3BGUjh3SlFyMG9telE4QjQ5NlZZTXpWeDZodm1CX05iaFRLWC1ScGlCU2UwMUVQMWdZd3pTVW4xbi0yU2FZRXhyNW9vREUxN3BXZ2c?oc=5
 
 ## Paris en cours du desk
 
@@ -42,18 +42,18 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| IBIT | Crypto | hors univers | -6,1 % | -34,5 % | -51,5 % | -1,75 |
-| BITO | Crypto | hors univers | -6,1 % | -34,5 % | -52,9 % | -1,76 |
-| ETHA | Crypto | hors univers | -5,9 % | -27,5 % | -55,7 % | -1,17 |
+| IBIT | Crypto | hors univers | -3,7 % | -32,8 % | -50,2 % | -1,68 |
+| BITO | Crypto | hors univers | -3,7 % | -32,8 % | -51,7 % | -1,69 |
+| ETHA | Crypto | hors univers | -3,6 % | -25,7 % | -54,6 % | -1,13 |
 | CTA | Stratégies alternatives | univers | +0,0 % | -8,0 % | -7,1 % | -1,23 |
-| BIZD | Stratégies alternatives | hors univers | -0,6 % | -6,3 % | -10,2 % | -1,01 |
-| PSP | Stratégies alternatives | hors univers | +0,0 % | -5,8 % | -15,0 % | -0,70 |
-| DBMF | Stratégies alternatives | univers | +1,2 % | -1,0 % | +14,9 % | +0,36 |
-| BTAL | Stratégies alternatives | univers | -0,7 % | -0,7 % | -6,3 % | +0,15 |
-| MNA | Stratégies alternatives | univers | +0,4 % | -0,1 % | +2,5 % | +0,13 |
-| TAIL | Stratégies alternatives | univers | -1,0 % | +6,0 % | -5,1 % | +0,65 |
-| VIXM | Stratégies alternatives | univers | -0,6 % | +8,2 % | -2,7 % | +0,53 |
-| VIXY | Stratégies alternatives | hors univers | -3,2 % | +10,4 % | -15,8 % | +0,29 |
+| BIZD | Stratégies alternatives | hors univers | -0,4 % | -6,0 % | -10,0 % | -0,99 |
+| PSP | Stratégies alternatives | hors univers | +0,1 % | -5,7 % | -14,9 % | -0,69 |
+| DBMF | Stratégies alternatives | univers | +1,2 % | -1,0 % | +14,9 % | +0,37 |
+| KMLM | Stratégies alternatives | détenu | +2,2 % | -1,0 % | +13,1 % | +0,04 |
+| MNA | Stratégies alternatives | univers | +0,5 % | +0,0 % | +2,6 % | +0,19 |
+| TAIL | Stratégies alternatives | univers | -1,7 % | +5,3 % | -5,8 % | +0,54 |
+| VIXM | Stratégies alternatives | univers | -1,6 % | +7,1 % | -3,7 % | +0,45 |
+| VIXY | Stratégies alternatives | hors univers | -4,6 % | +8,9 % | -16,9 % | +0,25 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -99,11 +99,19 @@ _(date, erreur, leçon)_
 
 _(thèse, date, ce qui la ferait abandonner)_
 
+- 16/12/2026 — Arbitrage de fusion résilient au stress de crédit : MNA > 0 au 15/01/2027 (p = 0,60). MNA est quasi plat sur un mois (−0,1 %) alors que l'OAS HY a pris 57 pb, que CTA a cédé 8,0 % et BTAL 0,7 %. Abandon si MNA perd plus de 1,5 % depuis le 16/12, si l'OAS HY dépasse 4,20 ou si le VIX clôture au-dessus de 30.
+
 #### Erreurs passées et leçons
 
 _(date, erreur, leçon)_
 
+- 16/12/2026 — J'ai proposé MNA sans connaître la naïve. Un « MNA positif sur un mois » peut n'être que la fréquence historique : au post-mortem, mesurer l'écart à la naïve avant de juger le pari. Si l'écart est inférieur à 5 pts, la thèse n'était pas une opinion.
+- 16/12/2026 — BTAL n'a pas payé pendant un mois de stress de crédit (−0,7 %), car le leadership est concentré sur quelques valeurs à fort bêta. Ne pas traiter l'anti-bêta comme une couverture sans regarder la dispersion du leadership.
+- 16/12/2026 — Il me manque des données de mon périmètre : les spreads des opérations de fusion, QAI et RPAR (absents du scanner), et la ligne du modèle (why.csv ne donnait que VNQ). Le dire au lieu de les remplacer par une hypothèse.
+
 #### Sources fiables et pièges
+
+- 16/12/2026 — Les recherches web sur la performance des hedge funds et sur le positionnement des prime brokers ne remontent rien de moins de 72 h : HFR et UBS datent de décembre 2025, les articles sur le désendettement d'octobre et novembre 2026. Les pages d'agrégateurs et les posts LinkedIn ne sont pas des sources primaires.
 
 
 ## Extraits du bulletin macro
@@ -114,9 +122,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 15/12 | +2 pb | +8 pb | +13 pb |
 | Spread haut rendement (OAS) | 3,91 | 15/12 | +6 pb | +31 pb | +57 pb |
-| VIX | 23,98 | 16/12 | -1,42 pt | +3,25 pt | -1,48 pt |
+| VIX | 23,45 | 16/12 | -1,95 pt | +2,72 pt | -2,01 pt |
 | VIX 3 mois | 25,83 | 15/12 | +0,77 pt | +3,01 pt | +5,21 pt |
-| MOVE (volatilité des taux) | 87,14 | 16/12 | -5,46 pt | -1,60 pt | -14,14 pt |
+| MOVE (volatilité des taux) | 87,04 | 16/12 | -5,56 pt | -1,70 pt | -14,24 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -141,8 +149,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 15/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,78 | 14/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 23,98 | 16/12/2026 | 79 | +0,5 | 9,14 / 82,69 | 2006 |
-| MOVE | 87,14 | 16/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 23,45 | 16/12/2026 | 78 | +0,4 | 9,14 / 82,69 | 2006 |
+| MOVE | 87,04 | 16/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

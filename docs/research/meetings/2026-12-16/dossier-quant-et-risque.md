@@ -11,11 +11,11 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,8 % | 38,4 % | -17,6 pts | value 45 %, trend 26 % | — |
-| AGG | 29,1 % | 40,0 % | -10,9 pts | macro 82 %, value 12 % | tendance |
+| SPY | 20,7 % | 38,4 % | -17,7 pts | value 45 %, trend 26 % | — |
+| AGG | 29,0 % | 40,0 % | -11,0 pts | macro 82 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
-| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 70 %, value 29 % | — |
-| SHY | 5,5 % | 0,0 % | +5,5 pts | trend 81 % | — |
+| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
+| SHY | 5,6 % | 0,0 % | +5,6 pts | trend 81 % | — |
 | XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 38 % | valeur |
 | BNO | 4,1 % | 0,0 % | +4,1 pts | trend 58 %, macro 27 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 63 %, value 37 % | — |
@@ -52,11 +52,11 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 - -0,88 · CNBC · $200 million worth of Nvidia chips found in stolen tractor-trailers in California (NVIDIA, Semiconductors) — https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html
 - -0,91 · Reuters (via Google News) · Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5
 - +0,65 · CNBC · Samsung ups Texas investment to $133 billion, will build three more chip fabs (Samsung, Semiconductors) — https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html
+- -0,92 · Reuters (via Google News) · COMMENTARY: China's steel output to hit 8-year low, but it could be worse - Reuters (China) — https://news.google.com/rss/articles/CBMivgFBVV95cUxQbDRwNXhfaE1idXJVemlHMVBDWjNtbkxSYmViNFd2OG0xd3lhTW05S01LQ2E4QWl6UDM1Y01pUDZ2bjdIVlAwU0xUOHVfMkhneWZOTlVaQlhhbEUzS3BIakRaeG5nUEhOQ0x0b0szSFBrRFBXYU91anl1QVFvbTNWdE9sTGFxdU9zSjVjOExiNHV3T1V4OFN2QmpnNUVWOUJRY0ZMcVdNbGozYnNPSDJDRno5STVBOEhtamVBQkFn?oc=5
+- +0,93 · Memory chips (Google News) · Micron Technology climbs 6% alongside expanded Apple memory deal (MU) - Seeking Alpha (Micron) — https://news.google.com/rss/articles/CBMirgFBVV95cUxOOGc2eWFIU29STlBHSU9IdGV4UV9OYVd3bHN4M3VjUzhNSXMzbmswaW5wZU5wU2xKYlBRXzF0NFVUQ19mbmdCc1dCVTNyYlQ4cXdDUWRHSzh1RTgyMFNMeEVadDRLeTExeWJiQlNJNjZ2MHV5ejhsdkI5QW9PRlV6Y1Z1clV4OG5HVU5IMWJxRmZtUVA4UXBfaWRQeVpZODlJV1pPbXkzWS05VjRhMWc?oc=5
 - -0,84 · Reuters (via Google News) · Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters (Fed, Rates, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
 - +0,93 · Memory chips (Google News) · Micron’s memory pricing power faces next test as Q1 earnings approach (MU) - Seeking Alpha (Micron) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdUtmQUZfZVdYaVl0Yko3U0hMMTdwZUoyalItaUw4QTMzUnlkb1RwcGxhZ1cta1lqa0g1bXZMTjFSM2JiV3F6aUtZa2JCX1NLRUQ2SkUxaG5DMFJEOVhNekhWQndBYXk3RjNOR1F2Q1h1amJ6aWF1WDhvbmJoNmdXWWMtQW9IbEZKY1hqQ0lHMWVBdUhJeUdWU3BSeWdNaDAxZ3F3d0gyOUpYVnc?oc=5
 - -0,93 · Memory chips (Google News) · Apple Stock Falls Despite Micron Memory Deal - Benzinga (Micron) — https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlFldUp3MTl3OU1UVTktTG9yUTZMMm5iZWJCWWYycEg3RUw1UHphdEhHMGc3MTg0TldoeWJGeU5rSWFLQXRhUlV5eXkzaDcyb3JIOThGaEYzMFVUMUZ1dWpWN1h4RDgyNGNDTzdwWjdSTFpCZE5OeFhqb3phRGh5bFowYVZSY3ZIai1hUDcwd3VzY3NvalVlUFlnYUN4R2ZzNTBKNUN1VGo?oc=5
-- -0,91 · Bloomberg (via Google News) · HSBC Faces $8.5 Billion Equity Reduction on China Bank Stake - Bloomberg.com (China) — https://news.google.com/rss/articles/CBMirwFBVV95cUxOdmxGbXNyR3JnRHhBZEV5N3lmSDZ1Rl80VlVwNWcwX0EyZklDMHNhVnJ6WlA3ZEFMdE9XOUt0WExhbXQ3SjRrclJ6N3duNUFkZEVhZXdiUXJEUWxWamsxNTBPUEJDdkNMS1h6WWt5bkNWakhCc0pfNV9pREY4SWFHcEVXVE9pZzg4eTFkc0RVczFKTjBXdm01Wi14bTVKalBnaWhuLWYxaEtGd1prYkdv?oc=5
-- +0,93 · Memory chips (Google News) · Jabil Posts Strong Q1 Results, Joins Micron, Worthington Enterprises And Other Big Stocks Moving Higher O - Benzinga (Micron) — https://news.google.com/rss/articles/CBMihgJBVV95cUxNUUJlcjZrSm83QlYtUjFpZERYRTRhVl9qV2ExNGxPVjlabWFsSVFiZERpUEgzZkxhSzJ6MnY4S3NlOHdKSDFhRW5Ia3FLS1RIcXhtZkxOVzAwSkJadjF2ajdNUHplN0ZndEdYXzdRQk4yTFl5RTNqUXdYZFViOHM1b0NpQmZ3WUxUZU5wWjA0bmJoM1dTZVF6eElaako5T2pIRnFPcWZRTlBfRmxVWi1pcF9INmNMa1kzNUgyeE1qM0gtZXJzRFFZUGZpeDBrTThwVTNjMzhDYmVmb0g3RzQzSTh5WEtmSWJJUkRfcHhZVkNQYVFDSUhDTkFidHpkVUpQaTF1X0ZR?oc=5
 
 ## Paris en cours du desk
 
@@ -126,16 +126,21 @@ _(thèse, date, ce qui la ferait abandonner)_
 
 - 15/12/2026 : la poche semis (4,8 % net, 9,7 % brut) porte 26,6 % du risque ex ante ; MU seul 17 %. Abandon si sa part de risque tombe sous 15 % ou si le stress « retournement mémoire » repasse au niveau du 60/40.
 - 15/12/2026 : statu quo (rôle imposé) — fin d'année calme malgré la hausse de la Fed du 09/12. Abandon si l'OAS HY dépasse 4,20 ou si le VIX dépasse 30.
+  - 16/12/2026 : la thèse tient (OAS HY 3,91, VIX 24,96). La part de risque des semis n'était pas dans le dossier du jour, donc la thèse semis n'est pas revue.
+- 16/12/2026 (proposé, pas encore enregistré) : AGG au-dessus de +0,5 % au 22/01/2027, p = 0,55. C'est un pari de portage et de statu quo, contre la sous-pondération du modèle. Abandon si le 10 ans clôture au-dessus de 5,07 %. Je dois vérifier qu'il reste cohérent avec mes paris SPY −3 % et HYG −2 %, ce qui n'est vrai que si la corrélation actions-obligations reste négative.
 
 #### Erreurs passées et leçons
 
 _(date, erreur, leçon)_
 
 - 15/12/2026, pari AGG < 0 % au 18/12 (p=0,45) : AGG à +1,23 % à trois séances de l'échéance. La Fed a bien monté (borne haute 4,25 %), mais le 10 ans a baissé (5,07 % à 4,88 %). La prémisse « corrélation actions-obligations positive sur 52 semaines » était fausse (−0,04 au 18/11). Leçons : vérifier la prémisse dans le dépôt ; parier sur les taux longs, pas sur la Fed ; un écart de 4 pts à la probabilité naïve n'est pas une opinion ; toujours écrire une invalidation.
+- 16/12/2026, même pari : AGG à +1,07 % à l'avant-veille de l'échéance, avec une probabilité d'environ 2 %. La remontée des taux du jour arrive trop tard. Leçons : un pari sans invalidation ne se ferme jamais tôt et coûte jusqu'à l'échéance. Tenir des paris baissiers sur les actions et le crédit en même temps qu'un pari haussier sur la duration suppose une hypothèse de corrélation, qu'il faut écrire et vérifier.
+- 16/12/2026 : mes probabilités récentes (0,45, puis 0,55) sont proches de 0,5. Si la naïve en est proche aussi, je n'exprime pas d'opinion. Il vaut mieux choisir un seuil qui m'oblige à me démarquer.
 
 #### Sources fiables et pièges
 
 - 15/12/2026 : le scanner affiche EWY −13,9 % et EWT −11 % pendant que SOX fait +1,5 % et MU +4,5 % : erreur de cotation probable. Recouper toujours un ETF pays avec ses grandes lignes et le SOX avant de le lire comme un signal. Hynix et Samsung ont un jour de retard dans data.parquet.
+- 16/12/2026 : une recherche web générale sur les taux US du jour renvoie surtout des articles de septembre, des pages Kalshi et des résumés automatiques. Pour un niveau du jour, viser les publications du Trésor américain ou de FRED ; goldsilver.com (14/12) n'est qu'une source secondaire.
 
 ### `stress-testing-analyst`
 
@@ -165,9 +170,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 15/12 | +2 pb | +8 pb | +13 pb |
 | Spread haut rendement (OAS) | 3,91 | 15/12 | +6 pb | +31 pb | +57 pb |
-| VIX | 23,98 | 16/12 | -1,42 pt | +3,25 pt | -1,48 pt |
+| VIX | 23,45 | 16/12 | -1,95 pt | +2,72 pt | -2,01 pt |
 | VIX 3 mois | 25,83 | 15/12 | +0,77 pt | +3,01 pt | +5,21 pt |
-| MOVE (volatilité des taux) | 87,14 | 16/12 | -5,46 pt | -1,60 pt | -14,14 pt |
+| MOVE (volatilité des taux) | 87,04 | 16/12 | -5,56 pt | -1,70 pt | -14,24 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -192,8 +197,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 15/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,78 | 14/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 23,98 | 16/12/2026 | 79 | +0,5 | 9,14 / 82,69 | 2006 |
-| MOVE | 87,14 | 16/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 23,45 | 16/12/2026 | 78 | +0,4 | 9,14 / 82,69 | 2006 |
+| MOVE | 87,04 | 16/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

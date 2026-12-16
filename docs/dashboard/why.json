@@ -2,18 +2,18 @@
  "as_of": "2026-12-16",
  "sentences": [
   "Les écarts du livre contre le 60/40 sont portés par les familles de signaux suivantes : tendance 45 %, valeur 18 %, macro 17 %, régime 8 %.",
-  "US equities (S&P 500) (SPY) : sous-pondéré de 17,6 pts contre le 60/40 (20,8 % contre 38,4 %). Porté par : valeur 45 %, tendance 26 %, comité 16 %, régime 10 %. Les signaux n'expliquent qu'une partie de l'écart ; le reste vient des contraintes et du budget de risque.",
-  "US aggregate bonds (AGG) : sous-pondéré de 10,9 pts contre le 60/40 (29,1 % contre 40,0 %). Aucune famille de signaux ne le porte directement : l'écart vient des contraintes, du budget de risque, de la couverture ou de la diversification entre lignes corrélées.",
+  "US equities (S&P 500) (SPY) : sous-pondéré de 17,7 pts contre le 60/40 (20,7 % contre 38,4 %). Porté par : valeur 45 %, tendance 26 %, comité 16 %, régime 10 %. Les signaux n'expliquent qu'une partie de l'écart ; le reste vient des contraintes et du budget de risque.",
+  "US aggregate bonds (AGG) : sous-pondéré de 11,0 pts contre le 60/40 (29,0 % contre 40,0 %). Aucune famille de signaux ne le porte directement : l'écart vient des contraintes, du budget de risque, de la couverture ou de la diversification entre lignes corrélées.",
   "US dollar index (long) (UUP) : acheté hors indice de 8,0 pts contre le 60/40 (8,0 % contre 0,0 %). Porté par : tendance 66 %, portage 24 %."
  ],
  "family_shares": {
-  "trend": 0.4468,
-  "value": 0.1845,
-  "macro": 0.1722,
-  "regime": 0.0797,
-  "committee": 0.0472,
-  "carry": 0.0357,
-  "micro": 0.0339
+  "trend": 0.4483,
+  "value": 0.1829,
+  "macro": 0.1712,
+  "regime": 0.0798,
+  "committee": 0.0469,
+  "micro": 0.0355,
+  "carry": 0.0354
  },
  "confidence": {
   "trend": 0.3,
@@ -27,7 +27,7 @@
  "committee_weight": 0.05,
  "families_active": 7,
  "families_budget": 7,
- "tested_share": 0.9528,
+ "tested_share": 0.9531,
  "untested": [
   "committee"
  ]

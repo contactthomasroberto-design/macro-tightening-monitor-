@@ -11,9 +11,9 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| AGG | 29,1 % | 40,0 % | -10,9 pts | macro 82 %, value 12 % | tendance |
+| AGG | 29,0 % | 40,0 % | -11,0 pts | macro 82 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
-| SHY | 5,5 % | 0,0 % | +5,5 pts | trend 81 % | — |
+| SHY | 5,6 % | 0,0 % | +5,6 pts | trend 81 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -36,11 +36,11 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 - -0,84 · Reuters (via Google News) · Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters (Fed, Rates, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
 - +0,83 · Reuters (via Google News) · Rupee trips on dollar rally; extends gains against euro, pound - Reuters (Dollar, Euro) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPYy1sTmFRd2dITHowRHdqelhtYnhJVGVKWmlLUXpXRDR0MGhndTl2TFdlMWxGMEtrUUFlbEJTRTJ1MEZMMnNqcjdJQjJHMGRqZm9jRW8xRE43dEhxWjY0bGVXTGVqbExvZ1hqZUZyMW55Q3I1UWhCNjFfb2lXYTdfNDdLTmk3OUkxS0tkR1kyRUY0dnVlSDJ3MXNhSHVSYm12djB6T3Rwd2pPSG5qSVloSg?oc=5
 - +0,80 · Memory chips (Google News) · Apple, Micron Announce Multibillion-Dollar Deal for Memory Chips - WSJ (Micron, Memory chips, Semiconductors, Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxOeURkdlZjUkNwSURpMW1rMnk0V3ZKMFRmT000ZmNpT3BMTTFmTk9sdzFnVDIyU0VNcGUtajc4bm9DMGtvd3dmaG00dkhlODA5bEZRUG13TXNPRE9Ed1NvV3YxemxXV3hVMmsxSjJGMmlSQkg4eWptMWZMOUx5M0tvT0FOZUl4X2MxZjFMRnQxa2t0VXpnZHdyUVEtZVB5Q0dqUzRHVy1EeU9uR1pjWEE?oc=5
+- -0,63 · Bloomberg (via Google News) · Bond Market’s Go-To Recession Gauge Loses Sense of Menace - Bloomberg.com (Recession and jobs, Rates) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5
 - -0,66 · Reuters (via Google News) · Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Reuters (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
 - -0,93 · Japan and Asia markets (Google News) · Nikkei Falls as Much as 1,400 Yen Intraday as U.S. Rate-Hike Bets and Report of Nvidia Halting China Exports Weigh - BigGo Finance (NVIDIA, Yen, China, Japan) — https://news.google.com/rss/articles/CBMidkFVX3lxTE5UX2V4N2dQUk91cmdERDl1N2NKNEU0S2FvSU9tM1VPdnBGdVBaWkxYNlE2Uzh4eVRpUVVScmFJdDBWYnR1aEdWU0gzbTRBbHhlYXp1TGhUWERvOFJaQndaMUJYcS13M2JaaVBMcDZyeHV0V3VrbFE?oc=5
 - +0,88 · Bloomberg (via Google News) · Foreign Holdings of US Treasuries Climb to Highest Since June - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXpMWC1wY3ZWMjQyWFJVMmc5QS1DN3J6S3h0ODVVZXVfUXY3MmZwaGFIbHI3T2liZDhGakMtSzNjaGFUeGUtWDRISWJPUXlYcGlxZ3RvdXh2VWlILUN6NUl2b21hNk5jOTdWTXQ4OFl0NDJMUnNOeFlpaDdHcXlsWGtfRkUyeFE3Mzh1VldXeGlHWjhUVUpEZ1ZhYVYzM29PN1JQT3h4TGVHRUFCUHJtdWNB?oc=5
-- -0,61 · Reuters (via Google News) · Gold falls on firm dollar as sticky inflation keeps Fed hikes in focus - Reuters (Fed, Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
-- -0,81 · Bloomberg (via Google News) · Bond Traders Bet Big on December Rally Slashing 10-Year Yields - Bloomberg.com (Rates) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGNPUlE0MFY2Y09BQ2RHNVJYRzQ3amJYUm5DVFRwb1UzSFBBZjJBSV8xRkpYZTRvZlNuZUJTTVdOaWlDLVlaYkUtbXpVTnduMzZ3a1Zfbm9iVi1uTXpTQk1weW9KYTBEOVlXWkJTY2JZeDBqQnNxRmlzUC1GVDFCMW9wb3FRUV9xU0xma3JLSFgwcmRRTHVIbThHQXlwSGpsdTkzbFYxUWNYVHdBR05hVFZIZw?oc=5
+- -0,93 · Gold and metals (Google News) · World gold prices fell by $90 per ounce due to the strengthening US dollar. - Vietnam.vn (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiigFBVV95cUxQenh2UWlLVDdEbXB3SDNQSnM0RkRyaXVQbWRENTlpZ3V0TGtFRy1Bd0p3VHpKd3EwY2VxSzVFU0dyeUh4QS1zY3FmUzBOOS1naVloNV90MVNWRWs1YWg0c1l4RkRqWV95WkpMR3dsSy12RkFJMkNGdjhJV3NXU1lWTnVKQjZuWmh3eGc?oc=5
 
 ## Paris en cours du desk
 
@@ -52,18 +52,18 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| FXA | Devises | hors univers | -0,9 % | -5,1 % | -3,2 % | -1,52 |
-| FXF | Devises | univers | -0,7 % | -3,9 % | -9,9 % | -1,41 |
-| FXB | Devises | hors univers | -0,8 % | -3,2 % | -3,6 % | -1,09 |
+| FXA | Devises | hors univers | -0,8 % | -5,0 % | -3,0 % | -1,49 |
+| FXF | Devises | univers | -0,6 % | -3,8 % | -9,8 % | -1,38 |
+| FXB | Devises | hors univers | -0,7 % | -3,1 % | -3,5 % | -1,07 |
 | FXE | Devises | univers | -0,9 % | -2,9 % | -8,4 % | -1,59 |
-| UDN | Devises | hors univers | -0,8 % | -2,8 % | -6,6 % | -1,42 |
-| PFF | Crédit | hors univers | -0,0 % | -2,6 % | -9,0 % | -1,45 |
-| MBB | Crédit | hors univers | -0,3 % | +1,9 % | +0,3 % | +0,57 |
-| BNDX | Obligations d'État | hors univers | -0,1 % | +2,0 % | +2,1 % | +1,32 |
-| IEF | Obligations d'État | univers | -0,4 % | +2,1 % | -1,0 % | +0,55 |
+| UDN | Devises | hors univers | -0,8 % | -2,8 % | -6,6 % | -1,41 |
+| PFF | Crédit | hors univers | +0,6 % | -2,0 % | -8,5 % | -1,30 |
+| MBB | Crédit | hors univers | -0,3 % | +1,8 % | +0,3 % | +0,56 |
+| IEF | Obligations d'État | univers | -0,4 % | +2,0 % | -1,0 % | +0,53 |
+| BNDX | Obligations d'État | hors univers | -0,1 % | +2,1 % | +2,1 % | +1,35 |
 | TLT | Obligations d'État | univers | -0,9 % | +3,2 % | -2,4 % | +0,29 |
-| UUP | Devises | détenu | +0,8 % | +3,2 % | +12,9 % | +2,02 |
-| EDV | Obligations d'État | hors univers | -1,7 % | +4,8 % | -4,7 % | +0,24 |
+| UUP | Devises | détenu | +0,8 % | +3,2 % | +12,9 % | +2,01 |
+| EDV | Obligations d'État | hors univers | -1,6 % | +4,9 % | -4,6 % | +0,25 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -73,15 +73,20 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 - 15/12/2026 : portage court (SHY) soutenu par un taux réel 10 ans au percentile 99 ; abandon si DGS2 > 5,05 %.
 - 15/12/2026 : relative long LQD / short HYG proposée au comité (p=0,48, naïve 0,42) ; abandon si OAS HY < 3,50 ou HYG/LQD > 0,745.
+- 16/12/2026 (rôle imposé : statu quo) : OAS HY (BAMLH0A0HYM2) sous 4,20 au 15/01 (p=0,60, proposé au comité) ; élargissement local sans stress large (Baa − 10 ans et GZ bas sur 20 ans) ; abandon si HY − IG > 3,00 ou stress St. Louis > 0.
 
 #### Erreurs passées et leçons
 
 - 15/12/2026 : risque de lire les OAS ICE BofA (depuis 2023) comme des extrêmes historiques. Leçon : toujours croiser avec Baa − 10 ans et GZ sur 20 ans avant de parler de « spreads extrêmes ».
+- 16/12/2026 : proposé « OAS HY < 4,20 » sans voir qu'il couvre en partie ma paire long LQD / short HYG du 15/12 (relevé par fx-strategist). Leçon : relire mes thèses ouvertes avant de proposer, et dire au comité si deux paris se compensent.
+- 16/12/2026 : statu quo appuyé sur des mesures mensuelles (GZ, EBP au 01/11) face à un OAS quotidien. Leçon : dater chaque mesure dans l'argument et ne pas opposer un mensuel à un quotidien sans le dire.
 
 #### Sources fiables et pièges
 
 - Piège : sources web de plus de 72 h ou non datées (CME FedWatch de seconde main) ; ne pas les utiliser comme chiffre d'appui.
 - Piège : calendrier macro du 15/12 affichant un communiqué du FOMC chaque jour (anomalie à signaler).
+- 16/12/2026 : aucune source web taux ou crédit de moins de 72 h trouvée en deux recherches ; les news Bloomberg du dossier (24 h) ont servi d'appui.
+- Piège : dans le dossier, taux Treasury datés de deux jours avant le DXY, et adjudications arrêtées au 22/10 (périmées).
 
 ### `high-yield-credit-analyst`
 
@@ -115,14 +120,19 @@ _(date, erreur, leçon)_
 #### Thèses ouvertes
 
 - 15/12/2026 (rôle imposé : baissier) : dollar fort et yen à 162 comme catalyseurs d'élargissement des spreads ; abandon si USD/JPY < 158 sans intervention avec OAS HY < 3,60.
+- 16/12/2026 (rôle imposé : baissier) : DXY au-dessus de 106,0 au 15/01 (p=0,55, proposé au comité), dollar porté par l'euro (BCE 17/12) plus que par les taux ; abandon si DXY < 105,0 en clôture ou intervention japonaise confirmée.
 
 #### Erreurs passées et leçons
 
 - 15/12/2026 : défendu un rebond brutal du yen alors que mon pari USD/JPY < 162 (p=0,65) est sous sa naïve (0,69). Leçon : vérifier la cohérence avec mes paris ouverts avant d'argumenter ; en juillet-août 2026 l'intervention n'a pas fait bouger l'OAS HY (2,60-2,87).
+- 16/12/2026 : USD/JPY à 162,17, mon pari < 162 est du mauvais côté au spot. Leçon appliquée : thèse dollar passée par l'euro pour rester cohérent ; réexaminer le pari après la BoJ du 18/12, pas avant.
+- 16/12/2026 : appui sur la tendance du modèle (UUP, tendance 66 %) alors que l'IC 52 semaines de la tendance devises est de 0,008 (quant/models.md). Leçon : en devises, s'appuyer sur le portage (IC 52 semaines 0,144), pas sur la tendance.
 
 #### Sources fiables et pièges
 
 - Piège : chiffres d'intervention contradictoires selon les sources (163 ou 164 en juillet) ; rien de vérifiable à moins de 72 h le 15/12.
+- Fiable : MUFG Research, JPY Weekly (14/12/2026) pour les déclarations officielles japonaises ; ne donne aucun niveau d'intervention.
+- Piège : analyse mql5 (blog, 14/12/2026) utile pour les niveaux (plus haut annuel DXY 105,76 du 10/12) mais de fiabilité moyenne ; à croiser.
 
 
 ## Extraits du bulletin macro
@@ -153,9 +163,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 15/12 | +2 pb | +8 pb | +13 pb |
 | Spread haut rendement (OAS) | 3,91 | 15/12 | +6 pb | +31 pb | +57 pb |
-| VIX | 23,98 | 16/12 | -1,42 pt | +3,25 pt | -1,48 pt |
+| VIX | 23,45 | 16/12 | -1,95 pt | +2,72 pt | -2,01 pt |
 | VIX 3 mois | 25,83 | 15/12 | +0,77 pt | +3,01 pt | +5,21 pt |
-| MOVE (volatilité des taux) | 87,14 | 16/12 | -5,46 pt | -1,60 pt | -14,14 pt |
+| MOVE (volatilité des taux) | 87,04 | 16/12 | -5,56 pt | -1,70 pt | -14,24 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -163,11 +173,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,64 | 16/12 | +0,9 % | +1,9 % | +3,0 % |
+| Dollar (DXY) | 106,62 | 16/12 | +0,9 % | +1,9 % | +3,0 % |
 | EUR/USD | 1,07 | 16/12 | -0,7 % | -1,8 % | -3,0 % |
-| USD/JPY | 162,24 | 16/12 | +0,3 % | +0,9 % | +1,7 % |
-| Brent | 84,62 | 16/12 | +1,7 % | -5,7 % | -8,5 % |
-| Or | 3639,90 | 16/12 | -2,6 % | -4,3 % | -5,5 % |
+| USD/JPY | 162,23 | 16/12 | +0,3 % | +0,9 % | +1,7 % |
+| Brent | 84,92 | 16/12 | +2,1 % | -5,3 % | -8,1 % |
+| Or | 3666,00 | 16/12 | -1,9 % | -3,6 % | -4,9 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -190,8 +200,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 15/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,78 | 14/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 23,98 | 16/12/2026 | 79 | +0,5 | 9,14 / 82,69 | 2006 |
-| MOVE | 87,14 | 16/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 23,45 | 16/12/2026 | 78 | +0,4 | 9,14 / 82,69 | 2006 |
+| MOVE | 87,04 | 16/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

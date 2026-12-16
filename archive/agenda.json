@@ -2,8 +2,8 @@
  "date": "2026-12-16",
  "mode": "séance courte",
  "analysts": [
-  "us-equity-analyst",
   "rates-credit-analyst",
+  "us-equity-analyst",
   "macro-strategist",
   "financials-analyst",
   "multi-strategy-analyst"
