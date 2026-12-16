@@ -34,7 +34,7 @@ Oui, le desk penche du même côté que la séance du 15/12 (désinflation et du
 ```yaml
 proposals:
   - ticker: T10YIE
-    metric: "niveau du point mort d'inflation 10 ans US (FRED T10YIE), en %, clôture du 22/01"
+    metric: level            # niveau du point mort 10 ans US (FRED T10YIE), en %, clôture du 22/01
     target: "T10YIE"
     direction: below
     threshold: 2.00

@@ -33,8 +33,7 @@ Inchangés (voir « Paris en cours du desk » du dossier).
 
 ```yaml
 proposals:
-  - ticker: KRE
-    target: XLF
+  - ticker: KRE            # pari relatif KRE − XLF : pas de série d'écart dans le dépôt, naïve calculée sur KRE seul (indicative)
     direction: above
     threshold: 0.00
     horizon: 2027-01-22
