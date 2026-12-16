@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16T11:07:29.945219+00:00",
+ "date": "2026-12-16T14:41:26.951525+00:00",
  "failed": [
   "no non-positive raw prices (masked in the model, to clean at the source)",
   "monthly macro series without missing months (36 months)"
@@ -43,12 +43,12 @@
   {
    "check": "regime series is computed",
    "ok": true,
-   "detail": "4093 weeks"
+   "detail": "4102 weeks"
   },
   {
    "check": "regime used by the model is not dated after the as-of date",
    "ok": true,
-   "detail": "label 'growth up, inflation up' at 2026-12-04"
+   "detail": "label 'growth up, inflation up' at 2026-12-18"
   },
   {
    "check": "no non-positive raw prices (masked in the model, to clean at the source)",

@@ -2,11 +2,11 @@
  "date": "2026-12-16",
  "mode": "séance courte",
  "analysts": [
-  "metals-analyst",
   "us-equity-analyst",
   "rates-credit-analyst",
   "energy-commodities-analyst",
-  "volatility-tail-strategist"
+  "high-yield-credit-analyst",
+  "multi-strategy-analyst"
  ],
  "always": [
   "chief-investment-officer",

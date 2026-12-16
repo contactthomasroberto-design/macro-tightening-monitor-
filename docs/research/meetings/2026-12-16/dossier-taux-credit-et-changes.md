@@ -11,9 +11,9 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| AGG | 29,1 % | 40,0 % | -10,9 pts | macro 82 %, value 12 % | tendance |
+| AGG | 29,4 % | 40,0 % | -10,6 pts | macro 82 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
-| SHY | 5,5 % | 0,0 % | +5,5 pts | trend 81 % | — |
+| SHY | 5,3 % | 0,0 % | +5,3 pts | trend 81 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -33,18 +33,18 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 ## News du desk (24 h, classées par impact)
 
+- +0,83 · Reuters (via Google News) · Rupee trips on dollar rally; extends gains against euro, pound - Reuters (Dollar, Euro) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPYy1sTmFRd2dITHowRHdqelhtYnhJVGVKWmlLUXpXRDR0MGhndTl2TFdlMWxGMEtrUUFlbEJTRTJ1MEZMMnNqcjdJQjJHMGRqZm9jRW8xRE43dEhxWjY0bGVXTGVqbExvZ1hqZUZyMW55Q3I1UWhCNjFfb2lXYTdfNDdLTmk3OUkxS0tkR1kyRUY0dnVlSDJ3MXNhSHVSYm12djB6T3Rwd2pPSG5qSVloSg?oc=5
+- -0,66 · Reuters (via Google News) · Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Reuters (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
 - -0,93 · Japan and Asia markets (Google News) · Nikkei Falls as Much as 1,400 Yen Intraday as U.S. Rate-Hike Bets and Report of Nvidia Halting China Exports Weigh - BigGo Finance (NVIDIA, Yen, China, Japan) — https://news.google.com/rss/articles/CBMidkFVX3lxTE5UX2V4N2dQUk91cmdERDl1N2NKNEU0S2FvSU9tM1VPdnBGdVBaWkxYNlE2Uzh4eVRpUVVScmFJdDBWYnR1aEdWU0gzbTRBbHhlYXp1TGhUWERvOFJaQndaMUJYcS13M2JaaVBMcDZyeHV0V3VrbFE?oc=5
 - +0,88 · Bloomberg (via Google News) · Foreign Holdings of US Treasuries Climb to Highest Since June - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXpMWC1wY3ZWMjQyWFJVMmc5QS1DN3J6S3h0ODVVZXVfUXY3MmZwaGFIbHI3T2liZDhGakMtSzNjaGFUeGUtWDRISWJPUXlYcGlxZ3RvdXh2VWlILUN6NUl2b21hNk5jOTdWTXQ4OFl0NDJMUnNOeFlpaDdHcXlsWGtfRkUyeFE3Mzh1VldXeGlHWjhUVUpEZ1ZhYVYzM29PN1JQT3h4TGVHRUFCUHJtdWNB?oc=5
 - -0,61 · Reuters (via Google News) · Gold falls on firm dollar as sticky inflation keeps Fed hikes in focus - Reuters (Fed, Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
 - -0,81 · Bloomberg (via Google News) · Bond Traders Bet Big on December Rally Slashing 10-Year Yields - Bloomberg.com (Rates) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGNPUlE0MFY2Y09BQ2RHNVJYRzQ3amJYUm5DVFRwb1UzSFBBZjJBSV8xRkpYZTRvZlNuZUJTTVdOaWlDLVlaYkUtbXpVTnduMzZ3a1Zfbm9iVi1uTXpTQk1weW9KYTBEOVlXWkJTY2JZeDBqQnNxRmlzUC1GVDFCMW9wb3FRUV9xU0xma3JLSFgwcmRRTHVIbThHQXlwSGpsdTkzbFYxUWNYVHdBR05hVFZIZw?oc=5
 - -0,75 · Bloomberg (via Google News) · Bond Market’s Go-To Recession Gauge Has Lost Its Sense of Menace - Bloomberg.com (Recession and jobs, Rates) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5
 - -0,74 · CNBC · Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand (Rates) — https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html
-- +0,60 · Reuters (via Google News) · Dollar advances against yen and Aussie as rate hikes loom - Reuters (Dollar, Yen) — https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5
-- -0,95 · Europe markets (Google News) · Euro zone flash PMI slips to 51.3 as German and French readings miss - MLQ.ai (Euro, Europe) — https://news.google.com/rss/articles/CBMikwFBVV95cUxQdFc3UmU4T1pLT1d5Znl1Q0RYcWtsd29CRHR0dmtKSUJFNmdTaFNVQW1yb19LUThNRWpjRWlHM0ExOVZOUlc4aU4ydFJUbi11dU01U0tDMHBHYmxzTklhaTZ5WkxxZ0VtYm9XUkdxMFRsRVhrbGNOU1Y2WF9tdFpYeXBDdm1KVFYyM25oZGFDeDQ4QmM?oc=5
 
 ## Paris en cours du desk
 
-- `fx-strategist` · échéance 2027-01-15 · p=0.65 · contre · naïve 0.69 · USD/JPY reste sous 162 mi-janvier (BoJ et risque d'intervention).
+- `fx-strategist` · échéance 2027-01-15 · p=0.65 · du bon côté · naïve 0.69 · USD/JPY reste sous 162 mi-janvier (BoJ et risque d'intervention).
 - `rates-credit-analyst` · échéance 2027-01-15 · p=0.58 · contre · naïve 0.36 · SHY gagne plus de 0,25 % d'ici le 15/01. Invalidation : DGS2 au-dessus de 5,05 %.
 - `rates-credit-analyst` · échéance 2027-01-22 · p=0.43 · contre · naïve 0.40 · LQD finit négatif (rendement total) au 22/01 (probabilité finale après débat). Invalidation : OAS IG sous 0,90 ou 10 ans sous 4,70 %.
 
@@ -52,18 +52,18 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| FXA | Devises | hors univers | -1,0 % | -5,0 % | -2,0 % | -1,40 |
-| CWB | Crédit | hors univers | -0,7 % | -4,5 % | +0,6 % | -0,97 |
-| FXF | Devises | univers | -0,4 % | -3,7 % | -9,1 % | -1,33 |
-| PFF | Crédit | hors univers | -0,4 % | -3,2 % | -8,4 % | -1,40 |
-| FXB | Devises | hors univers | -0,5 % | -2,8 % | -2,8 % | -1,00 |
-| FXE | Devises | univers | -0,3 % | -2,8 % | -7,8 % | -1,52 |
-| BNDX | Obligations d'État | hors univers | +0,2 % | +1,9 % | +2,2 % | +1,42 |
-| MBB | Crédit | hors univers | +0,3 % | +2,0 % | +0,5 % | +0,71 |
-| IEF | Obligations d'État | univers | +0,3 % | +2,4 % | -0,7 % | +0,69 |
-| UUP | Devises | détenu | +0,4 % | +3,0 % | +12,1 % | +1,93 |
-| TLT | Obligations d'État | univers | +0,7 % | +3,7 % | -1,4 % | +0,47 |
-| EDV | Obligations d'État | hors univers | +1,2 % | +5,8 % | -2,9 % | +0,46 |
+| FXA | Devises | hors univers | -0,6 % | -4,8 % | -2,9 % | -1,46 |
+| FXF | Devises | univers | -0,3 % | -3,5 % | -9,5 % | -1,31 |
+| FXE | Devises | univers | -0,6 % | -2,6 % | -8,1 % | -1,50 |
+| FXB | Devises | hors univers | +0,0 % | -2,6 % | -2,8 % | -0,89 |
+| PFF | Crédit | hors univers | +0,1 % | -2,5 % | -8,9 % | -1,42 |
+| UDN | Devises | hors univers | -0,4 % | -2,4 % | -6,2 % | -1,30 |
+| MBB | Crédit | hors univers | -0,2 % | +2,0 % | +0,4 % | +0,62 |
+| BNDX | Obligations d'État | hors univers | -0,1 % | +2,0 % | +2,1 % | +1,33 |
+| IEF | Obligations d'État | univers | -0,3 % | +2,2 % | -0,8 % | +0,59 |
+| UUP | Devises | détenu | +0,5 % | +2,9 % | +12,6 % | +1,92 |
+| TLT | Obligations d'État | univers | -0,7 % | +3,4 % | -2,2 % | +0,32 |
+| EDV | Obligations d'État | hors univers | -1,2 % | +5,3 % | -4,2 % | +0,29 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -131,8 +131,8 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Fed, borne haute | 4,25 | 15/12 | +0 pb | +0 pb | +25 pb |
-| SOFR | 4,14 | 14/12 | +1 pb | +23 pb | +24 pb |
+| Fed, borne haute | 4,25 | 16/12 | +0 pb | +0 pb | +25 pb |
+| SOFR | 4,20 | 15/12 | +6 pb | +29 pb | +30 pb |
 | Treasury 2 ans | 4,72 | 14/12 | -2 pb | -7 pb | -14 pb |
 | Treasury 10 ans | 4,86 | 14/12 | -2 pb | -15 pb | -24 pb |
 | Treasury 30 ans | 5,24 | 14/12 | -2 pb | -13 pb | -19 pb |
@@ -141,8 +141,8 @@ _(date, erreur, leçon)_
 | Point mort d'inflation 10 ans | 2,07 | 15/12 | -1 pb | -6 pb | -17 pb |
 | Prime de terme 10 ans (ACM) | 0,54 | 14/12 | -2 pb | -14 pb | -14 pb |
 | BCE, taux de dépôt | 2,50 | 16/12 | +0 pb | +0 pb | +0 pb |
-| Zone euro AAA 2 ans | 2,94 | 14/12 | +2 pb | -7 pb | -13 pb |
-| Zone euro AAA 10 ans | 3,16 | 14/12 | -1 pb | -10 pb | -26 pb |
+| Zone euro AAA 2 ans | 2,92 | 15/12 | -2 pb | -7 pb | -19 pb |
+| Zone euro AAA 10 ans | 3,16 | 15/12 | +0 pb | -7 pb | -26 pb |
 | BoJ, taux au jour le jour | 1,23 | 14/12 | +0 pb | +0 pb | +0 pb |
 | JGB 2 ans | 1,82 | 15/12 | +3 pb | -2 pb | -6 pb |
 | JGB 10 ans | 2,62 | 15/12 | +3 pb | -10 pb | -28 pb |
@@ -153,21 +153,21 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,01 | 14/12 | +2 pb | +5 pb | +12 pb |
 | Spread haut rendement (OAS) | 3,85 | 14/12 | +5 pb | +22 pb | +62 pb |
-| VIX | 24,65 | 16/12 | +0,04 pt | +2,82 pt | +1,74 pt |
+| VIX | 24,46 | 16/12 | -0,94 pt | +3,73 pt | -1,00 pt |
 | VIX 3 mois | 25,06 | 14/12 | +0,84 pt | +1,26 pt | +5,00 pt |
-| MOVE (volatilité des taux) | 92,36 | 14/12 | +4,77 pt | -1,89 pt | -6,07 pt |
-| Conditions financières (Chicago Fed) | -0,42 | 04/12 | +0,00 pt | +0,03 pt | +0,10 pt |
+| MOVE (volatilité des taux) | 88,03 | 16/12 | -4,57 pt | -0,71 pt | -13,25 pt |
+| Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,45 | 04/12 | -0,31 pt | +0,07 pt | +0,43 pt |
 
 ## 4. Devises et matières premières
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,30 | 16/12 | +0,4 % | +1,5 % | +2,8 % |
-| EUR/USD | 1,07 | 16/12 | -0,3 % | -1,4 % | -2,6 % |
-| USD/JPY | 162,10 | 16/12 | +0,2 % | +0,8 % | +1,6 % |
-| Brent | 82,56 | 16/12 | -0,7 % | -8,0 % | -10,7 % |
-| Or | 3674,50 | 16/12 | -1,7 % | -3,3 % | -4,6 % |
+| Dollar (DXY) | 106,34 | 16/12 | +0,6 % | +1,6 % | +2,7 % |
+| EUR/USD | 1,07 | 16/12 | -0,3 % | -1,5 % | -2,6 % |
+| USD/JPY | 161,97 | 16/12 | +0,1 % | +0,8 % | +1,5 % |
+| Brent | 84,08 | 16/12 | +1,1 % | -6,3 % | -9,0 % |
+| Or | 3655,30 | 16/12 | -2,2 % | -3,9 % | -5,1 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -175,7 +175,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 
 | Indicateur | Dernier | Date | Percentile | Écart z | Min. / max. | Depuis |
 |---|---|---|---|---|---|---|
-| Conditions financières (Chicago Fed, NFCI) | -0,42 | 04/12/2026 | 59 | -0,2 | -0,79 / 3,09 | 2006 |
+| Conditions financières (Chicago Fed, NFCI) | -0,43 | 11/12/2026 | 57 | -0,2 | -0,79 / 3,09 | 2006 |
 | Stress financier (St. Louis Fed) | -0,45 | 04/12/2026 | 38 | -0,4 | -1,13 / 9,68 | 2006 |
 | Impulsion des conditions financières sur la croissance (Fed, FCI-G 1 an) | -0,05 | 01/10/2026 | 72 | +0,3 | -1,61 / 2,08 | 2006 |
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
@@ -190,8 +190,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 15/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,78 | 14/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 24,65 | 16/12/2026 | 81 | +0,6 | 9,14 / 82,69 | 2006 |
-| MOVE | 92,36 | 14/12/2026 | 65 | +0,2 | 36,62 / 264,60 | 2006 |
+| VIX | 24,46 | 16/12/2026 | 81 | +0,5 | 9,14 / 82,69 | 2006 |
+| MOVE | 88,03 | 16/12/2026 | 60 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

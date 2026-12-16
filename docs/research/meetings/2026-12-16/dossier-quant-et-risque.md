@@ -11,14 +11,14 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,6 % | 38,4 % | -17,8 pts | value 45 %, trend 25 % | — |
-| AGG | 29,1 % | 40,0 % | -10,9 pts | macro 82 %, value 12 % | tendance |
+| SPY | 20,6 % | 38,4 % | -17,8 pts | value 45 %, trend 26 % | — |
+| AGG | 29,4 % | 40,0 % | -10,6 pts | macro 82 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 70 %, value 29 % | — |
-| SHY | 5,5 % | 0,0 % | +5,5 pts | trend 81 % | — |
-| XLE | 5,4 % | 0,0 % | +5,4 pts | trend 49 %, macro 38 % | valeur |
+| XLE | 5,3 % | 0,0 % | +5,3 pts | trend 48 %, macro 39 % | valeur |
+| SHY | 5,3 % | 0,0 % | +5,3 pts | trend 81 % | — |
 | BNO | 4,0 % | 0,0 % | +4,0 pts | trend 58 %, macro 28 % | — |
-| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 64 %, value 36 % | — |
+| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 63 %, value 37 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -49,14 +49,14 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 ## News du desk (24 h, classées par impact)
 
+- -0,91 · Bloomberg (via Google News) · HSBC Faces $8.5 Billion Equity Reduction on China Bank Stake - Bloomberg.com (China) — https://news.google.com/rss/articles/CBMirwFBVV95cUxOdmxGbXNyR3JnRHhBZEV5N3lmSDZ1Rl80VlVwNWcwX0EyZklDMHNhVnJ6WlA3ZEFMdE9XOUt0WExhbXQ3SjRrclJ6N3duNUFkZEVhZXdiUXJEUWxWamsxNTBPUEJDdkNMS1h6WWt5bkNWakhCc0pfNV9pREY4SWFHcEVXVE9pZzg4eTFkc0RVczFKTjBXdm01Wi14bTVKalBnaWhuLWYxaEtGd1prYkdv?oc=5
+- -0,96 · Memory chips (Google News) · Micron SATA SSDs slow sharply after 65,535 power-on hours, Cisco warns - MLQ.ai (Micron) — https://news.google.com/rss/articles/CBMikwFBVV95cUxOei0zUmhLNUx5T3hYUF9BVTdUT05NckoyT3lfV0VUOWtzVnV4RDRHdzRISUNNZzZIc282TmdLdEp1bDNYV1FlXy1PR3ZoUTVfZ1BMVW41TGlYeHFQZTlqaUthOE90RkdQd0Fqa1FkSjI1S3NYcTRxenVyMVZSVnNkZUNaUVJqRjZlb19KQncyenJDbUE?oc=5
+- +0,83 · Reuters (via Google News) · Rupee trips on dollar rally; extends gains against euro, pound - Reuters (Dollar, Euro) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPYy1sTmFRd2dITHowRHdqelhtYnhJVGVKWmlLUXpXRDR0MGhndTl2TFdlMWxGMEtrUUFlbEJTRTJ1MEZMMnNqcjdJQjJHMGRqZm9jRW8xRE43dEhxWjY0bGVXTGVqbExvZ1hqZUZyMW55Q3I1UWhCNjFfb2lXYTdfNDdLTmk3OUkxS0tkR1kyRUY0dnVlSDJ3MXNhSHVSYm12djB6T3Rwd2pPSG5qSVloSg?oc=5
+- -0,96 · Memory chips (Google News) · Micron 5X00 SSDs throttle to 1 MB/s after 65,535 hours due to a 16-bit counter bug — continuous debug logging clogs controller resources - Tom's Hardware (Micron) — https://news.google.com/rss/articles/CBMijwJBVV95cUxQdHNXNWNiWFBFUGlBa1VCNGlXd2NKeTJCRDdsMnM1UEZ3MXU0U0RBNzd1X2hHUWtKQVl6bUF1X1ZGbmRuZTZOM0FkOGpjWG9YVnNuOExpT2Nzc2ZUOU52Zy14bk5udmhMeG5icEFVYzZWRml5Mm9nMVZxYWxPZUEyUlRZSkRlbWplT0h4V0pDTHVINklqWmoxTmVjd3ktbFk5ck9MR3l3VkRpWGp3NUR4NkV5YnVreFZHQmVnTF80YmdMN2dzNzVQRUxPcll5VjF0N0lMNDdqb2MxX01PeHJRWGxSRkpPaThDZGlnU19NNjdtVUVFQy1OWE9UdzlITmFLS1gwTTd0aUpMSHNCVzI0?oc=5
+- -0,95 · Memory chips (Google News) · South Korea’s Manufacturing Operating Margin Hits Record High But Drops to One-Fifth without Samsung, SK Hynix - Businesskorea (SK Hynix, Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMidEFVX3lxTE52emIwMFRodXRpMEVyUzI5eWVtMUlYcEMxV2VKOWFVOXBXeGF5QmtBN0NxQVZTcW1LdFdVNzQ2Z0FGcEFLd09QRVBEQmdCek9FUENhUFpIcnVzb2VXSGRyaXhreU9xdHo3ZG5iWkthbHlsOWxx?oc=5
+- +0,87 · Memory chips (Google News) · Morgan Stanley: Micron's HBM Long-Term Contracts Set for Renegotiation, Prices Could Nearly Double; Next Fiscal Year's Growth to Come From Price Hikes - BigGo Finance (Micron, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMidkFVX3lxTE1JcUZYQVpGZTNOWXpfX1VvMDBfbm01bWIzSUR1c1lacHEwQnBnLVVjRnZUU1JRQ0VrSkZzNHRBaVJ6MTdwTThSWTRZVmdRLUFoNzJQQVV0dTdkbTFGVlcxQ0R6UkZTNExLTGxpRGw0SFZMVktRemc?oc=5
+- +0,87 · Memory chips (Google News) · Baird Backs Micron With $1,520 Target Ahead of Q1 Report, Sees 104% Upside - BigGo Finance (Micron) — https://news.google.com/rss/articles/CBMidkFVX3lxTFBJVmNlMWFXWHowSE1RM0o2SEhtSU1XZ25UeE9GV2VyaFZvYzdIVXFlemVWeF9uaTZtekh4bV8xQzBxdEZZdDlDQldjZDc4dWEzaFJBM0c0QXljcmttM3NnS3ZSUXJLR1I5dXdMVHMyTlBZc2pfdlE?oc=5
 - -0,95 · MarketWatch · Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’ (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories
-- -0,85 · Bloomberg (via Google News) · Copper Rebounds From One-Year Low on Risks to Chinese Imports - Bloomberg.com (Copper and metals, China) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFVIeVQxU2kzbDdZOWhWcVdiRmJmVWdSYTJhR25CSWIxeFduRjFuUzBuSE9aWFVVcXk5OTNHV3ViTFN0djVXYWpDdFJxOFc4MzBfMUpMZkJWbnROczE2d0dUNUkwaGU2QXdJT252NFdQMnFTRHhHaktGbUhmb3FURWcyd1Y1cFFNVHVlTFdtLUlSc0Z5amI2VnRkaHBRSG40eVVrTlFKRFp4Qzg0aTRjenZ3?oc=5
-- -0,90 · Bloomberg (via Google News) · Alleged Nvidia Chip Smuggler Resigns Following US Charges - Bloomberg (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkl2ZGgtUjFWX1JEdXpoQW5uN1JQLWNNNlkxSTc2X09SLUNwS3VuaVBCek9ZU3VHV0FUb2tHeDE0RjVJVURSeGxJbS1ZcVd0ZVdRODRjZFdPbmZWMXMtc3hvYXp0bDlBclpsNGJ6WW9hVmtIYkczTElDUnYwTWM5YXBpOF9UR21LNFhCWWVBV0hyYnRhT1pPMlFXSlR5U2tNZkdDNXpabFdwTGJfOHN0Y29yVng4dw?oc=5
-- +0,89 · China (Google News) · TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes - Stocktwits (TSMC, Semiconductors, China) — https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcGpLOW1xX1NrUGNLTzE1WVZNY2dRamVwck1jUFlNMEQ2ZUJHWDR3RkhYMmpFMHBKWjVkWkxiV0ZuWUs1ck9XLTB6Tm5NdW5iLW9sZGRWWDY1MTUzZzlBTjNkdGxlRTBhWUk2LUtTQ3Q2UTNLelJEZGVKeEJlTGdrOUF0cVRNd0FFcUZZRWE3ME1tUmlkWkVnZGRBMjNUZXp0NmdHbktXWGR3cE5MN3dycWlhMmRzZEQ5ZGljcmduZnRqU1l0dFpXYTJSZXhlOEJVTW01S3llMzRRcFlObnBTN0xMM3RBam5rdXRTS1VDc3hpOW92UlI4SWdZUGU5bGM?oc=5
-- -0,93 · Reuters (via Google News) · Stocks fall with energy shares, US Treasury yields dip - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5
-- -0,95 · Memory chips (Google News) · Micron Results: Analysts Cut Price Targets Ahead Of Q1 Report As Memory Boom Faces Durability Test - Yahoo Finance (Micron) — https://news.google.com/rss/articles/CBMinwFBVV95cUxPZXR3RHZYZGRxOWQ2Ty1BS29NQ181MUhUbElJYVZyWF9LdzRWT1oxVm5aOTR3MTMyUzBDNkVfajB5LXBIZkh0Q0ctbV9URVNMLTNRZkFoVGtBRGY2a1QyUkM1ZzNBMVEwUWRyNzMyVExlQ1ZXMU54ZVlJbFc4LWZHUmhtZzdfbjdtQjljYXNEdlUwd1pMaGFDa0dpaUo1N00?oc=5
-- +0,89 · Memory chips (Google News) · Server DRAM and SSD prices to rise following HBM… Samsung Electronics and SK hynix poised for 'super boom' in 2026 - 머니투데이 (SK Hynix, Samsung, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMicEFVX3lxTE5sWENQaXprVmFaazY3Q2xGbTVpQzBoMTZjR0NscUV4V3p3Tm1DU1FBZl9qY2ZoSkt4SVRRNHlrQ2N2T2I4cHhlUElLVjQzOTVpd1ZMcGlSSncyb2o3Zk9KMFQ0WTlieVc3YTRUcEZWY3o?oc=5
-- -0,95 · Memory chips (Google News) · South Korea's Samsung Electronics Freezes Salaries for 600 DX Division Executives as Two Straight Quarters of Losses Spur Push for Return to Profit - BigGo Finance (Samsung) — https://news.google.com/rss/articles/CBMidkFVX3lxTE1hSXctVWU0SHprbU9qanl1UzVUSnpoalZyWFRVZjRtaE5BME5WckxPTDBxcjljZ1gxU2x3S1V6YjFGeHRXMl8xVEl5TXhKMzM5WHpKcUZ4bFduSkNaTHBWSVZzMGlXYXllc3FXSGVqTWxrUXpMbGc?oc=5
 
 ## Paris en cours du desk
 
@@ -165,10 +165,10 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,01 | 14/12 | +2 pb | +5 pb | +12 pb |
 | Spread haut rendement (OAS) | 3,85 | 14/12 | +5 pb | +22 pb | +62 pb |
-| VIX | 24,65 | 16/12 | +0,04 pt | +2,82 pt | +1,74 pt |
+| VIX | 24,46 | 16/12 | -0,94 pt | +3,73 pt | -1,00 pt |
 | VIX 3 mois | 25,06 | 14/12 | +0,84 pt | +1,26 pt | +5,00 pt |
-| MOVE (volatilité des taux) | 92,36 | 14/12 | +4,77 pt | -1,89 pt | -6,07 pt |
-| Conditions financières (Chicago Fed) | -0,42 | 04/12 | +0,00 pt | +0,03 pt | +0,10 pt |
+| MOVE (volatilité des taux) | 88,03 | 16/12 | -4,57 pt | -0,71 pt | -13,25 pt |
+| Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,45 | 04/12 | -0,31 pt | +0,07 pt | +0,43 pt |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
@@ -177,7 +177,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 
 | Indicateur | Dernier | Date | Percentile | Écart z | Min. / max. | Depuis |
 |---|---|---|---|---|---|---|
-| Conditions financières (Chicago Fed, NFCI) | -0,42 | 04/12/2026 | 59 | -0,2 | -0,79 / 3,09 | 2006 |
+| Conditions financières (Chicago Fed, NFCI) | -0,43 | 11/12/2026 | 57 | -0,2 | -0,79 / 3,09 | 2006 |
 | Stress financier (St. Louis Fed) | -0,45 | 04/12/2026 | 38 | -0,4 | -1,13 / 9,68 | 2006 |
 | Impulsion des conditions financières sur la croissance (Fed, FCI-G 1 an) | -0,05 | 01/10/2026 | 72 | +0,3 | -1,61 / 2,08 | 2006 |
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
@@ -192,8 +192,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 15/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,78 | 14/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 24,65 | 16/12/2026 | 81 | +0,6 | 9,14 / 82,69 | 2006 |
-| MOVE | 92,36 | 14/12/2026 | 65 | +0,2 | 36,62 / 264,60 | 2006 |
+| VIX | 24,46 | 16/12/2026 | 81 | +0,5 | 9,14 / 82,69 | 2006 |
+| MOVE | 88,03 | 16/12/2026 | 60 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

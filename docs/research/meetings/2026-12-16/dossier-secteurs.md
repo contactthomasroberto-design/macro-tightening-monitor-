@@ -12,12 +12,12 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 70 %, value 29 % | — |
-| XLE | 5,4 % | 0,0 % | +5,4 pts | trend 49 %, macro 38 % | valeur |
+| XLE | 5,3 % | 0,0 % | +5,3 pts | trend 48 %, macro 39 % | valeur |
 | BNO | 4,0 % | 0,0 % | +4,0 pts | trend 58 %, macro 28 % | — |
-| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 64 %, value 36 % | — |
+| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 63 %, value 37 % | — |
 | MU | 2,7 % | 0,0 % | +2,7 pts | trend 50 %, micro 25 % | — |
 | NVDA | -2,4 % | 0,0 % | -2,4 pts | trend 71 %, micro 24 % | — |
-| SAMSUNG | 1,6 % | 0,0 % | +1,6 pts | trend 59 %, micro 15 % | — |
+| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 59 %, micro 15 % | — |
 | HYNIX | 1,5 % | 0,0 % | +1,5 pts | trend 70 %, micro 15 % | — |
 
 ## Maisons publiées (6 derniers mois)
@@ -37,14 +37,14 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 ## News du desk (24 h, classées par impact)
 
+- -0,96 · Memory chips (Google News) · Micron SATA SSDs slow sharply after 65,535 power-on hours, Cisco warns - MLQ.ai (Micron) — https://news.google.com/rss/articles/CBMikwFBVV95cUxOei0zUmhLNUx5T3hYUF9BVTdUT05NckoyT3lfV0VUOWtzVnV4RDRHdzRISUNNZzZIc282TmdLdEp1bDNYV1FlXy1PR3ZoUTVfZ1BMVW41TGlYeHFQZTlqaUthOE90RkdQd0Fqa1FkSjI1S3NYcTRxenVyMVZSVnNkZUNaUVJqRjZlb19KQncyenJDbUE?oc=5
+- -0,96 · Memory chips (Google News) · Micron 5X00 SSDs throttle to 1 MB/s after 65,535 hours due to a 16-bit counter bug — continuous debug logging clogs controller resources - Tom's Hardware (Micron) — https://news.google.com/rss/articles/CBMijwJBVV95cUxQdHNXNWNiWFBFUGlBa1VCNGlXd2NKeTJCRDdsMnM1UEZ3MXU0U0RBNzd1X2hHUWtKQVl6bUF1X1ZGbmRuZTZOM0FkOGpjWG9YVnNuOExpT2Nzc2ZUOU52Zy14bk5udmhMeG5icEFVYzZWRml5Mm9nMVZxYWxPZUEyUlRZSkRlbWplT0h4V0pDTHVINklqWmoxTmVjd3ktbFk5ck9MR3l3VkRpWGp3NUR4NkV5YnVreFZHQmVnTF80YmdMN2dzNzVQRUxPcll5VjF0N0lMNDdqb2MxX01PeHJRWGxSRkpPaThDZGlnU19NNjdtVUVFQy1OWE9UdzlITmFLS1gwTTd0aUpMSHNCVzI0?oc=5
+- -0,95 · Memory chips (Google News) · South Korea’s Manufacturing Operating Margin Hits Record High But Drops to One-Fifth without Samsung, SK Hynix - Businesskorea (SK Hynix, Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMidEFVX3lxTE52emIwMFRodXRpMEVyUzI5eWVtMUlYcEMxV2VKOWFVOXBXeGF5QmtBN0NxQVZTcW1LdFdVNzQ2Z0FGcEFLd09QRVBEQmdCek9FUENhUFpIcnVzb2VXSGRyaXhreU9xdHo3ZG5iWkthbHlsOWxx?oc=5
+- +0,87 · Memory chips (Google News) · Morgan Stanley: Micron's HBM Long-Term Contracts Set for Renegotiation, Prices Could Nearly Double; Next Fiscal Year's Growth to Come From Price Hikes - BigGo Finance (Micron, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMidkFVX3lxTE1JcUZYQVpGZTNOWXpfX1VvMDBfbm01bWIzSUR1c1lacHEwQnBnLVVjRnZUU1JRQ0VrSkZzNHRBaVJ6MTdwTThSWTRZVmdRLUFoNzJQQVV0dTdkbTFGVlcxQ0R6UkZTNExLTGxpRGw0SFZMVktRemc?oc=5
+- +0,87 · Memory chips (Google News) · Baird Backs Micron With $1,520 Target Ahead of Q1 Report, Sees 104% Upside - BigGo Finance (Micron) — https://news.google.com/rss/articles/CBMidkFVX3lxTFBJVmNlMWFXWHowSE1RM0o2SEhtSU1XZ25UeE9GV2VyaFZvYzdIVXFlemVWeF9uaTZtekh4bV8xQzBxdEZZdDlDQldjZDc4dWEzaFJBM0c0QXljcmttM3NnS3ZSUXJLR1I5dXdMVHMyTlBZc2pfdlE?oc=5
 - -0,95 · MarketWatch · Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’ (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories
 - -0,85 · Bloomberg (via Google News) · Copper Rebounds From One-Year Low on Risks to Chinese Imports - Bloomberg.com (Copper and metals, China) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFVIeVQxU2kzbDdZOWhWcVdiRmJmVWdSYTJhR25CSWIxeFduRjFuUzBuSE9aWFVVcXk5OTNHV3ViTFN0djVXYWpDdFJxOFc4MzBfMUpMZkJWbnROczE2d0dUNUkwaGU2QXdJT252NFdQMnFTRHhHaktGbUhmb3FURWcyd1Y1cFFNVHVlTFdtLUlSc0Z5amI2VnRkaHBRSG40eVVrTlFKRFp4Qzg0aTRjenZ3?oc=5
-- -0,90 · Bloomberg (via Google News) · Alleged Nvidia Chip Smuggler Resigns Following US Charges - Bloomberg (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkl2ZGgtUjFWX1JEdXpoQW5uN1JQLWNNNlkxSTc2X09SLUNwS3VuaVBCek9ZU3VHV0FUb2tHeDE0RjVJVURSeGxJbS1ZcVd0ZVdRODRjZFdPbmZWMXMtc3hvYXp0bDlBclpsNGJ6WW9hVmtIYkczTElDUnYwTWM5YXBpOF9UR21LNFhCWWVBV0hyYnRhT1pPMlFXSlR5U2tNZkdDNXpabFdwTGJfOHN0Y29yVng4dw?oc=5
-- +0,89 · China (Google News) · TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes - Stocktwits (TSMC, Semiconductors, China) — https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcGpLOW1xX1NrUGNLTzE1WVZNY2dRamVwck1jUFlNMEQ2ZUJHWDR3RkhYMmpFMHBKWjVkWkxiV0ZuWUs1ck9XLTB6Tm5NdW5iLW9sZGRWWDY1MTUzZzlBTjNkdGxlRTBhWUk2LUtTQ3Q2UTNLelJEZGVKeEJlTGdrOUF0cVRNd0FFcUZZRWE3ME1tUmlkWkVnZGRBMjNUZXp0NmdHbktXWGR3cE5MN3dycWlhMmRzZEQ5ZGljcmduZnRqU1l0dFpXYTJSZXhlOEJVTW01S3llMzRRcFlObnBTN0xMM3RBam5rdXRTS1VDc3hpOW92UlI4SWdZUGU5bGM?oc=5
-- -0,93 · Reuters (via Google News) · Stocks fall with energy shares, US Treasury yields dip - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5
-- -0,95 · Memory chips (Google News) · Micron Results: Analysts Cut Price Targets Ahead Of Q1 Report As Memory Boom Faces Durability Test - Yahoo Finance (Micron) — https://news.google.com/rss/articles/CBMinwFBVV95cUxPZXR3RHZYZGRxOWQ2Ty1BS29NQ181MUhUbElJYVZyWF9LdzRWT1oxVm5aOTR3MTMyUzBDNkVfajB5LXBIZkh0Q0ctbV9URVNMLTNRZkFoVGtBRGY2a1QyUkM1ZzNBMVEwUWRyNzMyVExlQ1ZXMU54ZVlJbFc4LWZHUmhtZzdfbjdtQjljYXNEdlUwd1pMaGFDa0dpaUo1N00?oc=5
-- +0,89 · Memory chips (Google News) · Server DRAM and SSD prices to rise following HBM… Samsung Electronics and SK hynix poised for 'super boom' in 2026 - 머니투데이 (SK Hynix, Samsung, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMicEFVX3lxTE5sWENQaXprVmFaazY3Q2xGbTVpQzBoMTZjR0NscUV4V3p3Tm1DU1FBZl9qY2ZoSkt4SVRRNHlrQ2N2T2I4cHhlUElLVjQzOTVpd1ZMcGlSSncyb2o3Zk9KMFQ0WTlieVc3YTRUcEZWY3o?oc=5
-- -0,95 · Memory chips (Google News) · South Korea's Samsung Electronics Freezes Salaries for 600 DX Division Executives as Two Straight Quarters of Losses Spur Push for Return to Profit - BigGo Finance (Samsung) — https://news.google.com/rss/articles/CBMidkFVX3lxTE1hSXctVWU0SHprbU9qanl1UzVUSnpoalZyWFRVZjRtaE5BME5WckxPTDBxcjljZ1gxU2x3S1V6YjFGeHRXMl8xVEl5TXhKMzM5WHpKcUZ4bFduSkNaTHBWSVZzMGlXYXllc3FXSGVqTWxrUXpMbGc?oc=5
+- +0,84 · Memory chips (Google News) · SK Hynix eyes up to $3.1 billion for its first Japanese chip packaging plant and R&D hub — memory giant passed on a full wafer fab over tech-transfer concerns - Tom's Hardware (SK Hynix, Semiconductors, Japan) — https://news.google.com/rss/articles/CBMiwgJBVV95cUxPN21jajVWb3ZqSlBvY2dJRW5NSENvRXNtenkySU9aTm5nRVdzRXFZUTJVZUFMR25LM0hMVzAyUFhLQ0VMcXA1U2xEbFV5a2tfNHRvLXBYaXYzS2l6d09rZk1zZThoNWFCek5aMTZld2tpc1NwYVRJeWtCZFZQNGFNUTVsMlhQZHNwZGl5Wk1DdG9KUFE0U2dQUFlrUU1MSXdjVkNOUVdwOXkzY0RJTVNWU2VmNnM0ejRYTVIwMzNfNUJQRTRDajF5YTJfSnJ2Mm9IazBJaGNCS0xBaGU0Um52aXBkWWJzUy1vSmFQMUxrQk5SODVEdHhDTU0zcDJtdXgwS3pCb1FSaExWM282RWhCNDJBU19paEhCRWw0OFNjMlZ0Um4xOG93VUJ3ZlJsenVpajJZRjBWVGl5VzhiMFFwTWZR?oc=5
 
 ## Paris en cours du desk
 
@@ -54,24 +54,24 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 - `financials-analyst` · échéance 2027-01-22 · p=0.42 · contre · naïve 0.49 · XLF gagne plus de 2 % d'ici le 22/01 (rebond après z −2,3, allègement du capital bancaire). Invalidation : XLF sous 50,50 $ ou OAS HY au-dessus de 4,50 %.
 - `financials-analyst` · échéance 2027-01-22 · p=0.45 · contre · naïve 0.40 · LQD finit négatif (rendement total) au 22/01. Invalidation : OAS IG sous 0,90 % avec un 10 ans sous 4,60 %, ou LQD au-dessus de 106,50 $.
 - `financials-analyst` · échéance 2027-01-22 · p=0.27 · contre · naïve 0.20 · XLF perd plus de 3 % d'ici le 22/01 (pente 3 mois-10 ans comprimée, prime obligataire excédentaire). Invalidation : XLF au-dessus de 55,50 $ en clôture, ou OAS HY sous 3,50 %, ou pente 3 mois-10 ans au-dessus de 0,80.
-- `oil-gas-analyst` · échéance 2027-01-29 · p=0.40 · contre · naïve 0.26 · BNO perd plus de 5 % d'ici fin janvier : la prime physique a disparu, l'excédent AIE arrive.
+- `oil-gas-analyst` · échéance 2027-01-29 · p=0.40 · du bon côté · naïve 0.26 · BNO perd plus de 5 % d'ici fin janvier : la prime physique a disparu, l'excédent AIE arrive.
 
 ## Scanner : instruments du desk (classés par 1 mois)
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| COPX | Thématiques | hors univers | -3,9 % | -17,5 % | -18,1 % | -1,12 |
-| SMH | Secteurs US | hors univers | -2,8 % | -17,3 % | +15,2 % | -0,77 |
-| SLV | Matières premières | détenu | -4,0 % | -16,3 % | -41,4 % | -1,20 |
-| PPLT | Matières premières | hors univers | -1,8 % | -15,8 % | -38,1 % | -1,22 |
-| CPER | Matières premières | détenu | -3,1 % | -15,5 % | -10,0 % | -1,12 |
-| KRE | Secteurs US | hors univers | -1,6 % | -15,1 % | -3,4 % | -1,16 |
-| DBA | Matières premières | hors univers | +0,1 % | -0,8 % | +2,2 % | -0,50 |
-| XLC | Secteurs US | hors univers | -1,9 % | +1,2 % | -6,7 % | -0,19 |
-| ITA | Secteurs US | univers | -0,8 % | +1,4 % | +1,9 % | +0,22 |
-| SOYB | Matières premières | hors univers | -0,7 % | +1,6 % | +19,6 % | +0,16 |
-| IBB | Secteurs US | hors univers | -0,5 % | +1,9 % | +29,0 % | +0,75 |
-| UNG | Matières premières | hors univers | -2,3 % | +5,2 % | -10,3 % | +0,06 |
+| KRE | Secteurs US | hors univers | -0,1 % | -16,6 % | -5,5 % | -1,26 |
+| XOP | Secteurs US | hors univers | +0,4 % | -15,2 % | +22,5 % | -0,85 |
+| CPER | Matières premières | détenu | +0,5 % | -12,0 % | -9,4 % | -0,99 |
+| PPLT | Matières premières | hors univers | -2,1 % | -11,0 % | -37,7 % | -1,10 |
+| COPX | Thématiques | hors univers | -0,3 % | -11,0 % | -18,5 % | -0,97 |
+| SLV | Matières premières | détenu | -1,8 % | -10,7 % | -41,2 % | -1,08 |
+| XLRE | Secteurs US | hors univers | -0,3 % | -1,9 % | +10,1 % | +0,14 |
+| SOYB | Matières premières | hors univers | +0,1 % | +0,7 % | +18,7 % | +0,08 |
+| XLC | Secteurs US | hors univers | +0,0 % | +1,1 % | -7,4 % | -0,18 |
+| ITA | Secteurs US | univers | -0,8 % | +1,5 % | -0,9 % | +0,08 |
+| IBB | Secteurs US | hors univers | -0,0 % | +3,4 % | +27,5 % | +0,71 |
+| UNG | Matières premières | hors univers | +1,4 % | +12,0 % | -10,3 % | +0,24 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -160,11 +160,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,30 | 16/12 | +0,4 % | +1,5 % | +2,8 % |
-| EUR/USD | 1,07 | 16/12 | -0,3 % | -1,4 % | -2,6 % |
-| USD/JPY | 162,10 | 16/12 | +0,2 % | +0,8 % | +1,6 % |
-| Brent | 82,56 | 16/12 | -0,7 % | -8,0 % | -10,7 % |
-| Or | 3674,50 | 16/12 | -1,7 % | -3,3 % | -4,6 % |
+| Dollar (DXY) | 106,34 | 16/12 | +0,6 % | +1,6 % | +2,7 % |
+| EUR/USD | 1,07 | 16/12 | -0,3 % | -1,5 % | -2,6 % |
+| USD/JPY | 161,97 | 16/12 | +0,1 % | +0,8 % | +1,5 % |
+| Brent | 84,08 | 16/12 | +1,1 % | -6,3 % | -9,0 % |
+| Or | 3655,30 | 16/12 | -2,2 % | -3,9 % | -5,1 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 
