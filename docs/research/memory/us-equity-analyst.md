@@ -6,9 +6,15 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 
 _(thèse, date, ce qui la ferait abandonner)_
 
+- 16/12/2026 : sur un marché étroit (hausse menée par Nvidia et Micron), avec des surprises d'activité US négatives et le choc IA, la qualité (QUAL) devrait faire mieux que SPY d'ici le 15/01/2027 (proposé à p=0,56, pari relatif neutre sur le niveau du marché). Abandon si QUAL est en retard de plus de 2 points sur SPY en cumul depuis le 16/12, si le S&P 500 repasse au-dessus de 7 400, ou si les données du dépôt montrent que QUAL fait moins bien que SPY dans les replis récents.
+- 16/12/2026 : pas de quatrième pari directionnel sur SPY, puisque les trois paris au 15/01 portent déjà ce risque. Le S&P 500 à 6 984,58 le 14/12 (La Nacion/AP) est sous les 7 000 du pari du 18/11 et à environ 1,1 % de l'invalidation à 6 910 du pari du 15/12. À revoir si le S&P 500 clôture sous 6 910.
+
 ## Erreurs passées et leçons
 
 _(date, erreur, leçon)_
+
+- 16/12/2026 : la recherche web a mélangé des articles de décembre 2025 et de décembre 2026, et a remonté une clôture du 10/12 (7 046,57, page Kalshi citant FRED) incompatible avec les autres sources. Leçon : vérifier l'année dans l'URL ou la date de l'article, et ne citer qu'une clôture recoupée par deux sources.
+- 16/12/2026 : la sous-pondération de SPY par le modèle repose à 45 % sur value, famille à IC négatif sur actions (docs/research/quant/models.md). Leçon : regarder l'IC de la famille qui porte un signal avant de s'aligner sur ce signal.
 
 ## Sources fiables et pièges
 
