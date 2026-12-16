@@ -1,13 +1,13 @@
 # Pétrole et gaz (calcul GitHub)
 
-*`oil-gas-analyst` — 16/12/2026 22:27 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`oil-gas-analyst` — 16/12/2026 23:30 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Brent crude oil (+3.7 pt/an) ; le moins attractif : US energy sector (+2.6 pt/an). 1 désaccord(s) avec les vues publiées.
 
 - Brent crude oil : 1 mois -3,2 %, 12 mois +108,8 %, -20 % du plus haut, vol 44 % ; familles trend +1.0, macro +0.6, regime +0.2, house -0.5 → **positive** (accord 75 %) ; vues publiées -0.5 (2) ; poids +4,1 % (+4,1 % vs 60/40).
 - US energy sector : 1 mois -10,2 %, 12 mois +34,3 %, -18 % du plus haut, vol 26 % ; familles trend +0.9, macro +0.5, regime +0.2, value -0.6 → **positive** (accord 75 %) ; poids +5,3 % (+5,3 % vs 60/40).
 - **Marché au sens large**
-- Brent future : 85 (-8 sur un mois, z -0.9 ; percentile 5 ans 58 %).
+- Brent future : 85 (-8 sur un mois, z -0.9 ; percentile 5 ans 59 %).
 - Brent spot : 83 (-10 sur un mois, z -0.9 ; percentile 5 ans 52 %).
 - US CPI energy : +14,1 % sur un an (précédent +21,2 %, au 11/2026).
 - Valeur relative candidate : long Brent crude oil / short US energy sector — écart de vues +1.1 pt/an, corrélation 1 an +0.64, ratio à z +1.1 sur un an .

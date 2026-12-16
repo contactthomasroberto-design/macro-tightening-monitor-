@@ -25,9 +25,10 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 
 ## Mes paris (mis à jour par GitHub)
 
-2 en cours, 0 notés.
+3 en cours, 0 notés.
 
 - 2026-12-15 → 2027-01-15 · p=0.58 · **en cours** · SHY gagne plus de 0,25 % d'ici le 15/01. Invalidation : DGS2 au-dessus de 5,05 %.
+- 2026-12-16 → 2027-01-15 · p=0.60 · **en cours** · L'OAS haut rendement (BAMLH0A0HYM2) finit sous 4,20 le 15/01 (soit 40 % de risque d'élargissement au-delà, contre 15 % pour la naïve). Invalidation : HY − IG au-dessus de 3,00, ou stress St. Louis au-dessus de 0.
 - 2026-12-15 → 2027-01-22 · p=0.43 · **en cours** · LQD finit négatif (rendement total) au 22/01 (probabilité finale après débat). Invalidation : OAS IG sous 0,90 ou 10 ans sous 4,70 %.
 
 <!-- auto:end -->

@@ -45,7 +45,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 ## Contrôle de consensus
 
-Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte : 80 % ou plus du même côté.** La synthèse dit en une ligne si le desk penche pareil et pourquoi ce n'est pas un biais commun.
+Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alerte.
 
 ## News du desk (24 h, classées par impact)
 
@@ -63,6 +63,7 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 - `central-bank-watcher` · échéance 2026-12-31 · p=0.93 · du bon côté · naïve 0.23 · La Fed relève sa borne haute au-dessus de 4,10 % d'ici fin décembre (hausse du 9/12).
 - `central-bank-watcher` · échéance 2026-12-31 · p=0.70 · contre · naïve 0.05 · La BoJ relève son taux : le call rate dépasse 1,40 % fin décembre.
 - `macro-strategist` · échéance 2027-01-22 · p=0.46 · contre · naïve 0.30 · IEF gagne plus de 1 % d'ici le 22/01 (retrait partiel des hausses intégrées, taux réel au percentile 99). Invalidation : DGS10 au-dessus de 5,05 % en clôture, ou CPI core de décembre à +0,4 % ou plus sur un mois.
+- `macro-strategist` · échéance 2027-01-22 · p=0.42 · contre · naïve 0.20 · Le point mort d'inflation 10 ans US (T10YIE) finit sous 2,00 % le 22/01. Invalidation : T10YIE au-dessus de 2,20 % en clôture, ou CPI core de décembre à +0,4 % ou plus sur un mois.
 - `macro-strategist` · échéance 2027-02-17 · p=0.65 · du bon côté · naïve 0.74 · Le taux réel 10 ans US reste au-dessus de 2,70 % mi-février.
 
 ## Mémoire des membres (partie rédigée)

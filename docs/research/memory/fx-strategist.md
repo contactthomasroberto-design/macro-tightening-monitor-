@@ -23,8 +23,9 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 
 ## Mes paris (mis à jour par GitHub)
 
-1 en cours, 0 notés.
+2 en cours, 0 notés.
 
 - 2026-11-18 → 2027-01-15 · p=0.65 · **en cours** · USD/JPY reste sous 162 mi-janvier (BoJ et risque d'intervention).
+- 2026-12-16 → 2027-01-15 · p=0.55 · **en cours** · Le DXY reste au-dessus de 106,0 le 15/01. Invalidation : DXY sous 105,0 en clôture, ou intervention japonaise confirmée.
 
 <!-- auto:end -->

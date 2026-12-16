@@ -33,18 +33,18 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 ## Contrôle de consensus
 
-Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte : 80 % ou plus du même côté.** La synthèse dit en une ligne si le desk penche pareil et pourquoi ce n'est pas un biais commun.
+Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alerte.
 
 ## News du desk (24 h, classées par impact)
 
 - -0,88 · CNBC · $200 million worth of Nvidia chips found in stolen tractor-trailers in California (NVIDIA, Semiconductors) — https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html
 - +0,88 · Financial Times markets · US extends $5bn loan to geothermal group with ties to energy secretary (Oil and energy) — https://www.ft.com/content/616c28ce-1be7-4025-b94b-0d6db58806f3?syn-25a6b1a6=1
+- -0,59 · BBC Business · Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing (NVIDIA) — https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss
+- +0,90 · China (Google News) · Chip Stocks Surge on Hopes for US-China Semiconductor Cooperation; SK Hynix ADR Jumps 9.27% - bloomingbit (SK Hynix, Semiconductors, China) — https://news.google.com/rss/articles/CBMiVEFVX3lxTE16bXVzUThnUTd2VXVEY1JIZFRvWXE5ZjdzbHpVLUxsVUY4U01xZzVTT0hwMUdjM0o5a3pyUXd3X2J0aUVMWUtNdDdMZnZnMlR1cDN6Uw?oc=5
+- -0,88 · Bloomberg (via Google News) · OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3NQOENSV0NYcVo0aDJCSUFyWHgtaEl2LUw3NlFWWkdCOW9BUERpS0dPU05LbE9YNXRJa2RhV1FrOEhFOHFPd3BlZnZKUVJ6bnlER0hmYzVzTnVLM2hnbDRiY2NqTGdpOEpESEZORjhCTnRrejFtcWE2YzRKT2RzNGlHLURuQ0NjNnR4bFQtRU5HSUs0eUYxUmJlc1QxTDZNRWIteXdtSkYwbkZMckxabTY5cw?oc=5
+- +0,87 · Memory chips (Google News) · Samsung Electronics Expands U.S. Semiconductor Investment to $133 Billion - 조선일보 (Samsung, Semiconductors) — https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHpqaGtYbkh6NFQ3a0RHSHBoYVJmT1I1bW9NYXlqZC1VNEJHeXF1Mzlld3F2VGFUQmpmeHZwMlRaUUtUMlZtSG91Ni0wMVdLaHdfaDFyendCOC1sNFU3ZTVXLXFWWTg0VUhtTUo0eGRiaEFTaHQxZ1BOTVJrMXU3N3ozakZIZGlE?oc=5
+- +0,93 · US stocks (Google News) · Not Micron. Not Sandisk. This Artificial Intelligence (AI) Stock Will Surge 120% in 2027 Thanks to a Major Shortage - Nasdaq (Micron, US stocks) — https://news.google.com/rss/articles/CBMivAFBVV95cUxQdzdWWXNUV3FXUzhZRVl2N2xPdFlySkl0ZjJvN1NfSS12bzYycERpbTlpT0ZzZXpJbmljZk5YT3hQM3BvbEhHQnVaMlFfdWNHdVVmWVlsZk51U19OdXI3dUluSk1YQ0ZoM1htU0xKR0l0RTZkc2RTMTdCaTBZblU4X2dFZWlOZFU1VXBzcUdZTUZsbGY3TTV6R0hIbmt0UU5faWpTNlJCMnZvNDQ2UGZfZzRyT0RkcjVlNkRjdQ?oc=5
 - +0,93 · Memory chips (Google News) · 'Lock In Committed Supply of a Critical Component,' Says Dan Ives. Micron Just Jumped 8% on an $8.5 Billion Memory Deal With Apple - 24/7 Wall St. (Micron) — https://news.google.com/rss/articles/CBMi_AFBVV95cUxQX19HMWYtbUxRdHY1Ymp3Z3BLbzVBM0luc2xWbHFOc3E2WDFabUZRQUcwaHRqdEJNLUFzWTBaUzRWYVJ5V3hTLTlaeGFNMnoyM281MmNmcUlCVXZ1cGNqM0U2d0oyQURKcG5BaTZScFMtM0lDeTFQUmkybkdPR3NPZFY1Ul9pYXZQX01hTjlWMVhEN3JhVkZKZ25GZXNJZ01zWnpmOUx5V1o0cW5UcE5jNVFOQmlmd1dwN3JUaDhucFp2Q3MzblZLamtucTczZjhrZjZRQU91N1ZTQ3R2eFhTMmw3TlZmQ0N5bF9KOGlSUHpvZUgzaTJobFhKWEo?oc=5
-- +0,93 · Memory chips (Google News) · ‘Lock In Committed Supply of a Critical Component,’ Says Dan Ives. Micron Just Jumped 8% on an $8.5 Billion Memory Deal With Apple - Yahoo Finance (Micron) — https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUFYUDFVNXdhclg3c2J3M0JCZThER2VGX2ZEZGVJcGRveEE1RXotRmE4ZUtqbnBCYnNtWHFxU1AtTXNXa0FOa3FmUVZCQWJPSVpnelB4TF9zaEtweHMyZFNNQm9jRk9ZbU42Mmg5bnBENXhjWG5xTFhnZ0xlaHY5ZGVFZTNacXFtQkNBRy04RzRBbEtIbDJWemlpeFlQOEZzT2NJ?oc=5
-- +0,92 · Memory chips (Google News) · Not Micron. Not Sandisk. This Artificial Intelligence (AI) Stock Will Surge 120% in 2027 Thanks to a Major Shortage - The Motley Fool (Micron) — https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTExNWXM3b1lGSWd6ZEdtM3ZYakRIVV8tZ18wbFNya0xrTndYeGZIdnExZTVSVS15MTl2OWszYTVFSUFhRHNKZ2txcXdZU1FHdVhCVHR1bUthTEdEQnpNX1ZuWlc2Q1hYZHgtVk5sbjFwNTVNejNQNHFOYnFKRXJTSFJSS2NzZTNYWXJ1VVM3N0UyY1F0MlJTQWhVb1otc05yU0tSN3VVWHVHLTlaektRRjZnU3g3cGU5Ykd6S2d0aE5Zd3I2bzZwMTgwZURTUEpwTktaUzg3SHZ1SVZZbFQzWFhxS19mMUpj?oc=5
-- -0,91 · Reuters (via Google News) · Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5
-- +0,65 · CNBC · Samsung ups Texas investment to $133 billion, will build three more chip fabs (Samsung, Semiconductors) — https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html
-- +0,93 · Memory chips (Google News) · Micron Technology climbs 6% alongside expanded Apple memory deal (MU) - Seeking Alpha (Micron) — https://news.google.com/rss/articles/CBMirgFBVV95cUxOOGc2eWFIU29STlBHSU9IdGV4UV9OYVd3bHN4M3VjUzhNSXMzbmswaW5wZU5wU2xKYlBRXzF0NFVUQ19mbmdCc1dCVTNyYlQ4cXdDUWRHSzh1RTgyMFNMeEVadDRLeTExeWJiQlNJNjZ2MHV5ejhsdkI5QW9PRlV6Y1Z1clV4OG5HVU5IMWJxRmZtUVA4UXBfaWRQeVpZODlJV1pPbXkzWS05VjRhMWc?oc=5
 
 ## Paris en cours du desk
 
@@ -162,11 +162,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,57 | 16/12 | +0,8 % | +1,8 % | +2,9 % |
-| EUR/USD | 1,07 | 16/12 | -0,6 % | -1,8 % | -2,9 % |
-| USD/JPY | 162,14 | 16/12 | +0,2 % | +0,9 % | +1,6 % |
-| Brent | 84,89 | 16/12 | +2,1 % | -5,4 % | -8,2 % |
-| Or | 3676,50 | 16/12 | -1,6 % | -3,3 % | -4,6 % |
+| Dollar (DXY) | 106,59 | 16/12 | +0,8 % | +1,8 % | +2,9 % |
+| EUR/USD | 1,07 | 16/12 | -0,6 % | -1,8 % | -3,0 % |
+| USD/JPY | 162,17 | 16/12 | +0,3 % | +0,9 % | +1,7 % |
+| Brent | 84,90 | 16/12 | +2,1 % | -5,4 % | -8,2 % |
+| Or | 3682,00 | 16/12 | -1,5 % | -3,2 % | -4,4 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

@@ -24,6 +24,8 @@ _(date, erreur, leçon)_
 
 ## Mes paris (mis à jour par GitHub)
 
-Aucun pari enregistré.
+1 en cours, 0 notés.
+
+- 2026-12-16 → 2027-01-15 · p=0.60 · **en cours** · MNA finit positif au 15/01 (arbitrage de fusion). Invalidation : MNA en baisse de plus de 1,5 % depuis le 16/12, ou OAS HY au-dessus de 4,20, ou VIX au-dessus de 30 en clôture.
 
 <!-- auto:end -->

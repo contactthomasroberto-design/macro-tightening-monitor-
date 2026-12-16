@@ -29,7 +29,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 ## Contrôle de consensus
 
-Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte : 80 % ou plus du même côté.** La synthèse dit en une ligne si le desk penche pareil et pourquoi ce n'est pas un biais commun.
+Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alerte.
 
 ## News du desk (24 h, classées par impact)
 
@@ -40,12 +40,14 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 - +0,80 · Memory chips (Google News) · Apple, Micron Announce Multibillion-Dollar Deal for Memory Chips - WSJ (Micron, Memory chips, Semiconductors, Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxOeURkdlZjUkNwSURpMW1rMnk0V3ZKMFRmT000ZmNpT3BMTTFmTk9sdzFnVDIyU0VNcGUtajc4bm9DMGtvd3dmaG00dkhlODA5bEZRUG13TXNPRE9Ed1NvV3YxemxXV3hVMmsxSjJGMmlSQkg4eWptMWZMOUx5M0tvT0FOZUl4X2MxZjFMRnQxa2t0VXpnZHdyUVEtZVB5Q0dqUzRHVy1EeU9uR1pjWEE?oc=5
 - +0,70 · Bloomberg (via Google News) · After Six Years of Bond Losses, 5% Yields Lure Wall Street Back - Bloomberg (Rates, US stocks) — https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHJUamVjbU85ZDZRSHhoeXo3VTFLdWZrMHBvdkV1WWFsTHRwMEZFY3JzVndsNjdUNUFlQXJ1c0l0NFRaMGJtMGVuWnFjR3d2SDN4bjdPNmlGRlI1M2RZVE9IZXBwc09wUFN0OVV2VGhpbWlQY2haaE5CSkFPTFVEXzBZQzd2bmpiRVZOY3VrZFd1U3EwMGxOUUlQQk5ZQ0xYU3FHZlJkZkdvb3hwWURrXzVR?oc=5
 - -0,66 · Reuters (via Google News) · Gold falls on firm dollar as sticky inflation keeps interest rates in focus - Reuters (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
-- -0,96 · US stocks (Google News) · Cotton Falling Lower on Wednesday, with Dollar Pressure - Nasdaq (Dollar, US stocks) — https://news.google.com/rss/articles/CBMihAFBVV95cUxNSkxBdVc1NW4xdEpnNFB1aUlaazRZcVc5aVZUdmJ5LWhOWEVwdk1OMVZaRFZVNGVyRl9VVjZQQm9NdlpVV3JDT2hyUzU1YlVqNngwN2paWE5wWFRfcHhBMzlRaUNlbW9xQmRob1FHY0h6T2ZpdE1oV2VUbDMzZkJZVmJaMXk?oc=5
+- -0,92 · Gold and metals (Google News) · Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report - Kitco (Inflation, Dollar, Gold and silver, US stocks) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVzdKWHhYMVhLbEl2UWtjSWdMZVpCdHZJOExTdEJxZVo5RXFYWjdVaU1zZFlFYlZoUk43Yk1hUEJFVGVPaG5QTGJqMDhWaUpRWXJtSlUwTE42aGE3N0g0NUNqbGY2M1ZVbVpVcG0zZUc3UmhnejVoTnVibjRMdUVnYU9LanhwS3BWOWtSZEtydVY3a2tKVFVUT3dFWjlQeGd4TmdIOFpYU1dkZm9KMFp2SG54emVyTC1D?oc=5
 
 ## Paris en cours du desk
 
 - `fx-strategist` · échéance 2027-01-15 · p=0.65 · contre · naïve 0.69 · USD/JPY reste sous 162 mi-janvier (BoJ et risque d'intervention).
 - `rates-credit-analyst` · échéance 2027-01-15 · p=0.58 · contre · naïve 0.36 · SHY gagne plus de 0,25 % d'ici le 15/01. Invalidation : DGS2 au-dessus de 5,05 %.
+- `fx-strategist` · échéance 2027-01-15 · p=0.55 · du bon côté · naïve 0.64 · Le DXY reste au-dessus de 106,0 le 15/01. Invalidation : DXY sous 105,0 en clôture, ou intervention japonaise confirmée.
+- `rates-credit-analyst` · échéance 2027-01-15 · p=0.60 · du bon côté · naïve 0.85 · L'OAS haut rendement (BAMLH0A0HYM2) finit sous 4,20 le 15/01 (soit 40 % de risque d'élargissement au-delà, contre 15 % pour la naïve). Invalidation : HY − IG au-dessus de 3,00, ou stress St. Louis au-dessus de 0.
 - `rates-credit-analyst` · échéance 2027-01-22 · p=0.43 · du bon côté · naïve 0.40 · LQD finit négatif (rendement total) au 22/01 (probabilité finale après débat). Invalidation : OAS IG sous 0,90 ou 10 ans sous 4,70 %.
 
 ## Scanner : instruments du desk (classés par 1 mois)
@@ -173,11 +175,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,57 | 16/12 | +0,8 % | +1,8 % | +2,9 % |
-| EUR/USD | 1,07 | 16/12 | -0,6 % | -1,8 % | -2,9 % |
-| USD/JPY | 162,14 | 16/12 | +0,2 % | +0,9 % | +1,6 % |
-| Brent | 84,89 | 16/12 | +2,1 % | -5,4 % | -8,2 % |
-| Or | 3676,50 | 16/12 | -1,6 % | -3,3 % | -4,6 % |
+| Dollar (DXY) | 106,59 | 16/12 | +0,8 % | +1,8 % | +2,9 % |
+| EUR/USD | 1,07 | 16/12 | -0,6 % | -1,8 % | -3,0 % |
+| USD/JPY | 162,17 | 16/12 | +0,3 % | +0,9 % | +1,7 % |
+| Brent | 84,90 | 16/12 | +2,1 % | -5,4 % | -8,2 % |
+| Or | 3682,00 | 16/12 | -1,5 % | -3,2 % | -4,4 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 

@@ -28,10 +28,11 @@ _(date, erreur, leçon)_
 
 ## Mes paris (mis à jour par GitHub)
 
-3 en cours, 0 notés.
+4 en cours, 0 notés.
 
 - 2026-11-18 → 2026-12-18 · p=0.45 · **en cours** · AGG perd de l'argent d'ici le 18/12 (Fed qui monte, corrélation actions-obligations positive sur 52 semaines).
 - 2026-12-15 → 2027-01-15 · p=0.37 · **en cours** · SPY perd plus de 3 % d'ici le 15/01 (probabilité finale après débat). Invalidation : S&P 500 au-dessus de 7 300.
 - 2026-12-15 → 2027-01-22 · p=0.30 · **en cours** · HYG perd plus de 2 % d'ici le 22/01. Invalidation : OAS HY sous 3,20.
+- 2026-12-16 → 2027-01-22 · p=0.55 · **en cours** · AGG gagne plus de 0,5 % d'ici le 22/01 (portage et statu quo). Invalidation : 10 ans US au-dessus de 5,07 % en clôture.
 
 <!-- auto:end -->
