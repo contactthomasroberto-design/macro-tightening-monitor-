@@ -6,15 +6,20 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 
 - 15/12/2026 : portage court (SHY) soutenu par un taux réel 10 ans au percentile 99 ; abandon si DGS2 > 5,05 %.
 - 15/12/2026 : relative long LQD / short HYG proposée au comité (p=0,48, naïve 0,42) ; abandon si OAS HY < 3,50 ou HYG/LQD > 0,745.
+- 16/12/2026 (rôle imposé : statu quo) : OAS HY (BAMLH0A0HYM2) sous 4,20 au 15/01 (p=0,60, proposé au comité) ; élargissement local sans stress large (Baa − 10 ans et GZ bas sur 20 ans) ; abandon si HY − IG > 3,00 ou stress St. Louis > 0.
 
 ## Erreurs passées et leçons
 
 - 15/12/2026 : risque de lire les OAS ICE BofA (depuis 2023) comme des extrêmes historiques. Leçon : toujours croiser avec Baa − 10 ans et GZ sur 20 ans avant de parler de « spreads extrêmes ».
+- 16/12/2026 : proposé « OAS HY < 4,20 » sans voir qu'il couvre en partie ma paire long LQD / short HYG du 15/12 (relevé par fx-strategist). Leçon : relire mes thèses ouvertes avant de proposer, et dire au comité si deux paris se compensent.
+- 16/12/2026 : statu quo appuyé sur des mesures mensuelles (GZ, EBP au 01/11) face à un OAS quotidien. Leçon : dater chaque mesure dans l'argument et ne pas opposer un mensuel à un quotidien sans le dire.
 
 ## Sources fiables et pièges
 
 - Piège : sources web de plus de 72 h ou non datées (CME FedWatch de seconde main) ; ne pas les utiliser comme chiffre d'appui.
 - Piège : calendrier macro du 15/12 affichant un communiqué du FOMC chaque jour (anomalie à signaler).
+- 16/12/2026 : aucune source web taux ou crédit de moins de 72 h trouvée en deux recherches ; les news Bloomberg du dossier (24 h) ont servi d'appui.
+- Piège : dans le dossier, taux Treasury datés de deux jours avant le DXY, et adjudications arrêtées au 22/10 (périmées).
 
 <!-- auto:start (GitHub, ne pas modifier) -->
 
