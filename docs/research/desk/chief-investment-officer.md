@@ -1,16 +1,17 @@
 # Synthèse du desk GitHub (calcul GitHub)
 
-*`chief-investment-officer` — 16/12/2026 08:00 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`chief-investment-officer` — 16/12/2026 08:53 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
-**En bref** : 50 point(s) à arbitrer au comité de ce soir.
+**En bref** : 51 point(s) à arbitrer au comité de ce soir.
 
-- Livre : US aggregate bonds +29,1 %, US equities (S&P 500) +21,4 %, US dollar index (long) +8,0 %, European equities +6,9 %, US health-care sector +6,0 %, US energy sector +5,4 %, US Treasuries 1-3y +4,8 %, Brent crude oil +4,0 %.
-- 50 point(s) à arbitrer au comité de ce soir.
+- Livre : US aggregate bonds +29,1 %, US equities (S&P 500) +20,6 %, US dollar index (long) +8,0 %, European equities +6,9 %, US health-care sector +6,0 %, US Treasuries 1-3y +5,5 %, US energy sector +5,4 %, Brent crude oil +4,0 %.
+- 51 point(s) à arbitrer au comité de ce soir.
 
 **À surveiller / à débattre**
 
 - us-economist : CPI core réaccélère (3 mois +3,6 % > 12 mois +2,9 %).
 - quant-researcher : Deflated Sharpe sous 0,5 : rester prudent sur les tailles.
+- us-equity-analyst : US equities (S&P 500) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - us-equity-analyst : Mouvement anormal : S&P 500 : 6,985 (-608 sur un mois, z -3.0 ; percentile 5 ans 87 %) ⚠.
 - us-equity-analyst : Mouvement anormal : Nvidia : 124 (-42 sur un mois, z -2.5 ; percentile 5 ans 59 %) ⚠.
 - us-equity-analyst : Mouvement anormal : Microsoft : 428 (-94 sur un mois, z -2.9 ; percentile 5 ans 73 %) ⚠.

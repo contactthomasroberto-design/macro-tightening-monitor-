@@ -21,10 +21,10 @@ Note du desk : [docs/research/desk/metals-analyst.md](desk/metals-analyst.md)
 
 Note du desk : [docs/research/desk/us-equity-analyst.md](desk/us-equity-analyst.md)
 
+- desk : US equities (S&P 500) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - desk : Mouvement anormal : S&P 500 : 6,985 (-608 sur un mois, z -3.0 ; percentile 5 ans 87 %) ⚠.
 - desk : Mouvement anormal : Nvidia : 124 (-42 sur un mois, z -2.5 ; percentile 5 ans 59 %) ⚠.
 - desk : Mouvement anormal : Microsoft : 428 (-94 sur un mois, z -2.9 ; percentile 5 ans 73 %) ⚠.
-- desk : US equities (S&P 500) : mouvement d'un mois à z -2.5.
 
 ### `rates-credit-analyst` — score 4.3
 
@@ -58,7 +58,7 @@ Note du desk : [docs/research/desk/volatility-tail-strategist.md](desk/volatilit
 | Analyste | Points du desk | Paris à échéance | Jours sans comité | Score |
 |---|---|---|---|---|
 | `metals-analyst` | 4 | 0 | 14 | 6.0 |
-| `us-equity-analyst` | 7 | 0 | 2 | 4.3 |
+| `us-equity-analyst` | 8 | 0 | 2 | 4.3 |
 | `rates-credit-analyst` | 7 | 0 | 2 | 4.3 |
 | `energy-commodities-analyst` | 4 | 0 | 2 | 4.3 |
 | `volatility-tail-strategist` | 4 | 0 | 2 | 4.3 |

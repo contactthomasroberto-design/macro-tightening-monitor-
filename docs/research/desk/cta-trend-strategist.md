@@ -1,18 +1,18 @@
 # Global trend et managed futures (calcul GitHub)
 
-*`cta-trend-strategist` — 16/12/2026 08:00 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`cta-trend-strategist` — 16/12/2026 08:53 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Managed futures (Simplify, CTA) (+0.7 pt/an) ; le moins attractif : Managed futures (WisdomTree, WTMF) (+0.5 pt/an).
 
 - **CTA maison (TREND), positions de la semaine** (exposition en % du sleeve, signe = tendance 1, 3 et 12 mois) : .
 - TREND : 1 mois +5,3 %, 3 mois +9,4 %, 12 mois +10,5 % ; +0 % sous son plus haut de 3 ans ; corrélation hebdomadaire au S&P 500 sur un an -0.07.
 - Écart aux fonds de managed futures sur 3 mois : DBMF -1,7 %, KMLM -7,1 %, CTA -20,9 %, WTMF -3,5 % (TREND +9,4 %).
-- Managed futures (Simplify, CTA) : 1 mois -10,1 %, 12 mois -4,4 %, -23 % du plus haut, vol 28 % ; familles trend -0.0, macro -0.1, regime -0.1 → **negative** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
-- Managed futures (trend replication) : 1 mois -2,4 %, 12 mois +15,0 %, -5 % du plus haut, vol 12 % ; familles trend +0.9, macro -0.1, regime -0.3, house +0.5 → **positive** (accord 50 %) ; vues publiées +0.5 (1) ; poids +0,0 % (+0,0 % vs 60/40).
-- Managed futures (KFA Mount Lucas) : 1 mois -2,9 %, 12 mois +12,8 %, -8 % du plus haut, vol 14 % ; familles trend +0.8, macro -0.1, regime -0.1 → **positive** (accord 33 %) ; poids +0,3 % (+0,3 % vs 60/40).
-- Global trend (in-house CTA) : 1 mois +5,3 %, 12 mois +10,6 %, +0 % du plus haut, vol 14 % ; familles trend +0.7, macro -0.1, regime -0.5 → **positive** (accord 33 %) ; poids +0,0 % (+0,0 % vs 60/40).
-- Managed futures (WisdomTree, WTMF) : 1 mois -3,0 %, 12 mois +6,6 %, -8 % du plus haut, vol 16 % ; familles trend +0.7, macro -0.1, regime +0.3 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
-- Valeur relative candidate : long Managed futures (Simplify, CTA) / short Managed futures (WisdomTree, WTMF) — écart de vues +0.3 pt/an, corrélation 1 an +0.11, ratio à z -2.1 sur un an (pas encore dans les prix).
+- Managed futures (Simplify, CTA) : 1 mois -10,1 %, 12 mois -4,4 %, -23 % du plus haut, vol 28 % ; familles trend -0.0, macro -0.2, regime -0.1 → **negative** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
+- Managed futures (trend replication) : 1 mois -2,4 %, 12 mois +15,0 %, -5 % du plus haut, vol 12 % ; familles trend +0.9, macro -0.2, regime -0.3, house +0.5 → **positive** (accord 50 %) ; vues publiées +0.5 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- Managed futures (KFA Mount Lucas) : 1 mois -2,9 %, 12 mois +12,8 %, -8 % du plus haut, vol 14 % ; familles trend +0.8, macro -0.2, regime -0.1 → **positive** (accord 33 %) ; poids +0,3 % (+0,3 % vs 60/40).
+- Global trend (in-house CTA) : 1 mois +5,3 %, 12 mois +10,6 %, +0 % du plus haut, vol 14 % ; familles trend +0.7, macro -0.2, regime -0.5 → **positive** (accord 33 %) ; poids +0,0 % (+0,0 % vs 60/40).
+- Managed futures (WisdomTree, WTMF) : 1 mois -3,0 %, 12 mois +6,6 %, -8 % du plus haut, vol 16 % ; familles trend +0.7, macro -0.2, regime +0.3 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
+- Valeur relative candidate : long Managed futures (Simplify, CTA) / short Managed futures (WisdomTree, WTMF) — écart de vues +0.2 pt/an, corrélation 1 an +0.11, ratio à z -2.1 sur un an (pas encore dans les prix).
 
 **À surveiller / à débattre**
 

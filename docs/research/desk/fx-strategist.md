@@ -1,19 +1,19 @@
 # Changes (calcul GitHub)
 
-*`fx-strategist` — 16/12/2026 08:00 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`fx-strategist` — 16/12/2026 08:53 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US dollar index (long) (+0.3 pt/an) ; le moins attractif : Swiss franc (-0.5 pt/an).
 
 - US dollar index (long) : 1 mois +3,0 %, 12 mois +12,1 %, +0 % du plus haut, vol 5 % ; familles trend +0.9, macro -0.1, regime +0.2, value -1.0, carry +0.8, house +0.2 → **positive** (accord 67 %) ; vues publiées +0.2 (2) ; poids +8,0 % (+8,0 % vs 60/40).
-- Japanese yen : 1 mois -1,1 %, 12 mois -4,0 %, -6 % du plus haut, vol 6 % ; familles trend -0.1, macro -0.1, regime +0.3, value +1.0, carry -1.0, house -1.0 → **negative** (accord 67 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
-- Euro : 1 mois -2,8 %, 12 mois -7,7 %, -10 % du plus haut, vol 6 % ; familles trend -0.8, macro -0.0, regime -0.4, value +0.3, carry -0.8, house -1.0 → **negative** (accord 83 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
-- Swiss franc : 1 mois -3,7 %, 12 mois -8,6 %, -12 % du plus haut, vol 7 % ; familles trend -0.7, macro +0.0, regime -0.2, value -0.3 → **negative** (accord 75 %) ; vues publiées +0.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- Japanese yen : 1 mois -1,1 %, 12 mois -4,0 %, -6 % du plus haut, vol 6 % ; familles trend -0.1, macro -0.2, regime +0.3, value +1.0, carry -1.0, house -1.0 → **negative** (accord 67 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- Euro : 1 mois -2,8 %, 12 mois -7,7 %, -10 % du plus haut, vol 6 % ; familles trend -0.8, macro +0.0, regime -0.4, value +0.3, carry -0.8, house -1.0 → **negative** (accord 67 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- Swiss franc : 1 mois -3,7 %, 12 mois -8,6 %, -12 % du plus haut, vol 7 % ; familles trend -0.7, macro -0.1, regime -0.2, value -0.3 → **negative** (accord 100 %) ; vues publiées +0.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
-- DXY : 125 (+3 sur un mois, z +1.8 ; percentile 5 ans 89 %).
+- DXY : 106 (+3 sur un mois, z +1.5 ; percentile 5 ans 85 %).
 - broad dollar : 125 (+3 sur un mois, z +1.8 ; percentile 5 ans 89 %).
-- EUR/USD : 1.08 (-0.04 sur un mois, z -1.8 ; percentile 5 ans 34 %).
-- USD/JPY : 161 (+3 sur un mois, z +0.5 ; percentile 5 ans 97 %).
-- USD/KRW : 1,349 (+13 sur un mois, z +0.4 ; percentile 5 ans 48 %).
+- EUR/USD : 1.07 (-0.03 sur un mois, z -1.4 ; percentile 5 ans 27 %).
+- USD/JPY : 162 (+3 sur un mois, z +0.6 ; percentile 5 ans 99 %).
+- USD/KRW : 1,352 (+17 sur un mois, z +0.5 ; percentile 5 ans 50 %).
 - US-euro 2Y differential : 1.78 (-0.00 sur un mois, z +0.0 ; percentile 5 ans 46 %).
 - US-Japan 2Y differential : 2.93 (-0.07 sur un mois, z -0.1 ; percentile 5 ans 35 %).
 - EUR futures: leveraged net : -81,580 (-9,904 sur un mois, z -0.4 ; percentile 5 ans 0 %).
@@ -24,5 +24,5 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | UUP | US dollar index (long) | +3.0% | +6.7% | +12.1% | +0.0% | +5.5% | +0.3 | positive | +66.7% | +0.2 | 2 | +8.0% | +8.0% | +9% | +1.43 | +100% | -0.03 | -0.07 | +0.04 |
 | FXY | Japanese yen | -1.1% | -3.5% | -4.0% | -6.1% | +5.7% | -0.3 | negative | +66.7% | -1.0 | 1 | +0.0% | +0.0% | -3% | -0.32 | +2% | -0.07 | -0.12 | -0.14 |
-| FXE | Euro | -2.8% | -6.1% | -7.7% | -10.0% | +5.7% | -0.4 | negative | +83.3% | -1.0 | 1 | +0.0% | +0.0% | -5% | -1.55 | +59% | +0.02 | +0.06 | +0.02 |
-| FXF | Swiss franc | -3.7% | -5.0% | -8.6% | -12.5% | +7.1% | -0.5 | negative | +75.0% | +0.0 | 1 | +0.0% | +0.0% | -5% | -1.67 | +55% | -0.05 | -0.11 | +0.10 |
+| FXE | Euro | -2.8% | -6.1% | -7.7% | -10.0% | +5.7% | -0.4 | negative | +66.7% | -1.0 | 1 | +0.0% | +0.0% | -5% | -1.55 | +59% | +0.02 | +0.06 | +0.02 |
+| FXF | Swiss franc | -3.7% | -5.0% | -8.6% | -12.5% | +7.1% | -0.5 | negative | +100.0% | +0.0 | 1 | +0.0% | +0.0% | -5% | -1.67 | +55% | -0.05 | -0.11 | +0.10 |

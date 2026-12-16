@@ -11,11 +11,11 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 21,4 % | 38,4 % | -17,0 pts | value 54 %, trend 30 % | — |
+| SPY | 20,6 % | 38,4 % | -17,8 pts | value 45 %, trend 25 % | — |
 | VGK | 6,9 % | 9,0 % | -2,1 pts | value 88 % | tendance, macro |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
-| EWJ | 2,1 % | 3,3 % | -1,2 pts | regime 87 %, micro 10 % | macro, portage |
-| EEM | 2,9 % | 4,0 % | -1,1 pts | trend 68 %, micro 26 % | valeur |
+| EWJ | 2,2 % | 3,3 % | -1,1 pts | regime 89 %, micro 11 % | macro, portage |
+| EEM | 3,5 % | 4,0 % | -0,5 pts | trend 68 %, micro 26 % | valeur |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -35,6 +35,10 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 ## Contrôle de consensus
 
 Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte : 80 % ou plus du même côté.** La synthèse dit en une ligne si le desk penche pareil et pourquoi ce n'est pas un biais commun.
+
+## News du desk (24 h, classées par impact)
+
+Aucune news du desk sur 24 h : **classe peu couverte**, le signaler plutôt que d'en chercher.
 
 ## Paris en cours du desk
 

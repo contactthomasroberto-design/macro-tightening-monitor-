@@ -11,14 +11,14 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 21,4 % | 38,4 % | -17,0 pts | value 54 %, trend 30 % | — |
-| AGG | 29,1 % | 40,0 % | -10,9 pts | macro 84 %, value 12 % | tendance |
+| SPY | 20,6 % | 38,4 % | -17,8 pts | value 45 %, trend 25 % | — |
+| AGG | 29,1 % | 40,0 % | -10,9 pts | macro 82 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 70 %, value 29 % | — |
+| SHY | 5,5 % | 0,0 % | +5,5 pts | trend 81 % | — |
 | XLE | 5,4 % | 0,0 % | +5,4 pts | trend 49 %, macro 38 % | valeur |
-| SHY | 4,8 % | 0,0 % | +4,8 pts | trend 84 % | — |
-| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 59 %, macro 26 % | — |
-| VNQ | 3,3 % | 0,0 % | +3,3 pts | trend 87 %, macro 12 % | régime |
+| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 58 %, macro 28 % | — |
+| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 64 %, value 36 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -46,6 +46,17 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 ## Contrôle de consensus
 
 Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte : 80 % ou plus du même côté.** La synthèse dit en une ligne si le desk penche pareil et pourquoi ce n'est pas un biais commun.
+
+## News du desk (24 h, classées par impact)
+
+- +0,89 · Memory chips (Google News) · Server DRAM and SSD prices to rise following HBM… Samsung Electronics and SK hynix poised for 'super boom' in 2026 - 머니투데이 (SK Hynix, Samsung, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMicEFVX3lxTE5sWENQaXprVmFaazY3Q2xGbTVpQzBoMTZjR0NscUV4V3p3Tm1DU1FBZl9qY2ZoSkt4SVRRNHlrQ2N2T2I4cHhlUElLVjQzOTVpd1ZMcGlSSncyb2o3Zk9KMFQ0WTlieVc3YTRUcEZWY3o?oc=5
+- -0,89 · Reuters (via Google News) · Oil prices fall to four-month low as demand worries outweigh shipping threats - Reuters (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5
+- +0,92 · Memory chips (Google News) · Morgan Stanley expects Micron’s AI memory prices to roughly double at contract reset - Crypto Briefing (Micron, Inflation) — https://news.google.com/rss/articles/CBMidkFVX3lxTE9vZUhBSkFYbWYweHdUZHpoS2YySWdXSGtQS1pYSGtodjRvMDgtcDN3b0Mya3NRTGxxRG1lMV9TRlM4WW9rOU5wNDZuSk0tUzUyanpPZVZnVnIxb1BpTVB6cXdTVXNuTDZjRmdXYWRtay1QYlJJalE?oc=5
+- -0,89 · Reuters (via Google News) · Oil prices fall to four-month low as demand worries outweigh threats - Reuters (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5
+- +0,68 · Memory chips (Google News) · Price hike window opens as long-term contracts expire! Morgan Stanley: Micron's HBM selling prices expected to double next year - Moomoo (Micron, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMipwFBVV95cUxOMk9JTU1WbGdjSzlGREVUVVM5QXkwY3FhNG5RVzBMbTYtNWJOMGhNUDVaZ2FMQzhYSW1JeVFROHZnY1hSaEg0cGVzYTFRWUlobm0xTlZsQkZRR25fYXNlSjVRUnhEdnBzMzl4QzgzTXJGUWRMbVNPRHJIUGJCSVIxc2liYVloVzhlN2dwOThyU1F5cE5uQ2thRkktQjRBRG03S0hNelBLMA?oc=5
+- -0,60 · Bloomberg (via Google News) · Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5
+- -0,90 · Memory chips (Google News) · 'You Could Do Worse Than Paying 4 Times Next Year's Earnings,' Says Jim Cramer. Micron Has Jumped 12% in a Week, but Omdia Now Sees DRAM Prices Falling in 2028 - 24/7 Wall St. (Micron, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMiogJBVV95cUxNekZ3ak1xUzRLTm85MHg4VUNTN0N4VFQyb0RyQS16U0FNSENOMm5PNFhGRWNXYXJVZ1c2VVNTRE5fdkg4VjBUX08wUFNOcXNvYmhzc0tKWlZwWU5ob19vYk4wQ0tMTk83d24zTVl3VFFXbGxRUThkbmE5VmM1ZDNydFRNUUVZUnhjMVNkZ1owbTRQQzAyWXgxeTVTbzRmeEJRS0hXTVJDU2NVbld1dHBoaUxJaHZUM2hRODkxNnkzMC12S05LYXNTdnJZOHNGV08zRjBjTVVMR1RUdlc0U3R4WU1oZ3hXczFxMzhyenhEM0lnSzVwTXlrOWUwVGpJcFUyTWFwV0JPZXp5M1pCS1JVM1hUQnEzSVJwaXlkYmJ6X3NCQQ?oc=5
+- -0,96 · Memory chips (Google News) · Memory Stocks Micron, Samsung, and SK Hynix Face Warnings on 2028 Chip Prices and Sales - TipRanks (SK Hynix, Samsung, Micron, Semiconductors, Inflation) — https://news.google.com/rss/articles/CBMitgFBVV95cUxORnFUS2VWSXFmS3JCdDJkYXVuRE8yOFcxei1hQ0pZbzVxVUUwUkJUUC1VOFV2SUUteEdEUG9rTHlPWl82dUFFaVB3ZF9FaTZCYmUyVDNhOC14bjFUc1JrQnVZWHFJOTRiMnFRdU9ORE5pMFc1dWw2TlNjMHlIUGx0c0ZVanFieXNEMDI2Tko2U0VXbXZhamZaNVFWaW1uZlI5bFlnVjFCZXgzVmZnMmx2N0xVWXVidw?oc=5
 
 ## Paris en cours du desk
 
@@ -145,7 +156,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 15/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,78 | 14/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 24,61 | 14/12/2026 | 81 | +0,6 | 9,14 / 82,69 | 2006 |
+| VIX | 24,41 | 16/12/2026 | 81 | +0,5 | 9,14 / 82,69 | 2006 |
+| MOVE | 92,36 | 14/12/2026 | 65 | +0,2 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
