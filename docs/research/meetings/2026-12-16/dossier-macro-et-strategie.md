@@ -113,9 +113,7 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-| Série | Période | Lecture | Dernier | Précédent | Région |
-|---|---|---|---|---|---|
-| St. Louis Fed Financial Stress Index (`STLFSI4`) | 11/12/2026 | sur un an | **-36,4 %** | +7,3 % | US |
+Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -129,7 +127,7 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 | Pente 10 ans - 2 ans | 0,17 | 15/12 | +3 pb | -1 pb | -10 pb |
 | Taux réel 10 ans (TIPS) | 2,78 | 14/12 | -1 pb | -11 pb | -8 pb |
 | Point mort d'inflation 10 ans | 2,07 | 15/12 | -1 pb | -6 pb | -17 pb |
-| Prime de terme 10 ans (ACM) | 0,54 | 14/12 | -2 pb | -14 pb | -14 pb |
+| Prime de terme 10 ans (ACM) | 0,54 | 15/12 | +1 pb | -7 pb | -18 pb |
 | BCE, taux de dépôt | 2,50 | 16/12 | +0 pb | +0 pb | +0 pb |
 | Zone euro AAA 2 ans | 2,92 | 15/12 | -2 pb | -7 pb | -19 pb |
 | Zone euro AAA 10 ans | 3,16 | 15/12 | +0 pb | -7 pb | -26 pb |
@@ -154,12 +152,12 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,91 | 15/12/2026 | 98 | +2,6 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,45 | 15/12/2026 | 27 | -0,6 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,17 | 15/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
-| Prime de terme 10 ans (ACM) | 0,54 | 14/12/2026 | 59 | +0,1 | -1,67 / 3,56 | 2006 |
+| Prime de terme 10 ans (ACM) | 0,54 | 15/12/2026 | 59 | +0,1 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 15/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,78 | 14/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 24,96 | 16/12/2026 | 82 | +0,6 | 9,14 / 82,69 | 2006 |
-| MOVE | 87,96 | 16/12/2026 | 60 | +0,1 | 36,62 / 264,60 | 2006 |
+| VIX | 23,98 | 16/12/2026 | 79 | +0,5 | 9,14 / 82,69 | 2006 |
+| MOVE | 87,14 | 16/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
@@ -171,7 +169,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 
 | Série | Période | Lecture | Dernier | Précédent |
 |---|---|---|---|---|
-| Atlanta Fed GDPNow, latest nowcast for each quarter (external benchmark for the DFM nowcast) | 10/2026 | niveau | **1,51** | 3,27 |
+| Atlanta Fed GDPNow, latest nowcast for each quarter (external benchmark for the DFM nowcast) | 10/2026 | niveau | **1,66** | 3,27 |
 | Weekly Economic Index (Lewis-Mertens-Stock, Dallas Fed via FRED) | 05/12/2026 | niveau | **3,13** | 3,76 |
 | CPI all items SA | 11/2026 | sur un an | **+3,7 %** | +4,1 % |
 | CPI less food and energy SA | 11/2026 | sur un an | **+2,9 %** | +2,9 % |

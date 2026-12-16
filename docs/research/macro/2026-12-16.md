@@ -4,9 +4,7 @@ Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/s
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-| Série | Période | Lecture | Dernier | Précédent | Région |
-|---|---|---|---|---|---|
-| St. Louis Fed Financial Stress Index (`STLFSI4`) | 11/12/2026 | sur un an | **-36,4 %** | +7,3 % | US |
+Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -20,7 +18,7 @@ Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/s
 | Pente 10 ans - 2 ans | 0,17 | 15/12 | +3 pb | -1 pb | -10 pb |
 | Taux réel 10 ans (TIPS) | 2,78 | 14/12 | -1 pb | -11 pb | -8 pb |
 | Point mort d'inflation 10 ans | 2,07 | 15/12 | -1 pb | -6 pb | -17 pb |
-| Prime de terme 10 ans (ACM) | 0,54 | 14/12 | -2 pb | -14 pb | -14 pb |
+| Prime de terme 10 ans (ACM) | 0,54 | 15/12 | +1 pb | -7 pb | -18 pb |
 | BCE, taux de dépôt | 2,50 | 16/12 | +0 pb | +0 pb | +0 pb |
 | Zone euro AAA 2 ans | 2,92 | 15/12 | -2 pb | -7 pb | -19 pb |
 | Zone euro AAA 10 ans | 3,16 | 15/12 | +0 pb | -7 pb | -26 pb |
@@ -34,9 +32,9 @@ Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/s
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 15/12 | +2 pb | +8 pb | +13 pb |
 | Spread haut rendement (OAS) | 3,91 | 15/12 | +6 pb | +31 pb | +57 pb |
-| VIX | 24,96 | 16/12 | -0,44 pt | +4,23 pt | -0,50 pt |
+| VIX | 23,98 | 16/12 | -1,42 pt | +3,25 pt | -1,48 pt |
 | VIX 3 mois | 25,83 | 15/12 | +0,77 pt | +3,01 pt | +5,21 pt |
-| MOVE (volatilité des taux) | 87,96 | 16/12 | -4,64 pt | -0,78 pt | -13,32 pt |
+| MOVE (volatilité des taux) | 87,14 | 16/12 | -5,46 pt | -1,60 pt | -14,14 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -44,11 +42,11 @@ Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/s
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,58 | 16/12 | +0,8 % | +1,8 % | +2,9 % |
-| EUR/USD | 1,07 | 16/12 | -0,6 % | -1,7 % | -2,9 % |
-| USD/JPY | 162,17 | 16/12 | +0,3 % | +0,9 % | +1,7 % |
-| Brent | 84,09 | 16/12 | +1,1 % | -6,3 % | -9,0 % |
-| Or | 3636,70 | 16/12 | -2,7 % | -4,3 % | -5,6 % |
+| Dollar (DXY) | 106,64 | 16/12 | +0,9 % | +1,9 % | +3,0 % |
+| EUR/USD | 1,07 | 16/12 | -0,7 % | -1,8 % | -3,0 % |
+| USD/JPY | 162,24 | 16/12 | +0,3 % | +0,9 % | +1,7 % |
+| Brent | 84,62 | 16/12 | +1,7 % | -5,7 % | -8,5 % |
+| Or | 3639,90 | 16/12 | -2,6 % | -4,3 % | -5,5 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -67,12 +65,12 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,91 | 15/12/2026 | 98 | +2,6 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,45 | 15/12/2026 | 27 | -0,6 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,17 | 15/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
-| Prime de terme 10 ans (ACM) | 0,54 | 14/12/2026 | 59 | +0,1 | -1,67 / 3,56 | 2006 |
+| Prime de terme 10 ans (ACM) | 0,54 | 15/12/2026 | 59 | +0,1 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 15/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,78 | 14/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 24,96 | 16/12/2026 | 82 | +0,6 | 9,14 / 82,69 | 2006 |
-| MOVE | 87,96 | 16/12/2026 | 60 | +0,1 | 36,62 / 264,60 | 2006 |
+| VIX | 23,98 | 16/12/2026 | 79 | +0,5 | 9,14 / 82,69 | 2006 |
+| MOVE | 87,14 | 16/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
@@ -84,7 +82,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 
 | Série | Période | Lecture | Dernier | Précédent |
 |---|---|---|---|---|
-| Atlanta Fed GDPNow, latest nowcast for each quarter (external benchmark for the DFM nowcast) | 10/2026 | niveau | **1,51** | 3,27 |
+| Atlanta Fed GDPNow, latest nowcast for each quarter (external benchmark for the DFM nowcast) | 10/2026 | niveau | **1,66** | 3,27 |
 | Weekly Economic Index (Lewis-Mertens-Stock, Dallas Fed via FRED) | 05/12/2026 | niveau | **3,13** | 3,76 |
 | CPI all items SA | 11/2026 | sur un an | **+3,7 %** | +4,1 % |
 | CPI less food and energy SA | 11/2026 | sur un an | **+2,9 %** | +2,9 % |
@@ -213,16 +211,16 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 |---|---|---|---|---|
 | Obligations d'État | 12 | +0,2 % | +0,8 % | -0,3 % |
 | Crédit | 16 | -0,2 % | -0,1 % | -0,5 % |
-| Stratégies alternatives | 15 | -0,1 % | -1,6 % | -2,6 % |
-| Immobilier | 3 | -1,8 % | -2,7 % | -8,0 % |
-| Devises | 9 | -1,8 % | -2,7 % | -3,7 % |
-| Actions émergentes | 22 | -2,8 % | -4,8 % | -5,4 % |
-| Secteurs US | 17 | -4,0 % | -5,1 % | +7,6 % |
+| Stratégies alternatives | 15 | -0,2 % | -1,6 % | -2,7 % |
+| Immobilier | 3 | -1,8 % | -2,8 % | -8,0 % |
+| Devises | 9 | -1,9 % | -2,8 % | -3,7 % |
+| Actions émergentes | 22 | -2,9 % | -4,8 % | -5,6 % |
+| Secteurs US | 17 | -3,9 % | -5,2 % | +7,4 % |
 | Actions US | 13 | -4,4 % | -5,3 % | +5,8 % |
-| Thématiques | 9 | -5,8 % | -5,4 % | -15,6 % |
-| Matières premières | 18 | -4,4 % | -5,9 % | -6,4 % |
-| Actions monde | 18 | -5,7 % | -6,6 % | +1,7 % |
-| Crypto | 3 | -14,5 % | -34,1 % | -52,6 % |
+| Thématiques | 9 | -5,9 % | -5,5 % | -15,8 % |
+| Matières premières | 18 | -4,1 % | -6,1 % | -6,4 % |
+| Actions monde | 18 | -5,8 % | -6,7 % | +1,6 % |
+| Crypto | 3 | -15,1 % | -34,5 % | -52,9 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

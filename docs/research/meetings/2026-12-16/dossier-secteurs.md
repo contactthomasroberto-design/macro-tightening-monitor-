@@ -37,14 +37,14 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 ## News du desk (24 h, classées par impact)
 
+- -0,88 · CNBC · $200 million worth of Nvidia chips found in stolen tractor-trailers in California (NVIDIA, Semiconductors) — https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html
+- -0,91 · Reuters (via Google News) · Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5
 - +0,65 · CNBC · Samsung ups Texas investment to $133 billion, will build three more chip fabs (Samsung, Semiconductors) — https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html
 - -0,84 · Reuters (via Google News) · Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters (Fed, Rates, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
 - +0,93 · Memory chips (Google News) · Micron’s memory pricing power faces next test as Q1 earnings approach (MU) - Seeking Alpha (Micron) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdUtmQUZfZVdYaVl0Yko3U0hMMTdwZUoyalItaUw4QTMzUnlkb1RwcGxhZ1cta1lqa0g1bXZMTjFSM2JiV3F6aUtZa2JCX1NLRUQ2SkUxaG5DMFJEOVhNekhWQndBYXk3RjNOR1F2Q1h1amJ6aWF1WDhvbmJoNmdXWWMtQW9IbEZKY1hqQ0lHMWVBdUhJeUdWU3BSeWdNaDAxZ3F3d0gyOUpYVnc?oc=5
 - -0,93 · Memory chips (Google News) · Apple Stock Falls Despite Micron Memory Deal - Benzinga (Micron) — https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlFldUp3MTl3OU1UVTktTG9yUTZMMm5iZWJCWWYycEg3RUw1UHphdEhHMGc3MTg0TldoeWJGeU5rSWFLQXRhUlV5eXkzaDcyb3JIOThGaEYzMFVUMUZ1dWpWN1h4RDgyNGNDTzdwWjdSTFpCZE5OeFhqb3phRGh5bFowYVZSY3ZIai1hUDcwd3VzY3NvalVlUFlnYUN4R2ZzNTBKNUN1VGo?oc=5
 - +0,93 · Memory chips (Google News) · Jabil Posts Strong Q1 Results, Joins Micron, Worthington Enterprises And Other Big Stocks Moving Higher O - Benzinga (Micron) — https://news.google.com/rss/articles/CBMihgJBVV95cUxNUUJlcjZrSm83QlYtUjFpZERYRTRhVl9qV2ExNGxPVjlabWFsSVFiZERpUEgzZkxhSzJ6MnY4S3NlOHdKSDFhRW5Ia3FLS1RIcXhtZkxOVzAwSkJadjF2ajdNUHplN0ZndEdYXzdRQk4yTFl5RTNqUXdYZFViOHM1b0NpQmZ3WUxUZU5wWjA0bmJoM1dTZVF6eElaako5T2pIRnFPcWZRTlBfRmxVWi1pcF9INmNMa1kzNUgyeE1qM0gtZXJzRFFZUGZpeDBrTThwVTNjMzhDYmVmb0g3RzQzSTh5WEtmSWJJUkRfcHhZVkNQYVFDSUhDTkFidHpkVUpQaTF1X0ZR?oc=5
 - -0,94 · Memory chips (Google News) · Cheap Micron Stock At $743? After Peaks, It Fell 57% - Trefis (Micron) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWkhUcnN6SmdNLWVXRjVDTTZJdF84UnFMYWNRdjBscTJFeWNMeDFqNUk1b0cyZ2pqNVdLSzl0M1JENVJoTHpYWk1IN0pCRXhvS2xZTE8wRzZraDVtMFhFQ1U3UzRpUEpSZjdIaEpmamtxdTRNLUhwRUpJSFZGb2JnM2NnT0pwWm5aRFVfU0lsaElhQ0dzT3BoLS1adS0wX3dzRUJiQk5TS0ppM2s?oc=5
-- +0,89 · Memory chips (Google News) · SK Hynix climbs 7% as shares rebound from recent pullback (SKHY) - Seeking Alpha (SK Hynix) — https://news.google.com/rss/articles/CBMipAFBVV95cUxPS1hkUnFOZFc5U21aSjllN19tSjhSME5WM24wMWJFcDRrV0pEeHZtTW5QbXYxQXJyVG13UVhlaTI3SEg2LUQ2WkZWWVNHSWhWUkdqeWE2enFDcTJObmc5d1ZrU3NtY2l5Sm92aENzeEhGcHk1Umx5WHBhemNhdXZaaGFRU2Z3aXJhdTFZZGE2VFBoYzROR2hXa0xkX1hDb0lraWFUSw?oc=5
-- +0,93 · Memory chips (Google News) · 'The Market Is Often Wrong,' Says Elon Musk About Memory Makers' Valuations. Micron Just Rose 7% Ahead of Its Earnings Report - 24/7 Wall St. (Micron) — https://news.google.com/rss/articles/CBMi9gFBVV95cUxPal9XbkhtRllaM3ZoS1hzc3BVMVo5bU1fbC1GUmdWVFl4UE5LVzZqYmhpcXl1amtYQkgzNHpUNXNJcXhPcVl4czhGUl9tUTJSemcySDA1Y1lzMVhNZkdNUnVHeWNfSmUySHRXeV9PT29QRmd5eHpDenRyaExyUTlfWmNKWi1BdVhFanE1a2VhNEdKWGZURE5iWmlzSjJXelNWSmZKTm5fcmRpeGhtNWllNkM5c0M1VkRUUTB5U0JJUUlCWi1ZeXhrVXZNemVOMUhYVnhoM1NLXzhfcGlMUkxZck1DX1JUUmRYQVo1QmVNUkNNZEptWkE?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | +0,4 % | -16,2 % | -5,1 % | -1,23 |
-| XOP | Secteurs US | hors univers | +0,0 % | -15,5 % | +22,1 % | -0,87 |
-| CPER | Matières premières | détenu | -0,3 % | -12,7 % | -10,1 % | -1,04 |
-| PPLT | Matières premières | hors univers | -2,7 % | -11,5 % | -38,1 % | -1,12 |
-| COPX | Thématiques | hors univers | -0,5 % | -11,2 % | -18,7 % | -0,97 |
-| SLV | Matières premières | détenu | -2,4 % | -11,2 % | -41,6 % | -1,10 |
-| XLRE | Secteurs US | hors univers | +0,1 % | -1,6 % | +10,5 % | +0,19 |
-| ITA | Secteurs US | univers | -1,8 % | +0,4 % | -1,9 % | -0,03 |
-| SOYB | Matières premières | hors univers | +0,3 % | +0,8 % | +18,9 % | +0,10 |
-| XLC | Secteurs US | hors univers | -0,1 % | +1,0 % | -7,5 % | -0,19 |
-| IBB | Secteurs US | hors univers | +1,1 % | +4,5 % | +29,0 % | +0,83 |
-| UNG | Matières premières | hors univers | +0,9 % | +11,5 % | -10,7 % | +0,23 |
+| KRE | Secteurs US | hors univers | +0,1 % | -16,4 % | -5,3 % | -1,25 |
+| XOP | Secteurs US | hors univers | +0,1 % | -15,4 % | +22,1 % | -0,87 |
+| CPER | Matières premières | détenu | -0,4 % | -12,9 % | -10,2 % | -1,05 |
+| PPLT | Matières premières | hors univers | -3,1 % | -12,0 % | -38,4 % | -1,14 |
+| COPX | Thématiques | hors univers | -0,8 % | -11,5 % | -18,9 % | -0,99 |
+| SLV | Matières premières | détenu | -2,7 % | -11,5 % | -41,7 % | -1,11 |
+| XLRE | Secteurs US | hors univers | +0,2 % | -1,5 % | +10,6 % | +0,21 |
+| ITA | Secteurs US | univers | -1,7 % | +0,5 % | -1,8 % | -0,02 |
+| SOYB | Matières premières | hors univers | -0,1 % | +0,5 % | +18,5 % | +0,05 |
+| XLC | Secteurs US | hors univers | -0,2 % | +0,9 % | -7,6 % | -0,21 |
+| IBB | Secteurs US | hors univers | +1,4 % | +4,9 % | +29,3 % | +0,86 |
+| UNG | Matières premières | hors univers | +0,8 % | +11,4 % | -10,8 % | +0,22 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -160,11 +160,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,58 | 16/12 | +0,8 % | +1,8 % | +2,9 % |
-| EUR/USD | 1,07 | 16/12 | -0,6 % | -1,7 % | -2,9 % |
-| USD/JPY | 162,17 | 16/12 | +0,3 % | +0,9 % | +1,7 % |
-| Brent | 84,09 | 16/12 | +1,1 % | -6,3 % | -9,0 % |
-| Or | 3636,70 | 16/12 | -2,7 % | -4,3 % | -5,6 % |
+| Dollar (DXY) | 106,64 | 16/12 | +0,9 % | +1,9 % | +3,0 % |
+| EUR/USD | 1,07 | 16/12 | -0,7 % | -1,8 % | -3,0 % |
+| USD/JPY | 162,24 | 16/12 | +0,3 % | +0,9 % | +1,7 % |
+| Brent | 84,62 | 16/12 | +1,7 % | -5,7 % | -8,5 % |
+| Or | 3639,90 | 16/12 | -2,6 % | -4,3 % | -5,5 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

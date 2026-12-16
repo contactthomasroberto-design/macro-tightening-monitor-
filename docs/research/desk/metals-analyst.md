@@ -1,14 +1,14 @@
 # Métaux précieux et industriels (calcul GitHub)
 
-*`metals-analyst` — 16/12/2026 17:04 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`metals-analyst` — 16/12/2026 18:24 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Copper (+0.5 pt/an) ; le moins attractif : Silver (-1.7 pt/an). 1 désaccord(s) avec les vues publiées.
 
-- Copper : 1 mois -12,6 %, 12 mois -4,3 %, -24 % du plus haut, vol 26 % ; familles trend -0.1, macro +0.4, regime +0.0, value +0.5 → **positive** (accord 75 %) ; poids +0,3 % (+0,3 % vs 60/40).
-- Gold : 1 mois -5,9 %, 12 mois -16,1 %, -33 % du plus haut, vol 27 % ; familles trend -0.6, macro +0.2, regime -0.3, value -0.5, house +0.5 → **negative** (accord 60 %) ; vues publiées +0.5 (3) ; poids +0,0 % (+0,0 % vs 60/40).
-- Silver : 1 mois -11,2 %, 12 mois -34,8 %, -64 % du plus haut, vol 48 % ; familles trend -0.6, macro +0.3, regime -0.0, value -1.0 → **negative** (accord 75 %) ; poids -3,0 % (-3,0 % vs 60/40).
+- Copper : 1 mois -12,9 %, 12 mois -4,5 %, -24 % du plus haut, vol 26 % ; familles trend -0.1, macro +0.4, regime +0.0, value +0.5 → **positive** (accord 75 %) ; poids +0,3 % (+0,3 % vs 60/40).
+- Gold : 1 mois -6,2 %, 12 mois -16,4 %, -33 % du plus haut, vol 27 % ; familles trend -0.6, macro +0.2, regime -0.3, value -0.5, house +0.5 → **negative** (accord 60 %) ; vues publiées +0.5 (3) ; poids +0,0 % (+0,0 % vs 60/40).
+- Silver : 1 mois -11,4 %, 12 mois -35,0 %, -64 % du plus haut, vol 48 % ; familles trend -0.6, macro +0.3, regime -0.0, value -1.0 → **negative** (accord 75 %) ; poids -3,0 % (-3,0 % vs 60/40).
 - **Marché au sens large**
-- gold future : 3,637 (-216 sur un mois, z -1.2 ; percentile 5 ans 75 %).
+- gold future : 3,640 (-213 sur un mois, z -1.1 ; percentile 5 ans 75 %).
 - US 10Y real yield : 2.78 (-0.08 sur un mois, z -0.6 ; percentile 5 ans 97 %).
 - broad dollar : 125 (+3 sur un mois, z +1.8 ; percentile 5 ans 89 %).
 - Valeur relative candidate : long Copper / short Silver — écart de vues +2.2 pt/an, corrélation 1 an +0.73, ratio à z +1.4 sur un an .
@@ -19,6 +19,6 @@
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| CPER | Copper | -12.6% | -21.7% | -4.3% | -24.0% | +25.7% | +0.5 | positive | +75.0% |  | 0 | +0.3% | +0.3% | +9% | -1.93 | +76% | +0.74 | +0.41 | +0.21 |
-| GLD | Gold | -5.9% | -17.2% | -16.1% | -33.0% | +27.0% | -0.9 | negative | +60.0% | +0.5 | 3 | +0.0% | +0.0% | -11% | -1.34 | +75% | +0.32 | +0.23 | +0.26 |
-| SLV | Silver | -11.2% | -37.2% | -34.8% | -64.3% | +48.0% | -1.7 | negative | +75.0% |  | 0 | -3.0% | -3.0% | -27% | -1.09 | +75% | +0.90 | +0.33 | +0.28 |
+| CPER | Copper | -12.9% | -21.9% | -4.5% | -24.2% | +25.7% | +0.5 | positive | +75.0% |  | 0 | +0.3% | +0.3% | +9% | -1.96 | +76% | +0.74 | +0.41 | +0.21 |
+| GLD | Gold | -6.2% | -17.5% | -16.4% | -33.2% | +27.1% | -0.9 | negative | +60.0% | +0.5 | 3 | +0.0% | +0.0% | -11% | -1.39 | +75% | +0.32 | +0.23 | +0.26 |
+| SLV | Silver | -11.4% | -37.4% | -35.0% | -64.4% | +48.0% | -1.7 | negative | +75.0% |  | 0 | -3.0% | -3.0% | -27% | -1.11 | +75% | +0.90 | +0.33 | +0.28 |

@@ -58,18 +58,18 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| EPOL | Actions émergentes | hors univers | -1,5 % | -12,2 % | +10,0 % | -0,77 |
+| EPOL | Actions émergentes | hors univers | -1,6 % | -12,2 % | +9,9 % | -0,77 |
 | TUR | Actions émergentes | hors univers | -1,7 % | -10,9 % | -15,9 % | -1,32 |
-| EWT | Actions émergentes | détenu | +4,3 % | -10,2 % | +28,3 % | -0,57 |
-| EWW | Actions émergentes | hors univers | -0,5 % | -10,1 % | +0,6 % | -0,70 |
+| EWW | Actions émergentes | hors univers | -0,8 % | -10,3 % | +0,3 % | -0,73 |
+| EWT | Actions émergentes | détenu | +4,4 % | -10,2 % | +28,4 % | -0,57 |
+| EWA | Actions monde | hors univers | -1,8 % | -9,2 % | +0,5 % | -0,94 |
 | EWS | Actions monde | hors univers | +0,1 % | -9,2 % | -0,5 % | -1,34 |
-| EWA | Actions monde | hors univers | -1,8 % | -9,2 % | +0,5 % | -0,93 |
-| ARGT | Actions émergentes | hors univers | -0,1 % | -1,4 % | -23,6 % | -0,81 |
-| EPHE | Actions émergentes | hors univers | -1,2 % | -0,3 % | -12,8 % | -0,60 |
-| ECH | Actions émergentes | hors univers | -0,4 % | -0,0 % | -11,9 % | -0,46 |
-| EWY | Actions émergentes | détenu | +1,2 % | -0,0 % | +40,4 % | +0,00 |
+| ARGT | Actions émergentes | hors univers | -0,7 % | -2,1 % | -24,1 % | -0,85 |
+| EPHE | Actions émergentes | hors univers | -1,2 % | -0,4 % | -12,8 % | -0,61 |
+| ECH | Actions émergentes | hors univers | -0,3 % | +0,1 % | -11,8 % | -0,45 |
+| EWY | Actions émergentes | détenu | +1,3 % | +0,1 % | +40,6 % | +0,01 |
 | INDA | Actions émergentes | détenu | -1,0 % | +2,2 % | -2,5 % | +0,59 |
-| QAT | Actions émergentes | hors univers | -0,2 % | +4,4 % | +1,2 % | +0,75 |
+| QAT | Actions émergentes | hors univers | -0,6 % | +2,8 % | +0,6 % | +0,62 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -191,16 +191,16 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 |---|---|---|---|---|
 | Obligations d'État | 12 | +0,2 % | +0,8 % | -0,3 % |
 | Crédit | 16 | -0,2 % | -0,1 % | -0,5 % |
-| Stratégies alternatives | 15 | -0,1 % | -1,6 % | -2,6 % |
-| Immobilier | 3 | -1,8 % | -2,7 % | -8,0 % |
-| Devises | 9 | -1,8 % | -2,7 % | -3,7 % |
-| Actions émergentes | 22 | -2,8 % | -4,8 % | -5,4 % |
-| Secteurs US | 17 | -4,0 % | -5,1 % | +7,6 % |
+| Stratégies alternatives | 15 | -0,2 % | -1,6 % | -2,7 % |
+| Immobilier | 3 | -1,8 % | -2,8 % | -8,0 % |
+| Devises | 9 | -1,9 % | -2,8 % | -3,7 % |
+| Actions émergentes | 22 | -2,9 % | -4,8 % | -5,6 % |
+| Secteurs US | 17 | -3,9 % | -5,2 % | +7,4 % |
 | Actions US | 13 | -4,4 % | -5,3 % | +5,8 % |
-| Thématiques | 9 | -5,8 % | -5,4 % | -15,6 % |
-| Matières premières | 18 | -4,4 % | -5,9 % | -6,4 % |
-| Actions monde | 18 | -5,7 % | -6,6 % | +1,7 % |
-| Crypto | 3 | -14,5 % | -34,1 % | -52,6 % |
+| Thématiques | 9 | -5,9 % | -5,5 % | -15,8 % |
+| Matières premières | 18 | -4,1 % | -6,1 % | -6,4 % |
+| Actions monde | 18 | -5,8 % | -6,7 % | +1,6 % |
+| Crypto | 3 | -15,1 % | -34,5 % | -52,9 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 
