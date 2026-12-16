@@ -1,4 +1,4 @@
-# Bulletin macro — 15/12/2026
+# Bulletin macro — 16/12/2026
 
 Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/series.yaml : FRED, BCE, BoJ, NY Fed, Yahoo…). Des faits et leurs sources : aucune prévision, aucune opinion. Portefeuille modèle sur papier.
 
@@ -19,12 +19,12 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Taux réel 10 ans (TIPS) | 2,78 | 14/12 | -1 pb | -11 pb | -8 pb |
 | Point mort d'inflation 10 ans | 2,07 | 15/12 | -1 pb | -6 pb | -17 pb |
 | Prime de terme 10 ans (ACM) | 0,54 | 14/12 | -2 pb | -14 pb | -14 pb |
-| BCE, taux de dépôt | 2,50 | 15/12 | +0 pb | +0 pb | +0 pb |
+| BCE, taux de dépôt | 2,50 | 16/12 | +0 pb | +0 pb | +0 pb |
 | Zone euro AAA 2 ans | 2,94 | 14/12 | +2 pb | -7 pb | -13 pb |
 | Zone euro AAA 10 ans | 3,16 | 14/12 | -1 pb | -10 pb | -26 pb |
-| BoJ, taux au jour le jour | 1,23 | 11/12 | -0 pb | +0 pb | -0 pb |
-| JGB 2 ans | 1,79 | 14/12 | -1 pb | -7 pb | -7 pb |
-| JGB 10 ans | 2,59 | 14/12 | +1 pb | -18 pb | -25 pb |
+| BoJ, taux au jour le jour | 1,23 | 14/12 | +0 pb | +0 pb | +0 pb |
+| JGB 2 ans | 1,82 | 15/12 | +3 pb | -2 pb | -6 pb |
+| JGB 10 ans | 2,62 | 15/12 | +3 pb | -10 pb | -28 pb |
 
 ## 3. Crédit (points de base), volatilité et stress (points)
 
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 105,80 | 15/12 | -0,1 % | +1,0 % | +2,3 % |
-| EUR/USD | 1,08 | 15/12 | -0,2 % | -1,0 % | -2,3 % |
-| USD/JPY | 161,77 | 15/12 | +0,2 % | +0,9 % | +1,2 % |
-| Brent | 81,90 | 15/12 | -3,4 % | -9,8 % | -14,5 % |
-| Or | 3724,90 | 15/12 | +1,0 % | -1,9 % | -4,2 % |
+| Dollar (DXY) | 105,97 | 16/12 | +0,0 % | +1,2 % | +2,5 % |
+| EUR/USD | 1,07 | 16/12 | +0,0 % | -1,1 % | -2,3 % |
+| USD/JPY | 161,90 | 16/12 | +0,1 % | +0,7 % | +1,5 % |
+| Brent | 82,50 | 16/12 | -0,8 % | -8,0 % | -10,8 % |
+| Or | 3706,10 | 16/12 | -0,9 % | -2,5 % | -3,8 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -75,7 +75,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
-| États-Unis - Japon 10 ans | 2,27 | 01/12/2026 | 61 | +0,2 | 0,53 / 3,93 | 2006 |
+| États-Unis - Japon 10 ans | 2,24 | 01/12/2026 | 61 | +0,2 | 0,53 / 3,93 | 2006 |
 | Haut rendement - IG (OAS) | 2,84 | 01/12/2026 | 97 | +2,5 | 1,83 / 2,85 | 2023 |
 
 ## 5. Croissance et inflation en un coup d'œil
@@ -103,21 +103,21 @@ Chaque publication mensuelle est comparée à la moyenne de ses 6 variations pr�
 
 | Panier | Aujourd'hui | Il y a 1 mois | Il y a 3 mois | Publications |
 |---|---|---|---|---|
-| Activité, États-Unis | **-0,17** | -0,12 | +0,03 | 28 |
+| Activité, États-Unis | **-0,16** | -0,20 | -0,01 | 27 |
 | Inflation, États-Unis | **+0,16** | +0,62 | -0,55 | 36 |
 | Activité, zone euro | **-0,16** | -0,48 | -0,04 | 3 |
-| Inflation, zone euro | **+0,28** | +0,19 | -0,67 | 18 |
+| Inflation, zone euro | **+0,28** | +0,31 | -0,70 | 18 |
 
 Dernières publications qui font l'indice (variation publiée, tendance, surprise en écarts-types) :
 
 | Panier | Série | Période | Publié | Tendance | Surprise |
 |---|---|---|---|---|---|
-| Activité, États-Unis | Unemployment rate | 11/2026 | -0,10 | -0,03 | +0,4 |
 | Activité, États-Unis | Nonfarm payrolls | 11/2026 | -6,00 | +69,50 | -0,6 |
+| Activité, États-Unis | Unemployment rate | 11/2026 | -0,10 | -0,03 | +0,4 |
 | Activité, États-Unis | Exports of goods and services | 10/2026 | +2,81 | +0,08 | +1,4 |
-| Activité, États-Unis | Dallas Fed Texas manufacturing outlook, current general business activity (replaces the Empire State survey, no longer on FRED) | 11/2026 | -6,60 | +2,62 | -1,1 |
 | Activité, États-Unis | Real personal consumption expenditures | 10/2026 | -0,03 | +0,33 | -1,1 |
 | Activité, États-Unis | Philadelphia Fed manufacturing current activity | 11/2026 | -14,60 | -0,97 | -1,0 |
+| Activité, États-Unis | Dallas Fed Texas manufacturing outlook, current general business activity (replaces the Empire State survey, no longer on FRED) | 11/2026 | -6,60 | +2,62 | -1,1 |
 | Inflation, États-Unis | PPI final demand | 11/2026 | -0,13 | +0,41 | -1,7 |
 | Inflation, États-Unis | CPI energy SA | 11/2026 | -4,56 | +0,78 | -2,5 |
 | Inflation, États-Unis | Cleveland Fed 16% trimmed-mean CPI | 11/2026 | -1,50 | -0,12 | -1,2 |
@@ -210,17 +210,17 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
 | Obligations d'État | 12 | +0,5 % | +0,9 % | -0,1 % |
-| Crédit | 16 | -0,1 % | -0,2 % | -0,4 % |
-| Devises | 9 | -1,0 % | -2,2 % | -3,5 % |
-| Immobilier | 3 | -1,4 % | -2,2 % | -7,1 % |
-| Stratégies alternatives | 15 | -1,2 % | -2,7 % | -2,2 % |
-| Secteurs US | 17 | -4,5 % | -6,1 % | +6,0 % |
-| Actions émergentes | 22 | -4,1 % | -7,7 % | -7,6 % |
-| Matières premières | 18 | -3,5 % | -7,8 % | -5,7 % |
-| Actions US | 13 | -5,0 % | -7,9 % | +4,9 % |
-| Thématiques | 9 | -4,9 % | -8,3 % | -16,6 % |
-| Actions monde | 18 | -5,5 % | -8,4 % | +1,4 % |
-| Crypto | 3 | -4,4 % | -34,1 % | -49,8 % |
+| Crédit | 16 | +0,0 % | -0,2 % | -0,3 % |
+| Immobilier | 3 | -0,4 % | -1,7 % | -6,5 % |
+| Stratégies alternatives | 15 | -0,6 % | -2,1 % | -1,7 % |
+| Devises | 9 | -1,2 % | -2,6 % | -3,4 % |
+| Secteurs US | 17 | -3,7 % | -4,3 % | +6,8 % |
+| Actions émergentes | 22 | -1,8 % | -6,0 % | -4,3 % |
+| Actions monde | 18 | -3,7 % | -6,6 % | +3,5 % |
+| Actions US | 13 | -3,5 % | -6,7 % | +6,7 % |
+| Matières premières | 18 | -3,2 % | -8,2 % | -5,6 % |
+| Thématiques | 9 | -3,5 % | -9,1 % | -16,3 % |
+| Crypto | 3 | -2,4 % | -34,8 % | -48,7 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 
@@ -228,8 +228,6 @@ Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest
 
 | Date | Publication |
 |---|---|
-| Tue 15/12 | Fed (communiqué du FOMC) |
-| Tue 15/12 | Prix à la production (PPI) |
 | Wed 16/12 | Fed (communiqué du FOMC) |
 | Wed 16/12 | Production industrielle |
 | Wed 16/12 | Ventes au détail |
@@ -254,6 +252,7 @@ Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest
 | Sun 27/12 | Fed (communiqué du FOMC) |
 | Mon 28/12 | Fed (communiqué du FOMC) |
 | Tue 29/12 | Fed (communiqué du FOMC) |
+| Wed 30/12 | Fed (communiqué du FOMC) |
 
 ## 8. Prochaines publications estimées (10 jours)
 
@@ -261,6 +260,5 @@ Estimation à partir de la dernière période publiée et du délai habituel de 
 
 | Série | Période attendue | Vers le |
 |---|---|---|
-| Advance retail sales (`RSAFS`) | 11/2026 | 15/12 |
 | Industrial production (`INDPRO`) | 11/2026 | 16/12 |
 | Housing starts (`HOUST`) | 11/2026 | 17/12 |

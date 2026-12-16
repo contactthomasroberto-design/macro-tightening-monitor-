@@ -1,12 +1,12 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "mode": "séance courte",
  "analysts": [
-  "high-yield-credit-analyst",
-  "macro-strategist",
-  "japan-asia-analyst",
-  "financials-analyst",
-  "cta-trend-strategist"
+  "metals-analyst",
+  "us-equity-analyst",
+  "rates-credit-analyst",
+  "energy-commodities-analyst",
+  "volatility-tail-strategist"
  ],
  "always": [
   "chief-investment-officer",

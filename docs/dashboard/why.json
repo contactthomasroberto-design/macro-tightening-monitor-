@@ -1,19 +1,19 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "sentences": [
-  "Les écarts du livre contre le 60/40 sont portés par les familles de signaux suivantes : tendance 46 %, valeur 21 %, macro 17 %, régime 8 %.",
-  "US equities (S&P 500) (SPY) : sous-pondéré de 17,2 pts contre le 60/40 (21,2 % contre 38,4 %). Porté par : valeur 55 %, tendance 30 %, régime 12 %. Les signaux n'expliquent qu'une partie de l'écart ; le reste vient des contraintes et du budget de risque.",
-  "US aggregate bonds (AGG) : sous-pondéré de 10,5 pts contre le 60/40 (29,5 % contre 40,0 %). Aucune famille de signaux ne le porte directement : l'écart vient des contraintes, du budget de risque, de la couverture ou de la diversification entre lignes corrélées.",
+  "Les écarts du livre contre le 60/40 sont portés par les familles de signaux suivantes : tendance 46 %, valeur 20 %, macro 17 %, régime 9 %.",
+  "US equities (S&P 500) (SPY) : sous-pondéré de 17,4 pts contre le 60/40 (21,0 % contre 38,4 %). Porté par : valeur 54 %, tendance 30 %, régime 12 %. Les signaux n'expliquent qu'une partie de l'écart ; le reste vient des contraintes et du budget de risque.",
+  "US aggregate bonds (AGG) : sous-pondéré de 10,9 pts contre le 60/40 (29,1 % contre 40,0 %). Aucune famille de signaux ne le porte directement : l'écart vient des contraintes, du budget de risque, de la couverture ou de la diversification entre lignes corrélées.",
   "US dollar index (long) (UUP) : acheté hors indice de 8,0 pts contre le 60/40 (8,0 % contre 0,0 %). Porté par : tendance 66 %, portage 24 %."
  ],
  "family_shares": {
-  "trend": 0.4582,
-  "value": 0.2052,
-  "macro": 0.1729,
-  "regime": 0.0846,
-  "carry": 0.0377,
-  "micro": 0.0347,
-  "committee": 0.0068
+  "trend": 0.4607,
+  "value": 0.2003,
+  "macro": 0.1731,
+  "regime": 0.0851,
+  "micro": 0.037,
+  "carry": 0.0369,
+  "committee": 0.0069
  },
  "confidence": {
   "trend": 0.3,
@@ -27,7 +27,7 @@
  "committee_weight": 0.05,
  "families_active": 7,
  "families_budget": 7,
- "tested_share": 0.9932,
+ "tested_share": 0.9931,
  "untested": [
   "committee"
  ]

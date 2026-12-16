@@ -1,78 +1,79 @@
-# Ordre du jour du comité — 15/12/2026
+# Ordre du jour du comité — 16/12/2026
 
 **Mode : séance courte.** Calculé par GitHub, sans IA, à partir du desk, des paris en cours et du temps écoulé depuis le dernier passage de chaque analyste (src/macro/agenda.py).
 
-- Siègent : `chief-investment-officer`, `risk-manager`, `high-yield-credit-analyst`, `macro-strategist`, `japan-asia-analyst`, `financials-analyst`, `cta-trend-strategist`
+- Siègent : `chief-investment-officer`, `risk-manager`, `metals-analyst`, `us-equity-analyst`, `rates-credit-analyst`, `energy-commodities-analyst`, `volatility-tail-strategist`
 - Débats : 2 sujets au plus ; revue de stratégie : non (vendredi)
 
 ## Dossier de chaque analyste retenu
 
-### `high-yield-credit-analyst` — score 6.0
+### `metals-analyst` — score 6.0
 
-Note du desk : [docs/research/desk/high-yield-credit-analyst.md](desk/high-yield-credit-analyst.md)
+Note du desk : [docs/research/desk/metals-analyst.md](desk/metals-analyst.md)
+
+- desk : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
+- desk : Gold : corrélation au S&P 500 en rupture (+0.30 sur 3 mois).
+- desk : Silver : corrélation au S&P 500 en rupture (+0.32 sur 3 mois).
+- desk : Copper : mouvement d'un mois à z -2.3.
+- jamais au comité
+
+### `us-equity-analyst` — score 4.3
+
+Note du desk : [docs/research/desk/us-equity-analyst.md](desk/us-equity-analyst.md)
+
+- desk : Mouvement anormal : S&P 500 : 6,893 (-668 sur un mois, z -3.2 ; percentile 5 ans 84 %) ⚠.
+- desk : Mouvement anormal : Nvidia : 124 (-42 sur un mois, z -2.5 ; percentile 5 ans 59 %) ⚠.
+- desk : Mouvement anormal : Microsoft : 428 (-94 sur un mois, z -2.9 ; percentile 5 ans 73 %) ⚠.
+- desk : US equities (S&P 500) : mouvement d'un mois à z -2.5.
+
+### `rates-credit-analyst` — score 4.3
+
+Note du desk : [docs/research/desk/rates-credit-analyst.md](desk/rates-credit-analyst.md)
 
 - desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
+- desk : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - desk : Mouvement anormal : HY OAS : 3.85 (+0.65 sur un mois, z +2.1 ; percentile 5 ans 98 %) ⚠.
-- desk : Mouvement anormal : HY-IG : 2.84 (+0.53 sur un mois, z +2.1 ; percentile 5 ans 98 %) ⚠.
-- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.30 sur 3 mois).
-- jamais au comité
+- desk : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.33 sur 3 mois).
 
-### `macro-strategist` — score 5.0
+### `energy-commodities-analyst` — score 4.3
 
-Note du desk : [docs/research/desk/macro-strategist.md](desk/macro-strategist.md)
+Note du desk : [docs/research/desk/energy-commodities-analyst.md](desk/energy-commodities-analyst.md)
 
-- desk : [Equities] S&P 500 : 6,893 (-668 sur un mois, z -3.2 ; percentile 5 ans 84 %) ⚠.
-- desk : [Rates] Japan 10Y : 2.59 (-0.31 sur un mois, z -2.9 ; percentile 5 ans 88 %) ⚠.
-- desk : [Credit] US HY OAS : 3.85 (+0.65 sur un mois, z +2.1 ; percentile 5 ans 98 %) ⚠.
-- jamais au comité
+- desk : Brent crude oil : nos signaux (positive) contredisent les vues publiées (-0.5) — à débattre.
+- desk : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
+- desk : Gold : corrélation au S&P 500 en rupture (+0.30 sur 3 mois).
+- desk : Copper : mouvement d'un mois à z -2.3.
 
-### `japan-asia-analyst` — score 5.0
+### `volatility-tail-strategist` — score 4.3
 
-Note du desk : [docs/research/desk/japan-asia-analyst.md](desk/japan-asia-analyst.md)
+Note du desk : [docs/research/desk/volatility-tail-strategist.md](desk/volatility-tail-strategist.md)
 
-- desk : Mouvement anormal : JGB 10Y : 2.59 (-0.31 sur un mois, z -2.9 ; percentile 5 ans 88 %) ⚠.
-- desk : Japanese equities : mouvement d'un mois à z -2.0.
-- desk : Taiwanese equities : mouvement d'un mois à z -3.7.
-- jamais au comité
-
-### `financials-analyst` — score 5.0
-
-Note du desk : [docs/research/desk/financials-analyst.md](desk/financials-analyst.md)
-
-- desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
-- desk : US financials sector : mouvement d'un mois à z -2.8.
-- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.30 sur 3 mois).
-- jamais au comité
-
-### `cta-trend-strategist` — score 4.0
-
-Note du desk : [docs/research/desk/cta-trend-strategist.md](desk/cta-trend-strategist.md)
-
-- desk : Managed futures (Simplify, CTA) : mouvement d'un mois à z -2.3.
-- desk : Retournements de tendance sur 4 semaines : European equities, US Treasuries 20y+, US Treasuries 7-10y.
-- jamais au comité
+- desk : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
+- desk : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +3.4.
+- desk : Tail-risk ETF (Treasuries + puts) : mouvement d'un mois à z +2.2.
+- desk : Gold : corrélation au S&P 500 en rupture (+0.30 sur 3 mois).
 
 ## Classement complet
 
 | Analyste | Points du desk | Paris à échéance | Jours sans comité | Score |
 |---|---|---|---|---|
-| `high-yield-credit-analyst` | 4 | 0 | 14 | 6.0 |
-| `macro-strategist` | 3 | 0 | 14 | 5.0 |
-| `japan-asia-analyst` | 3 | 0 | 14 | 5.0 |
-| `financials-analyst` | 3 | 0 | 14 | 5.0 |
-| `us-equity-analyst` | 10 | 0 | 1 | 4.1 |
-| `rates-credit-analyst` | 7 | 0 | 1 | 4.1 |
-| `energy-commodities-analyst` | 4 | 0 | 1 | 4.1 |
-| `europe-analyst` | 2 | 0 | 14 | 4.0 |
-| `emerging-markets-analyst` | 2 | 0 | 14 | 4.0 |
-| `oil-gas-analyst` | 2 | 0 | 14 | 4.0 |
-| `metals-analyst` | 2 | 0 | 14 | 4.0 |
-| `defense-industrials-analyst` | 2 | 0 | 14 | 4.0 |
-| `cta-trend-strategist` | 2 | 0 | 14 | 4.0 |
-| `multi-strategy-analyst` | 2 | 0 | 14 | 4.0 |
-| `semis-tech-analyst` | 3 | 0 | 1 | 3.1 |
-| `volatility-tail-strategist` | 3 | 0 | 1 | 3.1 |
+| `metals-analyst` | 4 | 0 | 14 | 6.0 |
+| `us-equity-analyst` | 7 | 0 | 2 | 4.3 |
+| `rates-credit-analyst` | 7 | 0 | 2 | 4.3 |
+| `energy-commodities-analyst` | 4 | 0 | 2 | 4.3 |
+| `volatility-tail-strategist` | 4 | 0 | 2 | 4.3 |
+| `high-yield-credit-analyst` | 4 | 0 | 1 | 4.1 |
+| `semis-tech-analyst` | 3 | 0 | 2 | 3.3 |
+| `macro-strategist` | 3 | 0 | 1 | 3.1 |
+| `financials-analyst` | 3 | 0 | 1 | 3.1 |
 | `us-economist` | 1 | 0 | 14 | 3.0 |
+| `europe-analyst` | 1 | 0 | 14 | 3.0 |
+| `emerging-markets-analyst` | 1 | 0 | 14 | 3.0 |
+| `oil-gas-analyst` | 1 | 0 | 14 | 3.0 |
+| `defense-industrials-analyst` | 1 | 0 | 14 | 3.0 |
 | `em-debt-analyst` | 1 | 0 | 14 | 3.0 |
+| `multi-strategy-analyst` | 1 | 0 | 14 | 3.0 |
+| `japan-asia-analyst` | 2 | 0 | 1 | 2.1 |
 | `central-bank-watcher` | 0 | 0 | 14 | 2.0 |
 | `fx-strategist` | 0 | 0 | 14 | 2.0 |
+| `cta-trend-strategist` | 1 | 0 | 1 | 1.1 |
