@@ -609,3 +609,36 @@ def test_asset_returns_day_and_ytd():
     assert out.loc["B", "d1"] == pytest.approx(0.1)
     assert np.isnan(out.loc["B", "ytd"])  # started this year: no YTD
     assert "MISSING" not in out.index
+
+
+def test_committee_stance_is_measured_against_the_naive_forecast():
+    """H64 (portfolio 0.4.2): a bet on a fall that history makes unlikely is a bearish view even below 0.5."""
+    idx = pd.date_range("2015-01-02", periods=600, freq="W-FRI")
+    rng = np.random.default_rng(3)
+    px = pd.DataFrame({"VIXM": 100 * np.exp(np.cumsum(rng.normal(0, 0.03, 600)))}, index=idx)
+    t0 = idx[-20]
+    dec = pd.DataFrame(
+        [
+            dict(
+                agent="chief-investment-officer",
+                target="VIXM",
+                metric="return",
+                direction="below",
+                threshold=-0.05,
+                probability=0.38,
+                date=t0,
+                horizon=t0 + pd.Timedelta(days=35),
+                status="open",
+                outcome=np.nan,
+            ),
+        ]
+    )
+    from macro import forecast_check as fc
+
+    naive = fc.naive_probability(px["VIXM"], t0, t0 + pd.Timedelta(days=35), "return", "below", -0.05)
+    assert naive is not None and naive < 0.38
+    s = pf.committee_scores(dec, t0 + pd.Timedelta(days=7), ["VIXM"], prices=px)
+    # the old reading, -(2 x 0.38 - 1) = +0.24, was bullish; the committee is bearish beyond history
+    assert s["VIXM"] == pytest.approx(-2 * (0.38 - naive)) and s["VIXM"] < 0
+    # without prices, a bet with a non-zero threshold has no baseline and is left out
+    assert pf.committee_scores(dec, t0 + pd.Timedelta(days=7), ["VIXM"]).empty

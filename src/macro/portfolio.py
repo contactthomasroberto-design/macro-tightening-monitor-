@@ -536,15 +536,29 @@ def house_scores(views: list[dict], t, assets: list[str], max_age_days: int = 18
 
 
 def committee_scores(
-    decisions: pd.DataFrame, t, assets: list[str], agent: str = "chief-investment-officer"
+    decisions: pd.DataFrame,
+    t,
+    assets: list[str],
+    agent: str = "chief-investment-officer",
+    prices: pd.DataFrame | None = None,
+    cache: dict | None = None,
 ) -> pd.Series:
-    """The investment committee's final views as stances (H52). A decision of the CIO on a universe
-    instrument's return counts from its date until its horizon: stance = direction x (2p - 1), so a 70%
-    "above" is +0.4 and a 70% "below" is -0.4; several live decisions on one asset are averaged. Only the
-    CIO's decisions count (the committee's arbitration), not individual analysts' bets."""
+    """The investment committee's final views as stances (H52, corrected by H64 in portfolio 0.4.2).
+
+    A decision of the CIO on a universe instrument's return counts from its date until its horizon. Its
+    stance is what the committee thinks beyond history: direction x 2 x (p - naive), where naive is the
+    historical frequency of the same event at the decision date (forecast_check.naive_probability, on
+    `prices`, point in time). "VIXM below -5% at 0.38" against a naive 0.29 is a negative VIXM view
+    (+0.09 on a fall), not a positive one as the former direction x (2p - 1) read it. Without a usable
+    price history, a bet on the sign (threshold 0) falls back to a naive 0.5; any other bet is left out
+    (its baseline is unknown). Several live decisions on one asset are averaged, clipped to [-1, 1].
+    Only the CIO's decisions count (the committee's arbitration), not individual analysts' bets."""
+    from macro import forecast_check as fc  # local: forecast_check is a reporting module
+
     if decisions is None or decisions.empty:
         return pd.Series(dtype=float)
     t = pd.Timestamp(t)
+    cache = {} if cache is None else cache
     d = decisions[(decisions["agent"] == agent) & (decisions["metric"] == "return")]
     acc: dict[str, list[float]] = {}
     for _, r in d.iterrows():
@@ -552,8 +566,18 @@ def committee_scores(
         start, end = pd.Timestamp(r["date"]), pd.Timestamp(r["horizon"])
         if a not in assets or not (start <= t < end):
             continue
+        thr = float(r["threshold"]) if "threshold" in r and pd.notna(r["threshold"]) else 0.0
+        key = (a, start, end, str(r["direction"]), thr)
+        if key not in cache:
+            s = prices[a] if prices is not None and a in prices else None
+            cache[key] = fc.naive_probability(s, start, end, "return", str(r["direction"]), thr)
+        naive = cache[key]
+        if naive is None:
+            if thr != 0.0:
+                continue
+            naive = 0.5
         sign = 1.0 if r["direction"] == "above" else -1.0
-        acc.setdefault(a, []).append(sign * (2 * float(r["probability"]) - 1))
+        acc.setdefault(a, []).append(sign * 2 * (float(r["probability"]) - naive))
     return pd.Series({a: float(np.clip(np.mean(x), -1, 1)) for a, x in acc.items()}, dtype=float)
 
 
@@ -1037,7 +1061,17 @@ def views_at(inp: Inputs, t, assets: list[str], cfg: dict) -> dict[str, pd.Serie
     if semis:
         v["micro"] = micro_scores(r, semis, inp.fundamentals, t)
     v["house"] = house_scores(inp.house, t, assets)
-    v["committee"] = committee_scores(inp.committee, t, assets)
+    if (
+        not inp.committee.empty and "committee_px" not in inp.cache
+    ):  # price levels for the naive baseline (H64)
+        inp.cache["committee_px"] = (1 + inp.r.fillna(0)).cumprod()
+    v["committee"] = committee_scores(
+        inp.committee,
+        t,
+        assets,
+        prices=inp.cache.get("committee_px"),
+        cache=inp.cache.setdefault("committee_naive", {}),
+    )
     v["news"] = news_scores(inp.tone, t, assets, cfg)
     v["valuation"] = valuation_scores(r)
     v["positioning"] = positioning_scores(inp.positioning, t, assets)
