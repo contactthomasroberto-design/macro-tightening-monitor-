@@ -13,12 +13,12 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 |---|---|---|---|---|---|
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 70 %, value 29 % | — |
 | XLE | 5,4 % | 0,0 % | +5,4 pts | trend 49 %, macro 38 % | valeur |
-| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 58 %, macro 28 % | — |
+| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 59 %, macro 26 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 64 %, value 36 % | — |
-| MU | 2,6 % | 0,0 % | +2,6 pts | trend 50 %, micro 25 % | — |
+| MU | 2,7 % | 0,0 % | +2,7 pts | trend 51 %, micro 25 % | — |
 | NVDA | -2,4 % | 0,0 % | -2,4 pts | trend 70 %, micro 24 % | — |
-| SAMSUNG | 1,6 % | 0,0 % | +1,6 pts | trend 59 %, micro 15 % | — |
-| HYNIX | 1,5 % | 0,0 % | +1,5 pts | trend 70 %, micro 15 % | — |
+| SAMSUNG | 1,6 % | 0,0 % | +1,6 pts | trend 61 %, micro 16 % | — |
+| HYNIX | 1,5 % | 0,0 % | +1,5 pts | trend 71 %, micro 16 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -149,11 +149,10 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,03 | 16/12 | +0,1 % | +1,2 % | +2,5 % |
-| EUR/USD | 1,07 | 16/12 | +0,0 % | -1,1 % | -2,3 % |
-| USD/JPY | 162,04 | 16/12 | +0,2 % | +0,8 % | +1,6 % |
-| Brent | 82,31 | 16/12 | -1,0 % | -8,2 % | -11,0 % |
-| Or | 3702,30 | 16/12 | -1,0 % | -2,6 % | -3,9 % |
+| Dollar (DXY) | 125,16 | 11/12 | -0,0 % | +0,5 % | +2,5 % |
+| EUR/USD | 1,08 | 11/12 | -0,1 % | -0,5 % | -3,3 % |
+| USD/JPY | 161,33 | 11/12 | -0,1 % | +0,5 % | +1,6 % |
+| Brent | 101,36 | 08/12 | +6,5 % | +3,1 % | +11,3 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

@@ -1,39 +1,39 @@
-# Desk GitHub — 16/12/2026 07:20 UTC
+# Desk GitHub — 16/12/2026 08:00 UTC
 
 Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des familles de signaux sur tout l'univers, scans de tous les marchés suivis. Le comité du soir les débat.
 
 | Membre | Note | En bref |
 |---|---|---|
-| `macro-strategist` | [Régime macro mondial et facteurs (calcul GitHub)](macro-strategist.md) | Régime growth up, inflation up ; recession -0.55, inflation +0.68, stress -0.13 |
+| `macro-strategist` | [Régime macro mondial et facteurs (calcul GitHub)](macro-strategist.md) | Régime growth up, inflation up ; recession -0.55, inflation +0.68, stress +0.03 |
 | `us-economist` | [Activité, emploi et inflation US (calcul GitHub)](us-economist.md) | Nowcast du PIB (2026Q4) : 2.7 % annualisé (68 % : 0.8 à 4.7). |
 | `central-bank-watcher` | [Banques centrales : prix de marché vs taux (calcul GitHub)](central-bank-watcher.md) | Fed funds effectif : 4.14 %. |
-| `quant-researcher` | [Robustesse du modèle et tests pré-enregistrés (calcul GitHub)](quant-researcher.md) | Deflated Sharpe 0.03 sur 10 configurations (< 0,95 : pas de preuve d'alpha au-delà de la chance). |
-| `signals-researcher` | [Contribution et cohérence des familles de signaux (calcul GitHub)](signals-researcher.md) | Poids de chaque famille dans les rendements attendus (somme des /contributions/, pt/an) : trend 33.8, macro 8.9, regime 6.2, value 6.2, carry 2.3, micro 0.9, committee 0.1, house 0.0, news 0.0. |
+| `quant-researcher` | [Robustesse du modèle et tests pré-enregistrés (calcul GitHub)](quant-researcher.md) | Deflated Sharpe 0.02 sur 10 configurations (< 0,95 : pas de preuve d'alpha au-delà de la chance). |
+| `signals-researcher` | [Contribution et cohérence des familles de signaux (calcul GitHub)](signals-researcher.md) | Poids de chaque famille dans les rendements attendus (somme des /contributions/, pt/an) : trend 34.5, macro 7.7, value 6.1, regime 6.0, carry 2.3, micro 0.9, committee 0.1, house 0.0, news 0.0. |
 | `portfolio-construction-quant` | [Construction : contraintes, brut, rotation (calcul GitHub)](portfolio-construction-quant.md) | Statut de l'optimiseur : optimal. Brut +111 % (plafond +160 %), actions nettes +53 %, 24 lignes, 2 shorts. |
-| `risk-manager` | [Risque du livre (calcul GitHub)](risk-manager.md) | Volatilité ex ante +8,0 % (60/40 +9,0 %), tracking error +4,7 %. |
-| `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-13,8 %) ; 0 hors limite. |
+| `risk-manager` | [Risque du livre (calcul GitHub)](risk-manager.md) | Volatilité ex ante +8,1 % (60/40 +9,0 %), tracking error +4,7 %. |
+| `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-14,0 %) ; 0 hors limite. |
 | `execution-trading-analyst` | [Ordres et coûts (calcul GitHub)](execution-trading-analyst.md) | 60 ordres papier, rotation +6,3 % ; coût estimé 0.00 % de la VL (0 pb). |
 | `data-quality-engineer` | [Fraîcheur et anomalies des données (calcul GitHub)](data-quality-engineer.md) | Dernière date de prix : 16/12/2026 ; instruments en retard de plus de 3 jours : aucun. |
-| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 702 titres notés (FinBERT) sur 3 jours. |
-| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 2438 publications relevées sur 3 jours, 48 institutions. |
+| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 714 titres notés (FinBERT) sur 3 jours. |
+| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 2453 publications relevées sur 3 jours, 48 institutions. |
 | `us-equity-analyst` | [Actions US : indices, styles, secteurs (calcul GitHub)](us-equity-analyst.md) | Préféré : US energy sector (+2.6 pt/an) ; le moins attractif : US aerospace and defence (+0.2 pt/an). |
-| `europe-analyst` | [Europe : actions, euro, franc, obligations (calcul GitHub)](europe-analyst.md) | Préféré : European equities (+0.3 pt/an) ; le moins attractif : Swiss franc (-0.5 pt/an). 1 désaccord(s) avec les vues publiées. |
-| `japan-asia-analyst` | [Japon et Asie développée (calcul GitHub)](japan-asia-analyst.md) | Préféré : Korean equities (+2.4 pt/an) ; le moins attractif : Japanese yen (-0.3 pt/an). |
-| `emerging-markets-analyst` | [Émergents : actions et dette (calcul GitHub)](emerging-markets-analyst.md) | Préféré : Emerging-market equities (broad) (+0.8 pt/an) ; le moins attractif : Chinese equities (-0.4 pt/an). |
-| `semis-tech-analyst` | [Semi-conducteurs : noms et cycle (calcul GitHub)](semis-tech-analyst.md) | Préféré : Micron Technology (+6.4 pt/an) ; le moins attractif : NVIDIA (-0.2 pt/an). |
+| `europe-analyst` | [Europe : actions, euro, franc, obligations (calcul GitHub)](europe-analyst.md) | Préféré : European equities (+0.2 pt/an) ; le moins attractif : Swiss franc (-0.5 pt/an). 1 désaccord(s) avec les vues publiées. |
+| `japan-asia-analyst` | [Japon et Asie développée (calcul GitHub)](japan-asia-analyst.md) | Préféré : Korean equities (+2.3 pt/an) ; le moins attractif : Japanese yen (-0.3 pt/an). |
+| `emerging-markets-analyst` | [Émergents : actions et dette (calcul GitHub)](emerging-markets-analyst.md) | Préféré : Emerging-market equities (broad) (+0.8 pt/an) ; le moins attractif : Chinese equities (-0.5 pt/an). |
+| `semis-tech-analyst` | [Semi-conducteurs : noms et cycle (calcul GitHub)](semis-tech-analyst.md) | Préféré : Micron Technology (+6.1 pt/an) ; le moins attractif : NVIDIA (-0.3 pt/an). |
 | `energy-commodities-analyst` | [Énergie et matières premières (calcul GitHub)](energy-commodities-analyst.md) | Préféré : Brent crude oil (+3.7 pt/an) ; le moins attractif : Gold (-0.9 pt/an). 2 désaccord(s) avec les vues publiées. |
 | `oil-gas-analyst` | [Pétrole et gaz (calcul GitHub)](oil-gas-analyst.md) | Préféré : Brent crude oil (+3.7 pt/an) ; le moins attractif : US energy sector (+2.6 pt/an). 1 désaccord(s) avec les vues publiées. |
-| `metals-analyst` | [Métaux précieux et industriels (calcul GitHub)](metals-analyst.md) | Préféré : Copper (+0.6 pt/an) ; le moins attractif : Silver (-1.7 pt/an). 1 désaccord(s) avec les vues publiées. |
+| `metals-analyst` | [Métaux précieux et industriels (calcul GitHub)](metals-analyst.md) | Préféré : Copper (+0.5 pt/an) ; le moins attractif : Silver (-1.6 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `financials-analyst` | [Financières et immobilier (calcul GitHub)](financials-analyst.md) | Préféré : US real estate (REITs) (+0.8 pt/an) ; le moins attractif : US investment-grade credit (-0.0 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `defense-industrials-analyst` | [Défense et infrastructures (calcul GitHub)](defense-industrials-analyst.md) | Préféré : Global infrastructure (+0.6 pt/an) ; le moins attractif : US aerospace and defence (+0.2 pt/an). |
-| `rates-credit-analyst` | [Taux et crédit (calcul GitHub)](rates-credit-analyst.md) | Préféré : US high yield (+0.2 pt/an) ; le moins attractif : International government bonds (unhedged) (-0.4 pt/an). 2 désaccord(s) avec les vues publiées. |
-| `high-yield-credit-analyst` | [Haut rendement (calcul GitHub)](high-yield-credit-analyst.md) | Préféré : US high yield (+0.2 pt/an) ; le moins attractif : US investment-grade credit (-0.0 pt/an). 1 désaccord(s) avec les vues publiées. |
+| `rates-credit-analyst` | [Taux et crédit (calcul GitHub)](rates-credit-analyst.md) | Préféré : US high yield (+0.1 pt/an) ; le moins attractif : International government bonds (unhedged) (-0.4 pt/an). 2 désaccord(s) avec les vues publiées. |
+| `high-yield-credit-analyst` | [Haut rendement (calcul GitHub)](high-yield-credit-analyst.md) | Préféré : US high yield (+0.1 pt/an) ; le moins attractif : US investment-grade credit (-0.0 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `em-debt-analyst` | [Dette émergente (calcul GitHub)](em-debt-analyst.md) | Préféré : EM sovereign debt (USD) (+0.0 pt/an) ; le moins attractif : EM local-currency debt (-0.2 pt/an). |
 | `fx-strategist` | [Changes (calcul GitHub)](fx-strategist.md) | Préféré : US dollar index (long) (+0.3 pt/an) ; le moins attractif : Swiss franc (-0.5 pt/an). |
 | `cta-trend-strategist` | [Global trend et managed futures (calcul GitHub)](cta-trend-strategist.md) | Préféré : Managed futures (Simplify, CTA) (+0.7 pt/an) ; le moins attractif : Managed futures (WisdomTree, WTMF) (+0.5 pt/an). |
-| `volatility-tail-strategist` | [Volatilité, couverture et protection en baisse (calcul GitHub)](volatility-tail-strategist.md) | Préféré : Downturn protection (in-house crisis offset) (-0.2 pt/an) ; le moins attractif : Long volatility (mid-term VIX futures, VIXM) (-1.2 pt/an). 1 désaccord(s) avec les vues publiées. |
+| `volatility-tail-strategist` | [Volatilité, couverture et protection en baisse (calcul GitHub)](volatility-tail-strategist.md) | Préféré : Downturn protection (in-house crisis offset) (-0.1 pt/an) ; le moins attractif : Long volatility (mid-term VIX futures, VIXM) (-1.1 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `multi-strategy-analyst` | [Stratégies de hedge funds (multi-stratégie, arbitrage, risk parity) (calcul GitHub)](multi-strategy-analyst.md) | Préféré : Global trend (in-house CTA) (+0.5 pt/an) ; le moins attractif : Anti-beta market neutral (BTAL) (-0.6 pt/an). |
-| `macro-strategist` | [Tour d'horizon cross-asset : tous les marchés suivis (calcul GitHub)](macro-strategist-2.md) | 23 marchés ; 3 mouvement(s) d'un mois au-delà de 2 écarts-types. |
+| `macro-strategist` | [Tour d'horizon cross-asset : tous les marchés suivis (calcul GitHub)](macro-strategist-2.md) | 21 marchés ; 3 mouvement(s) d'un mois au-delà de 2 écarts-types. |
 | `chief-investment-officer` | [Synthèse du desk GitHub (calcul GitHub)](chief-investment-officer.md) | 50 point(s) à arbitrer au comité de ce soir. |
 
 ## Points à débattre (50)

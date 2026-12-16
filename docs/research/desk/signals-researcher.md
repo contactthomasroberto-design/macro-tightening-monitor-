@@ -1,12 +1,12 @@
 # Contribution et cohérence des familles de signaux (calcul GitHub)
 
-*`signals-researcher` — 16/12/2026 07:20 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`signals-researcher` — 16/12/2026 08:00 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
-**En bref** : Poids de chaque famille dans les rendements attendus (somme des |contributions|, pt/an) : trend 33.8, macro 8.9, regime 6.2, value 6.2, carry 2.3, micro 0.9, committee 0.1, house 0.0, news 0.0.
+**En bref** : Poids de chaque famille dans les rendements attendus (somme des |contributions|, pt/an) : trend 34.5, macro 7.7, value 6.1, regime 6.0, carry 2.3, micro 0.9, committee 0.1, house 0.0, news 0.0.
 
-- Poids de chaque famille dans les rendements attendus (somme des |contributions|, pt/an) : trend 33.8, macro 8.9, regime 6.2, value 6.2, carry 2.3, micro 0.9, committee 0.1, house 0.0, news 0.0.
+- Poids de chaque famille dans les rendements attendus (somme des |contributions|, pt/an) : trend 34.5, macro 7.7, value 6.1, regime 6.0, carry 2.3, micro 0.9, committee 0.1, house 0.0, news 0.0.
 - trend : 60 instruments notés, moyenne +0.18, top BIL +1.00, bas MCHI -0.84.
-- macro : 59 instruments notés, moyenne +0.10, top BNO +0.56, bas TLT -0.61.
+- macro : 59 instruments notés, moyenne +0.09, top BNO +0.56, bas TLT -0.61.
 - regime : 60 instruments notés, moyenne +0.11, top MU +0.60, bas TREND -0.50.
 - value : 29 instruments notés, moyenne +0.00, top DBC +1.00, bas EWZ -1.00.
 - carry : 10 instruments notés, moyenne +0.18, top TIP +0.83, bas FXY -0.96.

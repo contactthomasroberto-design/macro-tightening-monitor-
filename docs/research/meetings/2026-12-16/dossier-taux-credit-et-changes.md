@@ -13,7 +13,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 |---|---|---|---|---|---|
 | AGG | 29,1 % | 40,0 % | -10,9 pts | macro 84 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
-| SHY | 5,4 % | 0,0 % | +5,4 pts | trend 84 % | — |
+| SHY | 4,8 % | 0,0 % | +4,8 pts | trend 84 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -33,7 +33,7 @@ Dernière séance (2026-12-15) : 12 paris, 10 défensifs, 2 offensifs. **Alerte 
 
 ## Paris en cours du desk
 
-- `fx-strategist` · échéance 2027-01-15 · p=0.65 · contre · naïve 0.69 · USD/JPY reste sous 162 mi-janvier (BoJ et risque d'intervention).
+- `fx-strategist` · échéance 2027-01-15 · p=0.65 · du bon côté · naïve 0.72 · USD/JPY reste sous 162 mi-janvier (BoJ et risque d'intervention).
 - `rates-credit-analyst` · échéance 2027-01-15 · p=0.58 · contre · naïve 0.36 · SHY gagne plus de 0,25 % d'ici le 15/01. Invalidation : DGS2 au-dessus de 5,05 %.
 - `rates-credit-analyst` · échéance 2027-01-22 · p=0.43 · contre · naïve 0.40 · LQD finit négatif (rendement total) au 22/01 (probabilité finale après débat). Invalidation : OAS IG sous 0,90 ou 10 ans sous 4,70 %.
 
@@ -144,7 +144,6 @@ _(date, erreur, leçon)_
 | Spread haut rendement (OAS) | 3,85 | 14/12 | +5 pb | +22 pb | +62 pb |
 | VIX | 24,61 | 14/12 | +1,36 pt | +1,35 pt | +5,31 pt |
 | VIX 3 mois | 25,06 | 14/12 | +0,84 pt | +1,26 pt | +5,00 pt |
-| MOVE (volatilité des taux) | 92,36 | 14/12 | +4,77 pt | -1,89 pt | -6,07 pt |
 | Conditions financières (Chicago Fed) | -0,42 | 04/12 | +0,00 pt | +0,03 pt | +0,10 pt |
 | Stress financier (St. Louis Fed) | -0,45 | 04/12 | -0,31 pt | +0,07 pt | +0,43 pt |
 
@@ -152,11 +151,10 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,03 | 16/12 | +0,1 % | +1,2 % | +2,5 % |
-| EUR/USD | 1,07 | 16/12 | +0,0 % | -1,1 % | -2,3 % |
-| USD/JPY | 162,04 | 16/12 | +0,2 % | +0,8 % | +1,6 % |
-| Brent | 82,31 | 16/12 | -1,0 % | -8,2 % | -11,0 % |
-| Or | 3702,30 | 16/12 | -1,0 % | -2,6 % | -3,9 % |
+| Dollar (DXY) | 125,16 | 11/12 | -0,0 % | +0,5 % | +2,5 % |
+| EUR/USD | 1,08 | 11/12 | -0,1 % | -0,5 % | -3,3 % |
+| USD/JPY | 161,33 | 11/12 | -0,1 % | +0,5 % | +1,6 % |
+| Brent | 101,36 | 08/12 | +6,5 % | +3,1 % | +11,3 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -180,7 +178,6 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Taux réel 10 ans | 2,78 | 14/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
 | VIX | 24,61 | 14/12/2026 | 81 | +0,6 | 9,14 / 82,69 | 2006 |
-| MOVE | 92,36 | 14/12/2026 | 65 | +0,2 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
