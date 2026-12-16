@@ -1,6 +1,6 @@
 # Europe : actions, euro, franc, obligations (calcul GitHub)
 
-*`europe-analyst` — 16/12/2026 21:53 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`europe-analyst` — 16/12/2026 22:27 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : European equities (+0.3 pt/an) ; le moins attractif : Swiss franc (-0.5 pt/an). 1 désaccord(s) avec les vues publiées.
 

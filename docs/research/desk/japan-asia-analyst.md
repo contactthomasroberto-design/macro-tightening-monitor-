@@ -1,6 +1,6 @@
 # Japon et Asie développée (calcul GitHub)
 
-*`japan-asia-analyst` — 16/12/2026 21:53 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`japan-asia-analyst` — 16/12/2026 22:27 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Korean equities (+2.4 pt/an) ; le moins attractif : Japanese yen (-0.3 pt/an).
 
@@ -11,7 +11,7 @@
 - **Marché au sens large**
 - Nikkei 225 : 58,198 (-1,464 sur un mois, z -0.7 ; percentile 5 ans 87 %).
 - USD/JPY : 162 (+3 sur un mois, z +0.6 ; percentile 5 ans 99 %).
-- USD/KRW : 1,356 (+20 sur un mois, z +0.6 ; percentile 5 ans 51 %).
+- USD/KRW : 1,355 (+19 sur un mois, z +0.5 ; percentile 5 ans 51 %).
 - Japan CPI : +2,1 % sur un an (précédent +1,9 %, au 09/2026).
 - BoJ policy rate : 1.23 (+0.00 sur un mois, z -0.6 ; percentile 5 ans 100 %).
 - JGB 2Y : 1.82 (-0.06 sur un mois, z -1.3 ; percentile 5 ans 95 %).

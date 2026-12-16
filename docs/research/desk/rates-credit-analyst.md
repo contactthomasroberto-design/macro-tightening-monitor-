@@ -1,6 +1,6 @@
 # Taux et crédit (calcul GitHub)
 
-*`rates-credit-analyst` — 16/12/2026 21:53 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`rates-credit-analyst` — 16/12/2026 22:27 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US high yield (+0.2 pt/an) ; le moins attractif : International government bonds (unhedged) (-0.4 pt/an). 2 désaccord(s) avec les vues publiées.
 
@@ -16,11 +16,11 @@
 - UST 2Y : 4.67 (-0.21 sur un mois, z -0.9 ; percentile 5 ans 80 %).
 - UST 10Y : 4.84 (-0.31 sur un mois, z -1.5 ; percentile 5 ans 94 %).
 - UST 30Y : 5.24 (-0.23 sur un mois, z -1.3 ; percentile 5 ans 94 %).
-- 2s10s : 0.17 (-0.10 sur un mois, z -1.0 ; percentile 5 ans 51 %).
-- 3m10Y : 0.45 (-0.38 sur un mois, z -1.9 ; percentile 5 ans 69 %).
+- 2s10s : 0.19 (-0.10 sur un mois, z -1.0 ; percentile 5 ans 52 %).
+- 3m10Y : 0.51 (-0.27 sur un mois, z -1.4 ; percentile 5 ans 71 %).
 - 10Y real : 2.77 (-0.14 sur un mois, z -0.9 ; percentile 5 ans 97 %).
-- 10Y breakeven : 2.07 (-0.17 sur un mois, z -1.9 ; percentile 5 ans 1 %).
-- 5y5y inflation : 2.11 (-0.07 sur un mois, z -0.8 ; percentile 5 ans 6 %).
+- 10Y breakeven : 2.09 (-0.11 sur un mois, z -1.2 ; percentile 5 ans 2 %).
+- 5y5y inflation : 2.11 (-0.04 sur un mois, z -0.4 ; percentile 5 ans 6 %).
 - ACM term premium 10Y : 0.54 (-0.19 sur un mois, z -1.3 ; percentile 5 ans 68 %).
 - Kim-Wright term premium 10Y : 0.85 (-0.07 sur un mois, z -0.7 ; percentile 5 ans 94 %).
 - MOVE : 87 (-15 sur un mois, z -1.0 ; percentile 5 ans 27 %).
