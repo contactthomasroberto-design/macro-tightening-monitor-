@@ -1,11 +1,11 @@
 # Synthèse du desk GitHub (calcul GitHub)
 
-*`chief-investment-officer` — 16/12/2026 08:53 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`chief-investment-officer` — 16/12/2026 09:53 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
-**En bref** : 51 point(s) à arbitrer au comité de ce soir.
+**En bref** : 53 point(s) à arbitrer au comité de ce soir.
 
 - Livre : US aggregate bonds +29,1 %, US equities (S&P 500) +20,6 %, US dollar index (long) +8,0 %, European equities +6,9 %, US health-care sector +6,0 %, US Treasuries 1-3y +5,5 %, US energy sector +5,4 %, Brent crude oil +4,0 %.
-- 51 point(s) à arbitrer au comité de ce soir.
+- 53 point(s) à arbitrer au comité de ce soir.
 
 **À surveiller / à débattre**
 
@@ -20,6 +20,7 @@
 - us-equity-analyst : US minimum volatility factor : mouvement d'un mois à z -2.2.
 - us-equity-analyst : US financials sector : mouvement d'un mois à z -2.3.
 - europe-analyst : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
+- europe-analyst : Mouvement anormal : Euro Stoxx 50 : 5,983 (-365 sur un mois, z -2.0 ; percentile 5 ans 86 %) ⚠.
 - japan-asia-analyst : Mouvement anormal : JGB 10Y : 2.62 (-0.31 sur un mois, z -2.9 ; percentile 5 ans 89 %) ⚠.
 - japan-asia-analyst : Taiwanese equities : mouvement d'un mois à z -2.5.
 - emerging-markets-analyst : Indian equities : corrélation au S&P 500 en rupture (-0.42 sur 3 mois).
@@ -60,3 +61,4 @@
 - macro-strategist : [Equities] S&P 500 : 6,985 (-608 sur un mois, z -3.0 ; percentile 5 ans 87 %) ⚠.
 - macro-strategist : [Rates] Japan 10Y : 2.62 (-0.31 sur un mois, z -2.9 ; percentile 5 ans 89 %) ⚠.
 - macro-strategist : [Credit] US HY OAS : 3.85 (+0.65 sur un mois, z +2.1 ; percentile 5 ans 98 %) ⚠.
+- macro-strategist : [Equities] Euro Stoxx 50 : 5,983 (-365 sur un mois, z -2.0 ; percentile 5 ans 86 %) ⚠.

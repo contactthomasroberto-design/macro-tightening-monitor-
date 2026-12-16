@@ -62,12 +62,12 @@ Note du desk : [docs/research/desk/volatility-tail-strategist.md](desk/volatilit
 | `rates-credit-analyst` | 7 | 0 | 2 | 4.3 |
 | `energy-commodities-analyst` | 4 | 0 | 2 | 4.3 |
 | `volatility-tail-strategist` | 4 | 0 | 2 | 4.3 |
+| `macro-strategist` | 4 | 0 | 1 | 4.1 |
 | `high-yield-credit-analyst` | 4 | 0 | 1 | 4.1 |
+| `europe-analyst` | 2 | 0 | 14 | 4.0 |
 | `semis-tech-analyst` | 3 | 0 | 2 | 3.3 |
-| `macro-strategist` | 3 | 0 | 1 | 3.1 |
 | `financials-analyst` | 3 | 0 | 1 | 3.1 |
 | `us-economist` | 1 | 0 | 14 | 3.0 |
-| `europe-analyst` | 1 | 0 | 14 | 3.0 |
 | `emerging-markets-analyst` | 1 | 0 | 14 | 3.0 |
 | `oil-gas-analyst` | 1 | 0 | 14 | 3.0 |
 | `defense-industrials-analyst` | 1 | 0 | 14 | 3.0 |
