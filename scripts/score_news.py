@@ -23,6 +23,42 @@ from macro.config import ROOT
 STATE = ROOT / "archive" / "news_alerts.json"
 
 
+def cached_sentiment(arch: pd.DataFrame, fn):
+    """FinBERT only on headlines not already in the archive (about 1,200 headlines a run since the
+    whole-market feeds; most are repeats from the previous run)."""
+    known = dict(zip(arch["title"], arch["sentiment"], strict=False)) if not arch.empty else {}
+
+    def run(titles: list[str]):
+        import numpy as np
+
+        new = [t for t in titles if t not in known]
+        got = dict(zip(new, fn(new), strict=True)) if new else {}
+        return np.array([known.get(t, got.get(t, 0.0)) for t in titles], dtype=float)
+
+    return run
+
+
+COVERAGE = ROOT / "docs" / "dashboard" / "news_coverage.csv"
+
+
+def news_coverage(arch: pd.DataFrame, cfg: dict, hours: int = 24) -> pd.DataFrame:
+    """Share of the last `hours` of headlines per asset class, flagged when one class crowds the feed
+    or a class is barely covered (config/news.yaml, coverage); written for the site and the dossiers."""
+    rule = cfg.get("coverage", {"max_share": 0.3, "min_headlines": 3})
+    last = (
+        arch[arch["first_seen"] >= arch["first_seen"].max() - pd.Timedelta(hours=hours)]
+        if not arch.empty
+        else arch
+    )
+    cov = news.coverage(last, cfg.get("classes", {}))
+    cov["flag"] = ""
+    cov.loc[cov["share"] > rule["max_share"], "flag"] = "trop dominant"
+    cov.loc[cov["headlines"] < rule["min_headlines"], "flag"] = "peu couvert"
+    COVERAGE.parent.mkdir(parents=True, exist_ok=True)
+    cov.rename_axis("classe").reset_index().round({"share": 3}).to_csv(COVERAGE, index=False)
+    return cov
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--issue", action="store_true")
@@ -31,7 +67,7 @@ def main() -> int:
     df, failed = news.headlines(cfg)
     if failed:
         print("feeds unavailable:", ", ".join(failed))
-    scored = ns.score(df, ns.finbert(), cfg)
+    scored = ns.score(df, cached_sentiment(ns.read_archive(), ns.finbert()), cfg)
     n = ns.append_archive(scored)
     print(f"{len(df)} headlines, {len(scored)} tagged, {n} new -> {ns.ARCHIVE.relative_to(ROOT)}")
     from macro import research_tracker as rt
@@ -47,6 +83,8 @@ def main() -> int:
         f"research feeds: {len(papers)} items, {rt.append_archive(papers)} new; feeds failed: {list(pfail)}"
     )
     arch = ns.read_archive()
+    cov = news_coverage(arch, cfg)
+    print(cov.to_string())
     recent = arch[arch["first_seen"] >= arch["first_seen"].max() - pd.Timedelta(days=3)]
     a = ns.asset_scores(recent, cfg)
     print(a.round(3).to_string())
