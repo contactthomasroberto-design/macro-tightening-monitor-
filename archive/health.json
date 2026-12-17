@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17T02:17:28.565379+00:00",
+ "date": "2026-12-17T07:23:54.429471+00:00",
  "failed": [
   "no non-positive raw prices (masked in the model, to clean at the source)",
   "monthly macro series without missing months (36 months)"

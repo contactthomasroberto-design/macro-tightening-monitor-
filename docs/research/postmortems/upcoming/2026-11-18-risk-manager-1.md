@@ -1,3 +1,13 @@
+# Pari bientôt à échéance : 2026-11-18-risk-manager-1
+
+*Préparé par GitHub (scripts/evening_prep.py). À compléter par `risk-manager` en réunion de desk.*
+
+- **Pari** : AGG perd de l'argent d'ici le 18/12 (Fed qui monte, corrélation actions-obligations positive sur 52 semaines).
+- **Cible** : `AGG` (rendement depuis le 2026-11-18), en dessous de +0.00 %
+- **Probabilité annoncée** : 45 %
+- **Échéance** : 2026-12-18
+- **Aujourd'hui** : +1.05 % (contre le pari)
+
 ## À compléter par l'auteur
 
 *Complété par `risk-manager` en réunion de desk du 16/12/2026 (pv-quant-et-risque.md et synthese-quant-et-risque.md du même jour). Le pari enregistré n'est pas modifié.*

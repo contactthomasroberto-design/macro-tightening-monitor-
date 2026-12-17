@@ -11,14 +11,14 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,7 % | 38,4 % | -17,7 pts | value 45 %, trend 26 % | — |
-| AGG | 29,3 % | 40,0 % | -10,7 pts | macro 82 %, value 12 % | tendance |
+| SPY | 20,8 % | 38,4 % | -17,6 pts | value 45 %, trend 25 % | — |
+| AGG | 29,0 % | 40,0 % | -11,0 pts | macro 82 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
-| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 70 %, value 29 % | — |
-| XLE | 5,3 % | 0,0 % | +5,3 pts | trend 48 %, macro 39 % | valeur |
-| SHY | 5,3 % | 0,0 % | +5,3 pts | trend 81 % | — |
-| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 58 %, macro 28 % | — |
-| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 63 %, value 37 % | — |
+| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
+| SHY | 5,6 % | 0,0 % | +5,6 pts | trend 81 % | — |
+| XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 38 % | valeur |
+| BNO | 4,1 % | 0,0 % | +4,1 pts | trend 58 %, macro 27 % | — |
+| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 63 %, value 37 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -49,14 +49,14 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- +0,92 · Memory chips (Google News) · Omdia Still Sees DRAM Prices Up 30% in 2027 After 322% This Year. Micron’s Bears Are a Year Early - Yahoo Finance (Micron, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMimAFBVV95cUxQQWs2LUFLZjFiSTRaRWFOell3Q01iZG1zZUVua2d2QzBmdjNqMThDUHI4YXB2bWR1ZUtlWmM3NDJUYkhFYWp0Mm9hYmJQcmltdW9aS1ExQXdNTllTMUxlOHF1TGFlSy1Edkx1bHZ1UUxWeHd4cXJrY3hyank3Y180R1dCaU5XYS1qTlNtdXNfNWhFYUp4a2FTOA?oc=5
 - +0,86 · Bloomberg (via Google News) · Dollar Inches Closer to Erasing Losses From 2025 Trump Tariffs - Bloomberg (Tariffs and trade, Dollar) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5
+- +0,73 · Reuters (via Google News) · US stocks jump with tech; US yields, dollar also rise - Reuters (Rates, Dollar) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5
 - -0,89 · Bloomberg (via Google News) · Bond Market’s Go-To Recession Gauge Loses Sense of Menace - Bloomberg (Recession and jobs, Rates) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5
 - -0,84 · Reuters (via Google News) · Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters (Fed, Rates, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
 - -0,79 · Memory chips (Google News) · Apple Commits $8.5 Billion to Micron Memory Running Past 2030. The Bear Case Needed Prices to Fall in 2028 - Yahoo Finance (Micron, Inflation) — https://news.google.com/rss/articles/CBMilAFBVV95cUxNNjhOVDNUSWZkc2YzQlg4YzJWY1JXcno2SFpoUFdfaTJtZEFDYkFEZmtqWmdTRTl0WnQxbzZmRTFXRUQ2MmtHQUt0WVFBWEtBWTR4bkRMdWRlMUNVVFlVZUQ2NkY5UHg1WlI0ZGxJdlFwUFhBVUVOOFZwLXJJM0dPZ3BqbF85bUZOVnJZc3hWUmZoLWp4?oc=5
 - +0,87 · Memory chips (Google News) · Morgan Stanley: Micron's HBM Long-Term Contracts Set for Renegotiation, Prices Could Nearly Double; Next Fiscal Year's Growth to Come From Price Hikes - BigGo Finance (Micron, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMidkFVX3lxTE1JcUZYQVpGZTNOWXpfX1VvMDBfbm01bWIzSUR1c1lacHEwQnBnLVVjRnZUU1JRQ0VrSkZzNHRBaVJ6MTdwTThSWTRZVmdRLUFoNzJQQVV0dTdkbTFGVlcxQ0R6UkZTNExLTGxpRGw0SFZMVktRemc?oc=5
-- -0,86 · Memory chips (Google News) · Omdia Sees DRAM Prices to “Fall 12% in 2028.” Micron’s CEO Calls 2028 Tighter. Who’s Right? - TIKR.com (Micron, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMirgFBVV95cUxOMjRCLXFLRVdIVnRBWEczeXZFNGc5TVV4b2MyMWhFRmxpUmxGTmFlZ0QzcTVOcEJhdDU2ZmxUNWd4dWY0MHo5UVBYenIzSU40ckFBVmNjQllKUDUzVkVmOVMxY2FveURmcmU0TWQxTjUtNEZxbnNselNJTExCVklObkVpckhqQUdSR0dOd3lfSzZkWkcwUHhIOURwQ0ZGc1ZidjZLT2F2UF9TSlNUdWc?oc=5
-- +0,70 · Bloomberg (via Google News) · After Six Years of Bond Losses, 5% Yields Lure Wall Street Back - Bloomberg (Rates, US stocks) — https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHJUamVjbU85ZDZRSHhoeXo3VTFLdWZrMHBvdkV1WWFsTHRwMEZFY3JzVndsNjdUNUFlQXJ1c0l0NFRaMGJtMGVuWnFjR3d2SDN4bjdPNmlGRlI1M2RZVE9IZXBwc09wUFN0OVV2VGhpbWlQY2haaE5CSkFPTFVEXzBZQzd2bmpiRVZOY3VrZFd1U3EwMGxOUUlQQk5ZQ0xYU3FHZlJkZkdvb3hwWURrXzVR?oc=5
-- -0,95 · Gold and metals (Google News) · Gold tumbles to near $3,650 as hawkish Fed bets pressure bullion - FXStreet (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUjh0LV9ObXZMS2lNWDU4VFBCNzdZN0d5OHNHYXlnOWszTE1uRV9hajFtNGRxQ2lKRmpoTHNDRm9iQjgwYmdKcnY0U29aaTk3SndCa1FWYzNjWTdWSzJpNG01ZkVBZGtHcFhRbHdKaVpvX2RGSF9HalB6TFlCTjNpVTV1VWlrODMxVm15WUNfWWhSSkR6S3ktb25SUEVFZEp0LXd3U0FscnNnQQ?oc=5
+- -0,93 · Rates and bonds (Google News) · CORPWATCH: Japan's regional banks pay up in the bond market as loans outrun deposits - TradingView (Rates, Japan) — https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUm5LUjFDY1JJMGE5eG5xNHJYUVJrMFJzZy0yeGJoUXQ0empSdDhERFQ2WDROSk1zdEpqRzlHa3BGWkpxcHUzb3E2c1dwRFAwci1acXAxS1NXX1F2bTc4anU1U2hEdTdWdVpfWVo2SUd0T29kVVVWZmZ0eERpcy1oYktueWdMNW1mdXpORTBESDRybUZLR3czUkF2YVBxSGltb3dSZHpvQWRmNUI3cURTNWFuZ0hhak1TNWdQSGE1RUk3czFTNEpLSWM3M3ljQjRna2VGZWRjQQ?oc=5
 
 ## Paris en cours du desk
 

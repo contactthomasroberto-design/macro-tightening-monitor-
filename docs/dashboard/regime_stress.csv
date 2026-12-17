@@ -1,5 +1,5 @@
 regime,months,from,mean,vol,worst,hit,cover,bench_mean,bench_worst,current
-"Disinflationary slowdown (growth < trend, inflation ≤ target)",67,2007-03-01,0.004498,0.12556,-0.100953,0.61194,0.974977,0.003666,-0.119563,False
-"Overheating (growth ≥ trend, inflation > target)",47,2006-06-01,0.005923,0.078508,-0.05639,0.659574,0.989285,0.004035,-0.06363,True
-"Goldilocks (growth ≥ trend, inflation ≤ target)",137,2003-10-01,0.006907,0.070231,-0.04577,0.678832,0.942591,0.007187,-0.051924,False
-"Stagflation risk (growth < trend, inflation > target)",23,2007-01-01,0.012578,0.118202,-0.067429,0.695652,0.989052,0.011135,-0.072948,False
+"Disinflationary slowdown (growth < trend, inflation ≤ target)",67,2007-03-01,0.004482,0.12559,-0.10145,0.61194,0.974557,0.003666,-0.119562,False
+"Overheating (growth ≥ trend, inflation > target)",47,2006-06-01,0.005958,0.07835,-0.056366,0.659574,0.989269,0.004035,-0.06363,True
+"Goldilocks (growth ≥ trend, inflation ≤ target)",137,2003-10-01,0.006883,0.070217,-0.045767,0.678832,0.942679,0.007187,-0.051924,False
+"Stagflation risk (growth < trend, inflation > target)",23,2007-01-01,0.012543,0.118124,-0.067343,0.695652,0.989035,0.011135,-0.072948,False

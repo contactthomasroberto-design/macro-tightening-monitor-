@@ -11,10 +11,11 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,7 % | 38,4 % | -17,7 pts | value 45 %, trend 26 % | — |
-| VGK | 6,9 % | 9,0 % | -2,1 pts | value 88 % | tendance, macro |
+| SPY | 20,8 % | 38,4 % | -17,6 pts | value 45 %, trend 25 % | — |
+| VGK | 6,8 % | 9,0 % | -2,2 pts | value 88 % | tendance, macro |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
-| EWJ | 2,1 % | 3,3 % | -1,2 pts | regime 89 %, micro 11 % | macro, portage |
+| EWJ | 2,2 % | 3,3 % | -1,1 pts | regime 90 %, micro 10 % | macro, portage |
+| EEM | 3,5 % | 4,0 % | -0,5 pts | trend 68 %, micro 26 % | valeur |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -37,14 +38,14 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,91 · US stocks (Google News) · Nvidia Stock Has Dropped 48%. Is it Time to Buy? - Nasdaq (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMie0FVX3lxTE1WY0NPcE1Ca2hLRUJNT3JjV2FXY2xoWUJvNHJZaGw0LW5udnZsdWJQcndGeUl3cy0xaHlkYTV6aE11MnI0SXBQUWJVRDRBdm10bFpoUFNjZlQ2LWZNN1U4akxkTnRlaVBOdnVPcUpKd3k1MGIyaXhlMmNKaw?oc=5
+- -0,56 · CNBC · U.S. and South Korean officials reject claims Washington wanted a piece of Samsung (Samsung, Korea and Taiwan) — https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html
 - +0,78 · Bloomberg (via Google News) · Chinese Bonds Set to Smash More Records in 2027 With Easing Eyed - Bloomberg (China) — https://news.google.com/rss/articles/CBMitgFBVV95cUxQZHk2S3ZhUHk1NWJtNUUxMnpoZUxoS3BnTktsLVo1RXVQNnplWVZkLU9SZ25lZmtiNFdhVzIxWVpWVi1sV0QwZXAtYVNva0g5Zk1CblVKbXhjY205c2xwNllfZWg2dXhvX19nMU01WC1KdDRHaTV0YzJKZXV2TWJIa3FQQlY5a1diaE9wZ0tveTBGS3BGTkRZeW9zZFI3YURsd25GWFpTbVhDRlFGYWNuTFl1bFYzUQ?oc=5
+- +0,87 · Japan and Asia markets (Google News) · Apple-Micron Spark Rebound... KOSPI Rises 2% - 아시아경제 (Micron, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiekFVX3lxTFBGVE53TXNNQjQ3ZHUzSDN6eVhobDlPdl9jVlpZRHMxeGhSS3VzemRFZzN3Y1FjWWJmT3lRREVoNGhLN3RWU1BUemxuU0RpeDk0LTM0QktzVFIyM0JWbXJ0Um16cld1N0xDalIyODVmYzRlWW1JLVVsZzJ3?oc=5
 - +0,90 · China (Google News) · Chip Stocks Surge on Hopes for US-China Semiconductor Cooperation; SK Hynix ADR Jumps 9.27% - bloomingbit (SK Hynix, Semiconductors, China) — https://news.google.com/rss/articles/CBMiVEFVX3lxTE16bXVzUThnUTd2VXVEY1JIZFRvWXE5ZjdzbHpVLUxsVUY4U01xZzVTT0hwMUdjM0o5a3pyUXd3X2J0aUVMWUtNdDdMZnZnMlR1cDN6Uw?oc=5
+- +0,84 · Japan and Asia markets (Google News) · U.S. Semiconductor Tailwinds Lift KOSPI Back Above 5,100... Samsung Electronics Up 2%, SK hynix Up 4% [Financial News Morning Market Update] - 파이낸셜뉴스 (SK Hynix, Samsung, Semiconductors, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIOG4xZ3lNYXFfTDN4MFdPR2pnRkNObGE2UWFmMF9BbnNtb3BydTFueThvS004RGdpdzJ1eDZ4V2Ffc1hmakRvOWZJOFZsUVpSVlc4ZkFIemw?oc=5
+- +0,86 · Memory chips (Google News) · Apple-Micron $8.5 Billion Deal Lifts Semiconductor Stocks, Nasdaq Rises 1.5% - 조선일보 (Micron, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMijgFBVV95cUxOaWE5bnN3S0dXeTQxdC05V1VFUkZ6NW1KOGIxN096U2hyTnQwYmtqak1sTHdrQ1pUdkdkS3lFbXRfc2pzZ1k5d3RmY2hrYjBGQjMwNk1lSFhaa2NzNHVyOVlySVE1dUFSUzVzRzZOeXJvZm1EbGZaZXdLNlNZcnhnRUp2LU53US11ckFyMWNB?oc=5
 - +0,89 · China (Google News) · Chip Stocks Jump on Hopes for U.S.-China Semiconductor Cooperation; SK Hynix ADR Gains 9.27% - bloomingbit (SK Hynix, Semiconductors, China) — https://news.google.com/rss/articles/CBMiVEFVX3lxTE16bXVzUThnUTd2VXVEY1JIZFRvWXE5ZjdzbHpVLUxsVUY4U01xZzVTT0hwMUdjM0o5a3pyUXd3X2J0aUVMWUtNdDdMZnZnMlR1cDN6Uw?oc=5
-- +0,89 · US stocks (Google News) · Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports - Nasdaq (NVIDIA, Semiconductors, China, US stocks) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnZsZmVkb3RSNXZuNFdNQkVXbDdzV0h0dEpDbXNTVkVhR0NSQW40eXctS0wwUm51a1plckJCVlQyOGVSUzhFVWhGNzdtaWJSRlFrMlMwMW5zajZyLVBMZ2xQaVpVam9fUWVBaHhmeUlyc0JVX0E2cFp1d3BSaC1md1NWT2FSZENCM3BwcFFwdHNJZmNzTmJjc19Ld0g0X0NVbm55RWoxTXdmT21VaU9TQ0tSNVg?oc=5
-- +0,93 · US stocks (Google News) · Not Micron. Not Sandisk. This Artificial Intelligence (AI) Stock Will Surge 120% in 2027 Thanks to a Major Shortage - Nasdaq (Micron, US stocks) — https://news.google.com/rss/articles/CBMivAFBVV95cUxQdzdWWXNUV3FXUzhZRVl2N2xPdFlySkl0ZjJvN1NfSS12bzYycERpbTlpT0ZzZXpJbmljZk5YT3hQM3BvbEhHQnVaMlFfdWNHdVVmWVlsZk51U19OdXI3dUluSk1YQ0ZoM1htU0xKR0l0RTZkc2RTMTdCaTBZblU4X2dFZWlOZFU1VXBzcUdZTUZsbGY3TTV6R0hIbmt0UU5faWpTNlJCMnZvNDQ2UGZfZzRyT0RkcjVlNkRjdQ?oc=5
-- +0,81 · Memory chips (Google News) · Micron (NASDAQ: MU) stock surges 7.9% after Apple deal ahead of Q1 earnings - Beinsure (Micron, US stocks) — https://news.google.com/rss/articles/CBMif0FVX3lxTE9jMU1vdUZJYWZxVE5GbzZoOThoYjVuWjk5QWlEUDZJYnVhVGNNbHoxOE9fZjJabDhqOXBXbU5ReHdvUE4yTUdkU0Jtcm5KWE9ZZnJBNElFazlaN0FaLTF1N3JkaXRqS1RGaFJxSnB5X1NfMUNZQmREbUtRSGlTVjQ?oc=5
-- -0,92 · Reuters (via Google News) · COMMENTARY: China's steel output to hit 8-year low, but it could be worse - Reuters (China) — https://news.google.com/rss/articles/CBMivgFBVV95cUxQbDRwNXhfaE1idXJVemlHMVBDWjNtbkxSYmViNFd2OG0xd3lhTW05S01LQ2E4QWl6UDM1Y01pUDZ2bjdIVlAwU0xUOHVfMkhneWZOTlVaQlhhbEUzS3BIakRaeG5nUEhOQ0x0b0szSFBrRFBXYU91anl1QVFvbTNWdE9sTGFxdU9zSjVjOExiNHV3T1V4OFN2QmpnNUVWOUJRY0ZMcVdNbGozYnNPSDJDRno5STVBOEhtamVBQkFn?oc=5
-- -0,76 · Bloomberg (via Google News) · Copper Rebounds From One-Year Low on Risks to Chinese Imports - Bloomberg (Copper and metals, China) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQTFVIeVQxU2kzbDdZOWhWcVdiRmJmVWdSYTJhR25CSWIxeFduRjFuUzBuSE9aWFVVcXk5OTNHV3ViTFN0djVXYWpDdFJxOFc4MzBfMUpMZkJWbnROczE2d0dUNUkwaGU2QXdJT252NFdQMnFTRHhHaktGbUhmb3FURWcyd1Y1cFFNVHVlTFdtLUlSc0Z5amI2VnRkaHBRSG40eVVrTlFKRFp4Qzg0aTRjenZ3?oc=5
 
 ## Paris en cours du desk
 
@@ -58,18 +59,18 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| EWT | Actions émergentes | détenu | -3,0 % | -19,7 % | +23,0 % | -1,00 |
-| EPOL | Actions émergentes | hors univers | -1,2 % | -11,6 % | +11,7 % | -0,63 |
-| EWS | Actions monde | hors univers | -1,7 % | -10,9 % | -0,6 % | -1,43 |
-| EWW | Actions émergentes | hors univers | -0,8 % | -10,5 % | +1,1 % | -0,66 |
-| EPU | Actions émergentes | hors univers | -0,7 % | -10,0 % | +2,2 % | -0,82 |
-| TUR | Actions émergentes | hors univers | +0,4 % | -9,6 % | -14,4 % | -1,12 |
-| THD | Actions émergentes | hors univers | -0,4 % | -5,2 % | +10,6 % | -0,38 |
-| EIDO | Actions émergentes | hors univers | -1,1 % | -5,2 % | -45,2 % | -1,35 |
-| EPHE | Actions émergentes | hors univers | +0,6 % | -1,9 % | -11,7 % | -0,60 |
-| ECH | Actions émergentes | hors univers | +1,0 % | -1,0 % | -11,5 % | -0,48 |
-| INDA | Actions émergentes | détenu | -0,1 % | +3,5 % | -1,5 % | +0,81 |
-| QAT | Actions émergentes | hors univers | -0,2 % | +4,4 % | +1,2 % | +0,75 |
+| EPOL | Actions émergentes | hors univers | -1,1 % | -11,8 % | +10,4 % | -0,74 |
+| EWW | Actions émergentes | hors univers | -1,3 % | -10,8 % | -0,2 % | -0,77 |
+| TUR | Actions émergentes | hors univers | -1,5 % | -10,7 % | -15,7 % | -1,31 |
+| EWS | Actions monde | hors univers | +0,3 % | -9,0 % | -0,3 % | -1,31 |
+| EWA | Actions monde | hors univers | -1,3 % | -8,8 % | +1,0 % | -0,89 |
+| EWT | Actions émergentes | détenu | +6,2 % | -8,6 % | +30,7 % | -0,46 |
+| ARGT | Actions émergentes | hors univers | -0,1 % | -1,5 % | -23,7 % | -0,81 |
+| ECH | Actions émergentes | hors univers | -0,4 % | -0,0 % | -11,9 % | -0,46 |
+| EPHE | Actions émergentes | hors univers | -0,8 % | +0,0 % | -12,5 % | -0,57 |
+| EWY | Actions émergentes | détenu | +3,5 % | +2,3 % | +43,6 % | +0,12 |
+| INDA | Actions émergentes | détenu | -0,8 % | +2,4 % | -2,3 % | +0,62 |
+| QAT | Actions émergentes | hors univers | -0,5 % | +2,9 % | +0,7 % | +0,64 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -195,18 +196,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Obligations d'État | 12 | +0,5 % | +0,9 % | -0,1 % |
-| Crédit | 16 | -0,1 % | -0,2 % | -0,4 % |
-| Devises | 9 | -1,0 % | -2,2 % | -3,5 % |
-| Immobilier | 3 | -0,9 % | -2,2 % | -7,1 % |
-| Stratégies alternatives | 15 | -1,2 % | -2,7 % | -2,2 % |
-| Actions émergentes | 22 | -3,1 % | -6,0 % | -5,3 % |
-| Secteurs US | 17 | -4,5 % | -6,1 % | +6,0 % |
-| Matières premières | 18 | -3,5 % | -7,8 % | -5,7 % |
-| Actions US | 13 | -4,7 % | -7,8 % | +5,3 % |
-| Actions monde | 18 | -4,9 % | -7,9 % | +2,1 % |
-| Thématiques | 9 | -3,8 % | -8,3 % | -16,6 % |
-| Crypto | 3 | -4,4 % | -34,1 % | -49,8 % |
+| Obligations d'État | 12 | +0,2 % | +0,8 % | -0,3 % |
+| Crédit | 16 | -0,2 % | -0,0 % | -0,4 % |
+| Stratégies alternatives | 15 | -0,4 % | -1,5 % | -2,6 % |
+| Immobilier | 3 | -1,7 % | -2,7 % | -7,9 % |
+| Devises | 9 | -1,9 % | -2,8 % | -3,7 % |
+| Actions émergentes | 22 | -2,4 % | -4,1 % | -5,3 % |
+| Thématiques | 9 | -4,7 % | -4,3 % | -15,1 % |
+| Actions US | 13 | -4,3 % | -4,7 % | +6,0 % |
+| Secteurs US | 17 | -4,1 % | -5,3 % | +7,1 % |
+| Matières premières | 18 | -3,7 % | -5,3 % | -6,3 % |
+| Actions monde | 18 | -5,4 % | -6,3 % | +2,0 % |
+| Crypto | 3 | -12,7 % | -32,7 % | -51,6 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

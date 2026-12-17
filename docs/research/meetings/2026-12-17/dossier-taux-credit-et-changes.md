@@ -11,9 +11,9 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| AGG | 29,3 % | 40,0 % | -10,7 pts | macro 82 %, value 12 % | tendance |
+| AGG | 29,0 % | 40,0 % | -11,0 pts | macro 82 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
-| SHY | 5,3 % | 0,0 % | +5,3 pts | trend 81 % | — |
+| SHY | 5,6 % | 0,0 % | +5,6 pts | trend 81 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -34,38 +34,38 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - +0,86 · Bloomberg (via Google News) · Dollar Inches Closer to Erasing Losses From 2025 Trump Tariffs - Bloomberg (Tariffs and trade, Dollar) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5
+- +0,73 · Reuters (via Google News) · US stocks jump with tech; US yields, dollar also rise - Reuters (Rates, Dollar) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5
 - -0,89 · Bloomberg (via Google News) · Bond Market’s Go-To Recession Gauge Loses Sense of Menace - Bloomberg (Recession and jobs, Rates) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5
 - -0,84 · Reuters (via Google News) · Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters (Fed, Rates, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
 - +0,83 · Reuters (via Google News) · Rupee trips on dollar rally; extends gains against euro, pound - Reuters (Dollar, Euro) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPYy1sTmFRd2dITHowRHdqelhtYnhJVGVKWmlLUXpXRDR0MGhndTl2TFdlMWxGMEtrUUFlbEJTRTJ1MEZMMnNqcjdJQjJHMGRqZm9jRW8xRE43dEhxWjY0bGVXTGVqbExvZ1hqZUZyMW55Q3I1UWhCNjFfb2lXYTdfNDdLTmk3OUkxS0tkR1kyRUY0dnVlSDJ3MXNhSHVSYm12djB6T3Rwd2pPSG5qSVloSg?oc=5
-- +0,80 · Memory chips (Google News) · Apple, Micron Announce Multibillion-Dollar Deal for Memory Chips - WSJ (Micron, Memory chips, Semiconductors, Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxOeURkdlZjUkNwSURpMW1rMnk0V3ZKMFRmT000ZmNpT3BMTTFmTk9sdzFnVDIyU0VNcGUtajc4bm9DMGtvd3dmaG00dkhlODA5bEZRUG13TXNPRE9Ed1NvV3YxemxXV3hVMmsxSjJGMmlSQkg4eWptMWZMOUx5M0tvT0FOZUl4X2MxZjFMRnQxa2t0VXpnZHdyUVEtZVB5Q0dqUzRHVy1EeU9uR1pjWEE?oc=5
-- +0,70 · Bloomberg (via Google News) · After Six Years of Bond Losses, 5% Yields Lure Wall Street Back - Bloomberg (Rates, US stocks) — https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHJUamVjbU85ZDZRSHhoeXo3VTFLdWZrMHBvdkV1WWFsTHRwMEZFY3JzVndsNjdUNUFlQXJ1c0l0NFRaMGJtMGVuWnFjR3d2SDN4bjdPNmlGRlI1M2RZVE9IZXBwc09wUFN0OVV2VGhpbWlQY2haaE5CSkFPTFVEXzBZQzd2bmpiRVZOY3VrZFd1U3EwMGxOUUlQQk5ZQ0xYU3FHZlJkZkdvb3hwWURrXzVR?oc=5
-- -0,94 · Gold and metals (Google News) · Spot gold falls 1.8% on Dec 16 as dollar hits 21-month high - Nation Thailand (Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMidkFVX3lxTE56VHlTV19tX1I2TFJHVDdsMmY4Z2NxczlCdmJfYUNtalVYSWllODF1LUxDbnR3aF9jVlFRM3R5LU5ITFJxejNpZzNLRUYtUjAydy1IRmk1VXdyMi1EX0hWM1BoSGtfRTlGQ1RrVktibmM1cGEwbnc?oc=5
-- +0,91 · Japan and Asia markets (Google News) · Japan's Nikkei Stock Average Opens Higher, Up 492 Yen, as 6% Surge in SOX Index Lifts Semiconductor Shares - BigGo Finance (Semiconductors, Yen, Japan) — https://news.google.com/rss/articles/CBMidkFVX3lxTFB3SVdYX3VkQmlOYjlNR1RZRlVXcFpWR01fQkhxMW1sR3gyc1RVVEtLdFBfaDZqdllsYThmcjlJUmxrcktZM2ROdlhuZ2J4YzRqSGNwUXI2X2RJWEhBSzM1MUxqalNDajFFZVFYTDhTTmVBZnRuUEE?oc=5
+- -0,93 · Rates and bonds (Google News) · CORPWATCH: Japan's regional banks pay up in the bond market as loans outrun deposits - TradingView (Rates, Japan) — https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUm5LUjFDY1JJMGE5eG5xNHJYUVJrMFJzZy0yeGJoUXQ0empSdDhERFQ2WDROSk1zdEpqRzlHa3BGWkpxcHUzb3E2c1dwRFAwci1acXAxS1NXX1F2bTc4anU1U2hEdTdWdVpfWVo2SUd0T29kVVVWZmZ0eERpcy1oYktueWdMNW1mdXpORTBESDRybUZLR3czUkF2YVBxSGltb3dSZHpvQWRmNUI3cURTNWFuZ0hhak1TNWdQSGE1RUk3czFTNEpLSWM3M3ljQjRna2VGZWRjQQ?oc=5
+- -0,95 · Currencies (Google News) · Currency Check | Rupee opens 22 paise lower at 92.31 per dollar - TradingView (Dollar) — https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRTQzbVZzdVhXOWJROU5SQVJjWVEtS0RlTFFxdmFMSl9WMWl1WmgwQ2U0VGx2Ql9RaWJDWVI4WHBDM2E1clpSSm5DdlM5cE5MR3dhdl9hMTUxRURtR2FQZEdkSkh3N3ZDLTRVMXBxZTY2bjY5ejJKUUdhcG5uUTBzeEM5b1ptV20tdlE4NGYzdl96ekE1Q2plMjhJNU8wZmpaZExhS3BhTkI5elo2bUROR3h2dmpoTElJV241dGlOMTYwdw?oc=5
+- +0,89 · Currencies (Google News) · Bessent: Dollar to remain world's leading reserve currency for 25 year - IDNFinancials (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxQVUdQNEwyRWhRN1F6dVZlemg0dlNpWVhZcmVBaW9pdHVKT0p0OFl6Qm1Ob25YVEVxNW5qWWF4WU5PTEhZNWJMLXRLbnE1al9RbXpqVlljSTBmQXg4ekZYVnRTZTNKMFpnVGFndUpXc0dyVVFHTHMwelV2TlpyTVNxNEo2eFRBVkRWXzBxMjdMSlVlYVJ1Y0oyWEpZVzZkR2k1bWVqWEY4Ym14ckFkdUE?oc=5
 
 ## Paris en cours du desk
 
 - `fx-strategist` · échéance 2027-01-15 · p=0.65 · contre · naïve 0.69 · USD/JPY reste sous 162 mi-janvier (BoJ et risque d'intervention).
 - `rates-credit-analyst` · échéance 2027-01-15 · p=0.58 · contre · naïve 0.36 · SHY gagne plus de 0,25 % d'ici le 15/01. Invalidation : DGS2 au-dessus de 5,05 %.
-- `fx-strategist` · échéance 2027-01-15 · p=0.55 · du bon côté · naïve 0.45 · Le DXY reste au-dessus de 106,0 le 15/01. Invalidation : DXY sous 105,0 en clôture, ou intervention japonaise confirmée.
+- `fx-strategist` · échéance 2027-01-15 · p=0.55 · du bon côté · naïve 0.64 · Le DXY reste au-dessus de 106,0 le 15/01. Invalidation : DXY sous 105,0 en clôture, ou intervention japonaise confirmée.
 - `rates-credit-analyst` · échéance 2027-01-15 · p=0.60 · du bon côté · naïve 0.85 · L'OAS haut rendement (BAMLH0A0HYM2) finit sous 4,20 le 15/01 (soit 40 % de risque d'élargissement au-delà, contre 15 % pour la naïve). Invalidation : HY − IG au-dessus de 3,00, ou stress St. Louis au-dessus de 0.
-- `rates-credit-analyst` · échéance 2027-01-22 · p=0.43 · contre · naïve 0.40 · LQD finit négatif (rendement total) au 22/01 (probabilité finale après débat). Invalidation : OAS IG sous 0,90 ou 10 ans sous 4,70 %.
+- `rates-credit-analyst` · échéance 2027-01-22 · p=0.43 · du bon côté · naïve 0.40 · LQD finit négatif (rendement total) au 22/01 (probabilité finale après débat). Invalidation : OAS IG sous 0,90 ou 10 ans sous 4,70 %.
 
 ## Scanner : instruments du desk (classés par 1 mois)
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| FXA | Devises | hors univers | -0,3 % | -4,8 % | -2,3 % | -1,37 |
-| CWB | Crédit | hors univers | -0,1 % | -4,0 % | +0,5 % | -0,91 |
-| PFF | Crédit | hors univers | -0,6 % | -3,5 % | -9,0 % | -1,50 |
-| FXF | Devises | univers | -0,2 % | -3,3 % | -9,2 % | -1,24 |
-| FXB | Devises | hors univers | +0,0 % | -2,6 % | -2,8 % | -0,89 |
-| FXE | Devises | univers | +0,2 % | -2,2 % | -7,6 % | -1,35 |
-| BNDX | Obligations d'État | hors univers | +0,0 % | +2,1 % | +2,2 % | +1,46 |
-| MBB | Crédit | hors univers | +0,1 % | +2,2 % | +0,6 % | +0,78 |
-| UUP | Devises | détenu | -0,1 % | +2,6 % | +11,9 % | +1,75 |
-| IEF | Obligations d'État | univers | +0,2 % | +2,7 % | -0,6 % | +0,81 |
-| TLT | Obligations d'État | univers | -0,0 % | +4,1 % | -1,4 % | +0,52 |
-| EDV | Obligations d'État | hors univers | -0,2 % | +6,4 % | -3,1 % | +0,49 |
+| FXA | Devises | hors univers | -0,7 % | -4,9 % | -3,0 % | -1,48 |
+| FXF | Devises | univers | -0,6 % | -3,8 % | -9,7 % | -1,37 |
+| FXB | Devises | hors univers | -0,7 % | -3,1 % | -3,5 % | -1,07 |
+| FXE | Devises | univers | -0,9 % | -2,9 % | -8,4 % | -1,59 |
+| UDN | Devises | hors univers | -0,8 % | -2,8 % | -6,6 % | -1,42 |
+| PFF | Crédit | hors univers | +0,6 % | -2,0 % | -8,4 % | -1,29 |
+| MBB | Crédit | hors univers | -0,3 % | +1,9 % | +0,3 % | +0,57 |
+| BNDX | Obligations d'État | hors univers | -0,1 % | +2,0 % | +2,1 % | +1,32 |
+| IEF | Obligations d'État | univers | -0,4 % | +2,1 % | -1,0 % | +0,54 |
+| UUP | Devises | détenu | +0,8 % | +3,2 % | +12,8 % | +2,00 |
+| TLT | Obligations d'État | univers | -0,8 % | +3,3 % | -2,3 % | +0,31 |
+| EDV | Obligations d'État | hors univers | -1,5 % | +5,0 % | -4,5 % | +0,26 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -175,11 +175,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,52 | 17/12 | +0,8 % | +1,8 % | +2,9 % |
-| EUR/USD | 1,07 | 17/12 | -0,7 % | -1,9 % | -2,8 % |
-| USD/JPY | 162,09 | 17/12 | +0,2 % | +0,6 % | +1,6 % |
-| Brent | 85,46 | 17/12 | -0,8 % | -5,2 % | -8,2 % |
-| Or | 3687,20 | 17/12 | +1,3 % | -1,6 % | -4,6 % |
+| Dollar (DXY) | 106,51 | 17/12 | -0,1 % | +0,8 % | +2,9 % |
+| EUR/USD | 1,07 | 17/12 | -0,8 % | -2,0 % | -2,9 % |
+| USD/JPY | 162,15 | 17/12 | +0,2 % | +0,7 % | +1,7 % |
+| Brent | 86,29 | 17/12 | +0,1 % | -4,3 % | -7,4 % |
+| Or | 3703,00 | 17/12 | +1,8 % | -1,1 % | -4,2 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 

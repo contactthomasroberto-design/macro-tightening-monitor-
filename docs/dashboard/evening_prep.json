@@ -2,12 +2,12 @@
  "date": "2026-12-17",
  "alerts": [
   {
-   "id": "DXY",
-   "label": "ICE US dollar index",
+   "id": "EURUSD",
+   "label": "EURUSD spot",
    "date": "2026-12-17",
-   "change": 0.007576641063115508,
+   "change": -0.007581351789103907,
    "pct": true,
-   "z": 2.1818844100518024
+   "z": -2.0111684576533637
   }
  ],
  "analogs": [

@@ -11,10 +11,10 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 70 %, value 29 % | — |
-| XLE | 5,3 % | 0,0 % | +5,3 pts | trend 48 %, macro 39 % | valeur |
-| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 58 %, macro 28 % | — |
-| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 63 %, value 37 % | — |
+| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
+| XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 38 % | valeur |
+| BNO | 4,1 % | 0,0 % | +4,1 pts | trend 58 %, macro 27 % | — |
+| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 63 %, value 37 % | — |
 | MU | 2,6 % | 0,0 % | +2,6 pts | trend 50 %, micro 25 % | — |
 | NVDA | -2,4 % | 0,0 % | -2,4 pts | trend 71 %, micro 24 % | — |
 | SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 59 %, micro 15 % | — |
@@ -37,41 +37,41 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- +0,90 · Reuters (via Google News) · Samsung to increase chips investment in Texas to $133 billion - Reuters (Samsung, Semiconductors) — https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5
 - +0,89 · CNBC · Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan (TSMC) — https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html
+- +0,88 · Bloomberg (via Google News) · Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand - Bloomberg (Copper and metals) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGxBYWVMMXZDX3FGOFRheDFJRnZaZEdRRDZZTGNJb1hlRFlzTzdDZDhpdm5EUE1VTEVONzViaWJraThYLXRuVzQ3M1diMHY0eWJ3ZGVSdlZpcmRBS0lianF6aXpnX2hzS2RSb3hzMjAtVDB1M3FpUllKSVRsS3pUVlFaQnY1VGNrWmRBZi15QVNEeTZBZEJpYUYtRHp2cVVwUFVnZTNzZkRMdlVFLU4wS3lDdw?oc=5
 - -0,88 · CNBC · $200 million worth of Nvidia chips found in stolen tractor-trailers in California (NVIDIA, Semiconductors) — https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html
-- +0,91 · Memory chips (Google News) · Samsung Electronics triples US chip investment to $133 bn with three new Texas fabs - KED Global (Samsung, Semiconductors) — https://news.google.com/rss/articles/CBMid0FVX3lxTE5hbTZLZUlpcUtoZnEtMWZQZXZ0ZkpvaUttRllSek43bFdJM25vM0FWLThfSzVYNVlITFZYS1R5MEZXcDN5WU95SWNBQmRjRTNWZklZM1Q3OEVvbTVZcUIzWm5fYWdNUDJtNzNwQW05T0lsb2lnR05F?oc=5
-- +0,88 · Financial Times markets · US extends $5bn loan to geothermal group with ties to energy secretary (Oil and energy) — https://www.ft.com/content/616c28ce-1be7-4025-b94b-0d6db58806f3?syn-25a6b1a6=1
-- -0,59 · BBC Business · Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing (NVIDIA) — https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss
-- +0,92 · Memory chips (Google News) · Micron's $90M investment speeds up two Boise road projects - Idaho Press (Micron) — https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbWRnRkRNNmNQaVdaMDJqbmFXQ0w1b2h4UEN4UE4xZFFMOUNjckNmc0xJRmZzSFgtVkgtZ0lyNTZaM3VZektpLW82R1lTUFpDOFJ1SkxZVmlvQmlBQzZmZGNxM3lrTmlGc01ta0ZUTFpBeUJCd29EMXpPdzNjc1N6NTVpZVJ1dDE1em9WakRFR1JJQjBhdk9CeWVER3N5YVh5dU51X2RFVlR6Vzc5WjI5SUk4M0ZGX0NuNEVaU0xuZ0psaHR3YXBCME1EMVE5ZXBOdVBUY1RwaHZkaGtR?oc=5
-- +0,90 · China (Google News) · Chip Stocks Surge on Hopes for US-China Semiconductor Cooperation; SK Hynix ADR Jumps 9.27% - bloomingbit (SK Hynix, Semiconductors, China) — https://news.google.com/rss/articles/CBMiVEFVX3lxTE16bXVzUThnUTd2VXVEY1JIZFRvWXE5ZjdzbHpVLUxsVUY4U01xZzVTT0hwMUdjM0o5a3pyUXd3X2J0aUVMWUtNdDdMZnZnMlR1cDN6Uw?oc=5
-- +0,89 · China (Google News) · Chip Stocks Jump on Hopes for U.S.-China Semiconductor Cooperation; SK Hynix ADR Gains 9.27% - bloomingbit (SK Hynix, Semiconductors, China) — https://news.google.com/rss/articles/CBMiVEFVX3lxTE16bXVzUThnUTd2VXVEY1JIZFRvWXE5ZjdzbHpVLUxsVUY4U01xZzVTT0hwMUdjM0o5a3pyUXd3X2J0aUVMWUtNdDdMZnZnMlR1cDN6Uw?oc=5
+- +0,93 · Memory chips (Google News) · SK Hynix boosts HBM output despite DRAM price surge - digitimes (SK Hynix, Memory chips) — https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2pNRFo0dFFObjlON0xMQUNVNVZqbmtkYTZZUndjRUNnRVU5eXVhZ0RGaGMtSVM2a1E3c1dkS0NSa2JuOWNlTW5YcXF5Yk56eUZLeU5sYU9nOXQ2Ym01VDQ3MjNLOFVCWW9nU1lOOWdqQ1F3LU1nVDhZdHFYRU1hdkNlWHM2b0Ruc19oN3R3?oc=5
+- -0,91 · US stocks (Google News) · Nvidia Stock Has Dropped 48%. Is it Time to Buy? - Nasdaq (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMie0FVX3lxTE1WY0NPcE1Ca2hLRUJNT3JjV2FXY2xoWUJvNHJZaGw0LW5udnZsdWJQcndGeUl3cy0xaHlkYTV6aE11MnI0SXBQUWJVRDRBdm10bFpoUFNjZlQ2LWZNN1U4akxkTnRlaVBOdnVPcUpKd3k1MGIyaXhlMmNKaw?oc=5
+- -0,96 · CNBC · Singapore non-oil exports growth plunges in November, missing expectations by a wide margin (Oil and energy) — https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html
+- -0,96 · CNBC · Singapore non-oil exports growth plunges sharply in November, missing expectations by a wide margin (Oil and energy) — https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html
 
 ## Paris en cours du desk
 
 - `semis-tech-analyst` · échéance 2026-12-31 · p=0.55 · contre · naïve 0.65 · Nvidia finit l'année au-dessus de son cours du 17/11 après des résultats battus.
 - `metals-analyst` · échéance 2027-01-15 · p=0.55 · du bon côté · naïve 0.77 · GLD ne perd pas plus de 2 % d'ici le 15/01 (stabilisation). Invalidation : GLD sous 310 $ ou taux réel 10 ans au-dessus de 3,00 %.
-- `metals-analyst` · échéance 2027-01-15 · p=0.55 · contre · naïve 0.57 · CPER finit positif au 15/01 (rebond après z −2,3). Invalidation : CPER sous 29,5 $ ou SPY sous 660 $.
+- `metals-analyst` · échéance 2027-01-15 · p=0.55 · du bon côté · naïve 0.57 · CPER finit positif au 15/01 (rebond après z −2,3). Invalidation : CPER sous 29,5 $ ou SPY sous 660 $.
 - `financials-analyst` · échéance 2027-01-22 · p=0.42 · contre · naïve 0.49 · XLF gagne plus de 2 % d'ici le 22/01 (rebond après z −2,3, allègement du capital bancaire). Invalidation : XLF sous 50,50 $ ou OAS HY au-dessus de 4,50 %.
-- `financials-analyst` · échéance 2027-01-22 · p=0.45 · contre · naïve 0.40 · LQD finit négatif (rendement total) au 22/01. Invalidation : OAS IG sous 0,90 % avec un 10 ans sous 4,60 %, ou LQD au-dessus de 106,50 $.
+- `financials-analyst` · échéance 2027-01-22 · p=0.45 · du bon côté · naïve 0.40 · LQD finit négatif (rendement total) au 22/01. Invalidation : OAS IG sous 0,90 % avec un 10 ans sous 4,60 %, ou LQD au-dessus de 106,50 $.
 - `financials-analyst` · échéance 2027-01-22 · p=0.27 · contre · naïve 0.20 · XLF perd plus de 3 % d'ici le 22/01 (pente 3 mois-10 ans comprimée, prime obligataire excédentaire). Invalidation : XLF au-dessus de 55,50 $ en clôture, ou OAS HY sous 3,50 %, ou pente 3 mois-10 ans au-dessus de 0,80.
-- `oil-gas-analyst` · échéance 2027-01-29 · p=0.40 · du bon côté · naïve 0.26 · BNO perd plus de 5 % d'ici fin janvier : la prime physique a disparu, l'excédent AIE arrive.
+- `oil-gas-analyst` · échéance 2027-01-29 · p=0.40 · contre · naïve 0.26 · BNO perd plus de 5 % d'ici fin janvier : la prime physique a disparu, l'excédent AIE arrive.
 
 ## Scanner : instruments du desk (classés par 1 mois)
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| XOP | Secteurs US | hors univers | -2,3 % | -17,7 % | +22,0 % | -0,98 |
-| KRE | Secteurs US | hors univers | -2,1 % | -17,2 % | -5,4 % | -1,28 |
-| SMH | Secteurs US | hors univers | -1,3 % | -15,9 % | +13,7 % | -0,72 |
-| COPX | Thématiques | hors univers | -0,2 % | -15,5 % | -18,3 % | -1,05 |
-| CPER | Matières premières | détenu | +0,2 % | -13,7 % | -9,8 % | -1,01 |
-| SLV | Matières premières | détenu | +2,2 % | -12,6 % | -40,1 % | -1,05 |
-| XLRE | Secteurs US | hors univers | -0,1 % | -1,9 % | +10,4 % | +0,18 |
-| XLC | Secteurs US | hors univers | -0,8 % | -0,6 % | -7,4 % | -0,31 |
-| ITA | Secteurs US | univers | -2,0 % | -0,3 % | -0,1 % | +0,00 |
-| SOYB | Matières premières | hors univers | -0,8 % | -0,2 % | +18,6 % | -0,01 |
-| IBB | Secteurs US | hors univers | -1,0 % | +1,2 % | +27,6 % | +0,67 |
-| UNG | Matières premières | hors univers | -1,4 % | +6,9 % | -11,5 % | +0,11 |
+| KRE | Secteurs US | hors univers | +0,5 % | -16,1 % | -5,0 % | -1,22 |
+| XOP | Secteurs US | hors univers | +0,5 % | -15,1 % | +22,6 % | -0,85 |
+| CPER | Matières premières | détenu | +0,4 % | -12,2 % | -9,5 % | -1,00 |
+| PPLT | Matières premières | hors univers | -1,7 % | -10,7 % | -37,5 % | -1,08 |
+| COPX | Thématiques | hors univers | +0,5 % | -10,2 % | -17,8 % | -0,93 |
+| XLE | Secteurs US | détenu | +0,4 % | -10,2 % | +30,4 % | -0,40 |
+| XLRE | Secteurs US | hors univers | +0,6 % | -1,1 % | +11,1 % | +0,26 |
+| SOYB | Matières premières | hors univers | +0,0 % | +0,6 % | +18,6 % | +0,07 |
+| ITA | Secteurs US | univers | -1,5 % | +0,7 % | -1,6 % | +0,00 |
+| XLC | Secteurs US | hors univers | +0,7 % | +1,9 % | -6,7 % | -0,09 |
+| IBB | Secteurs US | hors univers | +1,3 % | +4,8 % | +29,2 % | +0,85 |
+| UNG | Matières premières | hors univers | +0,8 % | +11,4 % | -10,8 % | +0,22 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -162,11 +162,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,52 | 17/12 | +0,8 % | +1,8 % | +2,9 % |
-| EUR/USD | 1,07 | 17/12 | -0,7 % | -1,9 % | -2,8 % |
-| USD/JPY | 162,09 | 17/12 | +0,2 % | +0,6 % | +1,6 % |
-| Brent | 85,46 | 17/12 | -0,8 % | -5,2 % | -8,2 % |
-| Or | 3687,20 | 17/12 | +1,3 % | -1,6 % | -4,6 % |
+| Dollar (DXY) | 106,51 | 17/12 | -0,1 % | +0,8 % | +2,9 % |
+| EUR/USD | 1,07 | 17/12 | -0,8 % | -2,0 % | -2,9 % |
+| USD/JPY | 162,15 | 17/12 | +0,2 % | +0,7 % | +1,7 % |
+| Brent | 86,29 | 17/12 | +0,1 % | -4,3 % | -7,4 % |
+| Or | 3703,00 | 17/12 | +1,8 % | -1,1 % | -4,2 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

@@ -6,7 +6,7 @@
 
 | Série | Date | Dernier | Variation | z |
 |---|---|---|---|---|
-| ICE US dollar index (`DXY`) | 17/12 | 106.52 | +0,76 % | **+2,2** |
+| EURUSD spot (`EURUSD`) | 17/12 | 1.07 | -0,76 % | **-2,0** |
 
 ## Instruments du scanner (|z| ≥ 2,5 sur le jour, volatilité 3 mois)
 
