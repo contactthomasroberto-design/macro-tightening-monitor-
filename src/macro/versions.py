@@ -7,6 +7,10 @@ older version (the change ships in the next window). tests/test_governance.py ch
 version below appears in the changelog.
 """
 
+from macro.model_governance import version as _governed
+
+PORTFOLIO_BASE = "0.4.2"  # the owner's version; adopted committee changes add "+P001" (H65)
+
 MODEL_VERSIONS: dict[str, str] = {
     "inflation": "0.1.0",
     "policy": "0.1.0",
@@ -24,5 +28,6 @@ MODEL_VERSIONS: dict[str, str] = {
     "stress_test": "0.3.0",
     "backtest": "0.2.1",
     "forecast_book": "0.1.0",
-    "portfolio": "0.4.2",
+    "portfolio": PORTFOLIO_BASE,
 }
+MODEL_VERSIONS["portfolio"] = _governed(PORTFOLIO_BASE)

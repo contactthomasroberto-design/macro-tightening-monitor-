@@ -55,9 +55,16 @@ CANDIDATE_FAMILIES = ("valuation", "positioning", "earnings")
 MEMORY_BASKET = ("HYNIX", "SAMSUNG", "MU")
 
 
-def load_config(path=PATH) -> dict:
+def load_config(path=PATH, today=None) -> dict:
+    """The owner's configuration; the live one carries the committee's adopted changes in force
+    (model_governance, H65)."""
     with open(path, encoding="utf-8") as fh:
-        return yaml.safe_load(fh)
+        cfg = yaml.safe_load(fh)
+    if str(path) == str(PATH):
+        from macro import model_governance
+
+        cfg = model_governance.apply(cfg, today)
+    return cfg
 
 
 # ------------------------------------------------------------------ data
