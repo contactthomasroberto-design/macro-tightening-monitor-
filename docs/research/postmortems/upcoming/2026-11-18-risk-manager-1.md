@@ -26,3 +26,10 @@
 
 - **Gagner** : AGG sous son niveau du 18/11 en clôture le 18/12, ce qui suppose une perte de plus de 1,07 % depuis aujourd'hui. Il faudrait pour cela une remontée brutale du 10 ans, nettement au-dessus de 5 %, ou un choc crédit qui entraîne les obligations d'entreprises.
 - **Perdre** : AGG au-dessus de 0 % depuis le 18/11 en clôture le 18/12. C'est le cas le plus probable : le 10 ans stable ou en baisse suffit, et le portage joue contre le pari.
+
+### Mise à jour du 17/12/2026 (réunion de desk Quant et risque)
+
+- AGG est à +0,68 % depuis le 18/11 (95,19 puis 95,83 dans snapshot/live/data.parquet ; le point du 17/12 est pris en séance, à 17 h 11 UTC). La glissade des Treasuries des 16 et 17/12 a réduit l'écart, sans l'effacer.
+- Pour gagner, il faut une baisse d'au moins 0,68 % à la seule séance du 18/12. Sur 10 ans, cela arrive dans 2,2 % des séances. La probabilité reste d'environ 2 %.
+- Correction : le 10 ans était à 4,84 % au 15/12 dans les données du dépôt, et non à 4,88 % (niveau du 11/12) comme écrit plus haut.
+- Rien n'est modifié. La note finale suivra la clôture du 18/12. Voir pv-quant-et-risque.md et synthese-quant-et-risque.md du 17/12.
