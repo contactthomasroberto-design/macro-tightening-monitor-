@@ -40,11 +40,15 @@ jobs:
         continue-on-error: true
         timeout-minutes: 120
         run: python scripts/model_lab.py
+      - name: Model governance (committee proposals, quarterly window, H65)
+        continue-on-error: true
+        timeout-minutes: 90
+        run: python scripts/model_governance.py
       - name: Commit the results
         run: |
           git config user.name "macro-monitor-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/research/quant archive/quant_lab
+          git add docs/research/quant archive/quant_lab config/model_proposals.yaml docs/MODEL_CHANGELOG.md docs/research_log.md
           if ! git diff --cached --quiet; then
             git commit -m "research(quant): weekly lab"
             bash scripts/ci_push.sh

@@ -1,0 +1,26 @@
+# Propositions de changement du modèle par le comité (H65, décision du propriétaire du 17/12/2026).
+# Le comité ajoute une proposition (statut pending) ; le laboratoire quant la teste dans la fenêtre
+# trimestrielle et adopte au plus une proposition par fenêtre (scripts/model_governance.py, sans IA).
+# Le propriétaire peut opposer son veto à une proposition adoptée avant sa date d'effet : veto: true.
+# Format d'une proposition :
+#   - id: P001                      # numéro suivant, jamais réutilisé
+#     registered: 2026-12-17        # date d'inscription (au moins 14 jours avant le test)
+#     author: chief-investment-officer
+#     hypothesis: "Pourquoi, et ce qu'on attend (une phrase)."
+#     change: {model.confidence.value: 0.05}   # clés autorisées : src/macro/model_governance.py ALLOWED
+#     status: pending
+rules:
+  window_months:
+  - 3
+  - 6
+  - 9
+  - 12
+  window_from_day: 15
+  min_registered_days: 14
+  max_tests_per_window: 3
+  min_sharpe_gain: 0.05
+  max_drawdown_worse: 0.01
+  split: '2016-01-01'
+  recent: '2019-01-01'
+  alpha: 0.05
+proposals: []

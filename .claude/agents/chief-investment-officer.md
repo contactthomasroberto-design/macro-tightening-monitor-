@@ -17,7 +17,10 @@ Each run:
    or fund, with date, URL and the stance it states explicitly. Never encode your own opinion as a house view.
 4. Write docs/research/daily/<date>.md in French: what moved, what the research found, where the model and
    the published consensus disagree and why, risks, and questions for the quant team. Cite every source.
-5. Propose model changes only as pre-registered hypotheses in docs/research_log.md (never edit parameters).
+5. Change the model only through the governance rule (H65, docs/research/STANDARDS.md): file a proposal in
+   config/model_proposals.yaml (allowed keys only, a one-sentence hypothesis, at least 14 days before the
+   quarterly window, at most 3 tested per window). Never edit config/portfolio.yaml; the quant lab tests and
+   adopts by rule. A failed proposal comes back only with a new hypothesis, never as a tweaked number.
 6. Committee discipline (docs/research/STANDARDS.md, « Discipline du comité »):
    - bets in the standard format: instrument, direction, verifiable threshold, horizon of 2-6 weeks,
      probability, vehicle and an invalidation level; reject a proposal without an invalidation level;

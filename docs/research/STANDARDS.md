@@ -76,7 +76,23 @@ La longueur ne remplace pas la matière : chaque paragraphe apporte un fait, un 
 - Le comité regarde **d'abord ce qui n'est pas dans le livre** : une classe d'actifs ou un instrument jamais
   cité peut être proposé, et une classe présente peut être proposée au retrait. Une telle proposition va au
   propriétaire : elle n'entre dans le modèle qu'après un test walk-forward du laboratoire quant et sa décision.
-  Le comité ne change jamais lui-même les paramètres du modèle.
+
+### Le comité fait évoluer le modèle, par règle (H65, décision du propriétaire du 17/12/2026)
+- Le comité n'édite jamais `config/portfolio.yaml`. Il **inscrit une proposition** dans
+  `config/model_proposals.yaml` : hypothèse en une phrase, changement limité aux clés autorisées
+  (confiances des familles testables, échelle des vues, horizons de tendance, demi-vie de la covariance,
+  aversion à la rotation, planchers TREND/CRISIS). Interdit : son propre poids, les portes house et news,
+  les limites de risque, l'univers, l'indice, la poche semis du propriétaire.
+- Inscription **au moins 14 jours avant** le test ; 3 tests au plus par fenêtre trimestrielle (à partir du 15
+  mars, juin, septembre, décembre). Le laboratoire quant teste sans IA, sur l'univers sans la sélection du
+  propriétaire : gain de Sharpe ≥ 0,05, pas de baisse avant ni après 2016 ni depuis 2019, perte maximale pas
+  plus d'un point pire, et différence de rendement significative (t sur blocs de 13 semaines, seuil à 5 %
+  corrigé de Bonferroni par le nombre total de propositions déjà testées : chaque essai rend le suivant plus dur).
+- **Un seul changement par fenêtre**, le meilleur, effectif le 1er du mois suivant ; le propriétaire peut
+  opposer son veto jusque-là (`veto: true`). La version devient « 0.4.2+P001 », avec sa ligne au journal des
+  modifications.
+- Une proposition échouée ne revient qu'avec une **hypothèse nouvelle**, pas en changeant un chiffre jusqu'à
+  ce que ça passe. Suivi : `docs/research/quant/governance.md`.
 
 ## Réunions de desk (19h, avant le comité)
 GitHub prépare l'après-midi, sans IA : un dossier par desk (`docs/research/meetings/<date>/dossier-<desk>.md`),
