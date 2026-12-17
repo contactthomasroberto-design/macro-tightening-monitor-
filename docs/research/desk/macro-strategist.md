@@ -1,6 +1,6 @@
 # Régime macro mondial et facteurs (calcul GitHub)
 
-*`macro-strategist` — 17/12/2026 10:37 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`macro-strategist` — 17/12/2026 11:07 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Régime growth up, inflation up ; recession -0.55, inflation +0.68, stress -0.13
 

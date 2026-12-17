@@ -39,12 +39,12 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 - +0,90 · Reuters (via Google News) · Samsung to increase chips investment in Texas to $133 billion - Reuters (Samsung, Semiconductors) — https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5
 - +0,89 · CNBC · Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan (TSMC) — https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html
+- -0,88 · Reuters (via Google News) · Indian shares hit three-week low as rising crude prices weigh - Reuters (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5
 - +0,94 · Memory chips (Google News) · InnovestX Sees Micron Gaining More from $8.5 Billion Apple Deal as Bargaining Power Strengthens - kaohoon international (Micron) — https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wTlQ4VnE3SU12VGRoX3ZhZDBDZjYtcFJCVnhFeVVSeHh1Z25rbDdfeXA4UnZKU3gyRWhncENrTS13WFdOTlpRbXRpRDNwa29FZ0FUNmp5UmxXUjZGUWZySQ?oc=5
+- -0,88 · Memory chips (Google News) · Wells Fargo downgrades Micron to Equal Weight, slashes price target to $860 - Crypto Briefing (Micron) — https://news.google.com/rss/articles/CBMiekFVX3lxTFBFZVd6QnJsX0hRM0JKTDFieEZGTGpYekJ3ZmNZT1ZxQUFOM0x0dEltMFIwZ0hRSGhiOEFsYVMwbDNBZFRwMi1BaVRLT0lOLXN5VW8xTlg0NUlSakVRWXVrRy15aTlpRXVLQ2tUdXhSUnJ0RVZxbTA4T1dn?oc=5
 - +0,88 · Bloomberg (via Google News) · Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand - Bloomberg (Copper and metals) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGxBYWVMMXZDX3FGOFRheDFJRnZaZEdRRDZZTGNJb1hlRFlzTzdDZDhpdm5EUE1VTEVONzViaWJraThYLXRuVzQ3M1diMHY0eWJ3ZGVSdlZpcmRBS0lianF6aXpnX2hzS2RSb3hzMjAtVDB1M3FpUllKSVRsS3pUVlFaQnY1VGNrWmRBZi15QVNEeTZBZEJpYUYtRHp2cVVwUFVnZTNzZkRMdlVFLU4wS3lDdw?oc=5
 - -0,88 · CNBC · $200 million worth of Nvidia chips found in stolen tractor-trailers in California (NVIDIA, Semiconductors) — https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html
 - -0,91 · Japan and Asia markets (Google News) · Asian Stocks Slide as Nvidia Crisis Deepens; Eyes on Historic Xi-Trump-Putin Summit - Vocal (NVIDIA) — https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWRMTnQ4S0N6ckdZcGJwZllLTXo2aDhWcl9XYVgzQ1YtY2NqSUVMbTN2MG82cDJqb0V2UmM2QWRqb2hyZm5qek01eENneGJReG1WM21ERkdoNXptUHM4Y2ZhSHJta0xERUxKa18ya1VzZ1lkX01uaXZlYzI5R2VsZno0LWlPcEE5ZnYtOU51OWZMTkJ6Rkt1WFNfRy0wQnlsdXJyOUR4VVRjWVhkZHVF?oc=5
-- -0,87 · Memory chips (Google News) · [Exclusive] SK Hynix CEO Rebuts Memory Downturn Fears as DRAM, NAND Spot Prices Fall - bloomingbit (SK Hynix, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DWTFFWGlGVWxGVHF6NEVzRTUzZFZUQWRzWE9xaHk5eVZEQjhCcGtxZWhkSEFUeGsyOHNJakp6SEhVT3dtWllsMnY2MEZIandRVjM4Yw?oc=5
-- +0,93 · Memory chips (Google News) · Micron (MU) Stock Trending Higher Overnight Ahead of Q1 Earnings - TradingView (Micron) — https://news.google.com/rss/articles/CBMivgFBVV95cUxPYi02RXZvTENHVnFFZ0VpWVhBcGdXbjVOWWdLUjhhWUFCa1RWa2pyc0FHTlkzc1ZHeGZ6a0RLaVZaQWxmdlJtbTAyMVlJUERpM0tNQVJjYUxxQkhVX3lXTUNKWHMwS2JHX0k4NjVVU1EzWVJyY1R0eXBxUWlaRC1LOEZwZ0c4SEw1eU01QkE1Q0FMMUNaeXpGQWN6aXNfcHc3WFZKVTJDYmVmMUNFREpURjkyUEdQOHBjNnpRVUZ3?oc=5
 
 ## Paris en cours du desk
 
@@ -162,11 +162,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,28 | 17/12 | -0,3 % | +0,6 % | +2,7 % |
+| Dollar (DXY) | 106,19 | 17/12 | -0,4 % | +0,5 % | +2,6 % |
 | EUR/USD | 1,07 | 17/12 | -0,5 % | -1,7 % | -2,6 % |
-| USD/JPY | 161,93 | 17/12 | +0,1 % | +0,5 % | +1,5 % |
-| Brent | 85,85 | 17/12 | -0,4 % | -4,8 % | -7,8 % |
-| Or | 3705,10 | 17/12 | +1,8 % | -1,1 % | -4,1 % |
+| USD/JPY | 161,92 | 17/12 | +0,1 % | +0,5 % | +1,5 % |
+| Brent | 85,91 | 17/12 | -0,3 % | -4,7 % | -7,8 % |
+| Or | 3698,10 | 17/12 | +1,6 % | -1,3 % | -4,3 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

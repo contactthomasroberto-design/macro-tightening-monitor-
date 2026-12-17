@@ -32,7 +32,7 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 15/12 | +2 pb | +8 pb | +13 pb |
 | Spread haut rendement (OAS) | 3,91 | 15/12 | +6 pb | +31 pb | +57 pb |
-| VIX | 21,88 | 17/12 | -1,89 pt | -4,35 pt | -2,68 pt |
+| VIX | 21,92 | 17/12 | -1,85 pt | -4,31 pt | -2,64 pt |
 | VIX 3 mois | 25,83 | 15/12 | +0,77 pt | +3,01 pt | +5,21 pt |
 | MOVE (volatilité des taux) | 86,56 | 16/12 | -6,04 pt | -2,18 pt | -14,72 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,28 | 17/12 | -0,3 % | +0,6 % | +2,7 % |
+| Dollar (DXY) | 106,19 | 17/12 | -0,4 % | +0,5 % | +2,6 % |
 | EUR/USD | 1,07 | 17/12 | -0,5 % | -1,7 % | -2,6 % |
-| USD/JPY | 161,93 | 17/12 | +0,1 % | +0,5 % | +1,5 % |
-| Brent | 85,85 | 17/12 | -0,4 % | -4,8 % | -7,8 % |
-| Or | 3705,10 | 17/12 | +1,8 % | -1,1 % | -4,1 % |
+| USD/JPY | 161,92 | 17/12 | +0,1 % | +0,5 % | +1,5 % |
+| Brent | 85,91 | 17/12 | -0,3 % | -4,7 % | -7,8 % |
+| Or | 3698,10 | 17/12 | +1,6 % | -1,3 % | -4,3 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -69,7 +69,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 21,88 | 17/12/2026 | 72 | +0,2 | 9,14 / 82,69 | 2006 |
+| VIX | 21,92 | 17/12/2026 | 72 | +0,3 | 9,14 / 82,69 | 2006 |
 | MOVE | 86,56 | 16/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |

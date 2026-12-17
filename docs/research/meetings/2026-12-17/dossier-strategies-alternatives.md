@@ -23,6 +23,7 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,88 · Reuters (via Google News) · Indian shares hit three-week low as rising crude prices weigh - Reuters (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5
 - +0,88 · Bloomberg (via Google News) · Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand - Bloomberg (Copper and metals) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGxBYWVMMXZDX3FGOFRheDFJRnZaZEdRRDZZTGNJb1hlRFlzTzdDZDhpdm5EUE1VTEVONzViaWJraThYLXRuVzQ3M1diMHY0eWJ3ZGVSdlZpcmRBS0lianF6aXpnX2hzS2RSb3hzMjAtVDB1M3FpUllKSVRsS3pUVlFaQnY1VGNrWmRBZi15QVNEeTZBZEJpYUYtRHp2cVVwUFVnZTNzZkRMdlVFLU4wS3lDdw?oc=5
 - +0,91 · Memory chips (Google News) · Micron Technology Shares Edge Higher Overnight - Apple (NASDAQ:AAPL), Broadcom (NASDAQ:AVGO) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPMU9lcHktVzJSTDA3ZTVkUjdhbDdQY1FQOGpjbEtHUTRFMlBKYm9aNEROM3BMX1hUS2djcGdmcVpmT3RYZUVJek1MNjM4MGV5MzhGNmJxUFpfckJTYmUyelk4MTc2TXF6MHZpOExmaXBFa1c2NHBpLU9hSUx0TDdmeHlBRkp5Mjd4angyTTF6VWtmWVNNUTdveDBnS0RPQTMxSWJiNGhNTmRxNktrU2xyTg?oc=5
 - -0,77 · Reuters (via Google News) · Indian rupee slips as corporate dollar bids rise alongside oil, dollar - Reuters (Oil and energy, Dollar) — https://news.google.com/rss/articles/CBMiogFBVV95cUxPQzZJVmgzZ3JVOUE1c01XX1pIcng0VWJFZDdkcGtrS0NReHd3bm5OQ1FjQmZfd0FQak1zUnowZ1Fsa1VBYVp3MmNrdTYwRTVaaTdxMWlpVUVJZkRZQnJuZGFDZ290YVhHdURnMnVYZEdlRmNCQk1tUkhhRDJ0dUh0YzBUQ1JzZEhaRmlvcGV6WUp0OTBaaEZ3VFR6N2FxY3A0MUE?oc=5
@@ -30,7 +31,6 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 - -0,96 · CNBC · Singapore non-oil exports growth plunges in November, missing expectations by a wide margin (Oil and energy) — https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html
 - -0,96 · CNBC · Singapore non-oil exports growth plunges sharply in November, missing expectations by a wide margin (Oil and energy) — https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html
 - +0,78 · Memory chips (Google News) · European Shares Edge Higher As Tech Shares Rally Ahead Of Micron Earnings - Nasdaq (Micron, Europe, US stocks) — https://news.google.com/rss/articles/CBMioAFBVV95cUxOamxfaUVYMEhuUFRzUDhoZEo5MjlHSDNvTmVjaWNEeHgtbVFnaXNENTJpV3p6UlVGRE5Hc2xaN1g0Y3BnS1c3QWdqWU5vU0s2aS0wQ0o3ZjFLMjh1X1VkLWoxZElzZnJqalhpWGlpdlQ5QWhZWE1nMXpqR01ybmhxSVhJU3pyd0V2MzdXWHBzSjVMa2lGMEtGaXd2X2pTRGdw?oc=5
-- +0,88 · Financial Times markets · US extends $5bn loan to geothermal group with ties to energy secretary (Oil and energy) — https://www.ft.com/content/616c28ce-1be7-4025-b94b-0d6db58806f3?syn-25a6b1a6=1
 
 ## Paris en cours du desk
 
@@ -123,7 +123,7 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 15/12 | +2 pb | +8 pb | +13 pb |
 | Spread haut rendement (OAS) | 3,91 | 15/12 | +6 pb | +31 pb | +57 pb |
-| VIX | 21,88 | 17/12 | -1,89 pt | -4,35 pt | -2,68 pt |
+| VIX | 21,92 | 17/12 | -1,85 pt | -4,31 pt | -2,64 pt |
 | VIX 3 mois | 25,83 | 15/12 | +0,77 pt | +3,01 pt | +5,21 pt |
 | MOVE (volatilité des taux) | 86,56 | 16/12 | -6,04 pt | -2,18 pt | -14,72 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
@@ -150,7 +150,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 21,88 | 17/12/2026 | 72 | +0,2 | 9,14 / 82,69 | 2006 |
+| VIX | 21,92 | 17/12/2026 | 72 | +0,3 | 9,14 / 82,69 | 2006 |
 | MOVE | 86,56 | 16/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |

@@ -40,7 +40,7 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 - +0,74 · Bloomberg (via Google News) · Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled - Bloomberg (Tariffs and trade, Dollar) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5
 - -0,89 · Bloomberg (via Google News) · Bond Market’s Go-To Recession Gauge Loses Sense of Menace - Bloomberg (Recession and jobs, Rates) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5
 - -0,84 · Reuters (via Google News) · Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters (Fed, Rates, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
-- -0,89 · Bloomberg (via Google News) · China Telecom-Backed DITO Defaults on Debt Interest Payment - Bloomberg (Credit, China) — https://news.google.com/rss/articles/CBMiqAFBVV95cUxQckN1cnN2QTgwdmxlQkk2eFgtMU4yR3lmVi1tb01Xc3dZVF85Tl9rNXhqTEJjMTBxUXRKSi13M282N29nMXgtQWNOWkZucXlEUFcybExzdUE4eXFseUpUVFVuY0ZRMmVYWHg0djNfeUNGcENzRUFNMzMxcDRzRFFoNjUteDlsLUFNSnVaNVhIQVlQSnB3YmxpcnFvUXdVTlJWN0NkWHRfR24?oc=5
+- +0,91 · Currencies (Google News) · Bessent: US lead in AI will cement dollar’s status as world’s main reserve currency for next 25 years - 联合早报 (Dollar) — https://news.google.com/rss/articles/CBMixwFBVV95cUxQRFhXc0QxUDM2RGNZZ3B1dFRZdXJfY0thcURIZFB3VEhMM3ZCTTFDRkpqRkRTcU1zWEZnUTJOYnRlSURZWkFxTDNhUWhtN2IxOHNZNm90UzJreGhvUFU5Y21kbF92dmhtemNxVjFscTRBNlg4T1d0R0hhREdTX0ZMRUs5LTg5TFpYVV9FRGFuN0p5UmhwOGMzdFo4QlhiTzF6SGdMVnV5NzIxQjF4NDIxSzNSZVRpOTFyME96YjN0djYxc0k0ZG5V?oc=5
 
 ## Paris en cours du desk
 
@@ -165,7 +165,7 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 15/12 | +2 pb | +8 pb | +13 pb |
 | Spread haut rendement (OAS) | 3,91 | 15/12 | +6 pb | +31 pb | +57 pb |
-| VIX | 21,88 | 17/12 | -1,89 pt | -4,35 pt | -2,68 pt |
+| VIX | 21,92 | 17/12 | -1,85 pt | -4,31 pt | -2,64 pt |
 | VIX 3 mois | 25,83 | 15/12 | +0,77 pt | +3,01 pt | +5,21 pt |
 | MOVE (volatilité des taux) | 86,56 | 16/12 | -6,04 pt | -2,18 pt | -14,72 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
@@ -175,11 +175,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,28 | 17/12 | -0,3 % | +0,6 % | +2,7 % |
+| Dollar (DXY) | 106,19 | 17/12 | -0,4 % | +0,5 % | +2,6 % |
 | EUR/USD | 1,07 | 17/12 | -0,5 % | -1,7 % | -2,6 % |
-| USD/JPY | 161,93 | 17/12 | +0,1 % | +0,5 % | +1,5 % |
-| Brent | 85,85 | 17/12 | -0,4 % | -4,8 % | -7,8 % |
-| Or | 3705,10 | 17/12 | +1,8 % | -1,1 % | -4,1 % |
+| USD/JPY | 161,92 | 17/12 | +0,1 % | +0,5 % | +1,5 % |
+| Brent | 85,91 | 17/12 | -0,3 % | -4,7 % | -7,8 % |
+| Or | 3698,10 | 17/12 | +1,6 % | -1,3 % | -4,3 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -202,7 +202,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 21,88 | 17/12/2026 | 72 | +0,2 | 9,14 / 82,69 | 2006 |
+| VIX | 21,92 | 17/12/2026 | 72 | +0,3 | 9,14 / 82,69 | 2006 |
 | MOVE | 86,56 | 16/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
