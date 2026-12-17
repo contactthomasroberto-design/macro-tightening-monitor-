@@ -40,6 +40,10 @@ jobs:
         continue-on-error: true
         timeout-minutes: 120
         run: python scripts/model_lab.py
+      - name: Construction lab (signal horizons, TREND sizing and benchmark, risk-parity baselines, H66-H69)
+        continue-on-error: true
+        timeout-minutes: 120
+        run: python scripts/construction_lab.py
       - name: Model governance (committee proposals, quarterly window, H65)
         continue-on-error: true
         timeout-minutes: 90

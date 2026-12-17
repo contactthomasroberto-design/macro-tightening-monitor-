@@ -1196,7 +1196,8 @@ def target_at(
 
 # ------------------------------------------------------------------ backtest
 def _costs(cfg: dict, assets) -> pd.Series:
-    return pd.Series({a: cfg["universe"][a]["cost_bp"] / 1e4 for a in assets})
+    # cash outside a baseline universe (H69): 1 bp
+    return pd.Series({a: cfg["universe"].get(a, {}).get("cost_bp", 1) / 1e4 for a in assets})
 
 
 def backtest(
@@ -1557,6 +1558,22 @@ def hierarchical_risk_parity(cov: pd.DataFrame) -> pd.Series:
 OWNER_PICKS = ("HYNIX", "SAMSUNG", "MU", "TSM", "NVDA", "ASML")  # chosen by the owner in 2026
 
 
+def baseline_universe(cfg: dict) -> dict:
+    """The universe for the no-view baselines (H69): without the owner's picks, cash or the in-house
+    strategies, so that risk parity spreads risk across market exposures only."""
+    import copy
+
+    out = copy.deepcopy(survivorship_free(cfg))
+    cash = (cfg.get("strategies") or {}).get("cash", "BIL")
+    out["universe"] = {k: v for k, v in out["universe"].items() if k != cash and not v.get("synthetic")}
+    return out
+
+
+def ex_ante_vol(ret: pd.Series, weeks: int = 156, min_weeks: int = 52) -> pd.Series:
+    """Trailing annualised volatility of a weekly return series, known at each date."""
+    return ret.rolling(weeks, min_periods=min_weeks).std() * np.sqrt(WEEKS)
+
+
 def survivorship_free(cfg: dict) -> dict:
     """The universe without the names the owner picked in 2026 (research log H39): semiconductors through
     SOXX only, no semiconductor floor. A backtest from 2005 holding stocks chosen in 2026 knows they rose."""
@@ -1580,10 +1597,18 @@ ALTERNATIVES = {
 
 
 def backtest_rule(
-    inp: Inputs, cfg: dict, rule: Callable[[pd.DataFrame], pd.Series], start: str | None = None
+    inp: Inputs,
+    cfg: dict,
+    rule: Callable[[pd.DataFrame], pd.Series],
+    start: str | None = None,
+    target_vol: pd.Series | None = None,
+    max_leverage: float = 2.0,
+    cash: str = "BIL",
 ) -> pd.Series:
     """Monthly rebalance into `rule(covariance)` on the same universe and costs, no views, no overlay,
-    no constraints beyond long-only: the textbook constructions the model is compared with."""
+    no constraints beyond long-only: the textbook constructions the model is compared with. With
+    `target_vol` (annualised, by date), the risky weights are scaled each month to that ex-ante
+    volatility, leverage capped, the difference held in or borrowed from `cash` (research log H69)."""
     r = inp.r
     start_t = pd.Timestamp(start or cfg["backtest"]["start"])
     weeks = r.loc[start_t:].index
@@ -1595,12 +1620,18 @@ def backtest_rule(
         nxt = r.index[r.index.get_loc(t) + 1]
         cost = 0.0
         if t.month != prev_month:
-            cov = covariance(r.loc[:t, assets], m["cov_window_weeks"], m["cov_min_weeks"])
+            risky = [a for a in assets if a != cash] if target_vol is not None else assets
+            cov = covariance(r.loc[:t, risky], m["cov_window_weeks"], m["cov_min_weeks"])
             tgt = rule(cov)
+            if target_vol is not None:
+                v = float(np.sqrt(tgt @ cov.loc[tgt.index, tgt.index] @ tgt))
+                tv = float(target_vol.asof(t))
+                k = min(max_leverage, tv / v) if v > 0 and np.isfinite(tv) else 1.0
+                tgt = pd.concat([tgt * k, pd.Series({cash: 1.0 - k})])
             cur = w.reindex(tgt.index.union(w.index)).fillna(0.0)
             tg = tgt.reindex(cur.index).fillna(0.0)
             cost = float(((tg - cur).abs() * _costs(cfg, cur.index)).sum())
-            w, prev_month = tg[tg > 1e-6], t.month
+            w, prev_month = tg[tg.abs() > 1e-6], t.month
         rn = r.loc[nxt, w.index].fillna(0.0)
         g = float((w * rn).sum())
         w = w * (1 + rn) / (1 + g)
