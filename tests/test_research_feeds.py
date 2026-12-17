@@ -443,6 +443,35 @@ def test_bets_due_and_prep_sheet():
     assert "+1.20 %" in md and "du bon côté" in md
 
 
+def test_bet_prep_keeps_author_text():
+    """Regression (comité du 16/12/2026): the 18:27 refresh blanked a sheet the author had completed."""
+    from macro import prep
+
+    d = {
+        "id": "b1",
+        "agent": "a",
+        "claim": "c",
+        "target": "AGG",
+        "metric": "return",
+        "direction": "below",
+        "threshold": 0.0,
+        "probability": 0.45,
+        "date": "2026-11-18",
+        "horizon": "2026-12-18",
+    }
+    blank = prep.bet_prep_markdown(d, {"now": 0.0107, "on_side": False})
+    assert not prep.bet_prep_completed(blank)
+    assert prep.refresh_bet_prep(None, blank) == blank
+    assert prep.refresh_bet_prep(blank, blank) == blank
+
+    done = blank.split(prep.AUTHOR_HEADER)[0] + prep.AUTHOR_HEADER + "\n\n1. **La thèse tient-elle ?** Non.\n"
+    assert prep.bet_prep_completed(done)
+    fresh = prep.bet_prep_markdown(d, {"now": 0.0105, "on_side": False})
+    out = prep.refresh_bet_prep(done, fresh)
+    assert "**La thèse tient-elle ?** Non." in out  # the author's text survives
+    assert "+1.05 %" in out and "+1.07 %" not in out  # the GitHub header is refreshed
+
+
 def test_bulletin_sections_split():
     from macro import prep
 
