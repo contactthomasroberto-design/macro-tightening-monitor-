@@ -49,14 +49,14 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,91 · BBC Business · Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing (NVIDIA, Semiconductors) — https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss
 - +0,73 · Reuters (via Google News) · Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs - Reuters (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5
 - +0,89 · MarketWatch · Nvidia’s stock heads for for its biggest gain since the day of Jensen Huang’s return (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
 - +0,87 · MarketWatch · Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
 - -0,95 · Bloomberg (via Google News) · Treasuries Extend Slide as Stock Rebound Saps Haven Demand - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXhKWS1GaEltZDBKa3lRS1dSc0xOeEVjVm5pVXRwNll5dXdVbms1Z0dpMjRPWlBDTXBLWDU5bTR6dExGTFB3ZXp4NGVzdzZYblFRR0oxZnVmbkpmOWdyOW1hbHl0YTE4S0d5X1RIVHBJWEdCUTJqcXdZdnhSaGpOSW9NaVRpVWNsNVZ2SWdvOHctVGlCNXJ5VnVIXy0tb2J6bXZrbzRCZw?oc=5
 - -0,95 · Bloomberg (via Google News) · UK Gilts Pare Drop After BOE Surprises Market With Rates on Hold - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRzljY01icmhTbmk3ZktRSXdlbE5VaWxaV2FwQzU0MDVqSHBfdzU2ejZoQnZLd1B1bFI3bEpScjZ5SDFLc01uTjhhXzc0cGRIdThiazI5MTh3enhZcVhWMm9TV2NuQjJFYmlHVTZqOHgyc1hibGVCaTB3NFJuUU1PYTdoVGFqU1dtcEdJTC1lMDRFSjEwMkRHUHQxaWtySVJtMHB1WTBreHFCb1NSQ2t6OVBHRWhCZ24tV1hpY2ZGN3VVZw?oc=5
 - -0,74 · MarketWatch · Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing (NVIDIA, Semiconductors) — https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories
-- -0,94 · Reuters (via Google News) · Dollar retreats from 21-month peak ahead of central bank decisions - Reuters (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5
-- -0,84 · Reuters (via Google News) · Dollar retreats, pound falls after BoE meeting - Reuters (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5
+- -0,91 · Memory chips (Google News) · Micron Stock (MU) Faces Wells Fargo Downgrade Ahead of Q1 Earnings; Price Target Slashed to $860 - Yahoo Finance (Micron) — https://news.google.com/rss/articles/CBMilwFBVV95cUxPYzJNcG95STI4TGlJM0xGUWIxT3RTNl9UMVczdTlJLUF6NEcwQ3gtNDdPb29jSEFQU3JaN1dBaVpFSFhYMG82RTlmTkEzMzdVNl92bnVtbVpPZjk5TnRUNHpiVzAwZHlmR0RrR3dhX3RZdzlqUzg0bk9GYW90UGxfcEpDOS1UNUpZQUd1M2FjcTMwb1BkcEtR?oc=5
 
 ## Paris en cours du desk
 
@@ -65,7 +65,7 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 - `risk-manager` · échéance 2027-01-22 · p=0.30 · contre · naïve 0.08 · HYG perd plus de 2 % d'ici le 22/01. Invalidation : OAS HY sous 3,20.
 - `risk-manager` · échéance 2027-01-22 · p=0.55 · contre · naïve 0.42 · AGG gagne plus de 0,5 % d'ici le 22/01 (portage et statu quo). Invalidation : 10 ans US au-dessus de 5,07 % en clôture.
 - `stress-testing-analyst` · échéance 2027-02-17 · p=0.30 · contre · naïve 0.14 · SK Hynix perd encore plus de 15 % d'ici mi-février (retournement mémoire et règle d'export).
-- `quant-researcher` · échéance 2027-02-17 · p=0.52 · du bon côté · naïve 0.64 · DBMF, le fonds de managed futures achetable qui bat notre version sans biais du survivant depuis 2019, finit positif d'ici mi-février.
+- `quant-researcher` · échéance 2027-02-17 · p=0.52 · contre · naïve 0.64 · DBMF, le fonds de managed futures achetable qui bat notre version sans biais du survivant depuis 2019, finit positif d'ici mi-février.
 
 Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming/) : 2026-11-18-risk-manager-1.
 
@@ -176,9 +176,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 16/12 | +0 pb | +8 pb | +11 pb |
 | Spread haut rendement (OAS) | 3,89 | 16/12 | -2 pb | +24 pb | +46 pb |
-| VIX | 20,47 | 17/12 | -3,30 pt | -5,76 pt | -4,09 pt |
+| VIX | 20,24 | 17/12 | -3,53 pt | -5,99 pt | -4,32 pt |
 | VIX 3 mois | 24,51 | 16/12 | -1,32 pt | +2,43 pt | +1,49 pt |
-| MOVE (volatilité des taux) | 86,61 | 17/12 | +0,05 pt | +0,52 pt | -15,27 pt |
+| MOVE (volatilité des taux) | 86,64 | 17/12 | +0,08 pt | +0,55 pt | -15,24 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -203,8 +203,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 20,47 | 17/12/2026 | 66 | +0,1 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,61 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 20,24 | 17/12/2026 | 65 | +0,1 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,64 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

@@ -5,33 +5,41 @@
    "id": "VTIP",
    "label": "VTIP (Obligations d'État)",
    "date": "2026-12-17",
-   "change": -0.0154,
+   "change": -0.01601,
    "pct": true,
-   "z": -6.610801004390703
+   "z": -6.684662570774976
   },
   {
    "id": "BNDX",
    "label": "BNDX (Obligations d'État)",
    "date": "2026-12-17",
-   "change": -0.02112,
+   "change": -0.02164,
    "pct": true,
-   "z": -6.205249049381916
+   "z": -6.260695283918834
   },
   {
    "id": "ETHA",
    "label": "ETHA (Crypto)",
    "date": "2026-12-17",
-   "change": 0.10121,
+   "change": 0.1017,
    "pct": true,
-   "z": 3.0023712764320507
+   "z": 3.014597322350549
   },
   {
    "id": "EDV",
    "label": "EDV (Obligations d'État)",
    "date": "2026-12-17",
-   "change": -0.0293,
+   "change": -0.03281,
    "pct": true,
-   "z": -2.5048364504558944
+   "z": -2.769702755097981
+  },
+  {
+   "id": "BND",
+   "label": "BND (Crédit)",
+   "date": "2026-12-17",
+   "change": -0.00827,
+   "pct": true,
+   "z": -2.571135527908832
   }
  ],
  "analogs": [

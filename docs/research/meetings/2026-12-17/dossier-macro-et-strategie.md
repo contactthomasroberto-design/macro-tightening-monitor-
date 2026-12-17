@@ -54,9 +54,9 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 - +0,94 · Memory chips (Google News) · Micron to build $25.5B advanced chip packaging hub in Marcy, boosting Upstate jobs - WSTM (Micron, Semiconductors, Recession and jobs) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPQnhMTWJ0NUdKbXFncU50ckdZSUhLWEQ1TXgzUU8xWVIxc1E2aWJzUk9ybDZWVHVtZ19VVEdPWTZDUlRyNUFkbkplUzYxVmw5TGt4aWRaVDFwcWRaNFYyeW1HSVJ5X3lKczlVR1U4NThlUy1iY24tUHRObUNOZk92cHhYTFpZclBMVkNJcmJlVlpfYkt0MFBGWHNuUjJCc080VlctRWR4YWNQQmFGWUN1X21WYw?oc=5
 - -0,86 · Reuters (via Google News) · Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5
 - -0,86 · Rates and bonds (Google News) · Nvidia Lost Half Its Value In 49 Trading Days. The Bond Market Saw It Coming. - The Wealth Advisor (NVIDIA, Rates) — https://news.google.com/rss/articles/CBMirgFBVV95cUxPYXdwRl9OZkdPSThVd1lLN3VSeW03WGNVY3EzTnJnVERodU5rWnFSYkVyZkZQUEQ1YzZ2NVI4VmxKQjZ2MGhWQkE0M2dVd3JtNXA5UVo3aWliYnJ1Q0Fxd09PM3AySTA5YmFfVWRyYnFkRmozYV9BbjNrR3BvMzIwU2tGWVRqT0Y0RmppcFlfVEtUbWdjQVFHdTVDTUd3QXgwb2I5MC1XRWowRkExUXc?oc=5
+- +0,71 · Memory chips (Google News) · Micron announces $25 billion HBM packaging facility in New York state — site expected to begin production in 2031, create 18,000 jobs - Tom's Hardware (Micron, Memory chips, Recession and jobs) — https://news.google.com/rss/articles/CBMimgJBVV95cUxNRWI0WmNQelBEUUZUekE3aTVQYWlmSlduSHFOU1FMbkUwSC0yV1ZlOFRHVEUtMXVDTHlIai04djZhR2R6cGtGV0RXNGpSYUVVdjhOSkViMDBTTEo5OTZfdVgycHdhVGZ5YlBUb3lyRTJBeDkxSFMwT0ZlN3A5UW5ESjJxU0hVNEllVENLNFVkNWlrUDUyVEs3WGg5WE1MV2NiQlY2T3dXYmxUbldlNExIN25zTDlYQUFrUlh1YkZObUVwY3dxV3JNcUZEUHpULTRPRnBTX28ybkUycW1rc3FEWU82ZGdiRFpCVWpCdE54RW1tbFotemQ4ZHNLZVRicWpQdGJvWksxUWNXeFRqVlJ4TmRPZHBNRl9DMFE?oc=5
 - -0,88 · Reuters (via Google News) · Indian shares hit three-week low as rising crude prices weigh - Reuters (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5
 - -0,87 · Memory chips (Google News) · [Exclusive] SK Hynix CEO Rebuts Memory Downturn Fears as DRAM, NAND Spot Prices Fall - bloomingbit (SK Hynix, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DWTFFWGlGVWxGVHF6NEVzRTUzZFZUQWRzWE9xaHk5eVZEQjhCcGtxZWhkSEFUeGsyOHNJakp6SEhVT3dtWllsMnY2MEZIandRVjM4Yw?oc=5
-- -0,73 · Rates and bonds (Google News) · Nvidia stock got cut in half — and the bond market saw it coming: Chart of the Day - Yahoo Finance (NVIDIA, Rates) — https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbEx4alJuR2d1TnBZamlwaUp5cl9QUnJWQ1NvTjV2REZzMy1JSW0yNHBUVFdyRHdsT05NYXpXQkwzM3BEdUp1YzlkczJrb3c1eEd3b1E3OVk5UEx6UHIybk1nQWtCVm9oS1ppX3dzS0Z0MXFCVnVDQnVOdzluOU51MTlFSDRXdlpMeThnazVkMTlLNEFzN0JUQ2FhZ05EQkw0X0YzbWZLYWZ1WkFQeEc1R2hhU2hWdzY1Y3pjREY4MGJ0Vnc1OU90QVdld1Fkd25uSnQ4?oc=5
 
 ## Paris en cours du desk
 
@@ -124,9 +124,7 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-| Série | Période | Lecture | Dernier | Précédent | Région |
-|---|---|---|---|---|---|
-| Weekly Economic Index (Lewis-Mertens-Stock, Dallas Fed via FRED) (`WEI`) | 12/12/2026 | niveau | **2,60** | 2,98 | US |
+Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -169,8 +167,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 20,47 | 17/12/2026 | 66 | +0,1 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,61 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 20,24 | 17/12/2026 | 65 | +0,1 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,64 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

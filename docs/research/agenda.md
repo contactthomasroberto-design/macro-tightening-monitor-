@@ -21,7 +21,7 @@ Note du desk : [docs/research/desk/rates-credit-analyst.md](desk/rates-credit-an
 Note du desk : [docs/research/desk/volatility-tail-strategist.md](desk/volatility-tail-strategist.md)
 
 - desk : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- desk : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +2.5.
+- desk : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +2.3.
 - desk : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.33 sur 3 mois).
 
 ### `financials-analyst` — score 3.1
@@ -30,7 +30,7 @@ Note du desk : [docs/research/desk/financials-analyst.md](desk/financials-analys
 
 - desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - desk : Mouvement anormal : St Louis financial stress : -0.22 (+0.64 sur un mois, z +2.4 ; percentile 5 ans 82 %) ⚠.
-- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.35 sur 3 mois).
+- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
 
 ### `us-economist` — score 3.0
 

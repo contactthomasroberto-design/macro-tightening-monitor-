@@ -1,6 +1,6 @@
 # Dette émergente (calcul GitHub)
 
-*`em-debt-analyst` — 17/12/2026 19:17 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`em-debt-analyst` — 17/12/2026 21:08 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : EM sovereign debt (USD) (+0.0 pt/an) ; le moins attractif : EM local-currency debt (-0.2 pt/an).
 
@@ -10,9 +10,9 @@
 - broad dollar : 125 (+3 sur un mois, z +1.8 ; percentile 5 ans 89 %).
 - UST 10Y : 4.84 (-0.31 sur un mois, z -1.5 ; percentile 5 ans 94 %).
 - US HY OAS (risk appetite) : 3.89 (+0.55 sur un mois, z +1.8 ; percentile 5 ans 98 %).
-- Valeur relative candidate : long EM sovereign debt (USD) / short EM local-currency debt — écart de vues +0.2 pt/an, corrélation 1 an +0.76, ratio à z +0.5 sur un an .
+- Valeur relative candidate : long EM sovereign debt (USD) / short EM local-currency debt — écart de vues +0.2 pt/an, corrélation 1 an +0.76, ratio à z +0.4 sur un an .
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| EMB | EM sovereign debt (USD) | -0.3% | -2.7% | -1.5% | -4.5% | +6.6% | +0.0 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -2% | -0.53 | +78% | +0.25 | +0.60 | -0.12 |
-| EMLC | EM local-currency debt | -1.1% | -3.9% | -0.8% | -5.7% | +6.7% | -0.2 | positive | +66.7% |  | 0 | +0.0% | +0.0% | +0% | -0.80 | +80% | +0.19 | +0.42 | +0.04 |
+| EMB | EM sovereign debt (USD) | -0.3% | -2.7% | -1.5% | -4.5% | +6.6% | +0.0 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -2% | -0.54 | +78% | +0.25 | +0.60 | -0.12 |
+| EMLC | EM local-currency debt | -1.1% | -3.9% | -0.8% | -5.7% | +6.7% | -0.2 | positive | +66.7% |  | 0 | +0.0% | +0.0% | +0% | -0.79 | +80% | +0.19 | +0.42 | +0.04 |

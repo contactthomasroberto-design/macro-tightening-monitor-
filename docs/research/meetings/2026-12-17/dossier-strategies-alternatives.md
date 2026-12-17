@@ -36,25 +36,25 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 - `volatility-tail-strategist` · échéance 2027-01-15 · p=0.70 · du bon côté · naïve 0.88 · SPY reste au-dessus de −4 % au 15/01. Invalidation : S&P 500 sous 6 800 ou VIX au-dessus de 30 deux jours de suite.
 - `volatility-tail-strategist` · échéance 2027-01-15 · p=0.58 · du bon côté · naïve 0.60 · VIXM finit négatif au 15/01. Invalidation : VIX au-dessus de 30 en clôture ou inversion durable de la courbe.
-- `cta-trend-strategist` · échéance 2027-01-15 · p=0.38 · contre · naïve 0.29 · VIXM perd plus de 5 % d'ici le 15/01 (retour à la moyenne après +10,5 % en un mois, contango). Invalidation : VIX au-dessus de 30 en clôture, ou VIX/VIX3M au-dessus de 1,00 deux clôtures de suite, ou OAS HY au-dessus de 4,20.
+- `cta-trend-strategist` · échéance 2027-01-15 · p=0.38 · du bon côté · naïve 0.29 · VIXM perd plus de 5 % d'ici le 15/01 (retour à la moyenne après +10,5 % en un mois, contango). Invalidation : VIX au-dessus de 30 en clôture, ou VIX/VIX3M au-dessus de 1,00 deux clôtures de suite, ou OAS HY au-dessus de 4,20.
 - `multi-strategy-analyst` · échéance 2027-01-15 · p=0.60 · du bon côté · naïve 0.61 · MNA finit positif au 15/01 (arbitrage de fusion). Invalidation : MNA en baisse de plus de 1,5 % depuis le 16/12, ou OAS HY au-dessus de 4,20, ou VIX au-dessus de 30 en clôture.
 
 ## Scanner : instruments du desk (classés par 1 mois)
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| BITO | Crypto | hors univers | +5,4 % | -27,9 % | -49,0 % | -1,57 |
-| IBIT | Crypto | hors univers | +5,5 % | -27,7 % | -47,4 % | -1,55 |
-| ETHA | Crypto | hors univers | +10,1 % | -17,2 % | -50,0 % | -0,95 |
-| CTA | Stratégies alternatives | univers | +1,2 % | -6,6 % | -6,0 % | -1,10 |
-| VIXY | Stratégies alternatives | hors univers | -7,5 % | -5,4 % | -22,5 % | -0,07 |
-| BTAL | Stratégies alternatives | univers | -2,8 % | -4,1 % | -9,6 % | -0,17 |
-| VIXM | Stratégies alternatives | univers | -2,4 % | -0,2 % | -5,8 % | +0,11 |
-| QAI | Stratégies alternatives | univers | +0,9 % | +0,1 % | +5,0 % | +0,02 |
-| MNA | Stratégies alternatives | univers | +0,2 % | +0,4 % | +2,6 % | +0,26 |
-| VNQ | Immobilier | détenu | +0,9 % | +0,8 % | +11,2 % | +0,46 |
-| TAIL | Stratégies alternatives | univers | -2,9 % | +1,0 % | -8,3 % | +0,05 |
-| REM | Immobilier | hors univers | +3,5 % | +1,6 % | -23,9 % | -0,89 |
+| BITO | Crypto | hors univers | +5,2 % | -28,0 % | -49,1 % | -1,57 |
+| IBIT | Crypto | hors univers | +5,2 % | -27,9 % | -47,5 % | -1,56 |
+| ETHA | Crypto | hors univers | +10,2 % | -17,1 % | -49,9 % | -0,95 |
+| VIXY | Stratégies alternatives | hors univers | -9,5 % | -7,5 % | -24,2 % | -0,13 |
+| CTA | Stratégies alternatives | univers | +1,3 % | -6,5 % | -6,0 % | -1,09 |
+| BTAL | Stratégies alternatives | univers | -2,8 % | -4,2 % | -9,7 % | -0,18 |
+| MLPX | Stratégies alternatives | hors univers | +1,8 % | -0,3 % | +22,8 % | +0,35 |
+| QAI | Stratégies alternatives | univers | +0,9 % | +0,2 % | +5,0 % | +0,04 |
+| MNA | Stratégies alternatives | univers | +0,4 % | +0,5 % | +2,7 % | +0,32 |
+| TAIL | Stratégies alternatives | univers | -3,2 % | +0,6 % | -8,6 % | -0,01 |
+| VNQ | Immobilier | détenu | +1,1 % | +1,1 % | +11,5 % | +0,49 |
+| REM | Immobilier | hors univers | +3,6 % | +1,7 % | -23,8 % | -0,88 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -127,9 +127,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 16/12 | +0 pb | +8 pb | +11 pb |
 | Spread haut rendement (OAS) | 3,89 | 16/12 | -2 pb | +24 pb | +46 pb |
-| VIX | 20,47 | 17/12 | -3,30 pt | -5,76 pt | -4,09 pt |
+| VIX | 20,24 | 17/12 | -3,53 pt | -5,99 pt | -4,32 pt |
 | VIX 3 mois | 24,51 | 16/12 | -1,32 pt | +2,43 pt | +1,49 pt |
-| MOVE (volatilité des taux) | 86,61 | 17/12 | +0,05 pt | +0,52 pt | -15,27 pt |
+| MOVE (volatilité des taux) | 86,64 | 17/12 | +0,08 pt | +0,55 pt | -15,24 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -154,8 +154,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 20,47 | 17/12/2026 | 66 | +0,1 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,61 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 20,24 | 17/12/2026 | 65 | +0,1 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,64 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

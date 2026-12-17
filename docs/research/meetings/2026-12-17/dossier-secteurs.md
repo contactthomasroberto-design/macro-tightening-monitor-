@@ -16,7 +16,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | BNO | 4,2 % | 0,0 % | +4,2 pts | trend 58 %, macro 27 % | — |
 | SLV | -3,1 % | 0,0 % | -3,1 pts | trend 63 %, value 37 % | — |
 | MU | 2,6 % | 0,0 % | +2,6 pts | trend 51 %, micro 25 % | — |
-| NVDA | -2,3 % | 0,0 % | -2,3 pts | trend 71 %, micro 25 % | — |
+| NVDA | -2,3 % | 0,0 % | -2,3 pts | trend 71 %, micro 24 % | — |
 | SAMSUNG | 1,6 % | 0,0 % | +1,6 pts | trend 59 %, macro 15 % | — |
 | HYNIX | 1,5 % | 0,0 % | +1,5 pts | trend 70 %, micro 15 % | — |
 
@@ -37,14 +37,14 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,91 · BBC Business · Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing (NVIDIA, Semiconductors) — https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss
 - +0,73 · Reuters (via Google News) · Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs - Reuters (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5
 - +0,89 · MarketWatch · Nvidia’s stock heads for for its biggest gain since the day of Jensen Huang’s return (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
 - +0,87 · MarketWatch · Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
 - -0,74 · MarketWatch · Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing (NVIDIA, Semiconductors) — https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories
+- -0,91 · Memory chips (Google News) · Micron Stock (MU) Faces Wells Fargo Downgrade Ahead of Q1 Earnings; Price Target Slashed to $860 - Yahoo Finance (Micron) — https://news.google.com/rss/articles/CBMilwFBVV95cUxPYzJNcG95STI4TGlJM0xGUWIxT3RTNl9UMVczdTlJLUF6NEcwQ3gtNDdPb29jSEFQU3JaN1dBaVpFSFhYMG82RTlmTkEzMzdVNl92bnVtbVpPZjk5TnRUNHpiVzAwZHlmR0RrR3dhX3RZdzlqUzg0bk9GYW90UGxfcEpDOS1UNUpZQUd1M2FjcTMwb1BkcEtR?oc=5
 - +0,93 · China (Google News) · Cathie Wood's ARK Grew Its TSMC Position 21% This Week. Today, TSM Stock Is Climbing 6% as Chip Stocks Rally on U.S.-China Hopes - 24/7 Wall St. (TSMC, Semiconductors, China) — https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYXBtUi1hLUVSLWRORGVTR29IczZFMDlhT1ljSnM0VVNFcFpQUlBMXzA4TXBUaVNzMkxQYm04cFhEX1dMUXpqSGNmRllzQjFLVC1HTjk4dkNkWFBZeHhweWNfUlhUSF9SekJiUU0tak9nck96UGE3VzA1cF9iQlp0bGNyb0QxZ1JPRGVQTklhYWw3OGlPSXB4TVVBOHpNZjdRMzhKZzFoY3Z1bmxsbFIwYW9peWdmUlJMNUk4ajBuTnFaOHc2blRqVENQaTE3eVFRSWJlQnhqc2Y0cFFUT1dLZFNvMXBqZzdSMDlVNktCUlpZdVZvT0xwV0Rn?oc=5
 - +0,94 · Memory chips (Google News) · Baird Sees 90% Upside for Micron on Strong Memory Demand - TradingView (Micron) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFpUYmtSb3hPYW5MTkZZdm5Fd2R0dFN1ejV1eW45c1A0RDhHVHdKemtSbmprSlhGaWpZQ1ZsU0RGYjJaQlNqSGVJTFJrUjdVYlNIc2d0dEE3OUVVRTU2LW1HaHhoZnlyOHZVb3JxTl9YalRYTlNndkM5YWxrT2NOVjhIV05KZEVHbFN1SDROeGVEdl9GU1g5T1pCckQ1dTVWOF9kLVpTVlQ3dmZWX0luMEpiY05HUQ?oc=5
-- +0,94 · Memory chips (Google News) · Micron to build $25.5B advanced chip packaging hub in Marcy, boosting Upstate jobs - WSTM (Micron, Semiconductors, Recession and jobs) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPQnhMTWJ0NUdKbXFncU50ckdZSUhLWEQ1TXgzUU8xWVIxc1E2aWJzUk9ybDZWVHVtZ19VVEdPWTZDUlRyNUFkbkplUzYxVmw5TGt4aWRaVDFwcWRaNFYyeW1HSVJ5X3lKczlVR1U4NThlUy1iY24tUHRObUNOZk92cHhYTFpZclBMVkNJcmJlVlpfYkt0MFBGWHNuUjJCc080VlctRWR4YWNQQmFGWUN1X21WYw?oc=5
-- +0,90 · Memory chips (Google News) · Wolfspeed shares jump 37% as Micron signs $600 million chip deal - Proactive financial news (Micron, Semiconductors) — https://news.google.com/rss/articles/CBMizgFBVV95cUxNUE9nVE1GdGs4Sjhxejkwc0NVVUQ2OThmOHJieElMZGZiZXgxU19BOEtncXRUUmdfMTJSR0RVYlZ1ZzdaM0VnMkx6S0VEa3dHbXRkbEFfTElXd2laa0d0eXhGMjNtcGgzTW5NQUpSSE4wQzZndnM5RHcxRzl6VE5KOEZNb2d6Wkl4cFdjbVByelV6V2NKMEdCaDFtTGN4TXZDYXgwMDRsZVNUd21WdWV6NC1MMnJLdk5jaGVyUjgzWFQwQm5xWnNjTlV3d1VLUQ?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | +1,7 % | -13,1 % | -3,3 % | -1,03 |
-| XOP | Secteurs US | hors univers | +2,5 % | -11,8 % | +25,7 % | -0,55 |
-| CPER | Matières premières | détenu | +3,0 % | -9,4 % | -6,8 % | -0,82 |
-| WEAT | Matières premières | hors univers | +0,9 % | -8,8 % | +0,4 % | -1,11 |
-| SLV | Matières premières | détenu | +2,6 % | -7,9 % | -39,1 % | -0,96 |
-| XLE | Secteurs US | détenu | +2,5 % | -7,5 % | +33,7 % | -0,07 |
-| XLRE | Secteurs US | hors univers | +0,8 % | +1,2 % | +12,0 % | +0,54 |
-| SOYB | Matières premières | hors univers | +1,4 % | +1,7 % | +20,3 % | +0,31 |
-| UNG | Matières premières | hors univers | -6,6 % | +1,8 % | -16,6 % | -0,07 |
-| ITA | Secteurs US | univers | +1,4 % | +2,3 % | -0,3 % | +0,17 |
-| XLC | Secteurs US | hors univers | +2,2 % | +5,6 % | -4,7 % | +0,33 |
-| IBB | Secteurs US | hors univers | +2,1 % | +7,5 % | +32,0 % | +1,15 |
+| KRE | Secteurs US | hors univers | +1,3 % | -13,4 % | -3,7 % | -1,06 |
+| XOP | Secteurs US | hors univers | +2,6 % | -11,7 % | +25,8 % | -0,55 |
+| CPER | Matières premières | détenu | +3,1 % | -9,3 % | -6,6 % | -0,81 |
+| WEAT | Matières premières | hors univers | +0,7 % | -9,0 % | +0,2 % | -1,13 |
+| SLV | Matières premières | détenu | +2,7 % | -7,9 % | -39,0 % | -0,96 |
+| XLE | Secteurs US | détenu | +2,6 % | -7,4 % | +33,9 % | -0,06 |
+| URNM | Matières premières | hors univers | +4,5 % | +1,8 % | -30,0 % | -0,49 |
+| SOYB | Matières premières | hors univers | +1,8 % | +2,0 % | +20,8 % | +0,37 |
+| UNG | Matières premières | hors univers | -6,0 % | +2,4 % | -16,2 % | -0,05 |
+| ITA | Secteurs US | univers | +1,9 % | +2,8 % | +0,3 % | +0,23 |
+| XLC | Secteurs US | hors univers | +2,2 % | +5,6 % | -4,7 % | +0,32 |
+| IBB | Secteurs US | hors univers | +1,8 % | +7,2 % | +31,6 % | +1,12 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -165,11 +165,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,15 | 17/12 | -0,4 % | +0,5 % | +2,6 % |
-| EUR/USD | 1,07 | 17/12 | -0,4 % | -1,6 % | -2,5 % |
-| USD/JPY | 161,48 | 17/12 | -0,2 % | +0,2 % | +1,2 % |
-| Brent | 87,22 | 17/12 | +1,2 % | -3,3 % | -6,4 % |
-| Or | 3726,20 | 17/12 | +2,4 % | -0,5 % | -3,6 % |
+| Dollar (DXY) | 106,03 | 17/12 | -0,5 % | +0,3 % | +2,5 % |
+| EUR/USD | 1,07 | 17/12 | -0,2 % | -1,4 % | -2,4 % |
+| USD/JPY | 161,46 | 17/12 | -0,2 % | +0,2 % | +1,2 % |
+| Brent | 87,42 | 17/12 | +1,4 % | -3,1 % | -6,1 % |
+| Or | 3729,50 | 17/12 | +2,5 % | -0,4 % | -3,5 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 
