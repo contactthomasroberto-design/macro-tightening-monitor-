@@ -1,13 +1,13 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "alerts": [
   {
    "id": "DXY",
    "label": "ICE US dollar index",
-   "date": "2026-12-16",
-   "change": 0.008191423613827409,
+   "date": "2026-12-17",
+   "change": 0.007576641063115508,
    "pct": true,
-   "z": 2.3659809532973326
+   "z": 2.1818844100518024
   }
  ],
  "analogs": [
@@ -77,8 +77,8 @@
     "us-economist",
     "central-bank-watcher"
    ],
-   "path": "docs/research/meetings/2026-12-16/dossier-macro-et-strategie.md",
-   "synthese": "docs/research/meetings/2026-12-16/synthese-macro-et-strategie.md"
+   "path": "docs/research/meetings/2026-12-17/dossier-macro-et-strategie.md",
+   "synthese": "docs/research/meetings/2026-12-17/synthese-macro-et-strategie.md"
   },
   {
    "desk": "Actions par zone",
@@ -88,8 +88,8 @@
     "japan-asia-analyst",
     "emerging-markets-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-16/dossier-actions-par-zone.md",
-   "synthese": "docs/research/meetings/2026-12-16/synthese-actions-par-zone.md"
+   "path": "docs/research/meetings/2026-12-17/dossier-actions-par-zone.md",
+   "synthese": "docs/research/meetings/2026-12-17/synthese-actions-par-zone.md"
   },
   {
    "desk": "Secteurs",
@@ -101,8 +101,8 @@
     "financials-analyst",
     "defense-industrials-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-16/dossier-secteurs.md",
-   "synthese": "docs/research/meetings/2026-12-16/synthese-secteurs.md"
+   "path": "docs/research/meetings/2026-12-17/dossier-secteurs.md",
+   "synthese": "docs/research/meetings/2026-12-17/synthese-secteurs.md"
   },
   {
    "desk": "Taux, crédit et changes",
@@ -112,8 +112,8 @@
     "em-debt-analyst",
     "fx-strategist"
    ],
-   "path": "docs/research/meetings/2026-12-16/dossier-taux-credit-et-changes.md",
-   "synthese": "docs/research/meetings/2026-12-16/synthese-taux-credit-et-changes.md"
+   "path": "docs/research/meetings/2026-12-17/dossier-taux-credit-et-changes.md",
+   "synthese": "docs/research/meetings/2026-12-17/synthese-taux-credit-et-changes.md"
   },
   {
    "desk": "Stratégies alternatives",
@@ -122,8 +122,8 @@
     "volatility-tail-strategist",
     "multi-strategy-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-16/dossier-strategies-alternatives.md",
-   "synthese": "docs/research/meetings/2026-12-16/synthese-strategies-alternatives.md"
+   "path": "docs/research/meetings/2026-12-17/dossier-strategies-alternatives.md",
+   "synthese": "docs/research/meetings/2026-12-17/synthese-strategies-alternatives.md"
   },
   {
    "desk": "Quant et risque",
@@ -135,8 +135,8 @@
     "risk-manager",
     "stress-testing-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-16/dossier-quant-et-risque.md",
-   "synthese": "docs/research/meetings/2026-12-16/synthese-quant-et-risque.md"
+   "path": "docs/research/meetings/2026-12-17/dossier-quant-et-risque.md",
+   "synthese": "docs/research/meetings/2026-12-17/synthese-quant-et-risque.md"
   }
  ]
 }

@@ -1,4 +1,4 @@
-# Bulletin macro — 16/12/2026
+# Bulletin macro — 17/12/2026
 
 Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/series.yaml : FRED, BCE, BoJ, NY Fed, Yahoo…). Des faits et leurs sources : aucune prévision, aucune opinion. Portefeuille modèle sur papier.
 
@@ -19,12 +19,12 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Taux réel 10 ans (TIPS) | 2,77 | 15/12 | -1 pb | -11 pb | -14 pb |
 | Point mort d'inflation 10 ans | 2,09 | 16/12 | +2 pb | -2 pb | -11 pb |
 | Prime de terme 10 ans (ACM) | 0,54 | 15/12 | +1 pb | -7 pb | -18 pb |
-| BCE, taux de dépôt | 2,50 | 16/12 | +0 pb | +0 pb | +0 pb |
+| BCE, taux de dépôt | 2,50 | 17/12 | +0 pb | +0 pb | +0 pb |
 | Zone euro AAA 2 ans | 2,92 | 15/12 | -2 pb | -7 pb | -19 pb |
 | Zone euro AAA 10 ans | 3,16 | 15/12 | +0 pb | -7 pb | -26 pb |
-| BoJ, taux au jour le jour | 1,23 | 14/12 | +0 pb | +0 pb | +0 pb |
-| JGB 2 ans | 1,82 | 15/12 | +3 pb | -2 pb | -6 pb |
-| JGB 10 ans | 2,62 | 15/12 | +3 pb | -10 pb | -28 pb |
+| BoJ, taux au jour le jour | 1,23 | 15/12 | +0 pb | -0 pb | -0 pb |
+| JGB 2 ans | 1,82 | 16/12 | +1 pb | +0 pb | -6 pb |
+| JGB 10 ans | 2,61 | 16/12 | -1 pb | -8 pb | -31 pb |
 
 ## 3. Crédit (points de base), volatilité et stress (points)
 
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,59 | 16/12 | +0,8 % | +1,8 % | +2,9 % |
-| EUR/USD | 1,07 | 16/12 | -0,6 % | -1,8 % | -3,0 % |
-| USD/JPY | 162,17 | 16/12 | +0,3 % | +0,9 % | +1,7 % |
-| Brent | 84,90 | 16/12 | +2,1 % | -5,4 % | -8,2 % |
-| Or | 3682,00 | 16/12 | -1,5 % | -3,2 % | -4,4 % |
+| Dollar (DXY) | 106,52 | 17/12 | +0,8 % | +1,8 % | +2,9 % |
+| EUR/USD | 1,07 | 17/12 | -0,7 % | -1,9 % | -2,8 % |
+| USD/JPY | 162,09 | 17/12 | +0,2 % | +0,6 % | +1,6 % |
+| Brent | 85,46 | 17/12 | -0,8 % | -5,2 % | -8,2 % |
+| Or | 3687,20 | 17/12 | +1,3 % | -1,6 % | -4,6 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -75,7 +75,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
-| États-Unis - Japon 10 ans | 2,22 | 01/12/2026 | 59 | +0,1 | 0,53 / 3,93 | 2006 |
+| États-Unis - Japon 10 ans | 2,23 | 01/12/2026 | 60 | +0,1 | 0,53 / 3,93 | 2006 |
 | Haut rendement - IG (OAS) | 2,88 | 01/12/2026 | 100 | +2,6 | 1,83 / 2,88 | 2023 |
 
 ## 5. Croissance et inflation en un coup d'œil
@@ -103,10 +103,10 @@ Chaque publication mensuelle est comparée à la moyenne de ses 6 variations pr�
 
 | Panier | Aujourd'hui | Il y a 1 mois | Il y a 3 mois | Publications |
 |---|---|---|---|---|
-| Activité, États-Unis | **-0,21** | -0,19 | +0,01 | 29 |
+| Activité, États-Unis | **-0,20** | -0,08 | -0,04 | 28 |
 | Inflation, États-Unis | **+0,16** | +0,62 | -0,55 | 36 |
 | Activité, zone euro | **-0,16** | -0,48 | -0,04 | 3 |
-| Inflation, zone euro | **+0,28** | +0,31 | -0,70 | 18 |
+| Inflation, zone euro | **-0,46** | +0,28 | -0,32 | 18 |
 
 Dernières publications qui font l'indice (variation publiée, tendance, surprise en écarts-types) :
 
@@ -127,12 +127,12 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 10/2026 | +0,00 | +0,02 | +0,2 |
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 09/2026 | +0,10 | +0,00 | -1,0 |
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 08/2026 | +0,00 | +0,02 | +0,2 |
-| Inflation, zone euro | HICP non-energy industrial goods | 10/2026 | +0,58 | +0,15 | +0,6 |
-| Inflation, zone euro | HICP overall index | 10/2026 | +0,46 | +0,38 | +0,2 |
-| Inflation, zone euro | HICP excl. energy | 10/2026 | +0,34 | +0,31 | +0,0 |
-| Inflation, zone euro | HICP energy | 10/2026 | +1,48 | +1,60 | -0,1 |
-| Inflation, zone euro | HICP food incl. alcohol and tobacco | 10/2026 | +0,35 | -0,00 | +1,0 |
-| Inflation, zone euro | HICP services | 10/2026 | +0,20 | +0,40 | -0,2 |
+| Inflation, zone euro | HICP non-energy industrial goods | 11/2026 | -0,14 | +0,14 | -0,4 |
+| Inflation, zone euro | HICP overall index | 11/2026 | -0,62 | +0,28 | -2,0 |
+| Inflation, zone euro | HICP excl. energy | 11/2026 | -0,71 | +0,21 | -1,5 |
+| Inflation, zone euro | HICP energy | 11/2026 | -1,47 | +1,35 | -1,7 |
+| Inflation, zone euro | HICP food incl. alcohol and tobacco | 11/2026 | +0,23 | -0,01 | +0,6 |
+| Inflation, zone euro | HICP services | 11/2026 | -1,02 | +0,26 | -1,5 |
 
 ## 5 ter. Autres banques centrales
 
@@ -209,18 +209,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Obligations d'État | 12 | +0,2 % | +0,8 % | -0,3 % |
-| Crédit | 16 | -0,2 % | -0,0 % | -0,4 % |
-| Stratégies alternatives | 15 | -0,4 % | -1,5 % | -2,6 % |
-| Immobilier | 3 | -1,7 % | -2,7 % | -7,9 % |
-| Devises | 9 | -1,9 % | -2,8 % | -3,7 % |
-| Actions émergentes | 22 | -2,4 % | -4,1 % | -5,3 % |
-| Thématiques | 9 | -4,7 % | -4,3 % | -15,1 % |
-| Actions US | 13 | -4,3 % | -4,7 % | +6,0 % |
-| Secteurs US | 17 | -4,1 % | -5,3 % | +7,1 % |
-| Matières premières | 18 | -3,7 % | -5,3 % | -6,3 % |
-| Actions monde | 18 | -5,4 % | -6,3 % | +2,0 % |
-| Crypto | 3 | -12,7 % | -32,7 % | -51,6 % |
+| Obligations d'État | 12 | +0,5 % | +0,9 % | -0,1 % |
+| Crédit | 16 | -0,1 % | -0,2 % | -0,4 % |
+| Devises | 9 | -1,0 % | -2,2 % | -3,5 % |
+| Immobilier | 3 | -0,9 % | -2,2 % | -7,1 % |
+| Stratégies alternatives | 15 | -1,2 % | -2,7 % | -2,2 % |
+| Actions émergentes | 22 | -3,1 % | -6,0 % | -5,3 % |
+| Secteurs US | 17 | -4,5 % | -6,1 % | +6,0 % |
+| Matières premières | 18 | -3,5 % | -7,8 % | -5,7 % |
+| Actions US | 13 | -4,7 % | -7,8 % | +5,3 % |
+| Actions monde | 18 | -4,9 % | -7,9 % | +2,1 % |
+| Thématiques | 9 | -3,8 % | -8,3 % | -16,6 % |
+| Crypto | 3 | -4,4 % | -34,1 % | -49,8 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 
@@ -228,9 +228,6 @@ Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest
 
 | Date | Publication |
 |---|---|
-| Wed 16/12 | Fed (communiqué du FOMC) |
-| Wed 16/12 | Production industrielle |
-| Wed 16/12 | Ventes au détail |
 | Thu 17/12 | Fed (communiqué du FOMC) |
 | Thu 17/12 | Inscriptions au chômage |
 | Thu 17/12 | Mises en chantier |
@@ -253,6 +250,8 @@ Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest
 | Mon 28/12 | Fed (communiqué du FOMC) |
 | Tue 29/12 | Fed (communiqué du FOMC) |
 | Wed 30/12 | Fed (communiqué du FOMC) |
+| Thu 31/12 | Fed (communiqué du FOMC) |
+| Thu 31/12 | Inscriptions au chômage |
 
 ## 8. Prochaines publications estimées (10 jours)
 

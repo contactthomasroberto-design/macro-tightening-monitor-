@@ -1,12 +1,12 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "mode": "séance courte",
  "analysts": [
-  "rates-credit-analyst",
+  "energy-commodities-analyst",
+  "high-yield-credit-analyst",
   "us-equity-analyst",
-  "macro-strategist",
-  "financials-analyst",
-  "multi-strategy-analyst"
+  "rates-credit-analyst",
+  "volatility-tail-strategist"
  ],
  "always": [
   "chief-investment-officer",

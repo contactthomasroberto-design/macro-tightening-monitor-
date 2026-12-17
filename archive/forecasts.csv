@@ -459,3 +459,4 @@ run_date,mode,git_hash,data_as_of,module,model,model_version,region,variable,tar
 2026-12-14,live,4bc6bc8,2026-12-14,growth,DFM nowcast,0.1.0,US,US real GDP growth q/q annualised,2026-10-01,0,2.7761,1.9537,-0.4374,0.8333,2.7761,4.7190,5.9897,"latest-vintage, not point-in-time"
 2026-12-15,live,c258b53,2026-12-15,growth,DFM nowcast,0.1.0,US,US real GDP growth q/q annualised,2026-10-01,0,2.7301,1.9534,-0.4830,0.7875,2.7301,4.6727,5.9433,"latest-vintage, not point-in-time"
 2026-12-16,live,088f2a0,2026-12-16,growth,DFM nowcast,0.1.0,US,US real GDP growth q/q annualised,2026-10-01,0,2.7188,1.9534,-0.4943,0.7762,2.7188,4.6614,5.9320,"latest-vintage, not point-in-time"
+2026-12-17,live,4f85a44,2026-12-17,growth,DFM nowcast,0.1.0,US,US real GDP growth q/q annualised,2026-10-01,0,2.6733,1.9425,-0.5219,0.7415,2.6733,4.6051,5.8685,"latest-vintage, not point-in-time"

@@ -1,12 +1,12 @@
 # Mouvements inhabituels du jour
 
-*Calculé par GitHub le 16/12/2026 : variation du dernier jour contre l'écart-type des variations quotidiennes de l'année précédente ; |z| ≥ 2 (environ 1 jour sur 20 par hasard). À traiter en priorité par le desk concerné.*
+*Calculé par GitHub le 17/12/2026 : variation du dernier jour contre l'écart-type des variations quotidiennes de l'année précédente ; |z| ≥ 2 (environ 1 jour sur 20 par hasard). À traiter en priorité par le desk concerné.*
 
 ## Séries macro et marchés
 
 | Série | Date | Dernier | Variation | z |
 |---|---|---|---|---|
-| ICE US dollar index (`DXY`) | 16/12 | 106.59 | +0,82 % | **+2,4** |
+| ICE US dollar index (`DXY`) | 17/12 | 106.52 | +0,76 % | **+2,2** |
 
 ## Instruments du scanner (|z| ≥ 2,5 sur le jour, volatilité 3 mois)
 
