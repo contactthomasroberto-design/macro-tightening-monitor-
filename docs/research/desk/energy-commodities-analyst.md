@@ -1,6 +1,6 @@
 # Énergie et matières premières (calcul GitHub)
 
-*`energy-commodities-analyst` — 17/12/2026 07:22 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`energy-commodities-analyst` — 17/12/2026 09:43 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Brent crude oil (+3.7 pt/an) ; le moins attractif : Gold (-0.9 pt/an). 2 désaccord(s) avec les vues publiées.
 
@@ -10,9 +10,9 @@
 - Copper : 1 mois -12,2 %, 12 mois -3,8 %, -24 % du plus haut, vol 26 % ; familles trend -0.1, macro +0.4, regime +0.0, value +0.5 → **positive** (accord 75 %) ; poids +0,3 % (+0,3 % vs 60/40).
 - Gold : 1 mois -5,1 %, 12 mois -15,4 %, -32 % du plus haut, vol 27 % ; familles trend -0.6, macro +0.2, regime -0.3, value -0.5, house +0.5 → **negative** (accord 60 %) ; vues publiées +0.5 (3) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
-- Brent future : 86 (-6 sur un mois, z -0.7 ; percentile 5 ans 63 %).
+- Brent future : 86 (-6 sur un mois, z -0.7 ; percentile 5 ans 62 %).
 - Brent spot : 83 (-10 sur un mois, z -0.9 ; percentile 5 ans 52 %).
-- gold future : 3,703 (-161 sur un mois, z -0.9 ; percentile 5 ans 76 %).
+- gold future : 3,702 (-162 sur un mois, z -0.9 ; percentile 5 ans 76 %).
 - US CPI energy : +14,1 % sur un an (précédent +21,2 %, au 11/2026).
 - supply-chain pressure : 1.08 (-0.16 sur un mois, z -0.6 ; percentile 5 ans 70 %).
 - Valeur relative candidate : long Brent crude oil / short Gold — écart de vues +4.6 pt/an, corrélation 1 an -0.17, ratio à z +1.1 sur un an .

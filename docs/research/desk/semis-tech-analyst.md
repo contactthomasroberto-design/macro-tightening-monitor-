@@ -1,12 +1,12 @@
 # Semi-conducteurs : noms et cycle (calcul GitHub)
 
-*`semis-tech-analyst` — 17/12/2026 07:22 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`semis-tech-analyst` — 17/12/2026 09:43 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Micron Technology (+6.4 pt/an) ; le moins attractif : NVIDIA (-0.2 pt/an).
 
 - Micron Technology : 1 mois +11,5 %, 12 mois +245,2 %, -34 % du plus haut, vol 95 % ; familles trend +0.9, macro +0.3, regime +0.6, micro +0.5, house +1.0 → **positive** (accord 100 %) ; vues publiées +1.0 (1) ; poids +2,6 % (+2,6 % vs 60/40).
 - SK Hynix : 1 mois +8,0 %, 12 mois +137,0 %, -51 % du plus haut, vol 85 % ; familles trend +0.9, macro +0.3, regime +0.2, micro +0.3, house +1.0 → **positive** (accord 100 %) ; vues publiées +1.0 (2) ; poids +1,6 % (+1,6 % vs 60/40).
-- Samsung Electronics : 1 mois -8,9 %, 12 mois +83,4 %, -43 % du plus haut, vol 67 % ; familles trend +0.9, macro +0.3, regime +0.3, micro +0.3, house +1.0 → **positive** (accord 100 %) ; vues publiées +1.0 (2) ; poids +1,7 % (+1,7 % vs 60/40).
+- Samsung Electronics : 1 mois -8,9 %, 12 mois +83,3 %, -43 % du plus haut, vol 67 % ; familles trend +0.9, macro +0.3, regime +0.3, micro +0.3, house +1.0 → **positive** (accord 100 %) ; vues publiées +1.0 (2) ; poids +1,7 % (+1,7 % vs 60/40).
 - Semiconductor index (hedge for the names) : 1 mois -3,0 %, 12 mois +39,1 %, -37 % du plus haut, vol 70 % ; familles trend +0.5, macro +0.3, regime +0.1, value -0.2 → **positive** (accord 75 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - ASML : 1 mois -5,5 %, 12 mois +24,3 %, -33 % du plus haut, vol 53 % ; familles trend +0.5, macro +0.3, regime -0.2, micro +0.2 → **positive** (accord 75 %) ; poids +0,7 % (+0,7 % vs 60/40).
 - TSMC (ADR) : 1 mois -10,4 %, 12 mois +17,5 %, -31 % du plus haut, vol 59 % ; familles trend +0.3, macro +0.3, regime -0.3, micro +0.2 → **positive** (accord 75 %) ; poids +0,7 % (+0,7 % vs 60/40).
@@ -23,7 +23,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | MU | Micron Technology | +11.5% | -21.1% | +245.2% | -33.9% | +95.1% | +6.4 | positive | +100.0% | +1.0 | 1 | +2.6% | +2.6% | +203% | +0.14 | +91% | +2.56 | +0.59 | +0.16 |
 | HYNIX | SK Hynix | +8.0% | -27.4% | +137.0% | -51.1% | +84.7% | +5.9 | positive | +100.0% | +1.0 | 2 | +1.6% | +1.6% | +133% | -0.03 | +89% | +0.57 | +0.13 | +0.10 |
-| SAMSUNG | Samsung Electronics | -8.9% | -26.5% | +83.4% | -43.0% | +67.5% | +4.2 | positive | +100.0% | +1.0 | 2 | +1.7% | +1.7% | +103% | -0.89 | +87% | +0.43 | +0.13 | +0.12 |
+| SAMSUNG | Samsung Electronics | -8.9% | -26.5% | +83.3% | -43.0% | +67.5% | +4.2 | positive | +100.0% | +1.0 | 2 | +1.7% | +1.7% | +103% | -0.89 | +87% | +0.43 | +0.13 | +0.12 |
 | SOXX | Semiconductor index (hedge for the names) | -3.0% | -22.9% | +39.1% | -37.2% | +70.0% | +2.6 | positive | +75.0% |  | 0 | +0.0% | +0.0% | +43% | -0.54 | +88% | +2.15 | +0.79 | +0.06 |
 | ASML | ASML | -5.5% | -20.8% | +24.3% | -33.0% | +52.9% | +2.3 | positive | +75.0% |  | 0 | +0.7% | +0.7% | +30% | -0.70 | +83% | +1.79 | +0.64 | +0.13 |
 | TSM | TSMC (ADR) | -10.4% | -23.1% | +17.5% | -31.2% | +59.4% | +1.5 | positive | +75.0% |  | 0 | +0.7% | +0.7% | +31% | -1.44 | +83% | +1.81 | +0.68 | +0.19 |

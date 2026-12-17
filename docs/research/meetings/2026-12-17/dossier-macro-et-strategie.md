@@ -11,7 +11,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,8 % | 38,4 % | -17,6 pts | value 45 %, trend 25 % | — |
+| SPY | 20,8 % | 38,4 % | -17,6 pts | value 45 %, trend 26 % | — |
 | AGG | 29,0 % | 40,0 % | -11,0 pts | macro 82 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
@@ -52,11 +52,11 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 - +0,92 · Memory chips (Google News) · Omdia Still Sees DRAM Prices Up 30% in 2027 After 322% This Year. Micron’s Bears Are a Year Early - Yahoo Finance (Micron, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMimAFBVV95cUxQQWs2LUFLZjFiSTRaRWFOell3Q01iZG1zZUVua2d2QzBmdjNqMThDUHI4YXB2bWR1ZUtlWmM3NDJUYkhFYWp0Mm9hYmJQcmltdW9aS1ExQXdNTllTMUxlOHF1TGFlSy1Edkx1bHZ1UUxWeHd4cXJrY3hyank3Y180R1dCaU5XYS1qTlNtdXNfNWhFYUp4a2FTOA?oc=5
 - +0,86 · Bloomberg (via Google News) · Dollar Inches Closer to Erasing Losses From 2025 Trump Tariffs - Bloomberg (Tariffs and trade, Dollar) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5
 - +0,73 · Reuters (via Google News) · US stocks jump with tech; US yields, dollar also rise - Reuters (Rates, Dollar) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5
+- +0,74 · Bloomberg (via Google News) · Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled - Bloomberg (Tariffs and trade, Dollar) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5
 - -0,89 · Bloomberg (via Google News) · Bond Market’s Go-To Recession Gauge Loses Sense of Menace - Bloomberg (Recession and jobs, Rates) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5
 - -0,84 · Reuters (via Google News) · Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters (Fed, Rates, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5
 - -0,79 · Memory chips (Google News) · Apple Commits $8.5 Billion to Micron Memory Running Past 2030. The Bear Case Needed Prices to Fall in 2028 - Yahoo Finance (Micron, Inflation) — https://news.google.com/rss/articles/CBMilAFBVV95cUxNNjhOVDNUSWZkc2YzQlg4YzJWY1JXcno2SFpoUFdfaTJtZEFDYkFEZmtqWmdTRTl0WnQxbzZmRTFXRUQ2MmtHQUt0WVFBWEtBWTR4bkRMdWRlMUNVVFlVZUQ2NkY5UHg1WlI0ZGxJdlFwUFhBVUVOOFZwLXJJM0dPZ3BqbF85bUZOVnJZc3hWUmZoLWp4?oc=5
-- +0,87 · Memory chips (Google News) · Morgan Stanley: Micron's HBM Long-Term Contracts Set for Renegotiation, Prices Could Nearly Double; Next Fiscal Year's Growth to Come From Price Hikes - BigGo Finance (Micron, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMidkFVX3lxTE1JcUZYQVpGZTNOWXpfX1VvMDBfbm01bWIzSUR1c1lacHEwQnBnLVVjRnZUU1JRQ0VrSkZzNHRBaVJ6MTdwTThSWTRZVmdRLUFoNzJQQVV0dTdkbTFGVlcxQ0R6UkZTNExLTGxpRGw0SFZMVktRemc?oc=5
-- -0,93 · Rates and bonds (Google News) · CORPWATCH: Japan's regional banks pay up in the bond market as loans outrun deposits - TradingView (Rates, Japan) — https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUm5LUjFDY1JJMGE5eG5xNHJYUVJrMFJzZy0yeGJoUXQ0empSdDhERFQ2WDROSk1zdEpqRzlHa3BGWkpxcHUzb3E2c1dwRFAwci1acXAxS1NXX1F2bTc4anU1U2hEdTdWdVpfWVo2SUd0T29kVVVWZmZ0eERpcy1oYktueWdMNW1mdXpORTBESDRybUZLR3czUkF2YVBxSGltb3dSZHpvQWRmNUI3cURTNWFuZ0hhak1TNWdQSGE1RUk3czFTNEpLSWM3M3ljQjRna2VGZWRjQQ?oc=5
+- -0,95 · Currencies (Google News) · Pound to Dollar Forecast: GBP Falls to 1.277 as UK Inflation Disappoints - CurrencyNews.co.uk (Inflation, Dollar) — https://news.google.com/rss/articles/CBMiywFBVV95cUxQRExHZ1I4NjdDN3NHOURjY2VmWklPQzMyd0pHTFRxR2tNYXVQS21ibmNjNHBJZ2Q1dXE3QkNUempfc05Db1U5R0NySmtWaGw3eVREZjJVQ2ZOc1RQb24zb0JHRmh1cFZWdkFEYldIMVBFREJvaWdPNDQ4RHFXREVxNGdpLTNkS041MnZGQTk1VlgzWHphREY2dVllMGJKV0ZKUHVRZ0c2WnozWDdGUy02bUdSeVRER0s0TjNnQmxFY3JLWkczNVd5NU1nZw?oc=5
 
 ## Paris en cours du desk
 
@@ -162,7 +162,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 23,77 | 16/12/2026 | 79 | +0,5 | 9,14 / 82,69 | 2006 |
+| VIX | 22,24 | 17/12/2026 | 73 | +0,3 | 9,14 / 82,69 | 2006 |
 | MOVE | 86,56 | 16/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
@@ -234,7 +234,7 @@ Sources : BNS (data.snb.ch), Banque d'Angleterre (base IADB).
 | Banque | Taux | Au | Taux précédent | Dernier jour à ce taux précédent |
 |---|---|---|---|---|
 | BNS, taux directeur | 0,00 | 01/10/2026 | 0,25 | 01/05/2025 |
-| Banque d'Angleterre, taux directeur | 4,00 | 15/12/2026 | 3,75 | 04/11/2026 |
+| Banque d'Angleterre, taux directeur | 4,00 | 16/12/2026 | 3,75 | 04/11/2026 |
 
 ## 5 quater. Indicateurs avancés de l'OCDE (CLI, amplitude ajustée)
 

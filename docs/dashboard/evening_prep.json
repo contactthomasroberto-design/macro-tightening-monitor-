@@ -1,15 +1,6 @@
 {
  "date": "2026-12-17",
- "alerts": [
-  {
-   "id": "EURUSD",
-   "label": "EURUSD spot",
-   "date": "2026-12-17",
-   "change": -0.007581351789103907,
-   "pct": true,
-   "z": -2.0111684576533637
-  }
- ],
+ "alerts": [],
  "analogs": [
   {
    "date": "2006-06-01",
