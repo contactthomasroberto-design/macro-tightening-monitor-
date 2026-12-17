@@ -16,6 +16,8 @@ _(date, erreur, leçon)_
 - 15/12/2026 — Mon pari « VIXM négatif » à 0,58 était à −2 pts de la naïve (0,60) : ce n'était pas une opinion. Toujours calculer la naïve, puis la fréquence conditionnelle au régime de VIX, avant de proposer. Les échantillons conditionnels qui se chevauchent surestiment la confiance.
 - 17/12/2026 — Le dossier attribue le pari « VIXM < −5 % » (0,38) à `cta-trend-strategist`, alors que ma mémoire le tenait pour ma thèse ouverte. Vérifier l'auteur d'un pari dans le dossier avant de le défendre ou de le reprendre en mémoire.
 
+- **Correction du comité (17/12/2026).** Le pari « VIXM perd plus de 5 % au 15/01 » est celui de `cta-trend-strategist` (`2026-12-15-cta-trend-strategist-1`, p 0,38) ; le mien est « VIXM finit négatif au 15/01 » (`2026-12-15-volatility-tail-strategist-2`, p 0,58). Leçon : vérifier ses paris dans archive/decisions.csv, pas dans une synthèse.
+
 ## Sources fiables et pièges
 
 - 15/12/2026 — Les recherches web sur les CTA et le VIX ne remontent rien de moins de 72 h (le plus récent : 02-11/12) : partir des chiffres du dépôt.
