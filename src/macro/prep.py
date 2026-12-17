@@ -153,6 +153,34 @@ def bet_prep_markdown(d: pd.Series | dict, mark: dict | None) -> str:
     )
 
 
+AUTHOR_HEADER = "## À compléter par l'auteur"
+_TEMPLATE_QUESTIONS = {
+    "1. La thèse tient-elle encore, pour les raisons annoncées ?",
+    "2. L'invalidation a-t-elle été touchée ?",
+    "3. Avec ce qu'on sait aujourd'hui, quelle probabilité donnerais-tu ? (le pari enregistré ne change pas)",
+    "4. Leçon provisoire.",
+}
+
+
+def bet_prep_completed(text: str) -> bool:
+    """True when the author wrote something in a bet sheet: its author section holds a line other than
+    the template's four questions (or the section header itself is gone)."""
+    if AUTHOR_HEADER not in text:
+        return bool(text.strip())
+    tail = text.split(AUTHOR_HEADER, 1)[1]
+    return any(ln.strip() and ln.strip() not in _TEMPLATE_QUESTIONS for ln in tail.splitlines())
+
+
+def refresh_bet_prep(old: str | None, new: str) -> str:
+    """The sheet to write: `new` when there is no sheet or it is still blank; otherwise the refreshed
+    GitHub header of `new` followed by the author's text from `old`, never overwritten."""
+    if not old or not bet_prep_completed(old):
+        return new
+    if AUTHOR_HEADER not in old:
+        return old
+    return new.split(AUTHOR_HEADER, 1)[0] + AUTHOR_HEADER + old.split(AUTHOR_HEADER, 1)[1]
+
+
 # ------------------------------------------------------------------------------------ analyst memory
 def memory_auto_block(agent: str, dec: pd.DataFrame) -> str:
     mine = dec[dec["agent"] == agent] if not dec.empty else dec

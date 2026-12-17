@@ -372,9 +372,11 @@ def main() -> int:
     dec = fp.read_decisions()
     up = R / "postmortems" / "upcoming"
     up.mkdir(parents=True, exist_ok=True)
-    for f in up.glob("*.md"):  # a sheet whose bet is no longer due goes away
-        f.unlink()
     due = prep.bets_due(dec, today)
+    due_ids = set(due["id"]) if not due.empty else set()
+    for f in up.glob("*.md"):  # a blank sheet whose bet is no longer due goes away; an author's text stays
+        if f.stem not in due_ids and not prep.bet_prep_completed(f.read_text(encoding="utf-8")):
+            f.unlink()
     marks = (
         pd.read_csv(DASH / "bets_live.csv").set_index("id").to_dict("index")
         if (DASH / "bets_live.csv").exists()
@@ -382,7 +384,11 @@ def main() -> int:
     )
     out["bets_due"] = []
     for _, d in due.iterrows():
-        (up / f"{d['id']}.md").write_text(prep.bet_prep_markdown(d, marks.get(d["id"])), encoding="utf-8")
+        sheet = up / f"{d['id']}.md"
+        old = sheet.read_text(encoding="utf-8") if sheet.exists() else None
+        sheet.write_text(
+            prep.refresh_bet_prep(old, prep.bet_prep_markdown(d, marks.get(d["id"]))), encoding="utf-8"
+        )
         out["bets_due"].append(
             {"id": d["id"], "agent": d["agent"], "horizon": str(pd.Timestamp(d["horizon"]).date())}
         )
