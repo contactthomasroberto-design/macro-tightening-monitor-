@@ -11,9 +11,9 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| AGG | 28,6 % | 40,0 % | -11,4 pts | macro 82 %, value 12 % | tendance |
+| AGG | 28,5 % | 40,0 % | -11,5 pts | macro 82 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
-| SHY | 6,1 % | 0,0 % | +6,1 pts | trend 81 % | — |
+| SHY | 6,2 % | 0,0 % | +6,2 pts | trend 81 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -54,18 +54,18 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| FXA | Devises | hors univers | +1,0 % | -4,0 % | -2,0 % | -1,26 |
-| FXF | Devises | univers | +0,6 % | -3,2 % | -9,1 % | -1,24 |
+| FXA | Devises | hors univers | +1,0 % | -4,0 % | -2,0 % | -1,27 |
+| FXF | Devises | univers | +0,7 % | -3,2 % | -9,1 % | -1,24 |
 | FXB | Devises | hors univers | +0,3 % | -3,1 % | -3,2 % | -1,07 |
-| FXE | Devises | univers | +0,6 % | -2,4 % | -7,9 % | -1,44 |
+| FXE | Devises | univers | +0,5 % | -2,5 % | -7,9 % | -1,45 |
 | UDN | Devises | hors univers | +0,6 % | -2,3 % | -6,0 % | -1,26 |
-| CEW | Devises | hors univers | +0,3 % | -1,7 % | +1,2 % | -0,57 |
-| MBB | Crédit | hors univers | -0,5 % | +1,1 % | -0,2 % | +0,37 |
+| FXY | Devises | univers | +0,4 % | -1,4 % | -3,4 % | -0,53 |
+| LQD | Crédit | univers | -0,2 % | +1,1 % | -2,0 % | +0,11 |
 | IEF | Obligations d'État | univers | -0,7 % | +1,2 % | -1,7 % | +0,29 |
-| EDV | Obligations d'État | hors univers | -3,3 % | +1,3 % | -7,6 % | -0,14 |
-| CWB | Crédit | hors univers | +2,1 % | +1,6 % | +3,8 % | -0,25 |
+| EDV | Obligations d'État | hors univers | -3,3 % | +1,2 % | -7,6 % | -0,14 |
 | TLT | Obligations d'État | univers | -1,3 % | +1,7 % | -3,5 % | +0,07 |
-| UUP | Devises | détenu | -0,5 % | +2,7 % | +12,3 % | +1,84 |
+| CWB | Crédit | hors univers | +2,2 % | +1,7 % | +3,9 % | -0,22 |
+| UUP | Devises | détenu | -0,5 % | +2,7 % | +12,2 % | +1,83 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -150,11 +150,11 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Fed, borne haute | 4,25 | 17/12 | +0 pb | +0 pb | +25 pb |
 | SOFR | 4,18 | 16/12 | -2 pb | +27 pb | +25 pb |
-| Treasury 2 ans | 4,67 | 15/12 | -5 pb | -16 pb | -21 pb |
-| Treasury 10 ans | 4,84 | 15/12 | -2 pb | -17 pb | -31 pb |
-| Treasury 30 ans | 5,24 | 15/12 | +0 pb | -14 pb | -23 pb |
+| Treasury 2 ans | 4,71 | 16/12 | +4 pb | -7 pb | -12 pb |
+| Treasury 10 ans | 4,90 | 16/12 | +6 pb | -2 pb | -22 pb |
+| Treasury 30 ans | 5,30 | 16/12 | +6 pb | -1 pb | -16 pb |
 | Pente 10 ans - 2 ans | 0,19 | 16/12 | +2 pb | +5 pb | -10 pb |
-| Taux réel 10 ans (TIPS) | 2,77 | 15/12 | -1 pb | -11 pb | -14 pb |
+| Taux réel 10 ans (TIPS) | 2,81 | 16/12 | +4 pb | +0 pb | -11 pb |
 | Point mort d'inflation 10 ans | 2,09 | 16/12 | +2 pb | -2 pb | -11 pb |
 | Prime de terme 10 ans (ACM) | 0,61 | 16/12 | +6 pb | +1 pb | -13 pb |
 | BCE, taux de dépôt | 2,50 | 17/12 | +0 pb | +0 pb | +0 pb |
@@ -170,9 +170,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 16/12 | +0 pb | +8 pb | +11 pb |
 | Spread haut rendement (OAS) | 3,89 | 16/12 | -2 pb | +24 pb | +46 pb |
-| VIX | 20,24 | 17/12 | -3,53 pt | -5,99 pt | -4,32 pt |
+| VIX | 20,38 | 17/12 | -3,39 pt | -5,85 pt | -4,18 pt |
 | VIX 3 mois | 24,51 | 16/12 | -1,32 pt | +2,43 pt | +1,49 pt |
-| MOVE (volatilité des taux) | 86,64 | 17/12 | +0,08 pt | +0,55 pt | -15,24 pt |
+| MOVE (volatilité des taux) | 87,84 | 17/12 | +1,28 pt | +1,75 pt | -14,04 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -180,11 +180,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,03 | 17/12 | -0,5 % | +0,3 % | +2,5 % |
-| EUR/USD | 1,07 | 17/12 | -0,2 % | -1,4 % | -2,4 % |
-| USD/JPY | 161,46 | 17/12 | -0,2 % | +0,2 % | +1,2 % |
-| Brent | 87,42 | 17/12 | +1,4 % | -3,1 % | -6,1 % |
-| Or | 3729,50 | 17/12 | +2,5 % | -0,4 % | -3,5 % |
+| Dollar (DXY) | 106,07 | 17/12 | -0,5 % | +0,4 % | +2,5 % |
+| EUR/USD | 1,07 | 17/12 | -0,3 % | -1,5 % | -2,4 % |
+| USD/JPY | 161,52 | 17/12 | -0,2 % | +0,3 % | +1,3 % |
+| Brent | 87,49 | 17/12 | +1,5 % | -3,0 % | -6,1 % |
+| Or | 3717,60 | 17/12 | +2,2 % | -0,8 % | -3,8 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -205,15 +205,15 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Pente 10 ans - 2 ans | 0,19 | 16/12/2026 | 20 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,61 | 16/12/2026 | 62 | +0,2 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
-| Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
+| Taux réel 10 ans | 2,81 | 16/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 20,24 | 17/12/2026 | 65 | +0,1 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,64 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 20,38 | 17/12/2026 | 66 | +0,1 | 9,14 / 82,69 | 2006 |
+| MOVE | 87,84 | 17/12/2026 | 60 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
-| États-Unis - Japon 10 ans | 2,23 | 01/12/2026 | 60 | +0,1 | 0,53 / 3,93 | 2006 |
+| États-Unis - Japon 10 ans | 2,29 | 01/12/2026 | 62 | +0,2 | 0,53 / 3,93 | 2006 |
 | Haut rendement - IG (OAS) | 2,86 | 01/12/2026 | 100 | +2,6 | 1,83 / 2,86 | 2023 |
 
 ## 5 septies. Adjudications du Trésor américain

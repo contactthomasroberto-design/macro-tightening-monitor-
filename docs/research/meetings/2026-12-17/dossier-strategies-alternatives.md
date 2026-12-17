@@ -43,18 +43,18 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| BITO | Crypto | hors univers | +5,2 % | -28,0 % | -49,1 % | -1,57 |
+| BITO | Crypto | hors univers | +5,3 % | -27,9 % | -49,0 % | -1,57 |
 | IBIT | Crypto | hors univers | +5,2 % | -27,9 % | -47,5 % | -1,56 |
 | ETHA | Crypto | hors univers | +10,2 % | -17,1 % | -49,9 % | -0,95 |
-| VIXY | Stratégies alternatives | hors univers | -9,5 % | -7,5 % | -24,2 % | -0,13 |
-| CTA | Stratégies alternatives | univers | +1,3 % | -6,5 % | -6,0 % | -1,09 |
-| BTAL | Stratégies alternatives | univers | -2,8 % | -4,2 % | -9,7 % | -0,18 |
-| MLPX | Stratégies alternatives | hors univers | +1,8 % | -0,3 % | +22,8 % | +0,35 |
-| QAI | Stratégies alternatives | univers | +0,9 % | +0,2 % | +5,0 % | +0,04 |
+| VIXY | Stratégies alternatives | hors univers | -9,4 % | -7,4 % | -24,1 % | -0,13 |
+| CTA | Stratégies alternatives | univers | +1,4 % | -6,5 % | -5,9 % | -1,08 |
+| BTAL | Stratégies alternatives | univers | -2,9 % | -4,3 % | -9,7 % | -0,19 |
+| KMLM | Stratégies alternatives | détenu | +0,4 % | -0,3 % | +13,5 % | +0,14 |
+| QAI | Stratégies alternatives | univers | +1,0 % | +0,3 % | +5,1 % | +0,06 |
 | MNA | Stratégies alternatives | univers | +0,4 % | +0,5 % | +2,7 % | +0,32 |
-| TAIL | Stratégies alternatives | univers | -3,2 % | +0,6 % | -8,6 % | -0,01 |
-| VNQ | Immobilier | détenu | +1,1 % | +1,1 % | +11,5 % | +0,49 |
-| REM | Immobilier | hors univers | +3,6 % | +1,7 % | -23,8 % | -0,88 |
+| TAIL | Stratégies alternatives | univers | -3,3 % | +0,6 % | -8,7 % | -0,02 |
+| VNQ | Immobilier | détenu | +1,1 % | +1,1 % | +11,5 % | +0,50 |
+| REM | Immobilier | hors univers | +3,7 % | +1,8 % | -23,8 % | -0,87 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -127,9 +127,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 16/12 | +0 pb | +8 pb | +11 pb |
 | Spread haut rendement (OAS) | 3,89 | 16/12 | -2 pb | +24 pb | +46 pb |
-| VIX | 20,24 | 17/12 | -3,53 pt | -5,99 pt | -4,32 pt |
+| VIX | 20,38 | 17/12 | -3,39 pt | -5,85 pt | -4,18 pt |
 | VIX 3 mois | 24,51 | 16/12 | -1,32 pt | +2,43 pt | +1,49 pt |
-| MOVE (volatilité des taux) | 86,64 | 17/12 | +0,08 pt | +0,55 pt | -15,24 pt |
+| MOVE (volatilité des taux) | 87,84 | 17/12 | +1,28 pt | +1,75 pt | -14,04 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -152,14 +152,14 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Pente 10 ans - 2 ans | 0,19 | 16/12/2026 | 20 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,61 | 16/12/2026 | 62 | +0,2 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
-| Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
+| Taux réel 10 ans | 2,81 | 16/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 20,24 | 17/12/2026 | 65 | +0,1 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,64 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 20,38 | 17/12/2026 | 66 | +0,1 | 9,14 / 82,69 | 2006 |
+| MOVE | 87,84 | 17/12/2026 | 60 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
-| États-Unis - Japon 10 ans | 2,23 | 01/12/2026 | 60 | +0,1 | 0,53 / 3,93 | 2006 |
+| États-Unis - Japon 10 ans | 2,29 | 01/12/2026 | 62 | +0,2 | 0,53 / 3,93 | 2006 |
 | Haut rendement - IG (OAS) | 2,86 | 01/12/2026 | 100 | +2,6 | 1,83 / 2,86 | 2023 |
 

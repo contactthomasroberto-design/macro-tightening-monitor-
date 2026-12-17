@@ -14,8 +14,8 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | SPY | 20,5 % | 38,4 % | -17,9 pts | value 45 %, trend 26 % | — |
 | VGK | 6,8 % | 9,0 % | -2,2 pts | value 85 % | tendance, macro |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
-| EWJ | 2,2 % | 3,3 % | -1,1 pts | regime 86 %, micro 10 % | macro, portage |
-| EEM | 3,4 % | 4,0 % | -0,6 pts | trend 68 %, micro 26 % | valeur |
+| EWJ | 2,3 % | 3,3 % | -1,0 pts | regime 86 %, micro 10 % | macro, portage |
+| EEM | 3,5 % | 4,0 % | -0,5 pts | trend 68 %, micro 26 % | valeur |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -39,13 +39,13 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - +0,73 · Reuters (via Google News) · Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs - Reuters (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5
+- -0,73 · Reuters (via Google News) · Foxconn cooperating with police after reported Nvidia chip theft in Taiwan - Reuters (NVIDIA, Semiconductors, Korea and Taiwan) — https://news.google.com/rss/articles/CBMixAFBVV95cUxOd1RtX1VUZjAzWEJkWXlILUp2RmNzSWFuTllvMVQwRU9FRzE3XzFLVlVWVjNHUWhKY1dDd05QMUdUWDVlOXpoeHpXZ2EzMUJPd1RDcUJDU0xkX3ZteXRjZi1ra2R5ak1icm1uZThtbHR2QkIxU2tPRXdadEFMeXBQVG04bFh1UGpGcUR0SDk3RzV6bGtDOElqVHdsZHpyb21UT083dHdESDdXaGktY3MtWU5qM2RyLUZDcFBsVXE4dzVXakFt?oc=5
 - +0,93 · China (Google News) · Cathie Wood's ARK Grew Its TSMC Position 21% This Week. Today, TSM Stock Is Climbing 6% as Chip Stocks Rally on U.S.-China Hopes - 24/7 Wall St. (TSMC, Semiconductors, China) — https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYXBtUi1hLUVSLWRORGVTR29IczZFMDlhT1ljSnM0VVNFcFpQUlBMXzA4TXBUaVNzMkxQYm04cFhEX1dMUXpqSGNmRllzQjFLVC1HTjk4dkNkWFBZeHhweWNfUlhUSF9SekJiUU0tak9nck96UGE3VzA1cF9iQlp0bGNyb0QxZ1JPRGVQTklhYWw3OGlPSXB4TVVBOHpNZjdRMzhKZzFoY3Z1bmxsbFIwYW9peWdmUlJMNUk4ajBuTnFaOHc2blRqVENQaTE3eVFRSWJlQnhqc2Y0cFFUT1dLZFNvMXBqZzdSMDlVNktCUlpZdVZvT0xwV0Rn?oc=5
 - -0,94 · Memory chips (Google News) · Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report - TradingView (SK Hynix, Samsung, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMi2wFBVV95cUxOajVQUHkyYXJDTkQwdWVUOE5UQVZ0N3RIc1RTSVc5dzZJemM5a1ZqbWZHOVM4aWJqZFF5LUowUUhSdFVTWE5rOURDaHBXT0l0Q3ZMcEIyVlJ5TE1KQldxOXo5YkdiUkVjYWd2OE5yaGY1VTlGWklNWTBkT0NmMmlZalFiSkNXenV2d2xvYXNVQ2VnWG9nVG5SMUxDOUtBTGhPekhzMVdWUVhiMU5BQ0V6QlJDNVN5TmZFWHpFWVN1X05BTnJSMHQya25yT2pqRDh4X3lxRUwwaExobDQ?oc=5
 - -0,89 · Japan and Asia markets (Google News) · On the Day South Korea's KOSPI Defended 5,000, Samsung Electronics and SK Hynix Draw Fresh Scrutiny Over Year-End Dividend Flows - BigGo Finance (SK Hynix, Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMidkFVX3lxTE15cVNMS0VPR3ZhVENvcnF3YTdNN2pQQ0paaDhuRHJDTnhIbmRzcFZKM2pVd2t1OFBKOUU1QVRZMWQtYzNpaEQwT21jMDQzR2R2YnNIUkl2aTFZdENGY0tVVGJqbktIdTAwNnVvbndGTkJsa09QSUE?oc=5
+- +0,79 · China (Google News) · Why Is TSMC Stock Up Today? Shares Jump 6.47% to $354.98 as Chip Stocks Rally on U.S.-China Hopes - Around Prague (TSMC, Semiconductors, China) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQVk9QQlZ0UU1xU2pDXzcwN2gwQWVMM2FfbTNWQ183UG0zNEdrRmtRQU1nT1VjdHM5NW5yYm94am9uU0lBbHVPNWlfYkViMURGYTF6QUJiM1dhMFlZd0NCaEtzS0s5bFloY2s2bFI0aVdHSXFNY1BCU2VTMUhhU3NSSnBHc1JLdVE0YXVoRFNmeHFGNDVFS0VYVncyYk5tcEJUOTB3Vmd1UmJSUW91YUZCeC1lV3I?oc=5
 - -0,91 · Memory chips (Google News) · Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report (BABA) - Seeking Alpha (SK Hynix, Samsung, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMiugFBVV95cUxQWm51M05HS3k3V1g4RExCb3FVNTAyVk05WFJ0cVBsc0sxVTFXUlBoa0gyVlJNcTctZm9KNTAyV2JVV1FJb3pBaUVHaEt5OU1IQm1STXhleE15MUU2REs1eHVBdzdycy16OXNJemRmdnczRElMN1k2Zl9DNFJ5Y2xySjRQWFd6OEQ3ekJJRjNHeTVUYXZfZjh5M0xyVVF1MzcxbmJGZ3JBRlVvLVJlWnNmTkxlZHcxYTlzMUE?oc=5
 - -0,91 · Japan and Asia markets (Google News) · Foxconn says Nvidia AI chips stolen in Taiwan - Nikkei Asia (NVIDIA, Semiconductors, Japan, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVhVUzFfU0o3QThqQmJ0UDRQaUlialBSUkhHYnNpZ2dnbzlUZm0tVHQzd0NkMURXbE1uSWxrMW81YWNuTkhweFdQVWFwZDZmQUs1WGtQTnhfR0F3V01wQk9LTTJKNExEN3VTZ1lxTHJER3F2Zk56U3VjeE56M2xNSnVXR0xkaWs0V3dUUW8xOTVRT3lJZHFZTHByRlZpTE1wMzFvUHZfaURnRFlWd1dzcVVCYw?oc=5
-- -0,90 · Memory chips (Google News) · China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix - The Information (SK Hynix, Samsung, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3M1VFNUbnhzcmllV2NobHRseTkzTVExaGQzQm9XeXRIWU40dXREdmdQZ0pMR2dWNTlnY0wwUlQ1eE1hNXhWenhXZUZ0b2JDc25VX0dNQjJ6NzdPNU9YczZiMTc3QnRsQ1BjZ3RzVXdqQmdicWE0bWdJVWd6VTVIVWQtTXJ6RmdmYU04RUpyS2NQVWpSRkNZbUtjcDJ1T24yU0NtbjZR?oc=5
-- +0,82 · Memory chips (Google News) · Micron Earnings, Quad Witching Put Wall Street on Edge - Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMitwFBVV95cUxQN3N4dDNTV3lETExFS0phaFQzcS1WRkFDbUVKZnMxbjJmZXlCdFNsVzB1Q2NrRHdlck1OdWd6eW83aV9TamVueHN6VzRONm9hbVZYeTliLTB0ckRROUV0YlBNNVRPcGFzM0FrOFI0bWpPSHBxZjhrNjMxX1AyTmt3ci1pcmdTQVhVTkxJcW1KU0wxVjI2azRxQTdDNXdpRUtXQl9qSnkxY3haeTMtcjFlRFZYN2RlaUk?oc=5
 
 ## Paris en cours du desk
 
@@ -59,18 +59,18 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| EWW | Actions émergentes | hors univers | +1,6 % | -9,8 % | +1,4 % | -0,60 |
-| EPOL | Actions émergentes | hors univers | +3,0 % | -7,9 % | +13,8 % | -0,42 |
+| EWW | Actions émergentes | hors univers | +1,7 % | -9,8 % | +1,5 % | -0,60 |
+| EPOL | Actions émergentes | hors univers | +3,1 % | -7,9 % | +13,9 % | -0,41 |
 | TUR | Actions émergentes | hors univers | +2,2 % | -7,4 % | -13,8 % | -1,07 |
-| EWS | Actions monde | hors univers | +0,3 % | -7,2 % | +0,1 % | -1,16 |
+| EWS | Actions monde | hors univers | +0,4 % | -7,2 % | +0,1 % | -1,15 |
 | EWP | Actions monde | hors univers | +1,1 % | -6,1 % | +3,4 % | -0,60 |
-| EWH | Actions monde | hors univers | +0,9 % | -6,1 % | +2,4 % | -0,45 |
-| VLUE | Actions US | univers | +3,2 % | +1,5 % | +37,0 % | +0,51 |
+| EWH | Actions monde | hors univers | +0,9 % | -6,0 % | +2,5 % | -0,44 |
+| VLUE | Actions US | univers | +3,2 % | +1,4 % | +37,0 % | +0,50 |
 | QQQ | Actions US | hors univers | +4,5 % | +1,6 % | +9,0 % | +0,00 |
 | INDA | Actions émergentes | détenu | +0,4 % | +2,1 % | -1,9 % | +0,63 |
-| MTUM | Actions US | univers | +3,9 % | +2,7 % | +7,6 % | -0,12 |
+| MTUM | Actions US | univers | +3,9 % | +2,7 % | +7,6 % | -0,11 |
 | QAT | Actions émergentes | hors univers | +0,0 % | +2,9 % | +0,7 % | +0,67 |
-| EWY | Actions émergentes | détenu | +4,2 % | +7,5 % | +49,7 % | +0,39 |
+| EWY | Actions émergentes | détenu | +4,2 % | +7,6 % | +49,7 % | +0,39 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -211,15 +211,15 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 | Immobilier | 3 | +0,9 % | +1,1 % | -7,1 % |
 | Crédit | 16 | -0,0 % | +0,3 % | -0,6 % |
 | Obligations d'État | 12 | -0,3 % | +0,3 % | -0,7 % |
-| Thématiques | 9 | +1,3 % | -0,7 % | -13,2 % |
-| Stratégies alternatives | 15 | -0,7 % | -0,8 % | -2,1 % |
+| Thématiques | 9 | +1,3 % | -0,8 % | -13,3 % |
+| Stratégies alternatives | 15 | -0,8 % | -0,9 % | -2,1 % |
 | Actions US | 13 | +0,7 % | -1,3 % | +8,1 % |
-| Actions émergentes | 22 | +0,9 % | -1,4 % | -3,3 % |
+| Actions émergentes | 22 | +0,8 % | -1,4 % | -3,3 % |
 | Secteurs US | 17 | -0,8 % | -1,6 % | +8,3 % |
-| Devises | 9 | -0,2 % | -2,3 % | -3,3 % |
-| Matières premières | 18 | -0,3 % | -3,5 % | -4,6 % |
+| Devises | 9 | -0,1 % | -2,3 % | -3,4 % |
+| Matières premières | 18 | -0,4 % | -3,5 % | -4,7 % |
 | Actions monde | 18 | -0,9 % | -4,1 % | +3,3 % |
-| Crypto | 3 | -2,6 % | -27,9 % | -49,1 % |
+| Crypto | 3 | -2,6 % | -27,9 % | -49,0 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

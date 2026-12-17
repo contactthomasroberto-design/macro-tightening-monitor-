@@ -1,4 +1,4 @@
-# Desk GitHub — 17/12/2026 21:08 UTC
+# Desk GitHub — 17/12/2026 21:52 UTC
 
 Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des familles de signaux sur tout l'univers, scans de tous les marchés suivis. Le comité du soir les débat.
 
@@ -11,11 +11,11 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `signals-researcher` | [Contribution et cohérence des familles de signaux (calcul GitHub)](signals-researcher.md) | Poids de chaque famille dans les rendements attendus (somme des /contributions/, pt/an) : trend 33.3, macro 8.8, value 6.2, regime 5.5, carry 2.3, micro 0.9, committee 0.4, house 0.0, news 0.0. |
 | `portfolio-construction-quant` | [Construction : contraintes, brut, rotation (calcul GitHub)](portfolio-construction-quant.md) | Statut de l'optimiseur : optimal. Brut +111 % (plafond +160 %), actions nettes +53 %, 24 lignes, 2 shorts. |
 | `risk-manager` | [Risque du livre (calcul GitHub)](risk-manager.md) | Volatilité ex ante +8,0 % (60/40 +9,0 %), tracking error +4,7 %. |
-| `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-13,7 %) ; 0 hors limite. |
-| `execution-trading-analyst` | [Ordres et coûts (calcul GitHub)](execution-trading-analyst.md) | 60 ordres papier, rotation +7,3 % ; coût estimé 0.00 % de la VL (0 pb). |
+| `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-13,8 %) ; 0 hors limite. |
+| `execution-trading-analyst` | [Ordres et coûts (calcul GitHub)](execution-trading-analyst.md) | 60 ordres papier, rotation +7,4 % ; coût estimé 0.00 % de la VL (0 pb). |
 | `data-quality-engineer` | [Fraîcheur et anomalies des données (calcul GitHub)](data-quality-engineer.md) | Dernière date de prix : 17/12/2026 ; instruments en retard de plus de 3 jours : aucun. |
-| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 4992 titres notés (FinBERT) sur 3 jours. |
-| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 2724 publications relevées sur 3 jours, 48 institutions. |
+| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 5015 titres notés (FinBERT) sur 3 jours. |
+| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 2760 publications relevées sur 3 jours, 49 institutions. |
 | `us-equity-analyst` | [Actions US : indices, styles, secteurs (calcul GitHub)](us-equity-analyst.md) | Préféré : US energy sector (+2.6 pt/an) ; le moins attractif : US aerospace and defence (+0.2 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `europe-analyst` | [Europe : actions, euro, franc, obligations (calcul GitHub)](europe-analyst.md) | Préféré : European equities (+0.3 pt/an) ; le moins attractif : Swiss franc (-0.5 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `japan-asia-analyst` | [Japon et Asie développée (calcul GitHub)](japan-asia-analyst.md) | Préféré : Korean equities (+2.4 pt/an) ; le moins attractif : Japanese yen (-0.3 pt/an). |
@@ -55,8 +55,8 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 - `rates-credit-analyst` : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - `rates-credit-analyst` : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `rates-credit-analyst` : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.40 sur 3 mois).
-- `rates-credit-analyst` : US Treasuries 7-10y : corrélation au S&P 500 en rupture (-0.35 sur 3 mois).
-- `rates-credit-analyst` : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.33 sur 3 mois).
+- `rates-credit-analyst` : US Treasuries 7-10y : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
+- `rates-credit-analyst` : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.34 sur 3 mois).
 - `rates-credit-analyst` : US inflation-linked Treasuries : corrélation au S&P 500 en rupture (-0.44 sur 3 mois).
 - `rates-credit-analyst` : US aggregate bonds : corrélation au S&P 500 en rupture (-0.37 sur 3 mois).
 - `rates-credit-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
@@ -64,7 +64,7 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 - `high-yield-credit-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
 - `cta-trend-strategist` : Retournements de tendance sur 4 semaines : US Treasuries 20y+, US Treasuries 7-10y.
 - `volatility-tail-strategist` : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- `volatility-tail-strategist` : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +2.3.
-- `volatility-tail-strategist` : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.33 sur 3 mois).
-- `multi-strategy-analyst` : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +2.3.
+- `volatility-tail-strategist` : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +2.2.
+- `volatility-tail-strategist` : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.34 sur 3 mois).
+- `multi-strategy-analyst` : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +2.2.
 - `macro-strategist` : [Rates] Japan 10Y : 2.61 (-0.31 sur un mois, z -2.9 ; percentile 5 ans 89 %) ⚠.

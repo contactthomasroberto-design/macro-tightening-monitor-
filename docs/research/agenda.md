@@ -14,15 +14,15 @@ Note du desk : [docs/research/desk/rates-credit-analyst.md](desk/rates-credit-an
 - desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - desk : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - desk : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.40 sur 3 mois).
-- desk : US Treasuries 7-10y : corrélation au S&P 500 en rupture (-0.35 sur 3 mois).
+- desk : US Treasuries 7-10y : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
 
 ### `volatility-tail-strategist` — score 3.4
 
 Note du desk : [docs/research/desk/volatility-tail-strategist.md](desk/volatility-tail-strategist.md)
 
 - desk : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- desk : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +2.3.
-- desk : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.33 sur 3 mois).
+- desk : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +2.2.
+- desk : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.34 sur 3 mois).
 
 ### `financials-analyst` — score 3.1
 
