@@ -11,14 +11,14 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,6 % | 38,4 % | -17,8 pts | value 45 %, trend 26 % | — |
-| AGG | 28,7 % | 40,0 % | -11,3 pts | macro 82 %, value 12 % | tendance |
+| SPY | 20,5 % | 38,4 % | -17,9 pts | value 45 %, trend 26 % | — |
+| AGG | 28,6 % | 40,0 % | -11,4 pts | macro 82 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
-| SHY | 6,0 % | 0,0 % | +6,0 pts | trend 81 % | — |
+| SHY | 6,1 % | 0,0 % | +6,1 pts | trend 81 % | — |
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
 | XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 38 % | valeur |
 | BNO | 4,2 % | 0,0 % | +4,2 pts | trend 58 %, macro 27 % | — |
-| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 63 %, value 37 % | — |
+| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 63 %, value 37 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -49,14 +49,14 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,95 · Bloomberg (via Google News) · Treasuries Extend Slide as Stock Rebound Saps Haven Demand - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXhKWS1GaEltZDBKa3lRS1dSc0xOeEVjVm5pVXRwNll5dXdVbms1Z0dpMjRPWlBDTXBLWDU5bTR6dExGTFB3ZXp4NGVzdzZYblFRR0oxZnVmbkpmOWdyOW1hbHl0YTE4S0d5X1RIVHBJWEdCUTJqcXdZdnhSaGpOSW9NaVRpVWNsNVZ2SWdvOHctVGlCNXJ5VnVIXy0tb2J6bXZrbzRCZw?oc=5
+- -0,95 · Bloomberg (via Google News) · UK Gilts Pare Drop After BOE Surprises Market With Rates on Hold - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRzljY01icmhTbmk3ZktRSXdlbE5VaWxaV2FwQzU0MDVqSHBfdzU2ejZoQnZLd1B1bFI3bEpScjZ5SDFLc01uTjhhXzc0cGRIdThiazI5MTh3enhZcVhWMm9TV2NuQjJFYmlHVTZqOHgyc1hibGVCaTB3NFJuUU1PYTdoVGFqU1dtcEdJTC1lMDRFSjEwMkRHUHQxaWtySVJtMHB1WTBreHFCb1NSQ2t6OVBHRWhCZ24tV1hpY2ZGN3VVZw?oc=5
 - -0,86 · Reuters (via Google News) · Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5
-- -0,88 · Bloomberg (via Google News) · Treasuries Extend Slide as Stock Rebound Saps Haven Demand - Bloomberg.com (Rates) — https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXhKWS1GaEltZDBKa3lRS1dSc0xOeEVjVm5pVXRwNll5dXdVbms1Z0dpMjRPWlBDTXBLWDU5bTR6dExGTFB3ZXp4NGVzdzZYblFRR0oxZnVmbkpmOWdyOW1hbHl0YTE4S0d5X1RIVHBJWEdCUTJqcXdZdnhSaGpOSW9NaVRpVWNsNVZ2SWdvOHctVGlCNXJ5VnVIXy0tb2J6bXZrbzRCZw?oc=5
+- -0,81 · Rates and bonds (Google News) · Nvidia Lost Half Its Value In 49 Trading Days. The Bond Market Saw It Coming. - www.thewealthadvisor.com (NVIDIA, Rates) — https://news.google.com/rss/articles/CBMirgFBVV95cUxPYXdwRl9OZkdPSThVd1lLN3VSeW03WGNVY3EzTnJnVERodU5rWnFSYkVyZkZQUEQ1YzZ2NVI4VmxKQjZ2MGhWQkE0M2dVd3JtNXA5UVo3aWliYnJ1Q0Fxd09PM3AySTA5YmFfVWRyYnFkRmozYV9BbjNrR3BvMzIwU2tGWVRqT0Y0RmppcFlfVEtUbWdjQVFHdTVDTUd3QXgwb2I5MC1XRWowRkExUXc?oc=5
 - -0,88 · Reuters (via Google News) · Indian shares hit three-week low as rising crude prices weigh - Reuters (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5
 - -0,87 · Memory chips (Google News) · [Exclusive] SK Hynix CEO Rebuts Memory Downturn Fears as DRAM, NAND Spot Prices Fall - bloomingbit (SK Hynix, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DWTFFWGlGVWxGVHF6NEVzRTUzZFZUQWRzWE9xaHk5eVZEQjhCcGtxZWhkSEFUeGsyOHNJakp6SEhVT3dtWllsMnY2MEZIandRVjM4Yw?oc=5
 - -0,73 · Rates and bonds (Google News) · Nvidia stock got cut in half — and the bond market saw it coming: Chart of the Day - Yahoo Finance (NVIDIA, Rates) — https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbEx4alJuR2d1TnBZamlwaUp5cl9QUnJWQ1NvTjV2REZzMy1JSW0yNHBUVFdyRHdsT05NYXpXQkwzM3BEdUp1YzlkczJrb3c1eEd3b1E3OVk5UEx6UHIybk1nQWtCVm9oS1ppX3dzS0Z0MXFCVnVDQnVOdzluOU51MTlFSDRXdlpMeThnazVkMTlLNEFzN0JUQ2FhZ05EQkw0X0YzbWZLYWZ1WkFQeEc1R2hhU2hWdzY1Y3pjREY4MGJ0Vnc1OU90QVdld1Fkd25uSnQ4?oc=5
 - -0,71 · Memory chips (Google News) · SK Hynix CEO Kwak Noh-jung Pushes Back on 'DRAM Peak' Talk: "Contract Prices Have Not Moved Yet" - finance.biggo.com (SK Hynix, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMidkFVX3lxTE4xVGtocXgzWEtQMTdnUi1oTFFHQUVGUkJ3aXFxNUN5UmNFTkxqMXBfMG5qU3Z2Y1JwelJ2eHI5a2tpUVp1QkQzM2Z0RnYwbE9ZSWM0UUJaQmQ3U2hRM05xNjY4VXV5cTVKSURCOU9xN0JrOGtTNXc?oc=5
-- +0,64 · Memory chips (Google News) · More than 3,100 jobs tied to new Apple-Micron partnership in Manassas - WJLA (Micron, Recession and jobs) — https://news.google.com/rss/articles/CBMihwJBVV95cUxQM3VKeUpqWEFnRTlXdmF3UnRxZ3JOMEYtLVBwRW1zdEd5U0stYVlzQW1pbmNQVlY0X1lma1l0aVBRaWtwZGRnOWtfZGJiVmNzcHJCYWFyYkdjQm9fTUx6ZUFRWnJrbTFyYzZ2WlkyQ3FtcE5PSGIwMm9vSTFheGVSeHJEUldOUDFWY2duWGhjNFZ5VmVkS0tNYjI5QWxvdldjSmhjTWFmZjROelc1UWhUZ2hhR2h5cUIwVm1sRGRjdWVLYlBuVXRoMkZBTW5TMGpqaUhOTmt6OFBtNDg1YkVtOHBCLVczYi1FUkNuZnBXdFIxbDk0d2p5cXR1Nm42UFc0YkxBR2ZpMA?oc=5
-- +0,92 · Memory chips (Google News) · Omdia Still Sees DRAM Prices Up 30% in 2027 After 322% This Year. Micron’s Bears Are a Year Early - Yahoo Finance (Micron, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMimAFBVV95cUxQQWs2LUFLZjFiSTRaRWFOell3Q01iZG1zZUVua2d2QzBmdjNqMThDUHI4YXB2bWR1ZUtlWmM3NDJUYkhFYWp0Mm9hYmJQcmltdW9aS1ExQXdNTllTMUxlOHF1TGFlSy1Edkx1bHZ1UUxWeHd4cXJrY3hyank3Y180R1dCaU5XYS1qTlNtdXNfNWhFYUp4a2FTOA?oc=5
 
 ## Paris en cours du desk
 
@@ -154,28 +154,28 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
 | Baa moins Treasury 10 ans | 1,65 | 15/12/2026 | 11 | -1,0 | 1,36 / 6,16 | 2006 |
-| Spread IG (OAS ICE BofA) | 1,03 | 15/12/2026 | 94 | +1,7 | 0,73 / 1,21 | 2023 |
-| Spread haut rendement (OAS ICE BofA) | 3,91 | 15/12/2026 | 98 | +2,6 | 2,59 / 4,61 | 2023 |
+| Spread IG (OAS ICE BofA) | 1,03 | 16/12/2026 | 94 | +1,7 | 0,73 / 1,21 | 2023 |
+| Spread haut rendement (OAS ICE BofA) | 3,89 | 16/12/2026 | 98 | +2,6 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,51 | 16/12/2026 | 29 | -0,6 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,19 | 16/12/2026 | 20 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,54 | 15/12/2026 | 59 | +0,1 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 21,74 | 17/12/2026 | 72 | +0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,51 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 20,91 | 17/12/2026 | 68 | +0,1 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,65 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
 | États-Unis - Japon 10 ans | 2,23 | 01/12/2026 | 60 | +0,1 | 0,53 / 3,93 | 2006 |
-| Haut rendement - IG (OAS) | 2,88 | 01/12/2026 | 100 | +2,6 | 1,83 / 2,88 | 2023 |
+| Haut rendement - IG (OAS) | 2,86 | 01/12/2026 | 100 | +2,6 | 1,83 / 2,86 | 2023 |
 
 ## 5. Croissance et inflation en un coup d'œil
 
 | Série | Période | Lecture | Dernier | Précédent |
 |---|---|---|---|---|
-| Atlanta Fed GDPNow, latest nowcast for each quarter (external benchmark for the DFM nowcast) | 10/2026 | niveau | **1,66** | 3,27 |
+| Atlanta Fed GDPNow, latest nowcast for each quarter (external benchmark for the DFM nowcast) | 10/2026 | niveau | **1,47** | 3,27 |
 | Weekly Economic Index (Lewis-Mertens-Stock, Dallas Fed via FRED) | 05/12/2026 | niveau | **3,13** | 3,76 |
 | CPI all items SA | 11/2026 | sur un an | **+3,7 %** | +4,1 % |
 | CPI less food and energy SA | 11/2026 | sur un an | **+2,9 %** | +2,9 % |

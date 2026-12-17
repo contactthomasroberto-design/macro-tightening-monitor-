@@ -11,14 +11,14 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,6 % | 38,4 % | -17,8 pts | value 45 %, trend 26 % | — |
-| AGG | 28,7 % | 40,0 % | -11,3 pts | macro 82 %, value 12 % | tendance |
+| SPY | 20,5 % | 38,4 % | -17,9 pts | value 45 %, trend 26 % | — |
+| AGG | 28,6 % | 40,0 % | -11,4 pts | macro 82 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
-| SHY | 6,0 % | 0,0 % | +6,0 pts | trend 81 % | — |
+| SHY | 6,1 % | 0,0 % | +6,1 pts | trend 81 % | — |
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
 | XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 38 % | valeur |
 | BNO | 4,2 % | 0,0 % | +4,2 pts | trend 58 %, macro 27 % | — |
-| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 63 %, value 37 % | — |
+| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 63 %, value 37 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -49,14 +49,14 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- +0,89 · MarketWatch · Nvidia’s stock heads for for its biggest gain since the day of Jensen Huang’s return (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
+- +0,87 · MarketWatch · Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
+- -0,95 · Bloomberg (via Google News) · Treasuries Extend Slide as Stock Rebound Saps Haven Demand - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXhKWS1GaEltZDBKa3lRS1dSc0xOeEVjVm5pVXRwNll5dXdVbms1Z0dpMjRPWlBDTXBLWDU5bTR6dExGTFB3ZXp4NGVzdzZYblFRR0oxZnVmbkpmOWdyOW1hbHl0YTE4S0d5X1RIVHBJWEdCUTJqcXdZdnhSaGpOSW9NaVRpVWNsNVZ2SWdvOHctVGlCNXJ5VnVIXy0tb2J6bXZrbzRCZw?oc=5
+- -0,95 · Bloomberg (via Google News) · UK Gilts Pare Drop After BOE Surprises Market With Rates on Hold - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRzljY01icmhTbmk3ZktRSXdlbE5VaWxaV2FwQzU0MDVqSHBfdzU2ejZoQnZLd1B1bFI3bEpScjZ5SDFLc01uTjhhXzc0cGRIdThiazI5MTh3enhZcVhWMm9TV2NuQjJFYmlHVTZqOHgyc1hibGVCaTB3NFJuUU1PYTdoVGFqU1dtcEdJTC1lMDRFSjEwMkRHUHQxaWtySVJtMHB1WTBreHFCb1NSQ2t6OVBHRWhCZ24tV1hpY2ZGN3VVZw?oc=5
+- -0,74 · MarketWatch · Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing (NVIDIA, Semiconductors) — https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories
 - -0,94 · Reuters (via Google News) · Dollar retreats from 21-month peak ahead of central bank decisions - Reuters (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5
 - -0,85 · Reuters (via Google News) · Dollar retreats, pound seesaws after BoE meeting - Reuters (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5
 - +0,90 · Reuters (via Google News) · Samsung to increase chips investment in Texas to $133 billion - Reuters (Samsung, Semiconductors) — https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5
-- -0,94 · Memory chips (Google News) · Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report - TradingView (SK Hynix, Samsung, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMi2wFBVV95cUxOajVQUHkyYXJDTkQwdWVUOE5UQVZ0N3RIc1RTSVc5dzZJemM5a1ZqbWZHOVM4aWJqZFF5LUowUUhSdFVTWE5rOURDaHBXT0l0Q3ZMcEIyVlJ5TE1KQldxOXo5YkdiUkVjYWd2OE5yaGY1VTlGWklNWTBkT0NmMmlZalFiSkNXenV2d2xvYXNVQ2VnWG9nVG5SMUxDOUtBTGhPekhzMVdWUVhiMU5BQ0V6QlJDNVN5TmZFWHpFWVN1X05BTnJSMHQya25yT2pqRDh4X3lxRUwwaExobDQ?oc=5
-- +0,86 · Bloomberg (via Google News) · Washington Signals Embrace of a Strong Dollar, Now Fueled by AI - Bloomberg.com (Dollar) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0lJN3pYZzR1OFpVQzV1MDVGNFBFNXdXYWk1dWhKSTNZOFFRRmpaalBBLU9KM3NRT1Rhc0pLSWFjZEJPalIwWnNTY2E4TzJ4bW5mQS1rS0w1QUhud3k0YmdhdXlpVHp6a3dHMEpqTjJFVHE5T3oxMmEwVHdwcmNoMkxSVV9lYnhRZ3dyNmNDeGNWOG5qWldVc3M4VUQ4M1dSanZyY1lQWEtZSHVYeXBBdUZtNmswcjA?oc=5
-- +0,89 · CNBC · Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan (TSMC) — https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html
-- -0,86 · Reuters (via Google News) · Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5
-- +0,87 · Memory chips (Google News) · Wolfspeed jumps 32% on $600 million Micron deal, debt relief - StreetInsider (Micron) — https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1d2bkJpSVA5a0FEa1AyMDNWeGdtbkhsZVdvU3p3alBVbUpqd1lWVlplNmpvM04yVDNhUU5mTWpnVjd3bkNWd09KenU4R1Bsa1hQbW4wbHFfQnZTOTAyQzdySWRHM0dfMXBiXzZCQTFoRGU5aWZtaURLQWU0SXNrWlpHRFVVSXZKZTVGaUNiRFJjTXZlVlJqVFVJQ2Rkbi1YdmtEUmJCa09MVmJWc291cnNrY2hYUGtNWUdrUldfU0I?oc=5
 
 ## Paris en cours du desk
 
@@ -169,11 +169,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Spread crédit IG (OAS) | 1,03 | 15/12 | +2 pb | +8 pb | +13 pb |
-| Spread haut rendement (OAS) | 3,91 | 15/12 | +6 pb | +31 pb | +57 pb |
-| VIX | 21,74 | 17/12 | -2,03 pt | -4,49 pt | -2,82 pt |
+| Spread crédit IG (OAS) | 1,03 | 16/12 | +0 pb | +8 pb | +11 pb |
+| Spread haut rendement (OAS) | 3,89 | 16/12 | -2 pb | +24 pb | +46 pb |
+| VIX | 20,91 | 17/12 | -2,86 pt | -5,32 pt | -3,65 pt |
 | VIX 3 mois | 24,51 | 16/12 | -1,32 pt | +2,43 pt | +1,49 pt |
-| MOVE (volatilité des taux) | 86,51 | 17/12 | -0,05 pt | +0,42 pt | -15,37 pt |
+| MOVE (volatilité des taux) | 86,65 | 17/12 | +0,09 pt | +0,56 pt | -15,23 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -190,20 +190,20 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
 | Baa moins Treasury 10 ans | 1,65 | 15/12/2026 | 11 | -1,0 | 1,36 / 6,16 | 2006 |
-| Spread IG (OAS ICE BofA) | 1,03 | 15/12/2026 | 94 | +1,7 | 0,73 / 1,21 | 2023 |
-| Spread haut rendement (OAS ICE BofA) | 3,91 | 15/12/2026 | 98 | +2,6 | 2,59 / 4,61 | 2023 |
+| Spread IG (OAS ICE BofA) | 1,03 | 16/12/2026 | 94 | +1,7 | 0,73 / 1,21 | 2023 |
+| Spread haut rendement (OAS ICE BofA) | 3,89 | 16/12/2026 | 98 | +2,6 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,51 | 16/12/2026 | 29 | -0,6 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,19 | 16/12/2026 | 20 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,54 | 15/12/2026 | 59 | +0,1 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 21,74 | 17/12/2026 | 72 | +0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,51 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 20,91 | 17/12/2026 | 68 | +0,1 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,65 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
 | États-Unis - Japon 10 ans | 2,23 | 01/12/2026 | 60 | +0,1 | 0,53 / 3,93 | 2006 |
-| Haut rendement - IG (OAS) | 2,88 | 01/12/2026 | 100 | +2,6 | 1,83 / 2,88 | 2023 |
+| Haut rendement - IG (OAS) | 2,86 | 01/12/2026 | 100 | +2,6 | 1,83 / 2,86 | 2023 |
 

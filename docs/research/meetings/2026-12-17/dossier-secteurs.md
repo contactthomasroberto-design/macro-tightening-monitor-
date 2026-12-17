@@ -14,11 +14,11 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
 | XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 38 % | valeur |
 | BNO | 4,2 % | 0,0 % | +4,2 pts | trend 58 %, macro 27 % | — |
-| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 63 %, value 37 % | — |
+| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 63 %, value 37 % | — |
 | MU | 2,6 % | 0,0 % | +2,6 pts | trend 51 %, micro 25 % | — |
 | NVDA | -2,3 % | 0,0 % | -2,3 pts | trend 71 %, micro 24 % | — |
-| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 59 %, macro 15 % | — |
-| HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 70 %, micro 15 % | — |
+| SAMSUNG | 1,6 % | 0,0 % | +1,6 pts | trend 59 %, macro 15 % | — |
+| HYNIX | 1,5 % | 0,0 % | +1,5 pts | trend 70 %, micro 15 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -37,21 +37,21 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- +0,89 · MarketWatch · Nvidia’s stock heads for for its biggest gain since the day of Jensen Huang’s return (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
+- +0,87 · MarketWatch · Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
+- -0,74 · MarketWatch · Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing (NVIDIA, Semiconductors) — https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories
 - +0,90 · Reuters (via Google News) · Samsung to increase chips investment in Texas to $133 billion - Reuters (Samsung, Semiconductors) — https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5
 - -0,94 · Memory chips (Google News) · Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report - TradingView (SK Hynix, Samsung, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMi2wFBVV95cUxOajVQUHkyYXJDTkQwdWVUOE5UQVZ0N3RIc1RTSVc5dzZJemM5a1ZqbWZHOVM4aWJqZFF5LUowUUhSdFVTWE5rOURDaHBXT0l0Q3ZMcEIyVlJ5TE1KQldxOXo5YkdiUkVjYWd2OE5yaGY1VTlGWklNWTBkT0NmMmlZalFiSkNXenV2d2xvYXNVQ2VnWG9nVG5SMUxDOUtBTGhPekhzMVdWUVhiMU5BQ0V6QlJDNVN5TmZFWHpFWVN1X05BTnJSMHQya25yT2pqRDh4X3lxRUwwaExobDQ?oc=5
+- -0,89 · Japan and Asia markets (Google News) · On the Day South Korea's KOSPI Defended 5,000, Samsung Electronics and SK Hynix Draw Fresh Scrutiny Over Year-End Dividend Flows - BigGo Finance (SK Hynix, Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMidkFVX3lxTE15cVNMS0VPR3ZhVENvcnF3YTdNN2pQQ0paaDhuRHJDTnhIbmRzcFZKM2pVd2t1OFBKOUU1QVRZMWQtYzNpaEQwT21jMDQzR2R2YnNIUkl2aTFZdENGY0tVVGJqbktIdTAwNnVvbndGTkJsa09QSUE?oc=5
 - +0,89 · CNBC · Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan (TSMC) — https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html
 - -0,86 · Reuters (via Google News) · Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5
-- +0,87 · Memory chips (Google News) · Wolfspeed jumps 32% on $600 million Micron deal, debt relief - StreetInsider (Micron) — https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1d2bkJpSVA5a0FEa1AyMDNWeGdtbkhsZVdvU3p3alBVbUpqd1lWVlplNmpvM04yVDNhUU5mTWpnVjd3bkNWd09KenU4R1Bsa1hQbW4wbHFfQnZTOTAyQzdySWRHM0dfMXBiXzZCQTFoRGU5aWZtaURLQWU0SXNrWlpHRFVVSXZKZTVGaUNiRFJjTXZlVlJqVFVJQ2Rkbi1YdmtEUmJCa09MVmJWc291cnNrY2hYUGtNWUdrUldfU0I?oc=5
-- -0,78 · Reuters (via Google News) · Djibouti says 19 rescued, 7 missing after oil tanker catches fire - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNVURuczk4cUtZNmFZaDVzYUg4cUZ4SDlRSVZSX2VncF85dHE0aWd5UEE3OG12elFBcVBTYks2eHhEY3lDZDgzQWl3UkVqWkp0a2t1OERwdjhYY2lEVXZIaG1kOFBpbGdaTXNwVEYzaUNUYVh2U19ORDFoWlJsM3k2SElMMDhWMC1SRkl6RTV1a0RpWEQwUXVidVlKYUdQZHRfbkdBbHFvd1VEQ2ZidGdEWFNqRFA1Zw?oc=5
-- -0,90 · Memory chips (Google News) · China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix - The Information (SK Hynix, Samsung, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3M1VFNUbnhzcmllV2NobHRseTkzTVExaGQzQm9XeXRIWU40dXREdmdQZ0pMR2dWNTlnY0wwUlQ1eE1hNXhWenhXZUZ0b2JDc25VX0dNQjJ6NzdPNU9YczZiMTc3QnRsQ1BjZ3RzVXdqQmdicWE0bWdJVWd6VTVIVWQtTXJ6RmdmYU04RUpyS2NQVWpSRkNZbUtjcDJ1T24yU0NtbjZR?oc=5
-- -0,96 · Memory chips (Google News) · Apple Just Sent Micron Up 8% the Day Before Earnings. The Last 5 Times the Stock Rose Into a Report, It Fell the Next Day - 24/7 Wall St. (Micron) — https://news.google.com/rss/articles/CBMi9AFBVV95cUxOek5nWkt2SVFmSTVzemtLQW1TTE1HcUp6Z3VMS3NpMS1EWkNpSUd5ZTJsWkVkV2d1SE12dU9JNE5JMDVXREdBUEdHXzE2cUw3eXVvd2k1OHJpZHl0S21Gd3REMjAyNDNSa1VrN2tNRW51RGJPYmJwX0pSMzZQbHRyUFBpZWRpWnRxWXpJSDd5TVljaVROUkhJUzQzd1FLaGMyZ0QxemQ5eWZFekg0Z1Y1VHZGbE15UzlfVGZocHBvNEF1RkJGdTFIb1JZLUpqbFBnMWxjLTJqV3FPNGlYNlZUMmJBcXVGaG1iUHBSTHk2QXR1UkNl?oc=5
 
 ## Paris en cours du desk
 
 - `semis-tech-analyst` · échéance 2026-12-31 · p=0.55 · contre · naïve 0.65 · Nvidia finit l'année au-dessus de son cours du 17/11 après des résultats battus.
 - `metals-analyst` · échéance 2027-01-15 · p=0.55 · du bon côté · naïve 0.77 · GLD ne perd pas plus de 2 % d'ici le 15/01 (stabilisation). Invalidation : GLD sous 310 $ ou taux réel 10 ans au-dessus de 3,00 %.
 - `metals-analyst` · échéance 2027-01-15 · p=0.55 · du bon côté · naïve 0.57 · CPER finit positif au 15/01 (rebond après z −2,3). Invalidation : CPER sous 29,5 $ ou SPY sous 660 $.
-- `financials-analyst` · échéance 2027-01-22 · p=0.42 · contre · naïve 0.49 · XLF gagne plus de 2 % d'ici le 22/01 (rebond après z −2,3, allègement du capital bancaire). Invalidation : XLF sous 50,50 $ ou OAS HY au-dessus de 4,50 %.
+- `financials-analyst` · échéance 2027-01-22 · p=0.42 · du bon côté · naïve 0.49 · XLF gagne plus de 2 % d'ici le 22/01 (rebond après z −2,3, allègement du capital bancaire). Invalidation : XLF sous 50,50 $ ou OAS HY au-dessus de 4,50 %.
 - `financials-analyst` · échéance 2027-01-22 · p=0.45 · du bon côté · naïve 0.40 · LQD finit négatif (rendement total) au 22/01. Invalidation : OAS IG sous 0,90 % avec un 10 ans sous 4,60 %, ou LQD au-dessus de 106,50 $.
 - `financials-analyst` · échéance 2027-01-22 · p=0.27 · contre · naïve 0.20 · XLF perd plus de 3 % d'ici le 22/01 (pente 3 mois-10 ans comprimée, prime obligataire excédentaire). Invalidation : XLF au-dessus de 55,50 $ en clôture, ou OAS HY sous 3,50 %, ou pente 3 mois-10 ans au-dessus de 0,80.
 - `oil-gas-analyst` · échéance 2027-01-29 · p=0.40 · contre · naïve 0.26 · BNO perd plus de 5 % d'ici fin janvier : la prime physique a disparu, l'excédent AIE arrive.
@@ -162,11 +162,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,34 | 17/12 | -0,3 % | +0,6 % | +2,8 % |
-| EUR/USD | 1,07 | 17/12 | -0,6 % | -1,8 % | -2,7 % |
-| USD/JPY | 161,48 | 17/12 | -0,2 % | +0,2 % | +1,2 % |
-| Brent | 87,03 | 17/12 | +1,0 % | -3,5 % | -6,6 % |
-| Or | 3693,10 | 17/12 | +1,5 % | -1,4 % | -4,4 % |
+| Dollar (DXY) | 106,17 | 17/12 | -0,4 % | +0,5 % | +2,6 % |
+| EUR/USD | 1,07 | 17/12 | -0,4 % | -1,6 % | -2,5 % |
+| USD/JPY | 161,64 | 17/12 | -0,1 % | +0,3 % | +1,3 % |
+| Brent | 87,57 | 17/12 | +1,6 % | -2,9 % | -6,0 % |
+| Or | 3697,30 | 17/12 | +1,6 % | -1,3 % | -4,3 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 
@@ -177,7 +177,7 @@ _(date, erreur, leçon)_
 | Pétrole brut hors réserve stratégique (milliers de barils) | 422 481 | 11/12/2026 | -2 074 | -1,2 % |
 | Essence (milliers de barils) | 226 344 | 11/12/2026 | +3 109 | +1,6 % |
 | Distillats (milliers de barils) | 113 340 | 11/12/2026 | +637 | -4,6 % |
-| Gaz naturel en stock, 48 États (milliards de pieds cubes) | 3 811 | 04/12/2026 | -23 | +4,9 % |
+| Gaz naturel en stock, 48 États (milliards de pieds cubes) | 3 756 | 11/12/2026 | -55 | +6,2 % |
 
 ## 5 sexies. Positionnement des gérants spéculatifs sur les matières premières (CFTC)
 

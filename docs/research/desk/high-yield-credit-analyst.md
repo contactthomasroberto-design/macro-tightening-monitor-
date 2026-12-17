@@ -1,15 +1,15 @@
 # Haut rendement (calcul GitHub)
 
-*`high-yield-credit-analyst` — 17/12/2026 15:01 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`high-yield-credit-analyst` — 17/12/2026 17:04 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US high yield (+0.2 pt/an) ; le moins attractif : US investment-grade credit (-0.0 pt/an). 1 désaccord(s) avec les vues publiées.
 
-- US high yield : 1 mois -0,1 %, 12 mois +0,3 %, -3 % du plus haut, vol 4 % ; familles trend -0.1, macro +0.4, regime +0.1, carry +0.5, house -1.0 → **negative** (accord 40 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
-- US investment-grade credit : 1 mois +1,0 %, 12 mois -1,9 %, -4 % du plus haut, vol 6 % ; familles trend -0.4, macro +0.3, regime +0.4, carry +0.1, house -0.2 → **positive** (accord 60 %) ; vues publiées -0.2 (2) ; poids +0,0 % (+0,0 % vs 60/40).
+- US high yield : 1 mois -0,0 %, 12 mois +0,4 %, -3 % du plus haut, vol 4 % ; familles trend -0.1, macro +0.4, regime +0.1, carry +0.5, house -1.0 → **negative** (accord 40 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- US investment-grade credit : 1 mois +1,1 %, 12 mois -1,8 %, -4 % du plus haut, vol 6 % ; familles trend -0.4, macro +0.3, regime +0.4, carry +0.1, house -0.2 → **positive** (accord 60 %) ; vues publiées -0.2 (2) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
-- HY OAS : 3.91 (+0.68 sur un mois, z +2.2 ; percentile 5 ans 98 %) ⚠.
-- IG OAS : 1.03 (+0.13 sur un mois, z +1.8 ; percentile 5 ans 94 %).
-- HY-IG : 2.88 (+0.54 sur un mois, z +2.2 ; percentile 5 ans 98 %) ⚠.
+- HY OAS : 3.89 (+0.55 sur un mois, z +1.8 ; percentile 5 ans 98 %).
+- IG OAS : 1.03 (+0.11 sur un mois, z +1.6 ; percentile 5 ans 94 %).
+- HY-IG : 2.86 (+0.42 sur un mois, z +1.7 ; percentile 5 ans 98 %).
 - Gilchrist-Zakrajsek spread : 1.08 (+0.07 sur un mois, z +0.9 ; percentile 5 ans 48 %).
 - excess bond premium : -0.07 (+0.19 sur un mois, z +1.6 ; percentile 5 ans 62 %).
 - EBP recession probability : 0.17 (+0.05 sur un mois, z +1.7 ; percentile 5 ans 62 %).
@@ -18,11 +18,9 @@
 **À surveiller / à débattre**
 
 - US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
-- Mouvement anormal : HY OAS : 3.91 (+0.68 sur un mois, z +2.2 ; percentile 5 ans 98 %) ⚠.
-- Mouvement anormal : HY-IG : 2.88 (+0.54 sur un mois, z +2.2 ; percentile 5 ans 98 %) ⚠.
 - US investment-grade credit : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| HYG | US high yield | -0.1% | -1.8% | +0.3% | -2.8% | +4.0% | +0.2 | negative | +40.0% | -1.0 | 1 | +0.0% | +0.0% | +0% | -0.57 | +83% | +0.22 | +0.75 | -0.15 |
-| LQD | US investment-grade credit | +1.0% | -0.5% | -1.9% | -3.8% | +6.2% | -0.0 | positive | +60.0% | -0.2 | 2 | +0.0% | +0.0% | -3% | +0.36 | +74% | +0.13 | +0.32 | -0.36 |
+| HYG | US high yield | -0.0% | -1.7% | +0.4% | -2.7% | +4.0% | +0.2 | negative | +40.0% | -1.0 | 1 | +0.0% | +0.0% | +0% | -0.49 | +83% | +0.22 | +0.75 | -0.14 |
+| LQD | US investment-grade credit | +1.1% | -0.4% | -1.8% | -3.7% | +6.1% | -0.0 | positive | +60.0% | -0.2 | 2 | +0.0% | +0.0% | -3% | +0.44 | +75% | +0.13 | +0.32 | -0.36 |

@@ -30,11 +30,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Spread crédit IG (OAS) | 1,03 | 15/12 | +2 pb | +8 pb | +13 pb |
-| Spread haut rendement (OAS) | 3,91 | 15/12 | +6 pb | +31 pb | +57 pb |
-| VIX | 21,74 | 17/12 | -2,03 pt | -4,49 pt | -2,82 pt |
+| Spread crédit IG (OAS) | 1,03 | 16/12 | +0 pb | +8 pb | +11 pb |
+| Spread haut rendement (OAS) | 3,89 | 16/12 | -2 pb | +24 pb | +46 pb |
+| VIX | 20,91 | 17/12 | -2,86 pt | -5,32 pt | -3,65 pt |
 | VIX 3 mois | 24,51 | 16/12 | -1,32 pt | +2,43 pt | +1,49 pt |
-| MOVE (volatilité des taux) | 86,51 | 17/12 | -0,05 pt | +0,42 pt | -15,37 pt |
+| MOVE (volatilité des taux) | 86,65 | 17/12 | +0,09 pt | +0,56 pt | -15,23 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,34 | 17/12 | -0,3 % | +0,6 % | +2,8 % |
-| EUR/USD | 1,07 | 17/12 | -0,6 % | -1,8 % | -2,7 % |
-| USD/JPY | 161,48 | 17/12 | -0,2 % | +0,2 % | +1,2 % |
-| Brent | 87,03 | 17/12 | +1,0 % | -3,5 % | -6,6 % |
-| Or | 3693,10 | 17/12 | +1,5 % | -1,4 % | -4,4 % |
+| Dollar (DXY) | 106,17 | 17/12 | -0,4 % | +0,5 % | +2,6 % |
+| EUR/USD | 1,07 | 17/12 | -0,4 % | -1,6 % | -2,5 % |
+| USD/JPY | 161,64 | 17/12 | -0,1 % | +0,3 % | +1,3 % |
+| Brent | 87,57 | 17/12 | +1,6 % | -2,9 % | -6,0 % |
+| Or | 3697,30 | 17/12 | +1,6 % | -1,3 % | -4,3 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -61,28 +61,28 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
 | Baa moins Treasury 10 ans | 1,65 | 15/12/2026 | 11 | -1,0 | 1,36 / 6,16 | 2006 |
-| Spread IG (OAS ICE BofA) | 1,03 | 15/12/2026 | 94 | +1,7 | 0,73 / 1,21 | 2023 |
-| Spread haut rendement (OAS ICE BofA) | 3,91 | 15/12/2026 | 98 | +2,6 | 2,59 / 4,61 | 2023 |
+| Spread IG (OAS ICE BofA) | 1,03 | 16/12/2026 | 94 | +1,7 | 0,73 / 1,21 | 2023 |
+| Spread haut rendement (OAS ICE BofA) | 3,89 | 16/12/2026 | 98 | +2,6 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,51 | 16/12/2026 | 29 | -0,6 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,19 | 16/12/2026 | 20 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,54 | 15/12/2026 | 59 | +0,1 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 21,74 | 17/12/2026 | 72 | +0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,51 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 20,91 | 17/12/2026 | 68 | +0,1 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,65 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
 | États-Unis - Japon 10 ans | 2,23 | 01/12/2026 | 60 | +0,1 | 0,53 / 3,93 | 2006 |
-| Haut rendement - IG (OAS) | 2,88 | 01/12/2026 | 100 | +2,6 | 1,83 / 2,88 | 2023 |
+| Haut rendement - IG (OAS) | 2,86 | 01/12/2026 | 100 | +2,6 | 1,83 / 2,86 | 2023 |
 
 ## 5. Croissance et inflation en un coup d'œil
 
 | Série | Période | Lecture | Dernier | Précédent |
 |---|---|---|---|---|
-| Atlanta Fed GDPNow, latest nowcast for each quarter (external benchmark for the DFM nowcast) | 10/2026 | niveau | **1,66** | 3,27 |
+| Atlanta Fed GDPNow, latest nowcast for each quarter (external benchmark for the DFM nowcast) | 10/2026 | niveau | **1,47** | 3,27 |
 | Weekly Economic Index (Lewis-Mertens-Stock, Dallas Fed via FRED) | 05/12/2026 | niveau | **3,13** | 3,76 |
 | CPI all items SA | 11/2026 | sur un an | **+3,7 %** | +4,1 % |
 | CPI less food and energy SA | 11/2026 | sur un an | **+2,9 %** | +2,9 % |
@@ -169,7 +169,7 @@ Sources : BNS (data.snb.ch), Banque d'Angleterre (base IADB).
 | Pétrole brut hors réserve stratégique (milliers de barils) | 422 481 | 11/12/2026 | -2 074 | -1,2 % |
 | Essence (milliers de barils) | 226 344 | 11/12/2026 | +3 109 | +1,6 % |
 | Distillats (milliers de barils) | 113 340 | 11/12/2026 | +637 | -4,6 % |
-| Gaz naturel en stock, 48 États (milliards de pieds cubes) | 3 811 | 04/12/2026 | -23 | +4,9 % |
+| Gaz naturel en stock, 48 États (milliards de pieds cubes) | 3 756 | 11/12/2026 | -55 | +6,2 % |
 
 ## 5 sexies. Positionnement des gérants spéculatifs sur les matières premières (CFTC)
 
