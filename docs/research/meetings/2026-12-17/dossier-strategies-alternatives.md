@@ -43,18 +43,18 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| BITO | Crypto | hors univers | +5,4 % | -27,8 % | -49,0 % | -1,57 |
-| IBIT | Crypto | hors univers | +5,5 % | -27,7 % | -47,4 % | -1,55 |
-| ETHA | Crypto | hors univers | +10,1 % | -17,2 % | -50,0 % | -0,95 |
-| CTA | Stratégies alternatives | univers | +1,2 % | -6,7 % | -6,1 % | -1,10 |
-| BIZD | Stratégies alternatives | hors univers | +0,2 % | -4,4 % | -10,0 % | -0,81 |
-| BTAL | Stratégies alternatives | univers | -2,6 % | -4,0 % | -9,4 % | -0,16 |
-| DBMF | Stratégies alternatives | univers | +0,5 % | -0,3 % | +15,5 % | +0,46 |
-| KMLM | Stratégies alternatives | détenu | +0,9 % | +0,2 % | +14,1 % | +0,23 |
-| MNA | Stratégies alternatives | univers | +0,2 % | +0,3 % | +2,5 % | +0,23 |
-| VIXM | Stratégies alternatives | univers | -1,7 % | +0,6 % | -5,1 % | +0,16 |
-| VNQ | Immobilier | détenu | +0,7 % | +0,7 % | +11,0 % | +0,44 |
-| TAIL | Stratégies alternatives | univers | -2,2 % | +1,7 % | -7,7 % | +0,14 |
+| BITO | Crypto | hors univers | +5,5 % | -27,7 % | -48,9 % | -1,56 |
+| IBIT | Crypto | hors univers | +5,6 % | -27,6 % | -47,3 % | -1,55 |
+| ETHA | Crypto | hors univers | +11,1 % | -16,4 % | -49,5 % | -0,93 |
+| CTA | Stratégies alternatives | univers | +1,5 % | -6,4 % | -5,8 % | -1,07 |
+| VIXY | Stratégies alternatives | hors univers | -7,1 % | -5,0 % | -22,1 % | -0,06 |
+| BTAL | Stratégies alternatives | univers | -2,7 % | -4,1 % | -9,5 % | -0,17 |
+| KMLM | Stratégies alternatives | détenu | +0,6 % | -0,0 % | +13,8 % | +0,19 |
+| QAI | Stratégies alternatives | univers | +0,8 % | +0,1 % | +4,9 % | +0,01 |
+| MNA | Stratégies alternatives | univers | +0,2 % | +0,4 % | +2,6 % | +0,26 |
+| REM | Immobilier | hors univers | +2,2 % | +0,4 % | -24,8 % | -1,01 |
+| VNQ | Immobilier | détenu | +0,8 % | +0,7 % | +11,1 % | +0,45 |
+| TAIL | Stratégies alternatives | univers | -2,6 % | +1,3 % | -8,1 % | +0,08 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -123,9 +123,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 16/12 | +0 pb | +8 pb | +11 pb |
 | Spread haut rendement (OAS) | 3,89 | 16/12 | -2 pb | +24 pb | +46 pb |
-| VIX | 20,91 | 17/12 | -2,86 pt | -5,32 pt | -3,65 pt |
+| VIX | 20,83 | 17/12 | -2,94 pt | -5,40 pt | -3,73 pt |
 | VIX 3 mois | 24,51 | 16/12 | -1,32 pt | +2,43 pt | +1,49 pt |
-| MOVE (volatilité des taux) | 86,65 | 17/12 | +0,09 pt | +0,56 pt | -15,23 pt |
+| MOVE (volatilité des taux) | 86,62 | 17/12 | +0,06 pt | +0,53 pt | -15,26 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -149,9 +149,9 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Prime de terme 10 ans (ACM) | 0,54 | 15/12/2026 | 59 | +0,1 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
-| Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 20,91 | 17/12/2026 | 68 | +0,1 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,65 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
+| VIX | 20,83 | 17/12/2026 | 68 | +0,1 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,62 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

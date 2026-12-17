@@ -18,7 +18,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
 | XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 38 % | valeur |
 | BNO | 4,2 % | 0,0 % | +4,2 pts | trend 58 %, macro 27 % | — |
-| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 63 %, value 37 % | — |
+| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 63 %, value 37 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -119,7 +119,9 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
+| Série | Période | Lecture | Dernier | Précédent | Région |
+|---|---|---|---|---|---|
+| 30-year fixed mortgage rate (Freddie Mac) (`MORTGAGE30US`) | 17/12/2026 | niveau | **7,15** | 7,23 | US |
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -161,9 +163,9 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Prime de terme 10 ans (ACM) | 0,54 | 15/12/2026 | 59 | +0,1 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
-| Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 20,91 | 17/12/2026 | 68 | +0,1 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,65 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
+| VIX | 20,83 | 17/12/2026 | 68 | +0,1 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,62 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

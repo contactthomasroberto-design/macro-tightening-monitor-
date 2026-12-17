@@ -1,4 +1,4 @@
-# Desk GitHub — 17/12/2026 17:04 UTC
+# Desk GitHub — 17/12/2026 17:21 UTC
 
 Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des familles de signaux sur tout l'univers, scans de tous les marchés suivis. Le comité du soir les débat.
 
@@ -50,20 +50,20 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 - `metals-analyst` : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `financials-analyst` : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - `financials-analyst` : Mouvement anormal : St Louis financial stress : -0.22 (+0.64 sur un mois, z +2.4 ; percentile 5 ans 82 %) ⚠.
-- `financials-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
+- `financials-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.35 sur 3 mois).
 - `rates-credit-analyst` : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - `rates-credit-analyst` : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `rates-credit-analyst` : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.40 sur 3 mois).
 - `rates-credit-analyst` : US Treasuries 7-10y : corrélation au S&P 500 en rupture (-0.35 sur 3 mois).
-- `rates-credit-analyst` : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.33 sur 3 mois).
+- `rates-credit-analyst` : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.32 sur 3 mois).
 - `rates-credit-analyst` : US inflation-linked Treasuries : corrélation au S&P 500 en rupture (-0.43 sur 3 mois).
 - `rates-credit-analyst` : US aggregate bonds : corrélation au S&P 500 en rupture (-0.37 sur 3 mois).
-- `rates-credit-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
+- `rates-credit-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.35 sur 3 mois).
 - `high-yield-credit-analyst` : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
-- `high-yield-credit-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
+- `high-yield-credit-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.35 sur 3 mois).
 - `cta-trend-strategist` : Retournements de tendance sur 4 semaines : US Treasuries 20y+, US Treasuries 7-10y.
 - `volatility-tail-strategist` : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `volatility-tail-strategist` : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +2.4.
-- `volatility-tail-strategist` : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.33 sur 3 mois).
+- `volatility-tail-strategist` : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.32 sur 3 mois).
 - `multi-strategy-analyst` : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +2.4.
 - `macro-strategist` : [Rates] Japan 10Y : 2.61 (-0.31 sur un mois, z -2.9 ; percentile 5 ans 89 %) ⚠.
