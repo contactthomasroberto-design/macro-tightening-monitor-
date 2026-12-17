@@ -9,7 +9,7 @@ version below appears in the changelog.
 
 from macro.model_governance import version as _governed
 
-PORTFOLIO_BASE = "0.4.2"  # the owner's version; adopted committee changes add "+P001" (H65)
+PORTFOLIO_BASE = "0.4.3"  # the owner's version; adopted committee changes add "+P001" (H65)
 
 MODEL_VERSIONS: dict[str, str] = {
     "inflation": "0.1.0",

@@ -50,7 +50,8 @@ def _run(weights: pd.DataFrame, rets: pd.DataFrame, cash: pd.Series, cost_bp: fl
 
 
 def trend_weights(px: pd.DataFrame, markets: list[str], cfg: dict, cash: pd.Series) -> pd.DataFrame:
-    """Weekly TREND positions: sign blend of 1/3/12-month excess returns, inverse-volatility sized."""
+    """Weekly TREND positions: sign blend of 1/3/12-month excess returns, inverse-volatility sized;
+    `sizing: covariance` targets the sleeve's volatility on its covariance (H68) instead of target/√n."""
     mk = [m for m in markets if m in px]
     rets = px[mk].pct_change(fill_method=None)
     ex = rets.sub(cash, axis=0)
@@ -61,12 +62,41 @@ def trend_weights(px: pd.DataFrame, markets: list[str], cfg: dict, cash: pd.Seri
     reb = _fridays(px.index)
     sig, vol = sig.loc[reb], vol.loc[reb]
     live = sig.notna() & vol.notna() & (vol > 0)
-    n = live.sum(axis=1).replace(0, np.nan)
-    per_market = cfg.get("target_vol", 0.10) / np.sqrt(n)  # independent markets: equal risk shares
-    w = (sig * vol.rdiv(1.0)).mul(per_market, axis=0).where(live, 0.0)
+    if cfg.get("sizing", "independent") == "covariance":  # H68
+        w = covariance_sized((sig * vol.rdiv(1.0)).where(live, 0.0), rets, cfg.get("target_vol", 0.10))
+    else:
+        n = live.sum(axis=1).replace(0, np.nan)
+        per_market = cfg.get("target_vol", 0.10) / np.sqrt(n)  # independent markets: equal risk shares
+        w = (sig * vol.rdiv(1.0)).mul(per_market, axis=0).where(live, 0.0)
     gross = w.abs().sum(axis=1)
     cap = cfg.get("max_gross", 3.0)
     return w.mul((cap / gross).clip(upper=1.0).fillna(1.0), axis=0)
+
+
+def covariance_sized(raw: pd.DataFrame, daily: pd.DataFrame, target: float, days: int = 252) -> pd.DataFrame:
+    """Scale each week's raw positions so that the sleeve's ex-ante volatility equals `target`
+    (research log H68): Ledoit-Wolf correlation of the last `days` daily returns, so that correlated
+    markets (equity indices, bond maturities, metals) are not counted as independent bets."""
+    from macro.portfolio import ledoit_wolf_corr  # lazy: portfolio imports this module
+
+    out = pd.DataFrame(0.0, index=raw.index, columns=raw.columns)
+    for t, a in raw.iterrows():
+        on = a[a != 0].index
+        if not len(on):
+            continue
+        h = daily.loc[:t, on].iloc[-days:]
+        h = h.loc[:, h.notna().sum() >= days // 2]
+        if h.shape[1] == 0:
+            continue
+        sd = h.std()
+        z = ((h - h.mean()) / sd).fillna(0.0).to_numpy()
+        corr, _ = ledoit_wolf_corr(z)
+        S = corr * np.outer(sd, sd) * YEAR
+        x = a[h.columns].to_numpy()
+        v = float(np.sqrt(x @ S @ x))
+        if v > 0:
+            out.loc[t, h.columns] = x * target / v
+    return out
 
 
 def crisis_weights(px: pd.DataFrame, cfg: dict) -> pd.DataFrame:

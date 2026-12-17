@@ -119,6 +119,7 @@ strategies:
       markets: [SPY, VGK, EWJ, EEM, IEF, TLT, BWX, TIP, GLD, SLV, DBC, BNO, CPER, UUP, FXY, FXE, FXF]
       target_vol: 0.10
       vol_days: 60
+      sizing: covariance            # H68 (portfolio 0.4.3): sleeve volatility on its Ledoit-Wolf covariance, not target/√n
       max_gross: 3.0
       cost_bp: 5
     CRISIS:  # short equities, long Treasuries, gold and dollar below the 10-month average or in high volatility
