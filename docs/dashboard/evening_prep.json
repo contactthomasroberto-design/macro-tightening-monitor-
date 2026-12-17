@@ -1,6 +1,23 @@
 {
  "date": "2026-12-17",
- "alerts": [],
+ "alerts": [
+  {
+   "id": "VTIP",
+   "label": "VTIP (Obligations d'État)",
+   "date": "2026-12-17",
+   "change": -0.01488,
+   "pct": true,
+   "z": -6.539664370206165
+  },
+  {
+   "id": "BNDX",
+   "label": "BNDX (Obligations d'État)",
+   "date": "2026-12-17",
+   "change": -0.02112,
+   "pct": true,
+   "z": -6.205249049381916
+  }
+ ],
  "analogs": [
   {
    "date": "2006-06-01",

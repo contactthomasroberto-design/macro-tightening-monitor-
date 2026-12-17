@@ -38,14 +38,14 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,90 · Memory chips (Google News) · China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix - The Information (SK Hynix, Samsung, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3M1VFNUbnhzcmllV2NobHRseTkzTVExaGQzQm9XeXRIWU40dXREdmdQZ0pMR2dWNTlnY0wwUlQ1eE1hNXhWenhXZUZ0b2JDc25VX0dNQjJ6NzdPNU9YczZiMTc3QnRsQ1BjZ3RzVXdqQmdicWE0bWdJVWd6VTVIVWQtTXJ6RmdmYU04RUpyS2NQVWpSRkNZbUtjcDJ1T24yU0NtbjZR?oc=5
+- -0,94 · CNBC · Stellantis hits fresh low as China competition bites, investors question turnaround plan (China) — https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html
+- +0,73 · Reuters (via Google News) · China and US will work to extend trade truce, Chinese ministry says - Reuters (China) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEI3bVVXVWJnNWEyTUZNRDVUWWhMWXUxMnA4TEhCT3dEMGZSbU5HZmJWZmdWcVJhOEM5emp0d1E1eHJFeUQyTWUtS2lRSzhqbzZUMGExckNJUXB5RFUxWlFOdVRqQTVJSzJUOTlnSnd3VXRob05xWUgyS0NWbEs2NTVWZ0IyUWJWWEZKUWFMOVd4NC03WnhweXlfVUZnaDQ3ZGg5bnBObUpkRjA?oc=5
 - -0,88 · CNBC · Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites (China) — https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html
 - +0,91 · Memory chips (Google News) · Micron Technology Shares Edge Higher Overnight - Apple (NASDAQ:AAPL), Broadcom (NASDAQ:AVGO) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPMU9lcHktVzJSTDA3ZTVkUjdhbDdQY1FQOGpjbEtHUTRFMlBKYm9aNEROM3BMX1hUS2djcGdmcVpmT3RYZUVJek1MNjM4MGV5MzhGNmJxUFpfckJTYmUyelk4MTc2TXF6MHZpOExmaXBFa1c2NHBpLU9hSUx0TDdmeHlBRkp5Mjd4angyTTF6VWtmWVNNUTdveDBnS0RPQTMxSWJiNGhNTmRxNktrU2xyTg?oc=5
 - -0,91 · Reuters (via Google News) · China's welfare crackdown risks squeezing the consumers it needs - Reuters (China) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0pKby12MDJfN3V4SlZ6dHFXS1FoSmxna1d3c2tFN0FCRC1ZV1FLUEpZbF9fdzFwZzBKeWRrVHpRSlY0MS00RmxuQ2JXbnBzQzdKb25jTEx1aUw4RzZQN0ZsRDIyQndkLXdBd3k3T2o2dUR2T01MRzRaMlA0ekg1RFJOM3dVWWVIMlQzcVZwUDVSOE5LMmdESG03c296SlR3M3VJRnktM2gyNlVUcDd5WDBWXzY?oc=5
 - -0,91 · US stocks (Google News) · Nvidia Stock Has Dropped 48%. Is it Time to Buy? - Nasdaq (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMie0FVX3lxTE1WY0NPcE1Ca2hLRUJNT3JjV2FXY2xoWUJvNHJZaGw0LW5udnZsdWJQcndGeUl3cy0xaHlkYTV6aE11MnI0SXBQUWJVRDRBdm10bFpoUFNjZlQ2LWZNN1U4akxkTnRlaVBOdnVPcUpKd3k1MGIyaXhlMmNKaw?oc=5
 - +0,78 · Memory chips (Google News) · European Shares Edge Higher As Tech Shares Rally Ahead Of Micron Earnings - Nasdaq (Micron, Europe, US stocks) — https://news.google.com/rss/articles/CBMioAFBVV95cUxOamxfaUVYMEhuUFRzUDhoZEo5MjlHSDNvTmVjaWNEeHgtbVFnaXNENTJpV3p6UlVGRE5Hc2xaN1g0Y3BnS1c3QWdqWU5vU0s2aS0wQ0o3ZjFLMjh1X1VkLWoxZElzZnJqalhpWGlpdlQ5QWhZWE1nMXpqR01ybmhxSVhJU3pyd0V2MzdXWHBzSjVMa2lGMEtGaXd2X2pTRGdw?oc=5
-- -0,56 · CNBC · U.S. and South Korean officials reject claims Washington wanted a piece of Samsung (Samsung, Korea and Taiwan) — https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html
-- +0,78 · Bloomberg (via Google News) · Chinese Bonds Set to Smash More Records in 2027 With Easing Eyed - Bloomberg (China) — https://news.google.com/rss/articles/CBMitgFBVV95cUxQZHk2S3ZhUHk1NWJtNUUxMnpoZUxoS3BnTktsLVo1RXVQNnplWVZkLU9SZ25lZmtiNFdhVzIxWVpWVi1sV0QwZXAtYVNva0g5Zk1CblVKbXhjY205c2xwNllfZWg2dXhvX19nMU01WC1KdDRHaTV0YzJKZXV2TWJIa3FQQlY5a1diaE9wZ0tveTBGS3BGTkRZeW9zZFI3YURsd25GWFpTbVhDRlFGYWNuTFl1bFYzUQ?oc=5
-- +0,87 · Japan and Asia markets (Google News) · Apple-Micron Spark Rebound... KOSPI Rises 2% - 아시아경제 (Micron, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiekFVX3lxTFBGVE53TXNNQjQ3ZHUzSDN6eVhobDlPdl9jVlpZRHMxeGhSS3VzemRFZzN3Y1FjWWJmT3lRREVoNGhLN3RWU1BUemxuU0RpeDk0LTM0QktzVFIyM0JWbXJ0Um16cld1N0xDalIyODVmYzRlWW1JLVVsZzJ3?oc=5
 
 ## Paris en cours du desk
 
@@ -59,18 +59,18 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| EPOL | Actions émergentes | hors univers | -1,1 % | -11,8 % | +10,4 % | -0,74 |
-| EWW | Actions émergentes | hors univers | -1,3 % | -10,8 % | -0,2 % | -0,77 |
-| TUR | Actions émergentes | hors univers | -1,5 % | -10,7 % | -15,7 % | -1,31 |
-| EWS | Actions monde | hors univers | +0,3 % | -9,0 % | -0,3 % | -1,31 |
-| EWA | Actions monde | hors univers | -1,3 % | -8,8 % | +1,0 % | -0,89 |
-| EWT | Actions émergentes | détenu | +6,2 % | -8,6 % | +30,7 % | -0,46 |
-| ARGT | Actions émergentes | hors univers | -0,1 % | -1,5 % | -23,7 % | -0,81 |
-| ECH | Actions émergentes | hors univers | -0,4 % | -0,0 % | -11,9 % | -0,46 |
+| EWW | Actions émergentes | hors univers | +0,7 % | -10,7 % | +0,5 % | -0,69 |
+| EPOL | Actions émergentes | hors univers | +1,4 % | -9,3 % | +12,0 % | -0,54 |
+| EWS | Actions monde | hors univers | -0,7 % | -8,2 % | -1,0 % | -1,28 |
+| TUR | Actions émergentes | hors univers | +1,5 % | -8,0 % | -14,4 % | -1,11 |
+| EZA | Actions émergentes | hors univers | +0,0 % | -7,3 % | -13,2 % | -0,75 |
+| EWP | Actions monde | hors univers | +0,2 % | -7,0 % | +2,4 % | -0,70 |
+| QQQ | Actions US | hors univers | +2,4 % | -0,5 % | +6,8 % | -0,19 |
 | EPHE | Actions émergentes | hors univers | -0,8 % | +0,0 % | -12,5 % | -0,57 |
-| EWY | Actions émergentes | détenu | +3,5 % | +2,3 % | +43,6 % | +0,12 |
-| INDA | Actions émergentes | détenu | -0,8 % | +2,4 % | -2,3 % | +0,62 |
+| MTUM | Actions US | univers | +1,9 % | +0,7 % | +5,5 % | -0,28 |
+| INDA | Actions émergentes | détenu | -0,1 % | +1,6 % | -2,4 % | +0,55 |
 | QAT | Actions émergentes | hors univers | -0,5 % | +2,9 % | +0,7 % | +0,64 |
+| EWY | Actions émergentes | détenu | +0,6 % | +3,9 % | +44,6 % | +0,20 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -144,7 +144,7 @@ Chaque publication mensuelle est comparée à la moyenne de ses 6 variations pr�
 
 | Panier | Aujourd'hui | Il y a 1 mois | Il y a 3 mois | Publications |
 |---|---|---|---|---|
-| Activité, États-Unis | **-0,20** | -0,08 | -0,04 | 28 |
+| Activité, États-Unis | **-0,25** | -0,10 | -0,04 | 29 |
 | Inflation, États-Unis | **+0,16** | +0,62 | -0,55 | 36 |
 | Activité, zone euro | **-0,16** | -0,48 | -0,04 | 3 |
 | Inflation, zone euro | **-0,50** | +0,28 | -0,32 | 18 |
@@ -153,12 +153,12 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Panier | Série | Période | Publié | Tendance | Surprise |
 |---|---|---|---|---|---|
+| Activité, États-Unis | Housing starts | 11/2026 | -7,10 | -0,90 | -0,7 |
 | Activité, États-Unis | Industrial production | 11/2026 | -0,12 | +0,13 | -0,4 |
 | Activité, États-Unis | Advance retail sales | 11/2026 | +0,01 | +0,56 | -0,5 |
 | Activité, États-Unis | Unemployment rate | 11/2026 | -0,10 | -0,03 | +0,4 |
 | Activité, États-Unis | Nonfarm payrolls | 11/2026 | -6,00 | +69,50 | -0,6 |
 | Activité, États-Unis | Exports of goods and services | 10/2026 | +2,81 | +0,08 | +1,4 |
-| Activité, États-Unis | Real personal consumption expenditures | 10/2026 | -0,03 | +0,33 | -1,1 |
 | Inflation, États-Unis | PPI final demand | 11/2026 | -0,13 | +0,41 | -1,7 |
 | Inflation, États-Unis | CPI energy SA | 11/2026 | -4,56 | +0,78 | -2,5 |
 | Inflation, États-Unis | Cleveland Fed 16% trimmed-mean CPI | 11/2026 | -1,50 | -0,12 | -1,2 |
@@ -196,18 +196,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Obligations d'État | 12 | +0,2 % | +0,8 % | -0,3 % |
-| Crédit | 16 | -0,2 % | -0,0 % | -0,4 % |
-| Stratégies alternatives | 15 | -0,4 % | -1,5 % | -2,6 % |
-| Immobilier | 3 | -1,7 % | -2,7 % | -7,9 % |
-| Devises | 9 | -1,9 % | -2,8 % | -3,7 % |
-| Actions émergentes | 22 | -2,4 % | -4,1 % | -5,3 % |
-| Thématiques | 9 | -4,7 % | -4,3 % | -15,1 % |
-| Actions US | 13 | -4,3 % | -4,7 % | +6,0 % |
-| Secteurs US | 17 | -4,1 % | -5,3 % | +7,1 % |
-| Matières premières | 18 | -3,7 % | -5,3 % | -6,3 % |
-| Actions monde | 18 | -5,4 % | -6,3 % | +2,0 % |
-| Crypto | 3 | -12,7 % | -32,7 % | -51,6 % |
+| Obligations d'État | 12 | -0,3 % | +0,4 % | -0,6 % |
+| Crédit | 16 | -0,0 % | +0,3 % | -0,5 % |
+| Stratégies alternatives | 15 | -1,3 % | -1,2 % | -2,6 % |
+| Immobilier | 3 | +0,4 % | -1,2 % | -7,5 % |
+| Thématiques | 9 | +0,1 % | -2,3 % | -14,6 % |
+| Actions US | 13 | -0,5 % | -2,4 % | +6,8 % |
+| Devises | 9 | -0,4 % | -2,6 % | -3,6 % |
+| Secteurs US | 17 | -1,9 % | -2,9 % | +7,2 % |
+| Actions émergentes | 22 | +0,0 % | -2,9 % | -4,4 % |
+| Matières premières | 18 | -1,1 % | -4,2 % | -5,4 % |
+| Actions monde | 18 | -1,9 % | -5,0 % | +2,3 % |
+| Crypto | 3 | -4,3 % | -29,2 % | -50,0 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

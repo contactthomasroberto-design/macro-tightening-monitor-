@@ -1,20 +1,20 @@
 asset,name,sleeve,target,current,trade,in_house,d1,ytd,price_date
 AGG,US aggregate bonds,bond,0.28979,0.28979,0.0,False,-0.002902,-0.00025,2026-12-16
-SPY,US equities (S&P 500),equity,0.20765,0.23973,-0.03207,False,0.011008,0.028841,2026-12-16
+SPY,US equities (S&P 500),equity,0.20766,0.23973,-0.03207,False,0.011008,0.028841,2026-12-16
 UUP,US dollar index (long),fx,0.08,0.07614,0.00386,False,0.007931,0.128376,2026-12-16
 VGK,European equities,equity,0.06775,0.06775,0.0,False,-0.003393,0.004293,2026-12-16
 XLV,US health-care sector,sector,0.05926,0.05926,0.0,False,0.002558,0.153272,2026-12-16
 SHY,US Treasuries 1-3y,bond,0.05561,0.0,0.05561,False,0.0,0.016812,2026-12-16
 XLE,US energy sector,sector,0.05271,0.05271,0.0,False,0.004038,0.304483,2026-12-16
 BNO,Brent crude oil,real,0.04091,0.04091,0.0,False,0.043926,1.00565,2026-12-16
-EEM,Emerging-market equities (broad),equity,0.03459,0.04183,-0.00724,False,0.019347,0.040555,2026-12-16
+EEM,Emerging-market equities (broad),equity,0.0346,0.04183,-0.00722,False,0.019347,0.040555,2026-12-16
 SLV,Silver,real,-0.03037,-0.03037,0.0,False,-0.008554,-0.40624,2026-12-16
 VNQ,US real estate (REITs),real,0.02869,0.02869,0.0,False,0.002325,0.102242,2026-12-16
-MU,Micron Technology,semis,0.02593,0.0328,-0.00687,False,0.078748,1.811311,2026-12-16
+MU,Micron Technology,semis,0.02593,0.0328,-0.00687,False,0.078748,1.811312,2026-12-16
 NVDA,NVIDIA,semis,-0.02436,-0.02436,0.0,False,0.034055,-0.336375,2026-12-16
-EWJ,Japanese equities,equity,0.02285,0.0336,-0.01075,False,0.004941,0.068028,2026-12-16
-SAMSUNG,Samsung Electronics,semis,0.01692,0.01692,0.0,False,0.025211,0.624634,2026-12-17
-HYNIX,SK Hynix,semis,0.01593,0.01593,0.0,False,0.03725,1.048219,2026-12-17
+EWJ,Japanese equities,equity,0.02282,0.0336,-0.01078,False,0.004941,0.068028,2026-12-16
+SAMSUNG,Samsung Electronics,semis,0.01692,0.01692,0.0,False,0.024921,0.624175,2026-12-17
+HYNIX,SK Hynix,semis,0.01593,0.01593,0.0,False,0.036957,1.04764,2026-12-17
 EWT,Taiwanese equities,equity,0.01342,0.01342,0.0,False,0.062465,0.306933,2026-12-16
 INDA,Indian equities,equity,0.01173,0.01173,0.0,False,-0.008078,-0.023127,2026-12-16
 EWY,Korean equities,equity,0.00915,0.00915,0.0,False,0.035283,0.436232,2026-12-16

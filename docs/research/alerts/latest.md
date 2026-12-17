@@ -8,4 +8,7 @@ Aucun mouvement inhabituel.
 
 ## Instruments du scanner (|z| ≥ 2,5 sur le jour, volatilité 3 mois)
 
-Aucun.
+| Instrument | Classe | Statut | Jour | z |
+|---|---|---|---|---|
+| VTIP | Obligations d'État | hors univers | -1,5 % | **-6,5** |
+| BNDX | Obligations d'État | hors univers | -2,1 % | **-6,2** |

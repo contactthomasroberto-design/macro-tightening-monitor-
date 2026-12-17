@@ -4,7 +4,7 @@ MU,0.004653,0.004653,0.003117,semis,Micron Technology
 EEM,0.002702,0.002702,0.000346,equity,Emerging-market equities (broad)
 EWT,0.001628,0.001628,0.000269,equity,Taiwanese equities
 UUP,0.001615,0.001615,0.0003,fx,US dollar index (long)
-HYNIX,0.001285,0.001285,-0.001339,semis,SK Hynix
+HYNIX,0.00128,0.00128,-0.001343,semis,SK Hynix
 EWJ,0.001266,0.001266,-0.000185,equity,Japanese equities
 EWY,0.001252,0.001252,-2.4e-05,equity,Korean equities
 TSM,0.000814,0.000814,0.000515,semis,TSMC (ADR)
@@ -19,8 +19,8 @@ VNQ,6e-06,6e-06,6e-06,real,US real estate (REITs)
 INDA,-2e-05,-2e-05,8e-05,equity,Indian equities
 CPER,-2.4e-05,-2.4e-05,-6e-06,real,Copper
 SLV,-0.000404,-0.000404,-0.000395,real,Silver
-SAMSUNG,-0.00044,-0.00044,-0.000936,semis,Samsung Electronics
+SAMSUNG,-0.000444,-0.000444,-0.00094,semis,Samsung Electronics
 XLV,-0.000456,-0.000456,-0.000709,sector,US health-care sector
 BNO,-0.001459,-0.001459,-0.001254,real,Brent crude oil
 XLE,-0.002247,-0.002247,-0.003105,sector,US energy sector
-TOTAL,0.018276,0.018276,-0.004049,,rendement du livre papier depuis le 20/11/2026
+TOTAL,0.018266,0.018266,-0.004058,,rendement du livre papier depuis le 20/11/2026
