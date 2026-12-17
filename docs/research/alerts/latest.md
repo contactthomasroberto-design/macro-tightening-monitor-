@@ -11,6 +11,6 @@ Aucun mouvement inhabituel.
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
 | VTIP | Obligations d'État | hors univers | -1,5 % | **-6,6** |
-| BNDX | Obligations d'État | hors univers | -2,2 % | **-6,3** |
-| ETHA | Crypto | hors univers | +11,1 % | **+3,2** |
+| BNDX | Obligations d'État | hors univers | -2,1 % | **-6,2** |
+| ETHA | Crypto | hors univers | +10,1 % | **+3,0** |
 | EDV | Obligations d'État | hors univers | -2,9 % | **-2,5** |

@@ -36,11 +36,11 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 - -0,95 · Bloomberg (via Google News) · Treasuries Extend Slide as Stock Rebound Saps Haven Demand - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXhKWS1GaEltZDBKa3lRS1dSc0xOeEVjVm5pVXRwNll5dXdVbms1Z0dpMjRPWlBDTXBLWDU5bTR6dExGTFB3ZXp4NGVzdzZYblFRR0oxZnVmbkpmOWdyOW1hbHl0YTE4S0d5X1RIVHBJWEdCUTJqcXdZdnhSaGpOSW9NaVRpVWNsNVZ2SWdvOHctVGlCNXJ5VnVIXy0tb2J6bXZrbzRCZw?oc=5
 - -0,95 · Bloomberg (via Google News) · UK Gilts Pare Drop After BOE Surprises Market With Rates on Hold - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRzljY01icmhTbmk3ZktRSXdlbE5VaWxaV2FwQzU0MDVqSHBfdzU2ejZoQnZLd1B1bFI3bEpScjZ5SDFLc01uTjhhXzc0cGRIdThiazI5MTh3enhZcVhWMm9TV2NuQjJFYmlHVTZqOHgyc1hibGVCaTB3NFJuUU1PYTdoVGFqU1dtcEdJTC1lMDRFSjEwMkRHUHQxaWtySVJtMHB1WTBreHFCb1NSQ2t6OVBHRWhCZ24tV1hpY2ZGN3VVZw?oc=5
 - -0,94 · Reuters (via Google News) · Dollar retreats from 21-month peak ahead of central bank decisions - Reuters (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5
+- -0,84 · Reuters (via Google News) · Dollar retreats, pound falls after BoE meeting - Reuters (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5
 - -0,85 · Reuters (via Google News) · Dollar retreats, pound seesaws after BoE meeting - Reuters (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5
 - +0,86 · Bloomberg (via Google News) · Washington Signals Embrace of a Strong Dollar, Now Fueled by AI - Bloomberg.com (Dollar) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0lJN3pYZzR1OFpVQzV1MDVGNFBFNXdXYWk1dWhKSTNZOFFRRmpaalBBLU9KM3NRT1Rhc0pLSWFjZEJPalIwWnNTY2E4TzJ4bW5mQS1rS0w1QUhud3k0YmdhdXlpVHp6a3dHMEpqTjJFVHE5T3oxMmEwVHdwcmNoMkxSVV9lYnhRZ3dyNmNDeGNWOG5qWldVc3M4VUQ4M1dSanZyY1lQWEtZSHVYeXBBdUZtNmswcjA?oc=5
 - -0,86 · Reuters (via Google News) · Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5
-- -0,81 · Rates and bonds (Google News) · Nvidia Lost Half Its Value In 49 Trading Days. The Bond Market Saw It Coming. - www.thewealthadvisor.com (NVIDIA, Rates) — https://news.google.com/rss/articles/CBMirgFBVV95cUxPYXdwRl9OZkdPSThVd1lLN3VSeW03WGNVY3EzTnJnVERodU5rWnFSYkVyZkZQUEQ1YzZ2NVI4VmxKQjZ2MGhWQkE0M2dVd3JtNXA5UVo3aWliYnJ1Q0Fxd09PM3AySTA5YmFfVWRyYnFkRmozYV9BbjNrR3BvMzIwU2tGWVRqT0Y0RmppcFlfVEtUbWdjQVFHdTVDTUd3QXgwb2I5MC1XRWowRkExUXc?oc=5
-- -0,77 · Reuters (via Google News) · Indian rupee slips as corporate dollar bids rise alongside oil, dollar - Reuters (Oil and energy, Dollar) — https://news.google.com/rss/articles/CBMiogFBVV95cUxPQzZJVmgzZ3JVOUE1c01XX1pIcng0VWJFZDdkcGtrS0NReHd3bm5OQ1FjQmZfd0FQak1zUnowZ1Fsa1VBYVp3MmNrdTYwRTVaaTdxMWlpVUVJZkRZQnJuZGFDZ290YVhHdURnMnVYZEdlRmNCQk1tUkhhRDJ0dUh0YzBUQ1JzZEhaRmlvcGV6WUp0OTBaaEZ3VFR6N2FxY3A0MUE?oc=5
+- -0,86 · Rates and bonds (Google News) · Nvidia Lost Half Its Value In 49 Trading Days. The Bond Market Saw It Coming. - The Wealth Advisor (NVIDIA, Rates) — https://news.google.com/rss/articles/CBMirgFBVV95cUxPYXdwRl9OZkdPSThVd1lLN3VSeW03WGNVY3EzTnJnVERodU5rWnFSYkVyZkZQUEQ1YzZ2NVI4VmxKQjZ2MGhWQkE0M2dVd3JtNXA5UVo3aWliYnJ1Q0Fxd09PM3AySTA5YmFfVWRyYnFkRmozYV9BbjNrR3BvMzIwU2tGWVRqT0Y0RmppcFlfVEtUbWdjQVFHdTVDTUd3QXgwb2I5MC1XRWowRkExUXc?oc=5
 
 ## Paris en cours du desk
 
@@ -54,18 +54,18 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| FXA | Devises | hors univers | +0,7 % | -4,3 % | -2,3 % | -1,33 |
-| FXF | Devises | univers | +0,5 % | -3,3 % | -9,3 % | -1,28 |
-| FXB | Devises | hors univers | +0,2 % | -3,2 % | -3,3 % | -1,11 |
-| FXE | Devises | univers | +0,4 % | -2,6 % | -8,1 % | -1,50 |
+| FXA | Devises | hors univers | +0,8 % | -4,2 % | -2,2 % | -1,31 |
+| FXF | Devises | univers | +0,6 % | -3,3 % | -9,2 % | -1,26 |
+| FXB | Devises | hors univers | +0,1 % | -3,2 % | -3,4 % | -1,13 |
+| FXE | Devises | univers | +0,5 % | -2,5 % | -8,0 % | -1,48 |
 | UDN | Devises | hors univers | +0,4 % | -2,5 % | -6,2 % | -1,30 |
 | CEW | Devises | hors univers | +0,3 % | -1,7 % | +1,2 % | -0,57 |
-| LQD | Crédit | univers | -0,2 % | +1,1 % | -2,0 % | +0,10 |
-| IEF | Obligations d'État | univers | -0,6 % | +1,3 % | -1,6 % | +0,32 |
-| CWB | Crédit | hors univers | +2,0 % | +1,5 % | +3,7 % | -0,26 |
+| LQD | Crédit | univers | -0,1 % | +1,2 % | -1,9 % | +0,12 |
+| IEF | Obligations d'État | univers | -0,6 % | +1,3 % | -1,6 % | +0,33 |
+| CWB | Crédit | hors univers | +2,2 % | +1,6 % | +3,8 % | -0,24 |
 | EDV | Obligations d'État | hors univers | -2,9 % | +1,6 % | -7,3 % | -0,10 |
-| TLT | Obligations d'État | univers | -1,2 % | +1,8 % | -3,4 % | +0,09 |
-| UUP | Devises | détenu | -0,3 % | +2,9 % | +12,4 % | +1,90 |
+| TLT | Obligations d'État | univers | -1,1 % | +1,9 % | -3,4 % | +0,10 |
+| UUP | Devises | détenu | -0,4 % | +2,8 % | +12,4 % | +1,87 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -82,6 +82,9 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 - 15/12/2026 : risque de lire les OAS ICE BofA (depuis 2023) comme des extrêmes historiques. Leçon : toujours croiser avec Baa − 10 ans et GZ sur 20 ans avant de parler de « spreads extrêmes ».
 - 16/12/2026 : proposé « OAS HY < 4,20 » sans voir qu'il couvre en partie ma paire long LQD / short HYG du 15/12 (relevé par fx-strategist). Leçon : relire mes thèses ouvertes avant de proposer, et dire au comité si deux paris se compensent.
 - 16/12/2026 : statu quo appuyé sur des mesures mensuelles (GZ, EBP au 01/11) face à un OAS quotidien. Leçon : dater chaque mesure dans l'argument et ne pas opposer un mensuel à un quotidien sans le dire.
+- 17/12/2026 : le pari « OAS HY < 4,20 » (p=0,60, naïve 0,86) était étiqueté statu quo alors que sa probabilité, sous la naïve, en fait un pari baissier sur le crédit. Leçon : comparer p à la naïve avant de nommer le sens d'un pari.
+- 17/12/2026 : alertes VTIP z −6,6 / BNDX z −6,3 / EDV z −2,5 ; la section qualité du dossier (« rien à signaler ») ne tranchait pas. Leçon : croiser d'abord les z d'ETF avec les séries macro du fichier d'alertes (aucune en alerte ce jour-là) et ne construire aucune thèse avant d'avoir vérifié la date ex-dividende.
+- 17/12/2026 : trois paris ouverts sur un même facteur (crédit qui s'élargit + front court). Leçon : aucun nouveau pari sur ce facteur tant que l'un d'eux n'est pas noté ou invalidé ; HY − IG à 2,86 (16/12), à 14 pb de l'invalidation.
 
 #### Sources fiables et pièges
 
@@ -89,6 +92,8 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 - Piège : calendrier macro du 15/12 affichant un communiqué du FOMC chaque jour (anomalie à signaler).
 - 16/12/2026 : aucune source web taux ou crédit de moins de 72 h trouvée en deux recherches ; les news Bloomberg du dossier (24 h) ont servi d'appui.
 - Piège : dans le dossier, taux Treasury datés de deux jours avant le DXY, et adjudications arrêtées au 22/10 (périmées).
+- 17/12/2026 : calendrier Vanguard DIVDAT_2026 (dates ex-dividende de décembre non rattachées aux fonds) et calendrier tiers dividendvision (BNDX ex-dividende au 01/12, page de novembre) : ni l'un ni l'autre ne suffit pour dater un détachement ; vérifier la page du fonds chez Vanguard.
+- 17/12/2026 : Journal Arta (15/12) utile pour le 10 ans en séance (4,852 % après 4,899 %), fiabilité moyenne (reprend Tradeweb).
 
 ### `high-yield-credit-analyst`
 
@@ -151,7 +156,7 @@ _(date, erreur, leçon)_
 | Pente 10 ans - 2 ans | 0,19 | 16/12 | +2 pb | +5 pb | -10 pb |
 | Taux réel 10 ans (TIPS) | 2,77 | 15/12 | -1 pb | -11 pb | -14 pb |
 | Point mort d'inflation 10 ans | 2,09 | 16/12 | +2 pb | -2 pb | -11 pb |
-| Prime de terme 10 ans (ACM) | 0,54 | 15/12 | +1 pb | -7 pb | -18 pb |
+| Prime de terme 10 ans (ACM) | 0,61 | 16/12 | +6 pb | +1 pb | -13 pb |
 | BCE, taux de dépôt | 2,50 | 17/12 | +0 pb | +0 pb | +0 pb |
 | Zone euro AAA 2 ans | 2,87 | 16/12 | -5 pb | -11 pb | -23 pb |
 | Zone euro AAA 10 ans | 3,15 | 16/12 | -1 pb | -8 pb | -27 pb |
@@ -165,9 +170,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 16/12 | +0 pb | +8 pb | +11 pb |
 | Spread haut rendement (OAS) | 3,89 | 16/12 | -2 pb | +24 pb | +46 pb |
-| VIX | 20,83 | 17/12 | -2,94 pt | -5,40 pt | -3,73 pt |
+| VIX | 20,47 | 17/12 | -3,30 pt | -5,76 pt | -4,09 pt |
 | VIX 3 mois | 24,51 | 16/12 | -1,32 pt | +2,43 pt | +1,49 pt |
-| MOVE (volatilité des taux) | 86,62 | 17/12 | +0,06 pt | +0,53 pt | -15,26 pt |
+| MOVE (volatilité des taux) | 86,61 | 17/12 | +0,05 pt | +0,52 pt | -15,27 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -175,11 +180,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,14 | 17/12 | -0,5 % | +0,4 % | +2,6 % |
+| Dollar (DXY) | 106,15 | 17/12 | -0,4 % | +0,5 % | +2,6 % |
 | EUR/USD | 1,07 | 17/12 | -0,4 % | -1,6 % | -2,5 % |
-| USD/JPY | 161,57 | 17/12 | -0,1 % | +0,3 % | +1,3 % |
-| Brent | 87,53 | 17/12 | +1,6 % | -2,9 % | -6,0 % |
-| Or | 3708,50 | 17/12 | +1,9 % | -1,0 % | -4,0 % |
+| USD/JPY | 161,48 | 17/12 | -0,2 % | +0,2 % | +1,2 % |
+| Brent | 87,22 | 17/12 | +1,2 % | -3,3 % | -6,4 % |
+| Or | 3726,20 | 17/12 | +2,4 % | -0,5 % | -3,6 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -198,12 +203,12 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,89 | 16/12/2026 | 98 | +2,6 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,51 | 16/12/2026 | 29 | -0,6 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,19 | 16/12/2026 | 20 | -0,9 | -1,08 / 2,91 | 2006 |
-| Prime de terme 10 ans (ACM) | 0,54 | 15/12/2026 | 59 | +0,1 | -1,67 / 3,56 | 2006 |
+| Prime de terme 10 ans (ACM) | 0,61 | 16/12/2026 | 62 | +0,2 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 20,83 | 17/12/2026 | 68 | +0,1 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,62 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 20,47 | 17/12/2026 | 66 | +0,1 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,61 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

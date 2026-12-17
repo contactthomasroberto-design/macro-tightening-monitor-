@@ -12,11 +12,11 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
-| XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 38 % | valeur |
+| XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 39 % | valeur |
 | BNO | 4,2 % | 0,0 % | +4,2 pts | trend 58 %, macro 27 % | — |
 | SLV | -3,1 % | 0,0 % | -3,1 pts | trend 63 %, value 37 % | — |
 | MU | 2,6 % | 0,0 % | +2,6 pts | trend 51 %, micro 25 % | — |
-| NVDA | -2,3 % | 0,0 % | -2,3 pts | trend 71 %, micro 24 % | — |
+| NVDA | -2,3 % | 0,0 % | -2,3 pts | trend 71 %, micro 25 % | — |
 | SAMSUNG | 1,6 % | 0,0 % | +1,6 pts | trend 59 %, macro 15 % | — |
 | HYNIX | 1,5 % | 0,0 % | +1,5 pts | trend 70 %, micro 15 % | — |
 
@@ -37,14 +37,14 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- +0,73 · Reuters (via Google News) · Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs - Reuters (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5
 - +0,89 · MarketWatch · Nvidia’s stock heads for for its biggest gain since the day of Jensen Huang’s return (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
 - +0,87 · MarketWatch · Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
 - -0,74 · MarketWatch · Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing (NVIDIA, Semiconductors) — https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories
-- +0,90 · Reuters (via Google News) · Samsung to increase chips investment in Texas to $133 billion - Reuters (Samsung, Semiconductors) — https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5
-- -0,94 · Memory chips (Google News) · Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report - TradingView (SK Hynix, Samsung, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMi2wFBVV95cUxOajVQUHkyYXJDTkQwdWVUOE5UQVZ0N3RIc1RTSVc5dzZJemM5a1ZqbWZHOVM4aWJqZFF5LUowUUhSdFVTWE5rOURDaHBXT0l0Q3ZMcEIyVlJ5TE1KQldxOXo5YkdiUkVjYWd2OE5yaGY1VTlGWklNWTBkT0NmMmlZalFiSkNXenV2d2xvYXNVQ2VnWG9nVG5SMUxDOUtBTGhPekhzMVdWUVhiMU5BQ0V6QlJDNVN5TmZFWHpFWVN1X05BTnJSMHQya25yT2pqRDh4X3lxRUwwaExobDQ?oc=5
-- -0,89 · Japan and Asia markets (Google News) · On the Day South Korea's KOSPI Defended 5,000, Samsung Electronics and SK Hynix Draw Fresh Scrutiny Over Year-End Dividend Flows - BigGo Finance (SK Hynix, Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMidkFVX3lxTE15cVNMS0VPR3ZhVENvcnF3YTdNN2pQQ0paaDhuRHJDTnhIbmRzcFZKM2pVd2t1OFBKOUU1QVRZMWQtYzNpaEQwT21jMDQzR2R2YnNIUkl2aTFZdENGY0tVVGJqbktIdTAwNnVvbndGTkJsa09QSUE?oc=5
-- +0,89 · CNBC · Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan (TSMC) — https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html
-- -0,86 · Reuters (via Google News) · Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5
+- +0,93 · China (Google News) · Cathie Wood's ARK Grew Its TSMC Position 21% This Week. Today, TSM Stock Is Climbing 6% as Chip Stocks Rally on U.S.-China Hopes - 24/7 Wall St. (TSMC, Semiconductors, China) — https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYXBtUi1hLUVSLWRORGVTR29IczZFMDlhT1ljSnM0VVNFcFpQUlBMXzA4TXBUaVNzMkxQYm04cFhEX1dMUXpqSGNmRllzQjFLVC1HTjk4dkNkWFBZeHhweWNfUlhUSF9SekJiUU0tak9nck96UGE3VzA1cF9iQlp0bGNyb0QxZ1JPRGVQTklhYWw3OGlPSXB4TVVBOHpNZjdRMzhKZzFoY3Z1bmxsbFIwYW9peWdmUlJMNUk4ajBuTnFaOHc2blRqVENQaTE3eVFRSWJlQnhqc2Y0cFFUT1dLZFNvMXBqZzdSMDlVNktCUlpZdVZvT0xwV0Rn?oc=5
+- +0,94 · Memory chips (Google News) · Baird Sees 90% Upside for Micron on Strong Memory Demand - TradingView (Micron) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFpUYmtSb3hPYW5MTkZZdm5Fd2R0dFN1ejV1eW45c1A0RDhHVHdKemtSbmprSlhGaWpZQ1ZsU0RGYjJaQlNqSGVJTFJrUjdVYlNIc2d0dEE3OUVVRTU2LW1HaHhoZnlyOHZVb3JxTl9YalRYTlNndkM5YWxrT2NOVjhIV05KZEVHbFN1SDROeGVEdl9GU1g5T1pCckQ1dTVWOF9kLVpTVlQ3dmZWX0luMEpiY05HUQ?oc=5
+- +0,94 · Memory chips (Google News) · Micron to build $25.5B advanced chip packaging hub in Marcy, boosting Upstate jobs - WSTM (Micron, Semiconductors, Recession and jobs) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPQnhMTWJ0NUdKbXFncU50ckdZSUhLWEQ1TXgzUU8xWVIxc1E2aWJzUk9ybDZWVHVtZ19VVEdPWTZDUlRyNUFkbkplUzYxVmw5TGt4aWRaVDFwcWRaNFYyeW1HSVJ5X3lKczlVR1U4NThlUy1iY24tUHRObUNOZk92cHhYTFpZclBMVkNJcmJlVlpfYkt0MFBGWHNuUjJCc080VlctRWR4YWNQQmFGWUN1X21WYw?oc=5
+- +0,90 · Memory chips (Google News) · Wolfspeed shares jump 37% as Micron signs $600 million chip deal - Proactive financial news (Micron, Semiconductors) — https://news.google.com/rss/articles/CBMizgFBVV95cUxNUE9nVE1GdGs4Sjhxejkwc0NVVUQ2OThmOHJieElMZGZiZXgxU19BOEtncXRUUmdfMTJSR0RVYlZ1ZzdaM0VnMkx6S0VEa3dHbXRkbEFfTElXd2laa0d0eXhGMjNtcGgzTW5NQUpSSE4wQzZndnM5RHcxRzl6VE5KOEZNb2d6Wkl4cFdjbVByelV6V2NKMEdCaDFtTGN4TXZDYXgwMDRsZVNUd21WdWV6NC1MMnJLdk5jaGVyUjgzWFQwQm5xWnNjTlV3d1VLUQ?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | +1,5 % | -13,3 % | -3,5 % | -1,04 |
-| XOP | Secteurs US | hors univers | +2,7 % | -11,7 % | +25,8 % | -0,55 |
-| CPER | Matières premières | détenu | +2,8 % | -9,6 % | -6,9 % | -0,83 |
-| WEAT | Matières premières | hors univers | +0,2 % | -9,4 % | -0,2 % | -1,17 |
-| SLV | Matières premières | détenu | +2,1 % | -8,4 % | -39,4 % | -0,99 |
-| XLE | Secteurs US | détenu | +2,4 % | -7,6 % | +33,6 % | -0,08 |
-| SOYB | Matières premières | hors univers | +0,7 % | +0,9 % | +19,4 % | +0,20 |
-| XLRE | Secteurs US | hors univers | +0,7 % | +1,1 % | +11,9 % | +0,53 |
-| UNG | Matières premières | hors univers | -6,8 % | +1,6 % | -16,8 % | -0,08 |
-| ITA | Secteurs US | univers | +1,3 % | +2,2 % | -0,4 % | +0,16 |
-| XLC | Secteurs US | hors univers | +1,9 % | +5,4 % | -4,9 % | +0,30 |
-| IBB | Secteurs US | hors univers | +2,9 % | +8,3 % | +33,0 % | +1,24 |
+| KRE | Secteurs US | hors univers | +1,7 % | -13,1 % | -3,3 % | -1,03 |
+| XOP | Secteurs US | hors univers | +2,5 % | -11,8 % | +25,7 % | -0,55 |
+| CPER | Matières premières | détenu | +3,0 % | -9,4 % | -6,8 % | -0,82 |
+| WEAT | Matières premières | hors univers | +0,9 % | -8,8 % | +0,4 % | -1,11 |
+| SLV | Matières premières | détenu | +2,6 % | -7,9 % | -39,1 % | -0,96 |
+| XLE | Secteurs US | détenu | +2,5 % | -7,5 % | +33,7 % | -0,07 |
+| XLRE | Secteurs US | hors univers | +0,8 % | +1,2 % | +12,0 % | +0,54 |
+| SOYB | Matières premières | hors univers | +1,4 % | +1,7 % | +20,3 % | +0,31 |
+| UNG | Matières premières | hors univers | -6,6 % | +1,8 % | -16,6 % | -0,07 |
+| ITA | Secteurs US | univers | +1,4 % | +2,3 % | -0,3 % | +0,17 |
+| XLC | Secteurs US | hors univers | +2,2 % | +5,6 % | -4,7 % | +0,33 |
+| IBB | Secteurs US | hors univers | +2,1 % | +7,5 % | +32,0 % | +1,15 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -132,16 +132,19 @@ _(date, erreur, leçon)_
 #### Thèses ouvertes
 
 - 15/12/2026 : financières US faibles (XLF −9,6 % en un mois, z −2,7) sans stress de crédit mesuré (OAS HY 3,85 %). Queue basse XLF proposée (sous −3 % au 22/01, p 0,27 contre 0,20 historique). Abandon si OAS HY sous 3,50 %, pente 3m-10Y au-dessus de 0,80 ou XLF au-dessus de 55,50 $.
-- 16/12/2026 : rattrapage relatif des régionales proposé (KRE bat XLF d'ici le 22/01, p 0,53, taille minimale) : KRE −16,2 % sur un mois contre XLF −8,8 %, sans stress de crédit mesuré (NFCI percentile 45 %, prime obligataire excédentaire −0,07). Abandon si OAS HY au-dessus de 4,50 %, stress de St Louis au-dessus de 0 ou KRE sous-performe XLF de plus de 4 points depuis le 16/12.
+- 16/12/2026 : rattrapage relatif des régionales proposé (KRE bat XLF d'ici le 22/01, p 0,53, taille minimale) : KRE −16,2 % sur un mois contre XLF −8,8 %, sans stress de crédit mesuré (NFCI percentile 45 %, prime obligataire excédentaire −0,07). Abandon si OAS HY au-dessus de 4,50 %, stress de St Louis au-dessus de 0 ou KRE sous-performe XLF de plus de 4 points depuis le 16/12. **17/12 : pari rejeté (paire non notable, KRE sans série) ; thèse sans pari ouvert, suivie seulement via le scanner (KRE −13,3 % sur un mois, +1,5 % sur la journée le 17/12).**
+- 17/12/2026 (statu quo défendu) : aucun nouveau pari ; hausse Fed confirmée par la H.15 du 16/12 (taux effectif 4,14 % depuis le 10/12), non nouvelle. Abandon du statu quo si un dossier montre OAS HY au-dessus de 4,50 % ou stress de St Louis au-dessus de 0.
 
 #### Erreurs passées et leçons
 
 - 15/12/2026 : mon pari XLF > +2 % (« rebond », allègement de capital) est à 0,42 contre 0,49 historique : un pari baissier mal étiqueté, et le règlement de capital n'entre en vigueur qu'en 2028. Leçon : comparer à la naïve et dater le catalyseur avant de nommer la thèse.
 - 16/12/2026 : quatre paris sur le même thème (XLF deux queues, LQD, KRE/XLF) : risque de suractivité. Le dossier ne donne ni niveau en dollars de XLF ni OAS du jour, donc mes invalidations en dollars ne sont pas vérifiables en séance. Leçon : écrire les seuils en rendement ou en séries présentes dans le dossier, et préférer un pari relatif à un pari de plus sur la même direction.
+- 17/12/2026 : le pari relatif KRE − XLF du 16/12 a été rejeté : le dépôt ne note ni paire ni série absente. Et mes deux paris XLF (> +2 % à 0,42 contre 0,49 ; < −3 % à 0,27 contre 0,20) expriment la même vue baissière deux fois. Leçon : un pari doit porter sur UNE série de l'univers (`target:`), `metric:` `level` ou `return` ; vérifier avant d'ouvrir un pari qu'il n'est pas déjà couvert par un autre pari ouvert.
 
 #### Sources fiables et pièges
 
 - Fiable : communiqués Fed/FDIC/OCC (federalreserve.gov), séries FRED du dépôt (OAS, pente, NFCI). Piège : signaux value et macro du modèle (IC complet value négatif, IC 13 sem. macro −0,115) ; recherches web sans article de moins de 72 h le 15/12. 16/12 : même constat ; sur les banques, la recherche web renvoie surtout des agrégateurs (ZeroHedge, FinanceFeeds, 11/12) aux chiffres divergents : à écarter sans source primaire.
+- 17/12/2026 : fiable, la H.15 quotidienne (federalreserve.gov/releases/h15) comme source de moins de 72 h. Piège : la recherche « regional bank stocks » ne renvoie que des articles de février et mars 2026 (troisième séance sans article bancaire récent) ; le domaine reuters.com est refusé par l'outil de recherche. Le dossier Secteurs ne contient ni XLF ni OAS du jour.
 
 ### `defense-industrials-analyst`
 
@@ -162,11 +165,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,14 | 17/12 | -0,5 % | +0,4 % | +2,6 % |
+| Dollar (DXY) | 106,15 | 17/12 | -0,4 % | +0,5 % | +2,6 % |
 | EUR/USD | 1,07 | 17/12 | -0,4 % | -1,6 % | -2,5 % |
-| USD/JPY | 161,57 | 17/12 | -0,1 % | +0,3 % | +1,3 % |
-| Brent | 87,53 | 17/12 | +1,6 % | -2,9 % | -6,0 % |
-| Or | 3708,50 | 17/12 | +1,9 % | -1,0 % | -4,0 % |
+| USD/JPY | 161,48 | 17/12 | -0,2 % | +0,2 % | +1,2 % |
+| Brent | 87,22 | 17/12 | +1,2 % | -3,3 % | -6,4 % |
+| Or | 3726,20 | 17/12 | +2,4 % | -0,5 % | -3,6 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

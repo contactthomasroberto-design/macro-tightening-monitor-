@@ -21,8 +21,8 @@ Note du desk : [docs/research/desk/rates-credit-analyst.md](desk/rates-credit-an
 Note du desk : [docs/research/desk/volatility-tail-strategist.md](desk/volatility-tail-strategist.md)
 
 - desk : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- desk : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +2.4.
-- desk : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.32 sur 3 mois).
+- desk : Downturn protection (in-house crisis offset) : mouvement d'un mois à z +2.5.
+- desk : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.33 sur 3 mois).
 
 ### `financials-analyst` — score 3.1
 
@@ -60,6 +60,7 @@ Note du desk : [docs/research/desk/europe-analyst.md](desk/europe-analyst.md)
 | `metals-analyst` | 1 | 0 | 14 | 3.0 |
 | `energy-commodities-analyst` | 2 | 0 | 3 | 2.4 |
 | `high-yield-credit-analyst` | 2 | 0 | 2 | 2.3 |
+| `us-equity-analyst` | 2 | 0 | 1 | 2.1 |
 | `central-bank-watcher` | 0 | 0 | 14 | 2.0 |
 | `defense-industrials-analyst` | 0 | 0 | 14 | 2.0 |
 | `em-debt-analyst` | 0 | 0 | 14 | 2.0 |
@@ -67,6 +68,5 @@ Note du desk : [docs/research/desk/europe-analyst.md](desk/europe-analyst.md)
 | `japan-asia-analyst` | 1 | 0 | 2 | 1.3 |
 | `cta-trend-strategist` | 1 | 0 | 2 | 1.3 |
 | `macro-strategist` | 1 | 0 | 1 | 1.1 |
-| `us-equity-analyst` | 1 | 0 | 1 | 1.1 |
 | `multi-strategy-analyst` | 1 | 0 | 1 | 1.1 |
 | `semis-tech-analyst` | 0 | 0 | 3 | 0.4 |

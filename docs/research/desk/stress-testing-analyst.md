@@ -1,10 +1,10 @@
 # Stress tests prospectifs et crises rejouées (calcul GitHub)
 
-*`stress-testing-analyst` — 17/12/2026 17:21 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`stress-testing-analyst` — 17/12/2026 19:17 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-13,7 %) ; 0 hors limite.
 
-- Crise de crédit (2008 atténuée ; HY −20 %) : livre -13,7 % (dont couverture +3,3 %), 60/40 -20,8 % ; pertes : SPY -6.2%, VGK -2.6%, MU -1.7%.
+- Crise de crédit (2008 atténuée ; HY −20 %) : livre -13,7 % (dont couverture +3,3 %), 60/40 -20,8 % ; pertes : SPY -6.2%, VGK -2.6%, MU -1.6%.
 - Taux et actions ensemble (2022 rejoué ; 03/01-14/10/2022, corrélation actions-obligations positive) : livre -11,6 % (dont couverture +2,5 %), 60/40 -22,7 % ; pertes : SPY -4.9%, AGG -4.6%, VGK -2.3%.
 - Choc de taux (2022 ; 10 ans +150 pb) : livre -7,5 % (dont couverture +1,3 %), 60/40 -12,3 % ; pertes : SPY -3.1%, AGG -2.3%, VGK -1.0%.
 - Krach IA / semis (2000, 2022 ; SOX −45 %) : livre -6,7 % (dont couverture +1,7 %), 60/40 -10,2 % ; pertes : SPY -3.7%, MU -1.2%, VGK -0.8%.

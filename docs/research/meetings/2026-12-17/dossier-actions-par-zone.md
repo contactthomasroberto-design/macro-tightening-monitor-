@@ -14,7 +14,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | SPY | 20,5 % | 38,4 % | -17,9 pts | value 45 %, trend 26 % | — |
 | VGK | 6,8 % | 9,0 % | -2,2 pts | value 85 % | tendance, macro |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
-| EWJ | 2,3 % | 3,3 % | -1,0 pts | regime 86 %, micro 10 % | macro, portage |
+| EWJ | 2,2 % | 3,3 % | -1,1 pts | regime 86 %, micro 10 % | macro, portage |
 | EEM | 3,5 % | 4,0 % | -0,5 pts | trend 68 %, micro 26 % | valeur |
 
 ## Maisons publiées (6 derniers mois)
@@ -38,14 +38,14 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- +0,73 · Reuters (via Google News) · Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs - Reuters (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5
+- +0,93 · China (Google News) · Cathie Wood's ARK Grew Its TSMC Position 21% This Week. Today, TSM Stock Is Climbing 6% as Chip Stocks Rally on U.S.-China Hopes - 24/7 Wall St. (TSMC, Semiconductors, China) — https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYXBtUi1hLUVSLWRORGVTR29IczZFMDlhT1ljSnM0VVNFcFpQUlBMXzA4TXBUaVNzMkxQYm04cFhEX1dMUXpqSGNmRllzQjFLVC1HTjk4dkNkWFBZeHhweWNfUlhUSF9SekJiUU0tak9nck96UGE3VzA1cF9iQlp0bGNyb0QxZ1JPRGVQTklhYWw3OGlPSXB4TVVBOHpNZjdRMzhKZzFoY3Z1bmxsbFIwYW9peWdmUlJMNUk4ajBuTnFaOHc2blRqVENQaTE3eVFRSWJlQnhqc2Y0cFFUT1dLZFNvMXBqZzdSMDlVNktCUlpZdVZvT0xwV0Rn?oc=5
 - -0,94 · Memory chips (Google News) · Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report - TradingView (SK Hynix, Samsung, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMi2wFBVV95cUxOajVQUHkyYXJDTkQwdWVUOE5UQVZ0N3RIc1RTSVc5dzZJemM5a1ZqbWZHOVM4aWJqZFF5LUowUUhSdFVTWE5rOURDaHBXT0l0Q3ZMcEIyVlJ5TE1KQldxOXo5YkdiUkVjYWd2OE5yaGY1VTlGWklNWTBkT0NmMmlZalFiSkNXenV2d2xvYXNVQ2VnWG9nVG5SMUxDOUtBTGhPekhzMVdWUVhiMU5BQ0V6QlJDNVN5TmZFWHpFWVN1X05BTnJSMHQya25yT2pqRDh4X3lxRUwwaExobDQ?oc=5
 - -0,89 · Japan and Asia markets (Google News) · On the Day South Korea's KOSPI Defended 5,000, Samsung Electronics and SK Hynix Draw Fresh Scrutiny Over Year-End Dividend Flows - BigGo Finance (SK Hynix, Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMidkFVX3lxTE15cVNMS0VPR3ZhVENvcnF3YTdNN2pQQ0paaDhuRHJDTnhIbmRzcFZKM2pVd2t1OFBKOUU1QVRZMWQtYzNpaEQwT21jMDQzR2R2YnNIUkl2aTFZdENGY0tVVGJqbktIdTAwNnVvbndGTkJsa09QSUE?oc=5
 - -0,91 · Memory chips (Google News) · Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report (BABA) - Seeking Alpha (SK Hynix, Samsung, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMiugFBVV95cUxQWm51M05HS3k3V1g4RExCb3FVNTAyVk05WFJ0cVBsc0sxVTFXUlBoa0gyVlJNcTctZm9KNTAyV2JVV1FJb3pBaUVHaEt5OU1IQm1STXhleE15MUU2REs1eHVBdzdycy16OXNJemRmdnczRElMN1k2Zl9DNFJ5Y2xySjRQWFd6OEQ3ekJJRjNHeTVUYXZfZjh5M0xyVVF1MzcxbmJGZ3JBRlVvLVJlWnNmTkxlZHcxYTlzMUE?oc=5
+- -0,91 · Japan and Asia markets (Google News) · Foxconn says Nvidia AI chips stolen in Taiwan - Nikkei Asia (NVIDIA, Semiconductors, Japan, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVhVUzFfU0o3QThqQmJ0UDRQaUlialBSUkhHYnNpZ2dnbzlUZm0tVHQzd0NkMURXbE1uSWxrMW81YWNuTkhweFdQVWFwZDZmQUs1WGtQTnhfR0F3V01wQk9LTTJKNExEN3VTZ1lxTHJER3F2Zk56U3VjeE56M2xNSnVXR0xkaWs0V3dUUW8xOTVRT3lJZHFZTHByRlZpTE1wMzFvUHZfaURnRFlWd1dzcVVCYw?oc=5
 - -0,90 · Memory chips (Google News) · China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix - The Information (SK Hynix, Samsung, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3M1VFNUbnhzcmllV2NobHRseTkzTVExaGQzQm9XeXRIWU40dXREdmdQZ0pMR2dWNTlnY0wwUlQ1eE1hNXhWenhXZUZ0b2JDc25VX0dNQjJ6NzdPNU9YczZiMTc3QnRsQ1BjZ3RzVXdqQmdicWE0bWdJVWd6VTVIVWQtTXJ6RmdmYU04RUpyS2NQVWpSRkNZbUtjcDJ1T24yU0NtbjZR?oc=5
 - +0,82 · Memory chips (Google News) · Micron Earnings, Quad Witching Put Wall Street on Edge - Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMitwFBVV95cUxQN3N4dDNTV3lETExFS0phaFQzcS1WRkFDbUVKZnMxbjJmZXlCdFNsVzB1Q2NrRHdlck1OdWd6eW83aV9TamVueHN6VzRONm9hbVZYeTliLTB0ckRROUV0YlBNNVRPcGFzM0FrOFI0bWpPSHBxZjhrNjMxX1AyTmt3ci1pcmdTQVhVTkxJcW1KU0wxVjI2azRxQTdDNXdpRUtXQl9qSnkxY3haeTMtcjFlRFZYN2RlaUk?oc=5
-- -0,94 · CNBC · Stellantis hits fresh low as China competition bites, investors question turnaround plan (China) — https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html
-- +0,80 · US stocks (Google News) · S&P 500 rallies 2% as Nvidia and other AI stocks lead Wall Street higher again - Idaho State Journal (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdzRrZXVHcWpxcGoxZU0zMF9ZSGxCeW1ocF84aFVSWU9lWUx2akx2NjBhUHZ3dENfanhEZE0wMVhObHZfSnJxbW85S0hWTGtyN1ZtMVhwRjNObVd4R1Y2bWZ2dXZoY0lSeUkzb0kwNlh1Rkxhdk14VklGRkpDcEltay16T3lJWEVvRm1mLWlESGNJTzVDYWRJRjZtVFFhMG9DYkNPUl9laUtNWmFYYWRhWW10V2k0bU9kelZ2RXJtdEVyQnZVS3ZsMmlBS3RFZkVCcjhYX1FhR2xNcVpXQzJId0lqbk9MakZ2V0NsNEtyeDE?oc=5
-- +0,65 · Bloomberg (via Google News) · A Key Financial Metric in China Logs a Worrying Milestone - Bloomberg (China) — https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWJNTFpVTGdDR3V3MUdHT0F6UWFmUlJDcHJQMFVrbUVWbGhhWjBLWXpYMndmeldjQ0NRUUcxbG0tdDZhcXhKSHFrVXNheXZabUthdXcwTWFDUDdNRkxINXRCOUhsMWJWUHFaOVJKVWdQSXF0RXdVcWdBUUQ0VEFnRUJqbGtFMjBsVVJzZ0Z0V1hyclJGVHJyUW1oLVZ3YWNkYW91V3FFVGdBbjloeUlOTA?oc=5
 
 ## Paris en cours du desk
 
@@ -59,18 +59,18 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| EWW | Actions émergentes | hors univers | +0,9 % | -10,4 % | +0,7 % | -0,66 |
-| EPOL | Actions émergentes | hors univers | +2,6 % | -8,3 % | +13,3 % | -0,45 |
-| TUR | Actions émergentes | hors univers | +1,8 % | -7,8 % | -14,2 % | -1,09 |
-| EWS | Actions monde | hors univers | +0,3 % | -7,3 % | -0,0 % | -1,16 |
-| EZA | Actions émergentes | hors univers | +0,9 % | -6,4 % | -12,4 % | -0,68 |
-| EWP | Actions monde | hors univers | +0,8 % | -6,4 % | +3,1 % | -0,63 |
-| QQQ | Actions US | hors univers | +3,8 % | +0,9 % | +8,3 % | -0,06 |
-| ARGT | Actions émergentes | hors univers | +2,8 % | +1,0 % | -21,6 % | -0,63 |
-| MTUM | Actions US | univers | +3,2 % | +2,0 % | +6,9 % | -0,17 |
+| EWW | Actions émergentes | hors univers | +1,5 % | -9,9 % | +1,3 % | -0,62 |
+| EPOL | Actions émergentes | hors univers | +2,7 % | -8,2 % | +13,4 % | -0,44 |
+| TUR | Actions émergentes | hors univers | +2,0 % | -7,6 % | -14,0 % | -1,08 |
+| EWS | Actions monde | hors univers | +0,5 % | -7,1 % | +0,2 % | -1,14 |
+| EWP | Actions monde | hors univers | +1,0 % | -6,2 % | +3,3 % | -0,61 |
+| EZA | Actions émergentes | hors univers | +1,3 % | -6,1 % | -12,1 % | -0,66 |
+| QQQ | Actions US | hors univers | +3,9 % | +1,1 % | +8,5 % | -0,04 |
+| ARGT | Actions émergentes | hors univers | +3,6 % | +1,7 % | -21,0 % | -0,58 |
+| MTUM | Actions US | univers | +3,3 % | +2,1 % | +7,0 % | -0,16 |
 | INDA | Actions émergentes | détenu | +0,4 % | +2,2 % | -1,9 % | +0,63 |
 | QAT | Actions émergentes | hors univers | -0,5 % | +2,9 % | +0,7 % | +0,64 |
-| EWY | Actions émergentes | détenu | +2,8 % | +6,0 % | +47,6 % | +0,31 |
+| EWY | Actions émergentes | détenu | +3,2 % | +6,5 % | +48,2 % | +0,34 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -98,11 +98,23 @@ _(date, erreur, leçon)_
 
 _(thèse, date, ce qui la ferait abandonner)_
 
+- 17/12/2026 : la queue gauche de VGK est plus épaisse que l'historique, pour trois raisons : une BCE qui monte ses taux face à une surprise d'inflation de −2,0 écarts-types (HICP de novembre), un écart OAT-Bund au percentile 100 sur 5 ans et un euro sans soutien. La thèse est proposée comme pari : VGK en baisse de plus de 6 % au 28/01/2027, à p = 0,20. Le pari du 18/11 (VGK positif au 17/02, p = 0,55) est maintenu tel quel. Abandon si l'Euro Stoxx 50 clôture au-dessus de 6 154, si l'EUR/USD repasse au-dessus de 1,10, ou si la BCE annonce explicitement la fin de son cycle de hausses.
+- 17/12/2026 : sur un mois, environ la moitié de la baisse de VGK (−4,4 %) vient de l'EUR/USD (−0,03, à 1,07), puisque l'Euro Stoxx 50 ne perd que 103 points. C'est une observation, non pariable sur une seule série. À revoir si l'euro se reprend.
+
 #### Erreurs passées et leçons
 
 _(date, erreur, leçon)_
 
+- 17/12/2026 : je n'ai trouvé ni la décision de la BCE du jour ni de tarification OIS, et la plupart des résultats de recherche dataient de plus de 72 h ou de décembre 2025. Leçon : vérifier la date de chaque article avant de le citer, et lancer la recherche sur la BCE après la conférence de presse (14 h 45, heure de Francfort).
+- 17/12/2026 : la sous-pondération de VGK par le modèle repose à 85 % sur value, famille dont l'IC est négatif sur actions (−0,022). Leçon : ne jamais citer cette sous-pondération comme un appui.
+
 #### Sources fiables et pièges
+
+- Devdiscourse (reprise de Reuters) : gratuit et daté à la minute en heure indienne (IST), à convertir en UTC.
+- Newsquawk : titres gratuits datés en UTC.
+- Piège : les recherches sur « ECB December » mélangent 2025 et 2026. Il faut vérifier l'année sur la page elle-même, pas dans le titre du résultat.
+- Piège : VGK est coté en dollars. Avant de lire un mouvement de VGK, le comparer à l'Euro Stoxx 50 et à l'EUR/USD (`docs/research/desk/europe-analyst.md`).
+- Preuve mince : le panier « Activité, zone euro » des surprises du bulletin ne compte que des publications de chômage (3 au 17/12/2026).
 
 ### `japan-asia-analyst`
 
@@ -196,18 +208,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | +0,6 % | +0,4 % | -7,4 % |
+| Immobilier | 3 | +0,8 % | +0,8 % | -7,2 % |
 | Crédit | 16 | -0,0 % | +0,4 % | -0,6 % |
 | Obligations d'État | 12 | -0,3 % | +0,3 % | -0,6 % |
-| Stratégies alternatives | 15 | -0,7 % | -0,8 % | -2,1 % |
-| Actions US | 13 | +0,4 % | -1,7 % | +7,7 % |
-| Actions émergentes | 22 | +0,6 % | -1,9 % | -3,6 % |
-| Thématiques | 9 | +0,8 % | -1,9 % | -13,9 % |
-| Secteurs US | 17 | -1,2 % | -2,4 % | +7,9 % |
+| Stratégies alternatives | 15 | -0,7 % | -0,5 % | -2,1 % |
+| Thématiques | 9 | +0,8 % | -1,1 % | -13,6 % |
+| Actions émergentes | 22 | +0,7 % | -1,5 % | -3,3 % |
+| Actions US | 13 | +0,5 % | -1,6 % | +7,8 % |
+| Secteurs US | 17 | -1,0 % | -2,0 % | +8,0 % |
 | Devises | 9 | -0,2 % | -2,5 % | -3,4 % |
-| Matières premières | 18 | -0,6 % | -4,0 % | -5,1 % |
-| Actions monde | 18 | -1,2 % | -4,4 % | +3,0 % |
-| Crypto | 3 | -2,3 % | -27,6 % | -48,9 % |
+| Matières premières | 18 | -0,4 % | -3,5 % | -4,6 % |
+| Actions monde | 18 | -1,1 % | -4,3 % | +3,2 % |
+| Crypto | 3 | -2,4 % | -27,7 % | -49,0 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 
