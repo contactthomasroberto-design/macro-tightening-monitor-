@@ -15,10 +15,10 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 38 % | valeur |
 | BNO | 4,1 % | 0,0 % | +4,1 pts | trend 58 %, macro 27 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 63 %, value 37 % | — |
-| MU | 2,6 % | 0,0 % | +2,6 pts | trend 50 %, micro 25 % | — |
+| MU | 2,6 % | 0,0 % | +2,6 pts | trend 51 %, micro 25 % | — |
 | NVDA | -2,4 % | 0,0 % | -2,4 pts | trend 71 %, micro 24 % | — |
 | SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 59 %, micro 15 % | — |
-| HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 69 %, micro 15 % | — |
+| HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 70 %, micro 15 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -43,8 +43,8 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 - +0,88 · Bloomberg (via Google News) · Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand - Bloomberg (Copper and metals) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGxBYWVMMXZDX3FGOFRheDFJRnZaZEdRRDZZTGNJb1hlRFlzTzdDZDhpdm5EUE1VTEVONzViaWJraThYLXRuVzQ3M1diMHY0eWJ3ZGVSdlZpcmRBS0lianF6aXpnX2hzS2RSb3hzMjAtVDB1M3FpUllKSVRsS3pUVlFaQnY1VGNrWmRBZi15QVNEeTZBZEJpYUYtRHp2cVVwUFVnZTNzZkRMdlVFLU4wS3lDdw?oc=5
 - -0,88 · CNBC · $200 million worth of Nvidia chips found in stolen tractor-trailers in California (NVIDIA, Semiconductors) — https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html
 - -0,91 · Japan and Asia markets (Google News) · Asian Stocks Slide as Nvidia Crisis Deepens; Eyes on Historic Xi-Trump-Putin Summit - Vocal (NVIDIA) — https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWRMTnQ4S0N6ckdZcGJwZllLTXo2aDhWcl9XYVgzQ1YtY2NqSUVMbTN2MG82cDJqb0V2UmM2QWRqb2hyZm5qek01eENneGJReG1WM21ERkdoNXptUHM4Y2ZhSHJta0xERUxKa18ya1VzZ1lkX01uaXZlYzI5R2VsZno0LWlPcEE5ZnYtOU51OWZMTkJ6Rkt1WFNfRy0wQnlsdXJyOUR4VVRjWVhkZHVF?oc=5
+- -0,87 · Memory chips (Google News) · [Exclusive] SK Hynix CEO Rebuts Memory Downturn Fears as DRAM, NAND Spot Prices Fall - bloomingbit (SK Hynix, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DWTFFWGlGVWxGVHF6NEVzRTUzZFZUQWRzWE9xaHk5eVZEQjhCcGtxZWhkSEFUeGsyOHNJakp6SEhVT3dtWllsMnY2MEZIandRVjM4Yw?oc=5
 - +0,93 · Memory chips (Google News) · Micron (MU) Stock Trending Higher Overnight Ahead of Q1 Earnings - TradingView (Micron) — https://news.google.com/rss/articles/CBMivgFBVV95cUxPYi02RXZvTENHVnFFZ0VpWVhBcGdXbjVOWWdLUjhhWUFCa1RWa2pyc0FHTlkzc1ZHeGZ6a0RLaVZaQWxmdlJtbTAyMVlJUERpM0tNQVJjYUxxQkhVX3lXTUNKWHMwS2JHX0k4NjVVU1EzWVJyY1R0eXBxUWlaRC1LOEZwZ0c4SEw1eU01QkE1Q0FMMUNaeXpGQWN6aXNfcHc3WFZKVTJDYmVmMUNFREpURjkyUEdQOHBjNnpRVUZ3?oc=5
-- +0,87 · Memory chips (Google News) · Micron Enters Into A $8.5B Deal With Apple To Build Memory Solutions - Electronics For You BUSINESS (Micron) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNUzhZdW9BcXhtV0hieVV3UlVuS3F4c0RSN205bTNjSUlQNjJ6YzZkeUdRcjk1VjJVa1VLZjQ4YWJFQ0xRQ2JraGhjWVI2RmNyS0VVYWtXbG0zckpJYXpJd2NVQ3VoM0d3Qmd0YUs1azlGdXhOTWJsbzdRSmFKYmxMQlh5Ni1GbG1RY08tTmpWSHRiWF8xb2RnRUVwRGluZWgwMzViRjJxVVJEYTVhQnQ3dnlnazBDNmM?oc=5
 
 ## Paris en cours du desk
 
@@ -162,11 +162,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,26 | 17/12 | -0,3 % | +0,6 % | +2,7 % |
+| Dollar (DXY) | 106,28 | 17/12 | -0,3 % | +0,6 % | +2,7 % |
 | EUR/USD | 1,07 | 17/12 | -0,5 % | -1,7 % | -2,6 % |
-| USD/JPY | 161,96 | 17/12 | +0,1 % | +0,5 % | +1,5 % |
-| Brent | 85,91 | 17/12 | -0,3 % | -4,7 % | -7,8 % |
-| Or | 3702,30 | 17/12 | +1,7 % | -1,2 % | -4,2 % |
+| USD/JPY | 161,93 | 17/12 | +0,1 % | +0,5 % | +1,5 % |
+| Brent | 85,85 | 17/12 | -0,4 % | -4,8 % | -7,8 % |
+| Or | 3705,10 | 17/12 | +1,8 % | -1,1 % | -4,1 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

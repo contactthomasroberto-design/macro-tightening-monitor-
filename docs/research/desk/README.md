@@ -1,4 +1,4 @@
-# Desk GitHub — 17/12/2026 09:43 UTC
+# Desk GitHub — 17/12/2026 10:37 UTC
 
 Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des familles de signaux sur tout l'univers, scans de tous les marchés suivis. Le comité du soir les débat.
 
@@ -8,14 +8,14 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `us-economist` | [Activité, emploi et inflation US (calcul GitHub)](us-economist.md) | Nowcast du PIB (2026Q4) : 2.7 % annualisé (68 % : 0.7 à 4.6). |
 | `central-bank-watcher` | [Banques centrales : prix de marché vs taux (calcul GitHub)](central-bank-watcher.md) | Fed funds effectif : 4.14 %. |
 | `quant-researcher` | [Robustesse du modèle et tests pré-enregistrés (calcul GitHub)](quant-researcher.md) | Deflated Sharpe 0.03 sur 10 configurations (< 0,95 : pas de preuve d'alpha au-delà de la chance). |
-| `signals-researcher` | [Contribution et cohérence des familles de signaux (calcul GitHub)](signals-researcher.md) | Poids de chaque famille dans les rendements attendus (somme des /contributions/, pt/an) : trend 33.8, macro 8.9, value 6.2, regime 5.9, carry 2.3, micro 0.9, committee 0.4, house 0.0, news 0.0. |
+| `signals-researcher` | [Contribution et cohérence des familles de signaux (calcul GitHub)](signals-researcher.md) | Poids de chaque famille dans les rendements attendus (somme des /contributions/, pt/an) : trend 33.6, macro 8.8, value 6.2, regime 5.8, carry 2.3, micro 0.9, committee 0.4, house 0.0, news 0.0. |
 | `portfolio-construction-quant` | [Construction : contraintes, brut, rotation (calcul GitHub)](portfolio-construction-quant.md) | Statut de l'optimiseur : optimal. Brut +111 % (plafond +160 %), actions nettes +53 %, 24 lignes, 2 shorts. |
 | `risk-manager` | [Risque du livre (calcul GitHub)](risk-manager.md) | Volatilité ex ante +8,0 % (60/40 +9,0 %), tracking error +4,7 %. |
-| `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-13,8 %) ; 0 hors limite. |
+| `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-13,7 %) ; 0 hors limite. |
 | `execution-trading-analyst` | [Ordres et coûts (calcul GitHub)](execution-trading-analyst.md) | 60 ordres papier, rotation +6,3 % ; coût estimé 0.00 % de la VL (0 pb). |
 | `data-quality-engineer` | [Fraîcheur et anomalies des données (calcul GitHub)](data-quality-engineer.md) | Dernière date de prix : 17/12/2026 ; instruments en retard de plus de 3 jours : aucun. |
-| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 4005 titres notés (FinBERT) sur 3 jours. |
-| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 3469 publications relevées sur 3 jours, 49 institutions. |
+| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 4091 titres notés (FinBERT) sur 3 jours. |
+| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 3503 publications relevées sur 3 jours, 49 institutions. |
 | `us-equity-analyst` | [Actions US : indices, styles, secteurs (calcul GitHub)](us-equity-analyst.md) | Préféré : US energy sector (+2.6 pt/an) ; le moins attractif : US aerospace and defence (+0.2 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `europe-analyst` | [Europe : actions, euro, franc, obligations (calcul GitHub)](europe-analyst.md) | Préféré : European equities (+0.3 pt/an) ; le moins attractif : Swiss franc (-0.5 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `japan-asia-analyst` | [Japon et Asie développée (calcul GitHub)](japan-asia-analyst.md) | Préféré : Korean equities (+2.4 pt/an) ; le moins attractif : Japanese yen (-0.3 pt/an). |
@@ -30,9 +30,9 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `high-yield-credit-analyst` | [Haut rendement (calcul GitHub)](high-yield-credit-analyst.md) | Préféré : US high yield (+0.2 pt/an) ; le moins attractif : US investment-grade credit (-0.0 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `em-debt-analyst` | [Dette émergente (calcul GitHub)](em-debt-analyst.md) | Préféré : EM sovereign debt (USD) (+0.0 pt/an) ; le moins attractif : EM local-currency debt (-0.2 pt/an). |
 | `fx-strategist` | [Changes (calcul GitHub)](fx-strategist.md) | Préféré : US dollar index (long) (+0.3 pt/an) ; le moins attractif : Swiss franc (-0.5 pt/an). |
-| `cta-trend-strategist` | [Global trend et managed futures (calcul GitHub)](cta-trend-strategist.md) | Préféré : Managed futures (Simplify, CTA) (+0.7 pt/an) ; le moins attractif : Managed futures (WisdomTree, WTMF) (+0.5 pt/an). |
+| `cta-trend-strategist` | [Global trend et managed futures (calcul GitHub)](cta-trend-strategist.md) | Préféré : Managed futures (Simplify, CTA) (+0.7 pt/an) ; le moins attractif : Global trend (in-house CTA) (+0.3 pt/an). |
 | `volatility-tail-strategist` | [Volatilité, couverture et protection en baisse (calcul GitHub)](volatility-tail-strategist.md) | Préféré : Downturn protection (in-house crisis offset) (-0.2 pt/an) ; le moins attractif : Long volatility (mid-term VIX futures, VIXM) (-1.2 pt/an). 1 désaccord(s) avec les vues publiées. |
-| `multi-strategy-analyst` | [Stratégies de hedge funds (multi-stratégie, arbitrage, risk parity) (calcul GitHub)](multi-strategy-analyst.md) | Préféré : Global trend (in-house CTA) (+0.5 pt/an) ; le moins attractif : Anti-beta market neutral (BTAL) (-0.6 pt/an). |
+| `multi-strategy-analyst` | [Stratégies de hedge funds (multi-stratégie, arbitrage, risk parity) (calcul GitHub)](multi-strategy-analyst.md) | Préféré : Hedge-fund multi-strategy replication (QAI) (+0.4 pt/an) ; le moins attractif : Anti-beta market neutral (BTAL) (-0.6 pt/an). |
 | `macro-strategist` | [Tour d'horizon cross-asset : tous les marchés suivis (calcul GitHub)](macro-strategist-2.md) | 23 marchés ; 3 mouvement(s) d'un mois au-delà de 2 écarts-types. |
 | `chief-investment-officer` | [Synthèse du desk GitHub (calcul GitHub)](chief-investment-officer.md) | 40 point(s) à arbitrer au comité de ce soir. |
 

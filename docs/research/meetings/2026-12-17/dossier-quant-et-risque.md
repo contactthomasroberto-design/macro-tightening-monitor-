@@ -12,7 +12,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | SPY | 20,8 % | 38,4 % | -17,6 pts | value 45 %, trend 26 % | — |
-| AGG | 29,0 % | 40,0 % | -11,0 pts | macro 82 %, value 12 % | tendance |
+| AGG | 29,0 % | 40,0 % | -11,0 pts | macro 83 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
 | SHY | 5,6 % | 0,0 % | +5,6 pts | trend 81 % | — |
@@ -51,12 +51,12 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 - +0,90 · Reuters (via Google News) · Samsung to increase chips investment in Texas to $133 billion - Reuters (Samsung, Semiconductors) — https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5
 - +0,89 · CNBC · Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan (TSMC) — https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html
+- -0,88 · Bloomberg (via Google News) · Treasuries Extend Slide as Stock Rebound Saps Haven Demand - Bloomberg.com (Rates) — https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXhKWS1GaEltZDBKa3lRS1dSc0xOeEVjVm5pVXRwNll5dXdVbms1Z0dpMjRPWlBDTXBLWDU5bTR6dExGTFB3ZXp4NGVzdzZYblFRR0oxZnVmbkpmOWdyOW1hbHl0YTE4S0d5X1RIVHBJWEdCUTJqcXdZdnhSaGpOSW9NaVRpVWNsNVZ2SWdvOHctVGlCNXJ5VnVIXy0tb2J6bXZrbzRCZw?oc=5
 - +0,94 · Memory chips (Google News) · InnovestX Sees Micron Gaining More from $8.5 Billion Apple Deal as Bargaining Power Strengthens - kaohoon international (Micron) — https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wTlQ4VnE3SU12VGRoX3ZhZDBDZjYtcFJCVnhFeVVSeHh1Z25rbDdfeXA4UnZKU3gyRWhncENrTS13WFdOTlpRbXRpRDNwa29FZ0FUNmp5UmxXUjZGUWZySQ?oc=5
 - +0,88 · Bloomberg (via Google News) · Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand - Bloomberg (Copper and metals) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGxBYWVMMXZDX3FGOFRheDFJRnZaZEdRRDZZTGNJb1hlRFlzTzdDZDhpdm5EUE1VTEVONzViaWJraThYLXRuVzQ3M1diMHY0eWJ3ZGVSdlZpcmRBS0lianF6aXpnX2hzS2RSb3hzMjAtVDB1M3FpUllKSVRsS3pUVlFaQnY1VGNrWmRBZi15QVNEeTZBZEJpYUYtRHp2cVVwUFVnZTNzZkRMdlVFLU4wS3lDdw?oc=5
 - -0,88 · CNBC · $200 million worth of Nvidia chips found in stolen tractor-trailers in California (NVIDIA, Semiconductors) — https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html
 - -0,91 · Japan and Asia markets (Google News) · Asian Stocks Slide as Nvidia Crisis Deepens; Eyes on Historic Xi-Trump-Putin Summit - Vocal (NVIDIA) — https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWRMTnQ4S0N6ckdZcGJwZllLTXo2aDhWcl9XYVgzQ1YtY2NqSUVMbTN2MG82cDJqb0V2UmM2QWRqb2hyZm5qek01eENneGJReG1WM21ERkdoNXptUHM4Y2ZhSHJta0xERUxKa18ya1VzZ1lkX01uaXZlYzI5R2VsZno0LWlPcEE5ZnYtOU51OWZMTkJ6Rkt1WFNfRy0wQnlsdXJyOUR4VVRjWVhkZHVF?oc=5
-- +0,93 · Memory chips (Google News) · Micron (MU) Stock Trending Higher Overnight Ahead of Q1 Earnings - TradingView (Micron) — https://news.google.com/rss/articles/CBMivgFBVV95cUxPYi02RXZvTENHVnFFZ0VpWVhBcGdXbjVOWWdLUjhhWUFCa1RWa2pyc0FHTlkzc1ZHeGZ6a0RLaVZaQWxmdlJtbTAyMVlJUERpM0tNQVJjYUxxQkhVX3lXTUNKWHMwS2JHX0k4NjVVU1EzWVJyY1R0eXBxUWlaRC1LOEZwZ0c4SEw1eU01QkE1Q0FMMUNaeXpGQWN6aXNfcHc3WFZKVTJDYmVmMUNFREpURjkyUEdQOHBjNnpRVUZ3?oc=5
-- +0,87 · Memory chips (Google News) · Micron Enters Into A $8.5B Deal With Apple To Build Memory Solutions - Electronics For You BUSINESS (Micron) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNUzhZdW9BcXhtV0hieVV3UlVuS3F4c0RSN205bTNjSUlQNjJ6YzZkeUdRcjk1VjJVa1VLZjQ4YWJFQ0xRQ2JraGhjWVI2RmNyS0VVYWtXbG0zckpJYXpJd2NVQ3VoM0d3Qmd0YUs1azlGdXhOTWJsbzdRSmFKYmxMQlh5Ni1GbG1RY08tTmpWSHRiWF8xb2RnRUVwRGluZWgwMzViRjJxVVJEYTVhQnQ3dnlnazBDNmM?oc=5
+- -0,87 · Memory chips (Google News) · [Exclusive] SK Hynix CEO Rebuts Memory Downturn Fears as DRAM, NAND Spot Prices Fall - bloomingbit (SK Hynix, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DWTFFWGlGVWxGVHF6NEVzRTUzZFZUQWRzWE9xaHk5eVZEQjhCcGtxZWhkSEFUeGsyOHNJakp6SEhVT3dtWllsMnY2MEZIandRVjM4Yw?oc=5
 
 ## Paris en cours du desk
 
@@ -171,7 +171,7 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 15/12 | +2 pb | +8 pb | +13 pb |
 | Spread haut rendement (OAS) | 3,91 | 15/12 | +6 pb | +31 pb | +57 pb |
-| VIX | 22,24 | 17/12 | -1,53 pt | -3,99 pt | -2,32 pt |
+| VIX | 21,88 | 17/12 | -1,89 pt | -4,35 pt | -2,68 pt |
 | VIX 3 mois | 25,83 | 15/12 | +0,77 pt | +3,01 pt | +5,21 pt |
 | MOVE (volatilité des taux) | 86,56 | 16/12 | -6,04 pt | -2,18 pt | -14,72 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
@@ -198,7 +198,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 22,24 | 17/12/2026 | 73 | +0,3 | 9,14 / 82,69 | 2006 |
+| VIX | 21,88 | 17/12/2026 | 72 | +0,2 | 9,14 / 82,69 | 2006 |
 | MOVE | 86,56 | 16/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |

@@ -32,7 +32,7 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 15/12 | +2 pb | +8 pb | +13 pb |
 | Spread haut rendement (OAS) | 3,91 | 15/12 | +6 pb | +31 pb | +57 pb |
-| VIX | 22,24 | 17/12 | -1,53 pt | -3,99 pt | -2,32 pt |
+| VIX | 21,88 | 17/12 | -1,89 pt | -4,35 pt | -2,68 pt |
 | VIX 3 mois | 25,83 | 15/12 | +0,77 pt | +3,01 pt | +5,21 pt |
 | MOVE (volatilité des taux) | 86,56 | 16/12 | -6,04 pt | -2,18 pt | -14,72 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,26 | 17/12 | -0,3 % | +0,6 % | +2,7 % |
+| Dollar (DXY) | 106,28 | 17/12 | -0,3 % | +0,6 % | +2,7 % |
 | EUR/USD | 1,07 | 17/12 | -0,5 % | -1,7 % | -2,6 % |
-| USD/JPY | 161,96 | 17/12 | +0,1 % | +0,5 % | +1,5 % |
-| Brent | 85,91 | 17/12 | -0,3 % | -4,7 % | -7,8 % |
-| Or | 3702,30 | 17/12 | +1,7 % | -1,2 % | -4,2 % |
+| USD/JPY | 161,93 | 17/12 | +0,1 % | +0,5 % | +1,5 % |
+| Brent | 85,85 | 17/12 | -0,4 % | -4,8 % | -7,8 % |
+| Or | 3705,10 | 17/12 | +1,8 % | -1,1 % | -4,1 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -69,7 +69,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 22,24 | 17/12/2026 | 73 | +0,3 | 9,14 / 82,69 | 2006 |
+| VIX | 21,88 | 17/12/2026 | 72 | +0,2 | 9,14 / 82,69 | 2006 |
 | MOVE | 86,56 | 16/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
@@ -106,7 +106,7 @@ Chaque publication mensuelle est comparée à la moyenne de ses 6 variations pr�
 | Activité, États-Unis | **-0,20** | -0,08 | -0,04 | 28 |
 | Inflation, États-Unis | **+0,16** | +0,62 | -0,55 | 36 |
 | Activité, zone euro | **-0,16** | -0,48 | -0,04 | 3 |
-| Inflation, zone euro | **-0,46** | +0,28 | -0,32 | 18 |
+| Inflation, zone euro | **-0,50** | +0,28 | -0,32 | 18 |
 
 Dernières publications qui font l'indice (variation publiée, tendance, surprise en écarts-types) :
 
@@ -127,12 +127,12 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 10/2026 | +0,00 | +0,02 | +0,2 |
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 09/2026 | +0,10 | +0,00 | -1,0 |
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 08/2026 | +0,00 | +0,02 | +0,2 |
-| Inflation, zone euro | HICP non-energy industrial goods | 11/2026 | -0,14 | +0,14 | -0,4 |
-| Inflation, zone euro | HICP overall index | 11/2026 | -0,62 | +0,28 | -2,0 |
+| Inflation, zone euro | HICP non-energy industrial goods | 11/2026 | -0,17 | +0,14 | -0,4 |
+| Inflation, zone euro | HICP overall index | 11/2026 | -0,65 | +0,28 | -2,0 |
 | Inflation, zone euro | HICP excl. energy | 11/2026 | -0,71 | +0,21 | -1,5 |
-| Inflation, zone euro | HICP energy | 11/2026 | -1,47 | +1,35 | -1,7 |
-| Inflation, zone euro | HICP food incl. alcohol and tobacco | 11/2026 | +0,23 | -0,01 | +0,6 |
-| Inflation, zone euro | HICP services | 11/2026 | -1,02 | +0,26 | -1,5 |
+| Inflation, zone euro | HICP energy | 11/2026 | -1,58 | +1,34 | -1,7 |
+| Inflation, zone euro | HICP food incl. alcohol and tobacco | 11/2026 | +0,14 | -0,01 | +0,4 |
+| Inflation, zone euro | HICP services | 11/2026 | -1,01 | +0,26 | -1,5 |
 
 ## 5 ter. Autres banques centrales
 

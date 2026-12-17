@@ -1,6 +1,6 @@
 # Taux et crédit (calcul GitHub)
 
-*`rates-credit-analyst` — 17/12/2026 09:43 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`rates-credit-analyst` — 17/12/2026 10:37 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US high yield (+0.2 pt/an) ; le moins attractif : International government bonds (unhedged) (-0.4 pt/an). 2 désaccord(s) avec les vues publiées.
 
@@ -49,6 +49,6 @@
 | SHY | US Treasuries 1-3y | +0.6% | +1.2% | +1.8% | +0.0% | +1.8% | +0.0 | positive | +83.3% | +1.0 | 1 | +5.6% | +5.6% | +1% | +0.77 | +100% | +0.00 | +0.00 | -0.36 |
 | LQD | US investment-grade credit | +1.3% | +0.2% | -1.7% | -3.5% | +6.2% | -0.0 | positive | +60.0% | -0.2 | 2 | +0.0% | +0.0% | -3% | +0.52 | +76% | +0.13 | +0.32 | -0.34 |
 | AGG | US aggregate bonds | +1.5% | +1.3% | +0.1% | -1.8% | +5.0% | -0.0 | positive | +50.0% | +0.0 | 3 | +29.0% | -11.0% | -1% | +0.85 | +87% | +0.05 | +0.15 | -0.34 |
-| IEF | US Treasuries 7-10y | +2.1% | +2.1% | -1.1% | -3.2% | +6.5% | -0.1 | positive | +66.7% | +0.1 | 4 | +0.0% | +0.0% | -3% | +1.11 | +77% | +0.01 | +0.03 | -0.32 |
+| IEF | US Treasuries 7-10y | +2.1% | +2.1% | -1.1% | -3.1% | +6.5% | -0.1 | positive | +66.7% | +0.1 | 4 | +0.0% | +0.0% | -3% | +1.11 | +77% | +0.01 | +0.03 | -0.32 |
 | TLT | US Treasuries 20y+ | +3.3% | +1.7% | -2.7% | -6.6% | +11.6% | -0.2 | negative | +60.0% | -0.5 | 1 | +0.0% | +0.0% | -5% | +0.98 | +25% | +0.07 | +0.09 | -0.29 |
 | BWX | International government bonds (unhedged) | -0.7% | -2.3% | -5.6% | -7.8% | +6.7% | -0.4 | negative | +75.0% | +0.5 | 1 | +0.0% | +0.0% | -5% | -0.36 | +27% | +0.05 | +0.10 | -0.04 |

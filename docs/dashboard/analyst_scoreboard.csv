@@ -1,17 +1,17 @@
 agent,resolved,open,Brier_x,skill,mean probability,hit rate,on_side_now,resolved_vs_naive,Brier_y,Brier naive,skill vs naive,mean abs edge
 central-bank-watcher,0,2,,,,,0.5,0.0,,,,0.6756613460975611
-chief-investment-officer,0,5,,,,,0.6,0.0,,,,0.12639525830252957
+chief-investment-officer,0,5,,,,,0.6,0.0,,,,0.12647545076443814
 cta-trend-strategist,0,1,,,,,0.0,0.0,,,,0.08689655172413796
 emerging-markets-analyst,0,1,,,,,0.0,0.0,,,,0.061408850994721875
 europe-analyst,0,1,,,,,0.0,0.0,,,,0.1386984904120767
-financials-analyst,0,3,,,,,0.3333333333333333,0.0,,,,0.06357305477434044
+financials-analyst,0,3,,,,,0.3333333333333333,0.0,,,,0.06343913218159904
 fx-strategist,0,2,,,,,1.0,0.0,,,,0.0679234785023719
 macro-strategist,0,3,,,,,0.3333333333333333,0.0,,,,0.15262587577751266
 metals-analyst,0,2,,,,,1.0,0.0,,,,0.11920609462710502
 multi-strategy-analyst,0,1,,,,,0.0,0.0,,,,0.006255012028869356
 oil-gas-analyst,0,1,,,,,0.0,0.0,,,,0.13812423873325214
 quant-researcher,0,1,,,,,0.0,0.0,,,,0.12484451718494272
-rates-credit-analyst,0,3,,,,,0.6666666666666666,0.0,,,,0.1645423564803111
+rates-credit-analyst,0,3,,,,,0.6666666666666666,0.0,,,,0.16467601058349204
 risk-manager,0,4,,,,,0.0,0.0,,,,0.15116890693606314
 semis-tech-analyst,0,1,,,,,0.0,0.0,,,,0.10257648953301124
 stress-testing-analyst,0,1,,,,,0.0,0.0,,,,0.15839966485127774

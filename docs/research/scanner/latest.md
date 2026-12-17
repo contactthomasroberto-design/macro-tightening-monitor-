@@ -69,15 +69,15 @@ Sharpe du livre seul sur la période : 1.21. Sans coûts, période choisie aprè
 
 | Code | Classe | Statut | Δ Sharpe | Δ perte max | Corrélation au livre |
 |---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | +0.272 | +2,81 % | -0,80 |
-| USO | Matières premières | hors univers | +0.131 | +0,03 % | -0,02 |
-| VIXM | Stratégies alternatives | univers | +0.109 | +1,38 % | -0,73 |
-| GSG | Matières premières | hors univers | +0.066 | -0,03 % | +0,09 |
-| MLPX | Stratégies alternatives | hors univers | +0.064 | +0,12 % | +0,33 |
+| VIXY | Stratégies alternatives | hors univers | +0.271 | +2,88 % | -0,80 |
+| USO | Matières premières | hors univers | +0.130 | +0,14 % | -0,02 |
+| VIXM | Stratégies alternatives | univers | +0.109 | +1,39 % | -0,73 |
+| GSG | Matières premières | hors univers | +0.065 | -0,02 % | +0,09 |
+| MLPX | Stratégies alternatives | hors univers | +0.064 | +0,23 % | +0,33 |
 | IAU | Matières premières | hors univers | +0.057 | -0,33 % | +0,35 |
 | GLD | Matières premières | univers | +0.056 | -0,33 % | +0,35 |
-| EWP | Actions monde | hors univers | +0.052 | +0,24 % | +0,58 |
-| GDX | Thématiques | hors univers | +0.051 | -0,65 % | +0,46 |
-| EPU | Actions émergentes | hors univers | +0.051 | -0,63 % | +0,62 |
+| EWP | Actions monde | hors univers | +0.052 | +0,25 % | +0,57 |
+| GDX | Thématiques | hors univers | +0.051 | -0,65 % | +0,45 |
+| EPU | Actions émergentes | hors univers | +0.051 | -0,62 % | +0,62 |
 
 Source des prix : Yahoo Finance (API chart, usage personnel), clôtures ajustées, 3 ans. Portefeuille modèle sur papier, aucune recommandation.

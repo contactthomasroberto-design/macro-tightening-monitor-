@@ -12,10 +12,10 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | SPY | 20,8 % | 38,4 % | -17,6 pts | value 45 %, trend 26 % | — |
-| VGK | 6,8 % | 9,0 % | -2,2 pts | value 88 % | tendance, macro |
+| VGK | 6,8 % | 9,0 % | -2,2 pts | value 87 % | tendance, macro |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
-| EWJ | 2,2 % | 3,3 % | -1,1 pts | regime 90 %, micro 10 % | macro, portage |
-| EEM | 3,5 % | 4,0 % | -0,5 pts | trend 68 %, micro 26 % | valeur |
+| EWJ | 2,3 % | 3,3 % | -1,0 pts | regime 85 % | macro, portage |
+| EEM | 3,5 % | 4,0 % | -0,5 pts | trend 69 %, micro 26 % | valeur |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -38,14 +38,14 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,88 · CNBC · Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites (China) — https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html
 - +0,91 · Memory chips (Google News) · Micron Technology Shares Edge Higher Overnight - Apple (NASDAQ:AAPL), Broadcom (NASDAQ:AVGO) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPMU9lcHktVzJSTDA3ZTVkUjdhbDdQY1FQOGpjbEtHUTRFMlBKYm9aNEROM3BMX1hUS2djcGdmcVpmT3RYZUVJek1MNjM4MGV5MzhGNmJxUFpfckJTYmUyelk4MTc2TXF6MHZpOExmaXBFa1c2NHBpLU9hSUx0TDdmeHlBRkp5Mjd4angyTTF6VWtmWVNNUTdveDBnS0RPQTMxSWJiNGhNTmRxNktrU2xyTg?oc=5
+- -0,91 · Reuters (via Google News) · China's welfare crackdown risks squeezing the consumers it needs - Reuters (China) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0pKby12MDJfN3V4SlZ6dHFXS1FoSmxna1d3c2tFN0FCRC1ZV1FLUEpZbF9fdzFwZzBKeWRrVHpRSlY0MS00RmxuQ2JXbnBzQzdKb25jTEx1aUw4RzZQN0ZsRDIyQndkLXdBd3k3T2o2dUR2T01MRzRaMlA0ekg1RFJOM3dVWWVIMlQzcVZwUDVSOE5LMmdESG03c296SlR3M3VJRnktM2gyNlVUcDd5WDBWXzY?oc=5
 - -0,91 · US stocks (Google News) · Nvidia Stock Has Dropped 48%. Is it Time to Buy? - Nasdaq (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMie0FVX3lxTE1WY0NPcE1Ca2hLRUJNT3JjV2FXY2xoWUJvNHJZaGw0LW5udnZsdWJQcndGeUl3cy0xaHlkYTV6aE11MnI0SXBQUWJVRDRBdm10bFpoUFNjZlQ2LWZNN1U4akxkTnRlaVBOdnVPcUpKd3k1MGIyaXhlMmNKaw?oc=5
+- +0,78 · Memory chips (Google News) · European Shares Edge Higher As Tech Shares Rally Ahead Of Micron Earnings - Nasdaq (Micron, Europe, US stocks) — https://news.google.com/rss/articles/CBMioAFBVV95cUxOamxfaUVYMEhuUFRzUDhoZEo5MjlHSDNvTmVjaWNEeHgtbVFnaXNENTJpV3p6UlVGRE5Hc2xaN1g0Y3BnS1c3QWdqWU5vU0s2aS0wQ0o3ZjFLMjh1X1VkLWoxZElzZnJqalhpWGlpdlQ5QWhZWE1nMXpqR01ybmhxSVhJU3pyd0V2MzdXWHBzSjVMa2lGMEtGaXd2X2pTRGdw?oc=5
 - -0,56 · CNBC · U.S. and South Korean officials reject claims Washington wanted a piece of Samsung (Samsung, Korea and Taiwan) — https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html
 - +0,78 · Bloomberg (via Google News) · Chinese Bonds Set to Smash More Records in 2027 With Easing Eyed - Bloomberg (China) — https://news.google.com/rss/articles/CBMitgFBVV95cUxQZHk2S3ZhUHk1NWJtNUUxMnpoZUxoS3BnTktsLVo1RXVQNnplWVZkLU9SZ25lZmtiNFdhVzIxWVpWVi1sV0QwZXAtYVNva0g5Zk1CblVKbXhjY205c2xwNllfZWg2dXhvX19nMU01WC1KdDRHaTV0YzJKZXV2TWJIa3FQQlY5a1diaE9wZ0tveTBGS3BGTkRZeW9zZFI3YURsd25GWFpTbVhDRlFGYWNuTFl1bFYzUQ?oc=5
 - +0,87 · Japan and Asia markets (Google News) · Apple-Micron Spark Rebound... KOSPI Rises 2% - 아시아경제 (Micron, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiekFVX3lxTFBGVE53TXNNQjQ3ZHUzSDN6eVhobDlPdl9jVlpZRHMxeGhSS3VzemRFZzN3Y1FjWWJmT3lRREVoNGhLN3RWU1BUemxuU0RpeDk0LTM0QktzVFIyM0JWbXJ0Um16cld1N0xDalIyODVmYzRlWW1JLVVsZzJ3?oc=5
-- +0,90 · China (Google News) · Chip Stocks Surge on Hopes for US-China Semiconductor Cooperation; SK Hynix ADR Jumps 9.27% - bloomingbit (SK Hynix, Semiconductors, China) — https://news.google.com/rss/articles/CBMiVEFVX3lxTE16bXVzUThnUTd2VXVEY1JIZFRvWXE5ZjdzbHpVLUxsVUY4U01xZzVTT0hwMUdjM0o5a3pyUXd3X2J0aUVMWUtNdDdMZnZnMlR1cDN6Uw?oc=5
-- +0,84 · Japan and Asia markets (Google News) · U.S. Semiconductor Tailwinds Lift KOSPI Back Above 5,100... Samsung Electronics Up 2%, SK hynix Up 4% [Financial News Morning Market Update] - 파이낸셜뉴스 (SK Hynix, Samsung, Semiconductors, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIOG4xZ3lNYXFfTDN4MFdPR2pnRkNObGE2UWFmMF9BbnNtb3BydTFueThvS004RGdpdzJ1eDZ4V2Ffc1hmakRvOWZJOFZsUVpSVlc4ZkFIemw?oc=5
-- +0,86 · Memory chips (Google News) · Apple-Micron $8.5 Billion Deal Lifts Semiconductor Stocks, Nasdaq Rises 1.5% - 조선일보 (Micron, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMijgFBVV95cUxOaWE5bnN3S0dXeTQxdC05V1VFUkZ6NW1KOGIxN096U2hyTnQwYmtqak1sTHdrQ1pUdkdkS3lFbXRfc2pzZ1k5d3RmY2hrYjBGQjMwNk1lSFhaa2NzNHVyOVlySVE1dUFSUzVzRzZOeXJvZm1EbGZaZXdLNlNZcnhnRUp2LU53US11ckFyMWNB?oc=5
 
 ## Paris en cours du desk
 
@@ -147,7 +147,7 @@ Chaque publication mensuelle est comparée à la moyenne de ses 6 variations pr�
 | Activité, États-Unis | **-0,20** | -0,08 | -0,04 | 28 |
 | Inflation, États-Unis | **+0,16** | +0,62 | -0,55 | 36 |
 | Activité, zone euro | **-0,16** | -0,48 | -0,04 | 3 |
-| Inflation, zone euro | **-0,46** | +0,28 | -0,32 | 18 |
+| Inflation, zone euro | **-0,50** | +0,28 | -0,32 | 18 |
 
 Dernières publications qui font l'indice (variation publiée, tendance, surprise en écarts-types) :
 
@@ -168,12 +168,12 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 10/2026 | +0,00 | +0,02 | +0,2 |
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 09/2026 | +0,10 | +0,00 | -1,0 |
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 08/2026 | +0,00 | +0,02 | +0,2 |
-| Inflation, zone euro | HICP non-energy industrial goods | 11/2026 | -0,14 | +0,14 | -0,4 |
-| Inflation, zone euro | HICP overall index | 11/2026 | -0,62 | +0,28 | -2,0 |
+| Inflation, zone euro | HICP non-energy industrial goods | 11/2026 | -0,17 | +0,14 | -0,4 |
+| Inflation, zone euro | HICP overall index | 11/2026 | -0,65 | +0,28 | -2,0 |
 | Inflation, zone euro | HICP excl. energy | 11/2026 | -0,71 | +0,21 | -1,5 |
-| Inflation, zone euro | HICP energy | 11/2026 | -1,47 | +1,35 | -1,7 |
-| Inflation, zone euro | HICP food incl. alcohol and tobacco | 11/2026 | +0,23 | -0,01 | +0,6 |
-| Inflation, zone euro | HICP services | 11/2026 | -1,02 | +0,26 | -1,5 |
+| Inflation, zone euro | HICP energy | 11/2026 | -1,58 | +1,34 | -1,7 |
+| Inflation, zone euro | HICP food incl. alcohol and tobacco | 11/2026 | +0,14 | -0,01 | +0,4 |
+| Inflation, zone euro | HICP services | 11/2026 | -1,01 | +0,26 | -1,5 |
 
 ## 5 quater. Indicateurs avancés de l'OCDE (CLI, amplitude ajustée)
 
