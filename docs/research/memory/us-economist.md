@@ -5,11 +5,16 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 ## Thèses ouvertes
 
 - 15/12/2026 (rôle baissier imposé) · Le vrai risque baissier pour le livre est une stagflation, pas une récession : cœur réaccélérant (CPI core +3,6 % annualisé sur 3 mois), Fed qui remonte, actions et obligations qui baissent ensemble. Confiance 25-30 %. Abandon si le PCE core (23/12) et le CPI core de décembre ralentissent sous +0,25 % sur un mois.
+- 17/12/2026 · Le recul du front end (2 ans −16 pb sur une semaine) ne se prolonge pas : Fed qui vient de monter, inscriptions 181 000, chômage 4,0 %, services et alimentation au-dessus de leur tendance. Proposition : DGS2 au-dessus de 4,50 % le 22/01, p=0,60, contre la tendance du modèle sur SHY et contre le pari IEF de `macro-strategist`. Abandon si DGS2 clôture sous 4,45 % ou si le PCE core de novembre (23/12) est sous +0,2 % sur un mois. Le pari gagne aussi dans le statu quo : le retirer si la naïve GitHub réduit l'écart sous 5 points.
 
 ## Erreurs passées et leçons
 
 - 15/12/2026 · Leçon : un mois d'emplois négatif (−6 k) ne fait pas un cycle quand les inscriptions (193 000) et le chômage (4,0 %) restent bas ; croiser au moins trois indicateurs avant de parler de retournement.
 - 15/12/2026 · Piège : aucune source de moins de 72 h trouvée sur les ventes au détail de novembre ; ne pas combler le vide par des chiffres non publiés.
+- 17/12/2026 · Piège : deux recherches web sans source de moins de 72 h (articles du 10/12 sur le CPI de novembre) ; ne pas les citer, s'en tenir au dossier.
+- 17/12/2026 · Piège : les inscriptions de la semaine précédente diffèrent entre ma note du 15/12 (193 000) et le dossier (195 000) ; noter les révisions au lieu de les traiter comme un signal.
+- 17/12/2026 · Leçon : un pari de niveau proche du spot gagne dans le statu quo ; toujours écrire le statu quo comme contre-thèse et vérifier que la conviction diffère vraiment de la naïve.
+- 17/12/2026 · Piège : GDPNow et sentiment Michigan du dossier portent la période 10/2026 ; ne pas les utiliser comme nowcast courant.
 
 ## Sources fiables et pièges
 

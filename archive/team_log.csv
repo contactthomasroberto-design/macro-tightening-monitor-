@@ -82,3 +82,9 @@ date,agent,status,task,summary,link
 2026-12-16,macro-strategist,terminé,"Comité du 16/12 : débat 1, duration","T10YIE sous 2,00 à 0,42 (naïve 0,204) : pari enregistré, hors univers",docs/research/committee/2026-12-16/debat-1-duration-agg.md
 2026-12-16,financials-analyst,terminé,Comité du 16/12 : KRE contre XLF,"Paire non notable (KRE absent du magasin) : non enregistrée, bug signalé",docs/research/meetings/2026-12-16/synthese-secteurs.md
 2026-12-16,multi-strategy-analyst,terminé,"Comité du 16/12 : débat 2, MNA","MNA positif à 0,60 (naïve 0,606) : aucune opinion, pari enregistré",docs/research/committee/2026-12-16/debat-2-credit-hy.md
+2026-12-17,us-economist,terminé,Réunion du desk Macro et stratégie (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-17/synthese-macro-et-strategie.md
+2026-12-17,europe-analyst,terminé,Réunion du desk Actions par zone (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-17/synthese-actions-par-zone.md
+2026-12-17,financials-analyst,terminé,Réunion du desk Secteurs (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-17/synthese-secteurs.md
+2026-12-17,rates-credit-analyst,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-17/synthese-taux-credit-et-changes.md
+2026-12-17,volatility-tail-strategist,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-17/synthese-strategies-alternatives.md
+2026-12-17,risk-manager,terminé,Réunion du desk Quant et risque (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-17/synthese-quant-et-risque.md
