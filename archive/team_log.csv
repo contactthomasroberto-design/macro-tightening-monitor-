@@ -88,3 +88,10 @@ date,agent,status,task,summary,link
 2026-12-17,rates-credit-analyst,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-17/synthese-taux-credit-et-changes.md
 2026-12-17,volatility-tail-strategist,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-17/synthese-strategies-alternatives.md
 2026-12-17,risk-manager,terminé,Réunion du desk Quant et risque (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-17/synthese-quant-et-risque.md
+2026-12-17,chief-investment-officer,terminé,"Comité du 17/12 : aucune décision, 3 propositions arbitrées, 2 paris d'auteur",Deux propositions contredisent leur naïve ; artefact Vanguard identifié,docs/research/daily/2026-12-17.md
+2026-12-17,risk-manager,terminé,"Comité du 17/12 : débat 2, volatilité","SPY −3 %, HYG −2 % et VIX > 20 : un seul facteur",docs/research/committee/2026-12-17/debat-2-volatilite.md
+2026-12-17,volatility-tail-strategist,terminé,Comité du 17/12 : avocat du diable contre VGK et débat 2,"VGK jugé à 0,12 ; VIX > 20 enregistré à 0,55",docs/research/committee/2026-12-17/avocat-du-diable.md
+2026-12-17,us-economist,terminé,"Comité du 17/12 : débat 1, front end","DGS2 retiré par son auteur (naïve 0,87)",docs/research/committee/2026-12-17/debat-1-front-end-dgs2.md
+2026-12-17,rates-credit-analyst,terminé,"Comité du 17/12 : débat 1, front end",Pari SHY = même exposition que la décision CIO-2,docs/research/committee/2026-12-17/debat-1-front-end-dgs2.md
+2026-12-17,europe-analyst,terminé,Comité du 17/12 : VGK sous −6 %,"Rejetée comme décision, pari enregistré à 0,20",docs/research/meetings/2026-12-17/synthese-actions-par-zone.md
+2026-12-17,financials-analyst,terminé,Comité du 17/12 : desk Secteurs,"Statu quo, aucune proposition",docs/research/meetings/2026-12-17/synthese-secteurs.md

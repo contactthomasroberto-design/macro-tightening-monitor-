@@ -36,3 +36,14 @@ Le comité la relit au début de chaque séance et y ajoute au plus 3 leçons pa
   concluaient « pas un biais commun » avec la même formule ; AGG proposé le 16/12 et la décision IEF du 15/12 ont
   une corrélation quotidienne de 0,98 : un seul pari. Avant d'adopter, mesurer la corrélation au livre des
   décisions ouvertes. Source : avocat du diable du 16/12, décision 2026-12-15-chief-investment-officer-4.
+
+## 2026-12-17 (séance du soir)
+- **Une probabilité sous la naïve dit l'inverse de la thèse : le desk doit le voir avant le comité.** Deux soirs
+  de suite, la moitié des propositions s'est retournée contre son auteur (DXY et OAS HY le 16/12, DGS2 et VIX le
+  17/12 : « DGS2 au-dessus de 4,50 % à 0,60 » pour une naïve de 0,87 parie en fait sur une baisse des taux). Règle :
+  la synthèse écrit dans `rationale` si l'auteur juge l'événement plus ou moins probable que l'histoire, et le
+  comité rejette toute proposition dont l'écart à la naïve est de signe contraire. Source : proposals_check.csv
+  du 16 et du 17/12, débat 1 du 17/12 (retrait de DGS2 par son auteur).
+- **Avant de lire une alerte sur un ETF, la comparer à son jumeau d'un autre émetteur.** Le 17/12, VTIP (−1,60 %)
+  contre STIP (−0,13 %), BND (−0,83 %) contre AGG (−0,40 %) et EDV (−3,31 %) contre TLT (−1,30 %) : une distribution
+  de fin d'année Vanguard non ajustée, pas un mouvement de marché. Source : scan_universe.csv, docs/engineering/bugs.md.
