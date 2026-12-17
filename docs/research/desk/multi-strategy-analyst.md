@@ -1,6 +1,6 @@
 # Stratégies de hedge funds (multi-stratégie, arbitrage, risk parity) (calcul GitHub)
 
-*`multi-strategy-analyst` — 17/12/2026 07:22 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`multi-strategy-analyst` — 17/12/2026 09:43 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Global trend (in-house CTA) (+0.5 pt/an) ; le moins attractif : Anti-beta market neutral (BTAL) (-0.6 pt/an).
 

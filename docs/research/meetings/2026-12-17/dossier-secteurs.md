@@ -39,12 +39,12 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 - +0,90 · Reuters (via Google News) · Samsung to increase chips investment in Texas to $133 billion - Reuters (Samsung, Semiconductors) — https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5
 - +0,89 · CNBC · Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan (TSMC) — https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html
+- +0,94 · Memory chips (Google News) · InnovestX Sees Micron Gaining More from $8.5 Billion Apple Deal as Bargaining Power Strengthens - kaohoon international (Micron) — https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wTlQ4VnE3SU12VGRoX3ZhZDBDZjYtcFJCVnhFeVVSeHh1Z25rbDdfeXA4UnZKU3gyRWhncENrTS13WFdOTlpRbXRpRDNwa29FZ0FUNmp5UmxXUjZGUWZySQ?oc=5
 - +0,88 · Bloomberg (via Google News) · Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand - Bloomberg (Copper and metals) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGxBYWVMMXZDX3FGOFRheDFJRnZaZEdRRDZZTGNJb1hlRFlzTzdDZDhpdm5EUE1VTEVONzViaWJraThYLXRuVzQ3M1diMHY0eWJ3ZGVSdlZpcmRBS0lianF6aXpnX2hzS2RSb3hzMjAtVDB1M3FpUllKSVRsS3pUVlFaQnY1VGNrWmRBZi15QVNEeTZBZEJpYUYtRHp2cVVwUFVnZTNzZkRMdlVFLU4wS3lDdw?oc=5
 - -0,88 · CNBC · $200 million worth of Nvidia chips found in stolen tractor-trailers in California (NVIDIA, Semiconductors) — https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html
-- +0,93 · Memory chips (Google News) · SK Hynix boosts HBM output despite DRAM price surge - digitimes (SK Hynix, Memory chips) — https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2pNRFo0dFFObjlON0xMQUNVNVZqbmtkYTZZUndjRUNnRVU5eXVhZ0RGaGMtSVM2a1E3c1dkS0NSa2JuOWNlTW5YcXF5Yk56eUZLeU5sYU9nOXQ2Ym01VDQ3MjNLOFVCWW9nU1lOOWdqQ1F3LU1nVDhZdHFYRU1hdkNlWHM2b0Ruc19oN3R3?oc=5
-- -0,91 · US stocks (Google News) · Nvidia Stock Has Dropped 48%. Is it Time to Buy? - Nasdaq (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMie0FVX3lxTE1WY0NPcE1Ca2hLRUJNT3JjV2FXY2xoWUJvNHJZaGw0LW5udnZsdWJQcndGeUl3cy0xaHlkYTV6aE11MnI0SXBQUWJVRDRBdm10bFpoUFNjZlQ2LWZNN1U4akxkTnRlaVBOdnVPcUpKd3k1MGIyaXhlMmNKaw?oc=5
-- -0,96 · CNBC · Singapore non-oil exports growth plunges in November, missing expectations by a wide margin (Oil and energy) — https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html
-- -0,96 · CNBC · Singapore non-oil exports growth plunges sharply in November, missing expectations by a wide margin (Oil and energy) — https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html
+- -0,91 · Japan and Asia markets (Google News) · Asian Stocks Slide as Nvidia Crisis Deepens; Eyes on Historic Xi-Trump-Putin Summit - Vocal (NVIDIA) — https://news.google.com/rss/articles/CBMirwFBVV95cUxOcWRMTnQ4S0N6ckdZcGJwZllLTXo2aDhWcl9XYVgzQ1YtY2NqSUVMbTN2MG82cDJqb0V2UmM2QWRqb2hyZm5qek01eENneGJReG1WM21ERkdoNXptUHM4Y2ZhSHJta0xERUxKa18ya1VzZ1lkX01uaXZlYzI5R2VsZno0LWlPcEE5ZnYtOU51OWZMTkJ6Rkt1WFNfRy0wQnlsdXJyOUR4VVRjWVhkZHVF?oc=5
+- +0,93 · Memory chips (Google News) · Micron (MU) Stock Trending Higher Overnight Ahead of Q1 Earnings - TradingView (Micron) — https://news.google.com/rss/articles/CBMivgFBVV95cUxPYi02RXZvTENHVnFFZ0VpWVhBcGdXbjVOWWdLUjhhWUFCa1RWa2pyc0FHTlkzc1ZHeGZ6a0RLaVZaQWxmdlJtbTAyMVlJUERpM0tNQVJjYUxxQkhVX3lXTUNKWHMwS2JHX0k4NjVVU1EzWVJyY1R0eXBxUWlaRC1LOEZwZ0c4SEw1eU01QkE1Q0FMMUNaeXpGQWN6aXNfcHc3WFZKVTJDYmVmMUNFREpURjkyUEdQOHBjNnpRVUZ3?oc=5
+- +0,87 · Memory chips (Google News) · Micron Enters Into A $8.5B Deal With Apple To Build Memory Solutions - Electronics For You BUSINESS (Micron) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNUzhZdW9BcXhtV0hieVV3UlVuS3F4c0RSN205bTNjSUlQNjJ6YzZkeUdRcjk1VjJVa1VLZjQ4YWJFQ0xRQ2JraGhjWVI2RmNyS0VVYWtXbG0zckpJYXpJd2NVQ3VoM0d3Qmd0YUs1azlGdXhOTWJsbzdRSmFKYmxMQlh5Ni1GbG1RY08tTmpWSHRiWF8xb2RnRUVwRGluZWgwMzViRjJxVVJEYTVhQnQ3dnlnazBDNmM?oc=5
 
 ## Paris en cours du desk
 
@@ -162,11 +162,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,51 | 17/12 | -0,1 % | +0,8 % | +2,9 % |
-| EUR/USD | 1,07 | 17/12 | -0,8 % | -2,0 % | -2,9 % |
-| USD/JPY | 162,15 | 17/12 | +0,2 % | +0,7 % | +1,7 % |
-| Brent | 86,29 | 17/12 | +0,1 % | -4,3 % | -7,4 % |
-| Or | 3703,00 | 17/12 | +1,8 % | -1,1 % | -4,2 % |
+| Dollar (DXY) | 106,26 | 17/12 | -0,3 % | +0,6 % | +2,7 % |
+| EUR/USD | 1,07 | 17/12 | -0,5 % | -1,7 % | -2,6 % |
+| USD/JPY | 161,96 | 17/12 | +0,1 % | +0,5 % | +1,5 % |
+| Brent | 85,91 | 17/12 | -0,3 % | -4,7 % | -7,8 % |
+| Or | 3702,30 | 17/12 | +1,7 % | -1,2 % | -4,2 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

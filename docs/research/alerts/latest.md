@@ -4,9 +4,7 @@
 
 ## Séries macro et marchés
 
-| Série | Date | Dernier | Variation | z |
-|---|---|---|---|---|
-| EURUSD spot (`EURUSD`) | 17/12 | 1.07 | -0,76 % | **-2,0** |
+Aucun mouvement inhabituel.
 
 ## Instruments du scanner (|z| ≥ 2,5 sur le jour, volatilité 3 mois)
 
