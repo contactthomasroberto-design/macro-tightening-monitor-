@@ -1,11 +1,11 @@
 # Pétrole et gaz (calcul GitHub)
 
-*`oil-gas-analyst` — 17/12/2026 14:41 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`oil-gas-analyst` — 17/12/2026 15:01 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Brent crude oil (+3.7 pt/an) ; le moins attractif : US energy sector (+2.6 pt/an). 1 désaccord(s) avec les vues publiées.
 
-- Brent crude oil : 1 mois -3,2 %, 12 mois +108,8 %, -20 % du plus haut, vol 44 % ; familles trend +1.0, macro +0.6, regime +0.2, house -0.5 → **positive** (accord 75 %) ; vues publiées -0.5 (2) ; poids +4,1 % (+4,1 % vs 60/40).
-- US energy sector : 1 mois -10,2 %, 12 mois +34,3 %, -18 % du plus haut, vol 26 % ; familles trend +0.9, macro +0.5, regime +0.2, value -0.6 → **positive** (accord 75 %) ; poids +5,3 % (+5,3 % vs 60/40).
+- Brent crude oil : 1 mois -1,3 %, 12 mois +108,5 %, -18 % du plus haut, vol 44 % ; familles trend +1.0, macro +0.6, regime +0.3, house -0.5 → **positive** (accord 75 %) ; vues publiées -0.5 (2) ; poids +4,2 % (+4,2 % vs 60/40).
+- US energy sector : 1 mois -8,0 %, 12 mois +33,8 %, -17 % du plus haut, vol 26 % ; familles trend +0.9, macro +0.5, regime +0.2, value -0.6 → **positive** (accord 75 %) ; poids +5,3 % (+5,3 % vs 60/40).
 - **Marché au sens large**
 - Brent future : 87 (-5 sur un mois, z -0.6 ; percentile 5 ans 65 %).
 - Brent spot : 83 (-10 sur un mois, z -0.9 ; percentile 5 ans 52 %).
@@ -18,5 +18,5 @@
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BNO | Brent crude oil | -3.2% | -6.2% | +108.8% | -20.4% | +43.6% | +3.7 | positive | +75.0% | -0.5 | 2 | +4.1% | +4.1% | +110% | -0.51 | +94% | -0.15 | -0.07 | -0.23 |
-| XLE | US energy sector | -10.2% | -10.5% | +34.3% | -18.3% | +25.9% | +2.6 | positive | +75.0% |  | 0 | +5.3% | +5.3% | +45% | -1.96 | +89% | +0.42 | +0.30 | -0.22 |
+| BNO | Brent crude oil | -1.3% | -1.2% | +108.5% | -18.5% | +43.9% | +3.7 | positive | +75.0% | -0.5 | 2 | +4.2% | +4.2% | +117% | -0.35 | +95% | -0.14 | -0.06 | -0.20 |
+| XLE | US energy sector | -8.0% | -6.7% | +33.8% | -16.8% | +26.2% | +2.6 | positive | +75.0% |  | 0 | +5.3% | +5.3% | +49% | -1.60 | +91% | +0.42 | +0.30 | -0.20 |

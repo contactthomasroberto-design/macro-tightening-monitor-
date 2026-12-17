@@ -13,11 +13,11 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 |---|---|---|---|---|---|
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
 | XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 38 % | valeur |
-| BNO | 4,1 % | 0,0 % | +4,1 pts | trend 58 %, macro 27 % | — |
-| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 63 %, value 37 % | — |
+| BNO | 4,2 % | 0,0 % | +4,2 pts | trend 58 %, macro 27 % | — |
+| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 63 %, value 37 % | — |
 | MU | 2,6 % | 0,0 % | +2,6 pts | trend 51 %, micro 25 % | — |
-| NVDA | -2,4 % | 0,0 % | -2,4 pts | trend 71 %, micro 24 % | — |
-| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 59 %, micro 15 % | — |
+| NVDA | -2,3 % | 0,0 % | -2,3 pts | trend 71 %, micro 24 % | — |
+| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 59 %, macro 15 % | — |
 | HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 70 %, micro 15 % | — |
 
 ## Maisons publiées (6 derniers mois)
@@ -38,13 +38,13 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - +0,90 · Reuters (via Google News) · Samsung to increase chips investment in Texas to $133 billion - Reuters (Samsung, Semiconductors) — https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5
+- -0,94 · Memory chips (Google News) · Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report - TradingView (SK Hynix, Samsung, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMi2wFBVV95cUxOajVQUHkyYXJDTkQwdWVUOE5UQVZ0N3RIc1RTSVc5dzZJemM5a1ZqbWZHOVM4aWJqZFF5LUowUUhSdFVTWE5rOURDaHBXT0l0Q3ZMcEIyVlJ5TE1KQldxOXo5YkdiUkVjYWd2OE5yaGY1VTlGWklNWTBkT0NmMmlZalFiSkNXenV2d2xvYXNVQ2VnWG9nVG5SMUxDOUtBTGhPekhzMVdWUVhiMU5BQ0V6QlJDNVN5TmZFWHpFWVN1X05BTnJSMHQya25yT2pqRDh4X3lxRUwwaExobDQ?oc=5
 - +0,89 · CNBC · Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan (TSMC) — https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html
 - -0,86 · Reuters (via Google News) · Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5
+- +0,87 · Memory chips (Google News) · Wolfspeed jumps 32% on $600 million Micron deal, debt relief - StreetInsider (Micron) — https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1d2bkJpSVA5a0FEa1AyMDNWeGdtbkhsZVdvU3p3alBVbUpqd1lWVlplNmpvM04yVDNhUU5mTWpnVjd3bkNWd09KenU4R1Bsa1hQbW4wbHFfQnZTOTAyQzdySWRHM0dfMXBiXzZCQTFoRGU5aWZtaURLQWU0SXNrWlpHRFVVSXZKZTVGaUNiRFJjTXZlVlJqVFVJQ2Rkbi1YdmtEUmJCa09MVmJWc291cnNrY2hYUGtNWUdrUldfU0I?oc=5
 - -0,78 · Reuters (via Google News) · Djibouti says 19 rescued, 7 missing after oil tanker catches fire - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNVURuczk4cUtZNmFZaDVzYUg4cUZ4SDlRSVZSX2VncF85dHE0aWd5UEE3OG12elFBcVBTYks2eHhEY3lDZDgzQWl3UkVqWkp0a2t1OERwdjhYY2lEVXZIaG1kOFBpbGdaTXNwVEYzaUNUYVh2U19ORDFoWlJsM3k2SElMMDhWMC1SRkl6RTV1a0RpWEQwUXVidVlKYUdQZHRfbkdBbHFvd1VEQ2ZidGdEWFNqRFA1Zw?oc=5
 - -0,90 · Memory chips (Google News) · China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix - The Information (SK Hynix, Samsung, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3M1VFNUbnhzcmllV2NobHRseTkzTVExaGQzQm9XeXRIWU40dXREdmdQZ0pMR2dWNTlnY0wwUlQ1eE1hNXhWenhXZUZ0b2JDc25VX0dNQjJ6NzdPNU9YczZiMTc3QnRsQ1BjZ3RzVXdqQmdicWE0bWdJVWd6VTVIVWQtTXJ6RmdmYU04RUpyS2NQVWpSRkNZbUtjcDJ1T24yU0NtbjZR?oc=5
 - -0,96 · Memory chips (Google News) · Apple Just Sent Micron Up 8% the Day Before Earnings. The Last 5 Times the Stock Rose Into a Report, It Fell the Next Day - 24/7 Wall St. (Micron) — https://news.google.com/rss/articles/CBMi9AFBVV95cUxOek5nWkt2SVFmSTVzemtLQW1TTE1HcUp6Z3VMS3NpMS1EWkNpSUd5ZTJsWkVkV2d1SE12dU9JNE5JMDVXREdBUEdHXzE2cUw3eXVvd2k1OHJpZHl0S21Gd3REMjAyNDNSa1VrN2tNRW51RGJPYmJwX0pSMzZQbHRyUFBpZWRpWnRxWXpJSDd5TVljaVROUkhJUzQzd1FLaGMyZ0QxemQ5eWZFekg0Z1Y1VHZGbE15UzlfVGZocHBvNEF1RkJGdTFIb1JZLUpqbFBnMWxjLTJqV3FPNGlYNlZUMmJBcXVGaG1iUHBSTHk2QXR1UkNl?oc=5
-- -0,91 · Memory chips (Google News) · Wells Fargo cuts Micron stock rating on weak risk/reward and supply concerns - Investing.com (Micron) — https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTkRjNzdmLUh6Y1dxdXRKUEhTVnVGUTlGTkttUGFYaUxuX0pYZXpMdXRzOHlEOFNKQzBIeUMwcHgwQUQ2U0VuYmh6OFE5aG1rcnFsN0NBMG12dUk1b3dVUUNxSS1id05vTERzWDE3OGpEMGJWX0NoTTlyeGs1TUNLMWhvMnJQMTNCaHpUQmlpbnlqeU5sM3dkcng5LXZ6MEZRMWgzbzgwTjZIQUE4NWtsM1FnVzB0TGU3MUxKU18yR2tqQk5BaG5lZFpHTWFTbFAx?oc=5
-- -0,88 · Reuters (via Google News) · Indian shares hit three-week low as rising crude prices weigh - Reuters (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | +1,0 % | -13,7 % | -4,0 % | -1,08 |
-| XOP | Secteurs US | hors univers | +1,5 % | -12,7 % | +24,4 % | -0,62 |
-| CPER | Matières premières | détenu | +2,1 % | -10,3 % | -7,6 % | -0,88 |
-| WEAT | Matières premières | hors univers | +0,1 % | -9,5 % | -0,4 % | -1,18 |
-| XLE | Secteurs US | détenu | +1,5 % | -8,4 % | +32,4 % | -0,17 |
-| SLV | Matières premières | détenu | +2,3 % | -8,2 % | -39,2 % | -0,98 |
-| XLRE | Secteurs US | hors univers | +0,3 % | +0,6 % | +11,3 % | +0,46 |
-| SOYB | Matières premières | hors univers | +0,8 % | +1,1 % | +19,6 % | +0,23 |
-| ITA | Secteurs US | univers | +0,7 % | +1,6 % | -0,9 % | +0,10 |
-| UNG | Matières premières | hors univers | -6,3 % | +2,1 % | -16,4 % | -0,06 |
-| XLC | Secteurs US | hors univers | +1,1 % | +4,5 % | -5,7 % | +0,20 |
-| IBB | Secteurs US | hors univers | +1,2 % | +6,5 % | +30,8 % | +1,05 |
+| KRE | Secteurs US | hors univers | +1,5 % | -13,3 % | -3,6 % | -1,04 |
+| XOP | Secteurs US | hors univers | +1,8 % | -12,4 % | +24,8 % | -0,61 |
+| WEAT | Matières premières | hors univers | -0,6 % | -10,1 % | -1,1 % | -1,23 |
+| CPER | Matières premières | détenu | +2,3 % | -10,0 % | -7,4 % | -0,86 |
+| SLV | Matières premières | détenu | +2,0 % | -8,5 % | -39,4 % | -0,99 |
+| XLE | Secteurs US | détenu | +1,7 % | -8,2 % | +32,7 % | -0,15 |
+| SOYB | Matières premières | hors univers | +0,7 % | +0,9 % | +19,4 % | +0,20 |
+| XLRE | Secteurs US | hors univers | +0,7 % | +1,0 % | +11,8 % | +0,52 |
+| UNG | Matières premières | hors univers | -6,5 % | +1,8 % | -16,6 % | -0,07 |
+| ITA | Secteurs US | univers | +1,2 % | +2,1 % | -0,5 % | +0,15 |
+| XLC | Secteurs US | hors univers | +1,4 % | +4,8 % | -5,4 % | +0,23 |
+| IBB | Secteurs US | hors univers | +1,8 % | +7,2 % | +31,5 % | +1,12 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -162,11 +162,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,30 | 17/12 | -0,3 % | +0,6 % | +2,7 % |
+| Dollar (DXY) | 106,34 | 17/12 | -0,3 % | +0,6 % | +2,8 % |
 | EUR/USD | 1,07 | 17/12 | -0,6 % | -1,8 % | -2,7 % |
-| USD/JPY | 161,40 | 17/12 | -0,2 % | +0,2 % | +1,2 % |
-| Brent | 86,99 | 17/12 | +0,9 % | -3,5 % | -6,6 % |
-| Or | 3689,50 | 17/12 | +1,4 % | -1,5 % | -4,5 % |
+| USD/JPY | 161,48 | 17/12 | -0,2 % | +0,2 % | +1,2 % |
+| Brent | 87,03 | 17/12 | +1,0 % | -3,5 % | -6,6 % |
+| Or | 3693,10 | 17/12 | +1,5 % | -1,4 % | -4,4 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

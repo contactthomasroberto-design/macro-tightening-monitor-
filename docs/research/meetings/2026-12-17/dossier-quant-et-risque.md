@@ -11,14 +11,14 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,8 % | 38,4 % | -17,6 pts | value 45 %, trend 26 % | — |
-| AGG | 29,0 % | 40,0 % | -11,0 pts | macro 83 %, value 12 % | tendance |
+| SPY | 20,6 % | 38,4 % | -17,8 pts | value 45 %, trend 26 % | — |
+| AGG | 28,7 % | 40,0 % | -11,3 pts | macro 82 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
+| SHY | 6,0 % | 0,0 % | +6,0 pts | trend 81 % | — |
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
-| SHY | 5,6 % | 0,0 % | +5,6 pts | trend 81 % | — |
 | XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 38 % | valeur |
-| BNO | 4,1 % | 0,0 % | +4,1 pts | trend 58 %, macro 27 % | — |
-| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 63 %, value 37 % | — |
+| BNO | 4,2 % | 0,0 % | +4,2 pts | trend 58 %, macro 27 % | — |
+| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 63 %, value 37 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -50,13 +50,13 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,94 · Reuters (via Google News) · Dollar retreats from 21-month peak ahead of central bank decisions - Reuters (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5
+- -0,85 · Reuters (via Google News) · Dollar retreats, pound seesaws after BoE meeting - Reuters (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5
 - +0,90 · Reuters (via Google News) · Samsung to increase chips investment in Texas to $133 billion - Reuters (Samsung, Semiconductors) — https://news.google.com/rss/articles/CBMinAFBVV95cUxQeV9GTHVsUEc3WTRuTnpkNjBnbVBkVFdYRjdYNVFLM1J5bnhHYlVHdTJrWjVqS203eFg3TTFqWUNOYXBpX1VaVHpJZ2E3ZGVpX2p0QlY1UFo2UWNBblNBMDQtaFlEbWZ3bE1pbm8yazdWTlF1cFJuSGUwbzJvS0huZm1VcFBJSmtMbnplZExsblBoNmNkZjc1TGZueGM?oc=5
+- -0,94 · Memory chips (Google News) · Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report - TradingView (SK Hynix, Samsung, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMi2wFBVV95cUxOajVQUHkyYXJDTkQwdWVUOE5UQVZ0N3RIc1RTSVc5dzZJemM5a1ZqbWZHOVM4aWJqZFF5LUowUUhSdFVTWE5rOURDaHBXT0l0Q3ZMcEIyVlJ5TE1KQldxOXo5YkdiUkVjYWd2OE5yaGY1VTlGWklNWTBkT0NmMmlZalFiSkNXenV2d2xvYXNVQ2VnWG9nVG5SMUxDOUtBTGhPekhzMVdWUVhiMU5BQ0V6QlJDNVN5TmZFWHpFWVN1X05BTnJSMHQya25yT2pqRDh4X3lxRUwwaExobDQ?oc=5
 - +0,86 · Bloomberg (via Google News) · Washington Signals Embrace of a Strong Dollar, Now Fueled by AI - Bloomberg.com (Dollar) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0lJN3pYZzR1OFpVQzV1MDVGNFBFNXdXYWk1dWhKSTNZOFFRRmpaalBBLU9KM3NRT1Rhc0pLSWFjZEJPalIwWnNTY2E4TzJ4bW5mQS1rS0w1QUhud3k0YmdhdXlpVHp6a3dHMEpqTjJFVHE5T3oxMmEwVHdwcmNoMkxSVV9lYnhRZ3dyNmNDeGNWOG5qWldVc3M4VUQ4M1dSanZyY1lQWEtZSHVYeXBBdUZtNmswcjA?oc=5
 - +0,89 · CNBC · Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan (TSMC) — https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html
 - -0,86 · Reuters (via Google News) · Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5
-- -0,78 · Reuters (via Google News) · Djibouti says 19 rescued, 7 missing after oil tanker catches fire - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNVURuczk4cUtZNmFZaDVzYUg4cUZ4SDlRSVZSX2VncF85dHE0aWd5UEE3OG12elFBcVBTYks2eHhEY3lDZDgzQWl3UkVqWkp0a2t1OERwdjhYY2lEVXZIaG1kOFBpbGdaTXNwVEYzaUNUYVh2U19ORDFoWlJsM3k2SElMMDhWMC1SRkl6RTV1a0RpWEQwUXVidVlKYUdQZHRfbkdBbHFvd1VEQ2ZidGdEWFNqRFA1Zw?oc=5
-- -0,90 · Memory chips (Google News) · China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix - The Information (SK Hynix, Samsung, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3M1VFNUbnhzcmllV2NobHRseTkzTVExaGQzQm9XeXRIWU40dXREdmdQZ0pMR2dWNTlnY0wwUlQ1eE1hNXhWenhXZUZ0b2JDc25VX0dNQjJ6NzdPNU9YczZiMTc3QnRsQ1BjZ3RzVXdqQmdicWE0bWdJVWd6VTVIVWQtTXJ6RmdmYU04RUpyS2NQVWpSRkNZbUtjcDJ1T24yU0NtbjZR?oc=5
-- -0,96 · Memory chips (Google News) · Apple Just Sent Micron Up 8% the Day Before Earnings. The Last 5 Times the Stock Rose Into a Report, It Fell the Next Day - 24/7 Wall St. (Micron) — https://news.google.com/rss/articles/CBMi9AFBVV95cUxOek5nWkt2SVFmSTVzemtLQW1TTE1HcUp6Z3VMS3NpMS1EWkNpSUd5ZTJsWkVkV2d1SE12dU9JNE5JMDVXREdBUEdHXzE2cUw3eXVvd2k1OHJpZHl0S21Gd3REMjAyNDNSa1VrN2tNRW51RGJPYmJwX0pSMzZQbHRyUFBpZWRpWnRxWXpJSDd5TVljaVROUkhJUzQzd1FLaGMyZ0QxemQ5eWZFekg0Z1Y1VHZGbE15UzlfVGZocHBvNEF1RkJGdTFIb1JZLUpqbFBnMWxjLTJqV3FPNGlYNlZUMmJBcXVGaG1iUHBSTHk2QXR1UkNl?oc=5
+- +0,87 · Memory chips (Google News) · Wolfspeed jumps 32% on $600 million Micron deal, debt relief - StreetInsider (Micron) — https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1d2bkJpSVA5a0FEa1AyMDNWeGdtbkhsZVdvU3p3alBVbUpqd1lWVlplNmpvM04yVDNhUU5mTWpnVjd3bkNWd09KenU4R1Bsa1hQbW4wbHFfQnZTOTAyQzdySWRHM0dfMXBiXzZCQTFoRGU5aWZtaURLQWU0SXNrWlpHRFVVSXZKZTVGaUNiRFJjTXZlVlJqVFVJQ2Rkbi1YdmtEUmJCa09MVmJWc291cnNrY2hYUGtNWUdrUldfU0I?oc=5
 
 ## Paris en cours du desk
 
@@ -65,7 +65,7 @@ Dernière séance (2026-12-16) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 - `risk-manager` · échéance 2027-01-22 · p=0.30 · contre · naïve 0.08 · HYG perd plus de 2 % d'ici le 22/01. Invalidation : OAS HY sous 3,20.
 - `risk-manager` · échéance 2027-01-22 · p=0.55 · contre · naïve 0.42 · AGG gagne plus de 0,5 % d'ici le 22/01 (portage et statu quo). Invalidation : 10 ans US au-dessus de 5,07 % en clôture.
 - `stress-testing-analyst` · échéance 2027-02-17 · p=0.30 · contre · naïve 0.14 · SK Hynix perd encore plus de 15 % d'ici mi-février (retournement mémoire et règle d'export).
-- `quant-researcher` · échéance 2027-02-17 · p=0.52 · contre · naïve 0.64 · DBMF, le fonds de managed futures achetable qui bat notre version sans biais du survivant depuis 2019, finit positif d'ici mi-février.
+- `quant-researcher` · échéance 2027-02-17 · p=0.52 · du bon côté · naïve 0.64 · DBMF, le fonds de managed futures achetable qui bat notre version sans biais du survivant depuis 2019, finit positif d'ici mi-février.
 
 Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming/) : 2026-11-18-risk-manager-1.
 
@@ -171,9 +171,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 15/12 | +2 pb | +8 pb | +13 pb |
 | Spread haut rendement (OAS) | 3,91 | 15/12 | +6 pb | +31 pb | +57 pb |
-| VIX | 22,05 | 17/12 | -1,72 pt | -4,18 pt | -2,51 pt |
-| VIX 3 mois | 25,83 | 15/12 | +0,77 pt | +3,01 pt | +5,21 pt |
-| MOVE (volatilité des taux) | 86,46 | 17/12 | -0,10 pt | +0,37 pt | -15,42 pt |
+| VIX | 21,74 | 17/12 | -2,03 pt | -4,49 pt | -2,82 pt |
+| VIX 3 mois | 24,51 | 16/12 | -1,32 pt | +2,43 pt | +1,49 pt |
+| MOVE (volatilité des taux) | 86,51 | 17/12 | -0,05 pt | +0,42 pt | -15,37 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -198,8 +198,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,11 | 16/12/2026 | 30 | -0,3 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,77 | 15/12/2026 | 99 | +1,9 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,23 | 10/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2006 |
-| VIX | 22,05 | 17/12/2026 | 73 | +0,3 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,46 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 21,74 | 17/12/2026 | 72 | +0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,51 | 17/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

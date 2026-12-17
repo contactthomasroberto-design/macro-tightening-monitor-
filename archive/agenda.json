@@ -4,9 +4,9 @@
  "analysts": [
   "high-yield-credit-analyst",
   "rates-credit-analyst",
-  "us-equity-analyst",
-  "macro-strategist",
-  "volatility-tail-strategist"
+  "volatility-tail-strategist",
+  "financials-analyst",
+  "us-economist"
  ],
  "always": [
   "chief-investment-officer",
