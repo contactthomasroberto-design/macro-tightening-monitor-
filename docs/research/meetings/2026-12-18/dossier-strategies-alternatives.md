@@ -11,7 +11,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| VNQ | 2,9 % | 0,0 % | +2,9 pts | trend 87 %, macro 11 % | régime |
+| VNQ | 2,9 % | 0,0 % | +2,9 pts | trend 87 %, macro 12 % | régime |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -19,18 +19,18 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 ## Contrôle de consensus
 
-Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alerte.
+Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alerte.
 
 ## News du desk (24 h, classées par impact)
 
 - -0,95 · Reuters (via Google News) · Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGdjTGl6NDg3aG9qaGRzY0VRTkJnQkVpV3N6YkRocWFUT0MxM3I1LTBValBSSnJ2d1ppU05WdE9QcE4tckVTRi1vano3MWZTazN5NXZDS2RRS1Z6U20wRklLWTM5OGplNDNENmNkV3hyd0NyV1NSanZuYk02c2xQY3hOLVNIME95RWUtaDRpX0w4Rm45TUNTa25TZnZ6UXI5bGl1aVBzZklhX3Y5?oc=5
+- -0,88 · Financial Times markets · Aluminium market squeeze hits manufacturers despite global surplus (Copper and metals) — https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc?syn-25a6b1a6=1
+- -0,95 · US stocks (Google News) · Wall Street Futures Point Lower as Micron Revenue Guidance Weighs on Semiconductor Shares: Dow Jones, S&P, Nasdaq - Yahoo Finance (Micron, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ1A0WXFuUnNvbGJ2eFFGOU4yZ1pORWxYVkh4LV9hdE1EYlhOSmFVNVRGdmU2QlQ2NHJtbzNNTTVZQW1FT1NwakpqbHNBNmZ5Nk44S29GTmRSNFFaejhfUzZJa21McDFtRS1aT2dDVjVQa3BTaFY2LUpPNE5BMk1YT090S1RyT1NRSlZ0ME1IcXN5Qm1lTmVMby04SXA?oc=5
 - -0,89 · Reuters (via Google News) · Gold heads for second weekly fall on hawkish Fed signals, dollar strength - Reuters (Fed, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5
 - -0,95 · Memory chips (Google News) · Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys - Investor's Business Daily (Micron, NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTl1ZTMtcFY4ak90aER5aXpoaWJnMVp3dnVqUV9KOFAzdnotMDZXeEx3R19DcjhtakRSazNETWdSaldiQzVNX1dyWXI5ejA2bjFEckE3OXJSV0lFb1JDWlJhcGdWdkxIcG51Tm5CRTFyNmFNUmdfbzFhdnlMUEszZ0FoSUZiazJ3dDYyT1FoWXZMdjQ2UHIyWEg4aUZKNmUwYlhWNW1ZLU5yejFJbE9UZUtLOXpNQQ?oc=5
+- -0,89 · Memory chips (Google News) · Micron Stock Falls Despite Record Earnings—Is Wall Street Missing the Bigger Picture? - Yahoo Finance (Micron, US stocks) — https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEp1WnlNMFpxZnhvM3VoV09fekxSRGI5enE4WFNXNXlBZVBHckRFdUdOMmRtckI3bktoWElabmFxVy1wWUMzZmY1aDJzN1BXOUVfV29XTTRLRVRScUxLTnVhbEJVT1NIMTZFNEJRWDVIMFFVN0huUWFwdmpHUmgzaU42OEIzMW51dXdvZ01SMGVnd3JQWTcxVlBFNE5JbVk?oc=5
+- -0,92 · Memory chips (Google News) · Micron Stock Falls After Earnings Beat, $19 Billion Buyback - Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXE4aTJvV2VMcGdEM3hDeHBKbXBGOFRteTBpQzhpNW9mVjlWdkxOc19qOXE4MzZHaXZKYUN3UWNWV3RrTGo5NWNMcE5lZmR6cGFBNDZLZ0VYT2lRbU14MGZpdU82c3Jzc2hIdWhYU1phNmRKdUpCQVRSUkFSeVhaSURmZUNublJzclRfZVZsal9nbmR5dTZfS00tSUlWU2x4OFFqdXJVZldlZHdjOGU5UklhTQ?oc=5
 - -0,96 · Memory chips (Google News) · Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump - CNBC (Micron, US stocks) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXFRWFl1U3dtQWJpZWFpNTdGa2ZOTWlqc3NIQnl5TmpNZXJmbnJQenFNOEF2Nk9mWElpc1VrVFUwNlU1elNyLXlad1doQU0tRjl0ZHVVR2o3anZuWWlhMDBCMkZDbjU2X3VzY0ZOZEk2N0xnZTFpdlpObFFiV2p3YWRSaENRM2pQY2FZSEdwXzFkUXFxWlFkTnZJdmZ2eUFnR2pTLU5QVms1TDJoQ2VqSmt3?oc=5
-- -0,75 · Financial Times markets · Historic aluminium squeeze on the LME drives up costs for manufacturers (Copper and metals) — https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc?syn-25a6b1a6=1
-- -0,94 · US stocks (Google News) · U.S. Stock Futures Slip as Micron Earnings Pull Nasdaq Lower - WSJ (Micron, US stocks) — https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3B3anRZMkhxdXlESkF1LWxvLUFGZkZfQ0d4NnZZMzJQdWpXeVdUbE1aNW5XYnc1WVBpbGFvQ1JZcERFQWNDcVZZaHpOVWQtZGNZaDVWOU5YTzR6MV94UWs3WUFKZ1A1TWxsME8yOU1fZWU4ZHMtTm5hMUluMzc0UmpIV2x0UTRGVVNTallfNkxDX0dJWFFsTGRwUjRpZnM1SGhVdWlB?oc=5
-- -0,96 · US stocks (Google News) · Nasdaq futures fall as Micron earnings disappoint investors (SPX) - Seeking Alpha (Micron, US stocks) — https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXN2b240MU4zbWdhZFdFWF9iMGdaUkEyNTlMVXRwVzNtbjVOMUlxYzBlYUx6dFdDMUpZbmtUU25jRmdzNTBFd0p5cjRTUGJMODRleFNITmNTV3Zrd2dsMHM0LXMwNU5oSTNOMVJrYlZWVkNCd1pwOGNaQTJJbFQ4STZDS3dEZ1Bu?oc=5
-- -0,95 · Memory chips (Google News) · Nasdaq futures fall as Micron earnings disappoint investors - TradingView (Micron, US stocks) — https://news.google.com/rss/articles/CBMivwFBVV95cUxONlZWcm1KcVRpWXAzRkd2elA1YWl1MlVBa3lfTEtfVFoxQjFubFQ1OTRLb3VncEZPTmw3LWI2NkZSUXZXV3JYSk43YWhPRk1UcG42VVN0bXIzZV9ib1h0cW9jeEROdHpkc0dNX1NyanhEeDh4MTVMUWo4d1Y1UzkxbFpQdE5BVm1SSmFSbWktZ2hZUzY2RERuTlpNSTZwTjBldExVdHpHS0lQODVKUDF6NzJEQUpacHR2TlEyMnA1QQ?oc=5
 
 ## Paris en cours du desk
 
@@ -38,24 +38,24 @@ Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alert
 - `volatility-tail-strategist` · échéance 2027-01-15 · p=0.58 · du bon côté · naïve 0.60 · VIXM finit négatif au 15/01. Invalidation : VIX au-dessus de 30 en clôture ou inversion durable de la courbe.
 - `cta-trend-strategist` · échéance 2027-01-15 · p=0.38 · du bon côté · naïve 0.29 · VIXM perd plus de 5 % d'ici le 15/01 (retour à la moyenne après +10,5 % en un mois, contango). Invalidation : VIX au-dessus de 30 en clôture, ou VIX/VIX3M au-dessus de 1,00 deux clôtures de suite, ou OAS HY au-dessus de 4,20.
 - `multi-strategy-analyst` · échéance 2027-01-15 · p=0.60 · du bon côté · naïve 0.61 · MNA finit positif au 15/01 (arbitrage de fusion). Invalidation : MNA en baisse de plus de 1,5 % depuis le 16/12, ou OAS HY au-dessus de 4,20, ou VIX au-dessus de 30 en clôture.
-- `volatility-tail-strategist` · échéance 2027-01-15 · p=0.55 · du bon côté · naïve 0.83 · Le VIX (VIXCLS) reste au-dessus de 20 le 15/01. Invalidation : OAS HY sous 3,65 en clôture, ou VIX sous 17 deux clôtures de suite.
+- `volatility-tail-strategist` · échéance 2027-01-15 · p=0.55 · du bon côté · naïve 0.52 · Le VIX (VIXCLS) reste au-dessus de 20 le 15/01. Invalidation : OAS HY sous 3,65 en clôture, ou VIX sous 17 deux clôtures de suite.
 
 ## Scanner : instruments du desk (classés par 1 mois)
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| BITO | Crypto | hors univers | +5,3 % | -27,9 % | -49,0 % | -1,57 |
-| IBIT | Crypto | hors univers | +5,2 % | -27,9 % | -47,5 % | -1,56 |
-| ETHA | Crypto | hors univers | +10,2 % | -17,1 % | -49,9 % | -0,95 |
-| VIXY | Stratégies alternatives | hors univers | -9,4 % | -7,4 % | -24,1 % | -0,13 |
-| CTA | Stratégies alternatives | univers | +1,4 % | -6,5 % | -5,9 % | -1,08 |
-| BTAL | Stratégies alternatives | univers | -2,9 % | -4,3 % | -9,7 % | -0,19 |
-| KMLM | Stratégies alternatives | détenu | +0,4 % | -0,3 % | +13,5 % | +0,14 |
-| QAI | Stratégies alternatives | univers | +1,0 % | +0,3 % | +5,1 % | +0,06 |
-| MNA | Stratégies alternatives | univers | +0,4 % | +0,5 % | +2,7 % | +0,32 |
-| TAIL | Stratégies alternatives | univers | -3,3 % | +0,6 % | -8,7 % | -0,02 |
-| VNQ | Immobilier | détenu | +1,1 % | +1,1 % | +11,5 % | +0,50 |
-| REM | Immobilier | hors univers | +3,7 % | +1,8 % | -23,8 % | -0,87 |
+| BITO | Crypto | hors univers | -0,9 % | -27,0 % | -49,5 % | -1,60 |
+| IBIT | Crypto | hors univers | -0,8 % | -26,9 % | -48,0 % | -1,59 |
+| ETHA | Crypto | hors univers | +1,0 % | -14,0 % | -49,4 % | -0,90 |
+| VIXY | Stratégies alternatives | hors univers | -3,3 % | -7,7 % | -26,6 % | -0,18 |
+| CTA | Stratégies alternatives | univers | +0,2 % | -5,3 % | -5,7 % | -0,93 |
+| VNQI | Immobilier | hors univers | -3,1 % | -3,8 % | -10,0 % | -0,77 |
+| QAI | Stratégies alternatives | univers | +0,3 % | +0,7 % | +5,4 % | +0,12 |
+| KMLM | Stratégies alternatives | détenu | +0,2 % | +0,8 % | +13,8 % | +0,29 |
+| AMLP | Stratégies alternatives | hors univers | +1,2 % | +1,3 % | +15,5 % | +0,18 |
+| VNQ | Immobilier | détenu | +1,2 % | +1,9 % | +12,8 % | +0,59 |
+| MLPX | Stratégies alternatives | hors univers | +2,3 % | +2,9 % | +25,5 % | +0,71 |
+| REM | Immobilier | hors univers | +1,5 % | +3,5 % | -22,6 % | -0,76 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -128,11 +128,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Spread crédit IG (OAS) | 1,03 | 16/12 | +0 pb | +8 pb | +11 pb |
-| Spread haut rendement (OAS) | 3,89 | 16/12 | -2 pb | +24 pb | +46 pb |
-| VIX | 20,71 | 18/12 | +0,33 pt | -2,54 pt | -7,73 pt |
-| VIX 3 mois | 24,51 | 16/12 | -1,32 pt | +2,43 pt | +1,49 pt |
-| MOVE (volatilité des taux) | 87,84 | 17/12 | +1,28 pt | +1,75 pt | -14,04 pt |
+| Spread crédit IG (OAS) | 0,99 | 17/12 | -4 pb | +2 pb | +6 pb |
+| Spread haut rendement (OAS) | 3,71 | 17/12 | -18 pb | -5 pb | +24 pb |
+| VIX | 18,22 | 18/12 | -2,16 pt | -5,03 pt | -10,22 pt |
+| VIX 3 mois | 22,01 | 17/12 | -2,50 pt | -3,82 pt | -2,97 pt |
+| MOVE (volatilité des taux) | 88,18 | 18/12 | +0,34 pt | +0,59 pt | -9,97 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -149,20 +149,20 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
 | Baa moins Treasury 10 ans | 1,65 | 16/12/2026 | 11 | -1,0 | 1,36 / 6,16 | 2006 |
-| Spread IG (OAS ICE BofA) | 1,03 | 16/12/2026 | 94 | +1,7 | 0,73 / 1,21 | 2023 |
-| Spread haut rendement (OAS ICE BofA) | 3,89 | 16/12/2026 | 98 | +2,6 | 2,59 / 4,61 | 2023 |
+| Spread IG (OAS ICE BofA) | 0,99 | 17/12/2026 | 90 | +1,3 | 0,73 / 1,21 | 2023 |
+| Spread haut rendement (OAS ICE BofA) | 3,71 | 17/12/2026 | 96 | +2,0 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,59 | 17/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,18 | 17/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,61 | 16/12/2026 | 62 | +0,2 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 17/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,81 | 16/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 20,71 | 18/12/2026 | 67 | +0,1 | 9,14 / 82,69 | 2006 |
-| MOVE | 87,84 | 17/12/2026 | 60 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 18,22 | 18/12/2026 | 55 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 88,18 | 18/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
 | États-Unis - Japon 10 ans | 2,20 | 01/12/2026 | 57 | +0,1 | 0,53 / 3,93 | 2006 |
-| Haut rendement - IG (OAS) | 2,86 | 01/12/2026 | 100 | +2,6 | 1,83 / 2,86 | 2023 |
+| Haut rendement - IG (OAS) | 2,72 | 01/12/2026 | 97 | +2,1 | 1,83 / 2,85 | 2023 |
 

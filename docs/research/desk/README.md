@@ -1,4 +1,4 @@
-# Desk GitHub — 18/12/2026 14:18 UTC
+# Desk GitHub — 18/12/2026 16:48 UTC
 
 Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des familles de signaux sur tout l'univers, scans de tous les marchés suivis. Le comité du soir les débat.
 
@@ -14,8 +14,8 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-13,8 %) ; 0 hors limite. |
 | `execution-trading-analyst` | [Ordres et coûts (calcul GitHub)](execution-trading-analyst.md) | 60 ordres papier, rotation +7,3 % ; coût estimé 0.00 % de la VL (0 pb). |
 | `data-quality-engineer` | [Fraîcheur et anomalies des données (calcul GitHub)](data-quality-engineer.md) | Dernière date de prix : 18/12/2026 ; instruments en retard de plus de 3 jours : aucun. |
-| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 6196 titres notés (FinBERT) sur 3 jours. |
-| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 2686 publications relevées sur 3 jours, 48 institutions. |
+| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 6393 titres notés (FinBERT) sur 3 jours. |
+| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 2661 publications relevées sur 3 jours, 47 institutions. |
 | `us-equity-analyst` | [Actions US : indices, styles, secteurs (calcul GitHub)](us-equity-analyst.md) | Préféré : US energy sector (+2.6 pt/an) ; le moins attractif : US aerospace and defence (+0.2 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `europe-analyst` | [Europe : actions, euro, franc, obligations (calcul GitHub)](europe-analyst.md) | Préféré : European equities (+0.3 pt/an) ; le moins attractif : Swiss franc (-0.5 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `japan-asia-analyst` | [Japon et Asie développée (calcul GitHub)](japan-asia-analyst.md) | Préféré : Korean equities (+2.4 pt/an) ; le moins attractif : Japanese yen (-0.3 pt/an). |
@@ -33,35 +33,37 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `cta-trend-strategist` | [Global trend et managed futures (calcul GitHub)](cta-trend-strategist.md) | Préféré : Managed futures (Simplify, CTA) (+0.7 pt/an) ; le moins attractif : Global trend (in-house CTA) (+0.3 pt/an). |
 | `volatility-tail-strategist` | [Volatilité, couverture et protection en baisse (calcul GitHub)](volatility-tail-strategist.md) | Préféré : Downturn protection (in-house crisis offset) (-0.2 pt/an) ; le moins attractif : Long volatility (mid-term VIX futures, VIXM) (-1.2 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `multi-strategy-analyst` | [Stratégies de hedge funds (multi-stratégie, arbitrage, risk parity) (calcul GitHub)](multi-strategy-analyst.md) | Préféré : Hedge-fund multi-strategy replication (QAI) (+0.4 pt/an) ; le moins attractif : Anti-beta market neutral (BTAL) (-0.6 pt/an). |
-| `macro-strategist` | [Tour d'horizon cross-asset : tous les marchés suivis (calcul GitHub)](macro-strategist-2.md) | 23 marchés ; 1 mouvement(s) d'un mois au-delà de 2 écarts-types. |
-| `chief-investment-officer` | [Synthèse du desk GitHub (calcul GitHub)](chief-investment-officer.md) | 27 point(s) à arbitrer au comité de ce soir. |
+| `macro-strategist` | [Tour d'horizon cross-asset : tous les marchés suivis (calcul GitHub)](macro-strategist-2.md) | 23 marchés ; 2 mouvement(s) d'un mois au-delà de 2 écarts-types. |
+| `chief-investment-officer` | [Synthèse du desk GitHub (calcul GitHub)](chief-investment-officer.md) | 29 point(s) à arbitrer au comité de ce soir. |
 
-## Points à débattre (27)
+## Points à débattre (29)
 
 - `us-economist` : CPI core réaccélère (3 mois +3,6 % > 12 mois +2,9 %).
 - `quant-researcher` : Deflated Sharpe sous 0,5 : rester prudent sur les tailles.
 - `us-equity-analyst` : US equities (S&P 500) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- `us-equity-analyst` : Mouvement anormal : Microsoft : 439 (-66 sur un mois, z -2.0 ; percentile 5 ans 76 %) ⚠.
+- `us-equity-analyst` : Mouvement anormal : VIX : 18.22 (-10.22 sur un mois, z -2.1 ; percentile 5 ans 53 %) ⚠.
 - `europe-analyst` : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `japan-asia-analyst` : Mouvement anormal : JGB 10Y : 2.70 (-0.21 sur un mois, z -2.1 ; percentile 5 ans 91 %) ⚠.
-- `emerging-markets-analyst` : Indian equities : corrélation au S&P 500 en rupture (-0.44 sur 3 mois).
+- `emerging-markets-analyst` : Indian equities : corrélation au S&P 500 en rupture (-0.45 sur 3 mois).
 - `energy-commodities-analyst` : Brent crude oil : nos signaux (positive) contredisent les vues publiées (-0.5) — à débattre.
 - `energy-commodities-analyst` : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `oil-gas-analyst` : Brent crude oil : nos signaux (positive) contredisent les vues publiées (-0.5) — à débattre.
 - `metals-analyst` : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `financials-analyst` : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - `financials-analyst` : Mouvement anormal : St Louis financial stress : -0.22 (+0.64 sur un mois, z +2.4 ; percentile 5 ans 82 %) ⚠.
-- `financials-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
+- `financials-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.38 sur 3 mois).
 - `rates-credit-analyst` : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - `rates-credit-analyst` : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- `rates-credit-analyst` : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.40 sur 3 mois).
-- `rates-credit-analyst` : US Treasuries 7-10y : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
-- `rates-credit-analyst` : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.34 sur 3 mois).
-- `rates-credit-analyst` : US inflation-linked Treasuries : corrélation au S&P 500 en rupture (-0.44 sur 3 mois).
-- `rates-credit-analyst` : US aggregate bonds : corrélation au S&P 500 en rupture (-0.37 sur 3 mois).
-- `rates-credit-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
+- `rates-credit-analyst` : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.41 sur 3 mois).
+- `rates-credit-analyst` : US Treasuries 7-10y : corrélation au S&P 500 en rupture (-0.38 sur 3 mois).
+- `rates-credit-analyst` : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
+- `rates-credit-analyst` : US inflation-linked Treasuries : corrélation au S&P 500 en rupture (-0.48 sur 3 mois).
+- `rates-credit-analyst` : US aggregate bonds : corrélation au S&P 500 en rupture (-0.40 sur 3 mois).
+- `rates-credit-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.38 sur 3 mois).
 - `high-yield-credit-analyst` : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
-- `high-yield-credit-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
+- `high-yield-credit-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.38 sur 3 mois).
+- `cta-trend-strategist` : Retournements de tendance sur 4 semaines : US inflation-linked Treasuries, Japanese yen, Euro, International government bonds (unhedged), Swiss franc, European equities, Copper, Gold, Emerging-market equities (broad), US Treasuries 20y+, Silver, Commodities (diversified), Brent crude oil, US Treasuries 7-10y, US dollar index (long).
 - `volatility-tail-strategist` : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- `volatility-tail-strategist` : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.34 sur 3 mois).
+- `volatility-tail-strategist` : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
 - `macro-strategist` : [Rates] Japan 10Y : 2.70 (-0.21 sur un mois, z -2.1 ; percentile 5 ans 91 %) ⚠.
+- `macro-strategist` : [Volatility] VIX (equity vol) : 18.22 (-10.22 sur un mois, z -2.1 ; percentile 5 ans 53 %) ⚠.

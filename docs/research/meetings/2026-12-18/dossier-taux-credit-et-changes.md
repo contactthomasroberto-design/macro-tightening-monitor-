@@ -5,15 +5,15 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-Rien à signaler : toutes les clôtures du desk sont à jour.
+- BIL : +0,0 % le 2026-12-18 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| AGG | 28,5 % | 40,0 % | -11,5 pts | macro 82 %, value 12 % | tendance |
+| AGG | 28,4 % | 40,0 % | -11,6 pts | macro 83 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
-| SHY | 6,2 % | 0,0 % | +6,2 pts | trend 81 % | — |
+| SHY | 6,3 % | 0,0 % | +6,3 pts | trend 81 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -29,7 +29,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 ## Contrôle de consensus
 
-Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alerte.
+Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alerte.
 
 ## News du desk (24 h, classées par impact)
 
@@ -39,7 +39,7 @@ Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alert
 - +0,86 · Bloomberg (via Google News) · Gold Holds Gain as Dollar Softens and Risk Appetite Returns - Bloomberg (Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVFucEhDZm9MUGxLcGkta3lncmZSSXRBdlRVNjlXMUNoeG1NYmdMZWJzUFJPQTY0NXl1Z2ZZZDdzSjh3dFM3QmVxTklhaGpNNC0zVlhFLTZSczRWMUZ5bnBGbGdqR3NvckxCSTFQV2doZnhPWGxadFRkbVRfSmVOQS1rYjJwVGVRVkJpMWtCZDNhLU5kblNWWlBwOWVhSnAwcF9Rc296QzRQLXQwak1V?oc=5
 - +0,90 · Bloomberg (via Google News) · SMBC Nikko Set to Regain Top Yen Bond Ranking After 6 Years - Bloomberg (Yen) — https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXlWdVB2M2NPQUhIT0RRVnJaNGlyRnU2RFdZc18wazE4dDh1WHRSVGFSUXF0V1BFdkJyajJndFRjOHRLdVVKUDJXcWwwbkhfWFpra3VIT3J3YkVjeFZuWHhxWXRNZ2ZDbWdjUDRhdmJkYnpIWFNwTkJwN2oxUDJTWWxIWENSVVVSbFRVeGItTzlrY1Y0amNFTXJfYkN1WFd3d1o1V2Q4bjQ4SGh6WVJQYTBn?oc=5
 - +0,81 · Japan and Asia markets (Google News) · Asian stocks rise as Micron revives AI worries and BOJ lifts rates to 1.5% - PrimeXBT (Micron, BoJ) — https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEI3OEFMdFo0TThzc3g5ZkFzR29uNlFpanNiNEoxN2hDNG9qMTZ1TjduQlVzWmgtaEQtNndZanJHQlZBalFMeDJvN1lHY3BpVWt0aFpQdVZJYzduRHVVMVFYS3dSdEhOWXowSlRkeEdTa0hVemQyUGNrWF9BS2NDemxaTUI5TmhDYzJYaE1aMTFqaHNEXzFwdlFsNTlScllWS2c?oc=5
-- -0,95 · Bloomberg (via Google News) · Treasuries Extend Slide as Stock Rebound Saps Haven Demand - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXhKWS1GaEltZDBKa3lRS1dSc0xOeEVjVm5pVXRwNll5dXdVbms1Z0dpMjRPWlBDTXBLWDU5bTR6dExGTFB3ZXp4NGVzdzZYblFRR0oxZnVmbkpmOWdyOW1hbHl0YTE4S0d5X1RIVHBJWEdCUTJqcXdZdnhSaGpOSW9NaVRpVWNsNVZ2SWdvOHctVGlCNXJ5VnVIXy0tb2J6bXZrbzRCZw?oc=5
+- -0,68 · Memory chips (Google News) · Watch US Stocks Drag Amid Micron's Lackluster Forecast; BOJ Hikes Rate - Bloomberg.com (Micron, BoJ) — https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb2RNVFRmVXZpd2ZTS2RnaDlGSGpGdnlwX1dWazlGQ2ZpbXJPWDAxWi1ub3I2SmhqS1lha1c3MFFBSWJIX2pDMkxCenNPN1hRaGpOYmpROHhoRVMxcURBOHRGd0dVR3FkdURwb2NUSS1CLXRlaFNoMVpWbmtWaG5Vak0xVWcyS212?oc=5
 - -0,79 · Reuters (via Google News) · Dollar retreats, pound rises after BoE unexpectedly leaves rates unchanged - Reuters (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5
 
 ## Paris en cours du desk
@@ -54,18 +54,18 @@ Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| FXA | Devises | hors univers | +1,0 % | -4,0 % | -2,0 % | -1,27 |
-| FXF | Devises | univers | +0,7 % | -3,2 % | -9,1 % | -1,24 |
-| FXB | Devises | hors univers | +0,3 % | -3,1 % | -3,2 % | -1,07 |
-| FXE | Devises | univers | +0,5 % | -2,5 % | -7,9 % | -1,45 |
-| UDN | Devises | hors univers | +0,6 % | -2,3 % | -6,0 % | -1,26 |
-| FXY | Devises | univers | +0,4 % | -1,4 % | -3,4 % | -0,53 |
-| LQD | Crédit | univers | -0,2 % | +1,1 % | -2,0 % | +0,11 |
-| IEF | Obligations d'État | univers | -0,7 % | +1,2 % | -1,7 % | +0,29 |
-| EDV | Obligations d'État | hors univers | -3,3 % | +1,2 % | -7,6 % | -0,14 |
-| TLT | Obligations d'État | univers | -1,3 % | +1,7 % | -3,5 % | +0,07 |
-| CWB | Crédit | hors univers | +2,2 % | +1,7 % | +3,9 % | -0,22 |
-| UUP | Devises | détenu | -0,5 % | +2,7 % | +12,2 % | +1,83 |
+| IGOV | Obligations d'État | hors univers | -3,5 % | -3,9 % | -8,9 % | -1,33 |
+| FXA | Devises | hors univers | +0,3 % | -3,6 % | -1,8 % | -1,15 |
+| FXF | Devises | univers | -0,2 % | -3,0 % | -9,3 % | -1,24 |
+| FXE | Devises | univers | -0,4 % | -2,6 % | -8,3 % | -1,51 |
+| FXB | Devises | hors univers | -0,0 % | -2,6 % | -3,2 % | -0,95 |
+| UDN | Devises | hors univers | -0,3 % | -2,3 % | -6,3 % | -1,27 |
+| PFF | Crédit | hors univers | +0,2 % | +0,5 % | -6,7 % | -0,77 |
+| TLT | Obligations d'État | univers | -0,3 % | +0,5 % | -3,8 % | -0,10 |
+| IEF | Obligations d'État | univers | -0,3 % | +0,6 % | -1,9 % | +0,10 |
+| BKLN | Crédit | hors univers | -0,0 % | +0,8 % | +3,7 % | +1,00 |
+| CWB | Crédit | hors univers | +0,8 % | +2,4 % | +4,8 % | -0,14 |
+| UUP | Devises | détenu | +0,3 % | +2,7 % | +12,6 % | +1,84 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -168,11 +168,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Spread crédit IG (OAS) | 1,03 | 16/12 | +0 pb | +8 pb | +11 pb |
-| Spread haut rendement (OAS) | 3,89 | 16/12 | -2 pb | +24 pb | +46 pb |
-| VIX | 20,71 | 18/12 | +0,33 pt | -2,54 pt | -7,73 pt |
-| VIX 3 mois | 24,51 | 16/12 | -1,32 pt | +2,43 pt | +1,49 pt |
-| MOVE (volatilité des taux) | 87,84 | 17/12 | +1,28 pt | +1,75 pt | -14,04 pt |
+| Spread crédit IG (OAS) | 0,99 | 17/12 | -4 pb | +2 pb | +6 pb |
+| Spread haut rendement (OAS) | 3,71 | 17/12 | -18 pb | -5 pb | +24 pb |
+| VIX | 18,22 | 18/12 | -2,16 pt | -5,03 pt | -10,22 pt |
+| VIX 3 mois | 22,01 | 17/12 | -2,50 pt | -3,82 pt | -2,97 pt |
+| MOVE (volatilité des taux) | 88,18 | 18/12 | +0,34 pt | +0,59 pt | -9,97 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -180,11 +180,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,24 | 18/12 | +0,2 % | +0,7 % | +2,3 % |
-| EUR/USD | 1,07 | 18/12 | +0,2 % | -0,6 % | -2,5 % |
-| USD/JPY | 161,68 | 18/12 | -0,3 % | +0,1 % | +1,4 % |
-| Brent | 87,97 | 18/12 | -1,9 % | +3,8 % | -4,3 % |
-| Or | 3659,00 | 18/12 | -2,0 % | -2,3 % | -2,2 % |
+| Dollar (DXY) | 106,31 | 18/12 | +0,2 % | +0,8 % | +2,4 % |
+| EUR/USD | 1,07 | 18/12 | +0,2 % | -0,7 % | -2,6 % |
+| USD/JPY | 161,65 | 18/12 | -0,3 % | +0,1 % | +1,4 % |
+| Brent | 88,00 | 18/12 | -1,9 % | +3,8 % | -4,3 % |
+| Or | 3667,40 | 18/12 | -1,8 % | -2,0 % | -2,0 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -199,22 +199,22 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
 | Baa moins Treasury 10 ans | 1,65 | 16/12/2026 | 11 | -1,0 | 1,36 / 6,16 | 2006 |
-| Spread IG (OAS ICE BofA) | 1,03 | 16/12/2026 | 94 | +1,7 | 0,73 / 1,21 | 2023 |
-| Spread haut rendement (OAS ICE BofA) | 3,89 | 16/12/2026 | 98 | +2,6 | 2,59 / 4,61 | 2023 |
+| Spread IG (OAS ICE BofA) | 0,99 | 17/12/2026 | 90 | +1,3 | 0,73 / 1,21 | 2023 |
+| Spread haut rendement (OAS ICE BofA) | 3,71 | 17/12/2026 | 96 | +2,0 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,59 | 17/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,18 | 17/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,61 | 16/12/2026 | 62 | +0,2 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 17/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,81 | 16/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 20,71 | 18/12/2026 | 67 | +0,1 | 9,14 / 82,69 | 2006 |
-| MOVE | 87,84 | 17/12/2026 | 60 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 18,22 | 18/12/2026 | 55 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 88,18 | 18/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
 | États-Unis - Japon 10 ans | 2,20 | 01/12/2026 | 57 | +0,1 | 0,53 / 3,93 | 2006 |
-| Haut rendement - IG (OAS) | 2,86 | 01/12/2026 | 100 | +2,6 | 1,83 / 2,86 | 2023 |
+| Haut rendement - IG (OAS) | 2,72 | 01/12/2026 | 97 | +2,1 | 1,83 / 2,85 | 2023 |
 
 ## 5 septies. Adjudications du Trésor américain
 

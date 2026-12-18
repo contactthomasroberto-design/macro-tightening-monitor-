@@ -11,11 +11,10 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,6 % | 38,4 % | -17,8 pts | value 45 %, trend 26 % | — |
-| VGK | 6,8 % | 9,0 % | -2,2 pts | value 85 % | tendance, macro |
+| SPY | 20,5 % | 38,4 % | -17,9 pts | value 45 %, trend 26 % | — |
+| VGK | 6,7 % | 9,0 % | -2,3 pts | value 83 %, regime 11 % | tendance, macro |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
-| EWJ | 2,3 % | 3,3 % | -1,0 pts | regime 86 %, micro 10 % | macro, portage |
-| EEM | 3,5 % | 4,0 % | -0,5 pts | trend 68 %, micro 26 % | valeur |
+| EWJ | 2,3 % | 3,3 % | -1,0 pts | regime 85 % | macro, portage |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -34,18 +33,18 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 ## Contrôle de consensus
 
-Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alerte.
+Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alerte.
 
 ## News du desk (24 h, classées par impact)
 
+- -0,95 · US stocks (Google News) · Wall Street Futures Point Lower as Micron Revenue Guidance Weighs on Semiconductor Shares: Dow Jones, S&P, Nasdaq - Yahoo Finance (Micron, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ1A0WXFuUnNvbGJ2eFFGOU4yZ1pORWxYVkh4LV9hdE1EYlhOSmFVNVRGdmU2QlQ2NHJtbzNNTTVZQW1FT1NwakpqbHNBNmZ5Nk44S29GTmRSNFFaejhfUzZJa21McDFtRS1aT2dDVjVQa3BTaFY2LUpPNE5BMk1YT090S1RyT1NRSlZ0ME1IcXN5Qm1lTmVMby04SXA?oc=5
 - -0,95 · Memory chips (Google News) · Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys - Investor's Business Daily (Micron, NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTl1ZTMtcFY4ak90aER5aXpoaWJnMVp3dnVqUV9KOFAzdnotMDZXeEx3R19DcjhtakRSazNETWdSaldiQzVNX1dyWXI5ejA2bjFEckE3OXJSV0lFb1JDWlJhcGdWdkxIcG51Tm5CRTFyNmFNUmdfbzFhdnlMUEszZ0FoSUZiazJ3dDYyT1FoWXZMdjQ2UHIyWEg4aUZKNmUwYlhWNW1ZLU5yejFJbE9UZUtLOXpNQQ?oc=5
+- -0,89 · Memory chips (Google News) · Micron Stock Falls Despite Record Earnings—Is Wall Street Missing the Bigger Picture? - Yahoo Finance (Micron, US stocks) — https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEp1WnlNMFpxZnhvM3VoV09fekxSRGI5enE4WFNXNXlBZVBHckRFdUdOMmRtckI3bktoWElabmFxVy1wWUMzZmY1aDJzN1BXOUVfV29XTTRLRVRScUxLTnVhbEJVT1NIMTZFNEJRWDVIMFFVN0huUWFwdmpHUmgzaU42OEIzMW51dXdvZ01SMGVnd3JQWTcxVlBFNE5JbVk?oc=5
+- -0,95 · Memory chips (Google News) · Micron shares slide as export curbs, weak China demand cloud outlook - WTVB (Micron, China) — https://news.google.com/rss/articles/CBMinwFBVV95cUxOX1M4RFJkcVZkcWdhakNSdXpPSFlQWGtxYkEyeGw1dFlaY2dYanhCMVItVTlvVUswQTQ5R2xfZkFYbnZpX1JsUm5sSzdobm9aYjdoTlhVQXF4aEZLdV83TndzeEpsT3BHUWlhS1dsYVJ6TFo0YkRFWGdxVzZ5b1BnSGtNTnEtWUxQa1hxNW5zeUVXSnRLX1lzUE5CYW45Vlk?oc=5
+- -0,92 · Memory chips (Google News) · Micron Stock Falls After Earnings Beat, $19 Billion Buyback - Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXE4aTJvV2VMcGdEM3hDeHBKbXBGOFRteTBpQzhpNW9mVjlWdkxOc19qOXE4MzZHaXZKYUN3UWNWV3RrTGo5NWNMcE5lZmR6cGFBNDZLZ0VYT2lRbU14MGZpdU82c3Jzc2hIdWhYU1phNmRKdUpCQVRSUkFSeVhaSURmZUNublJzclRfZVZsal9nbmR5dTZfS00tSUlWU2x4OFFqdXJVZldlZHdjOGU5UklhTQ?oc=5
 - -0,96 · Memory chips (Google News) · Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump - CNBC (Micron, US stocks) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXFRWFl1U3dtQWJpZWFpNTdGa2ZOTWlqc3NIQnl5TmpNZXJmbnJQenFNOEF2Nk9mWElpc1VrVFUwNlU1elNyLXlad1doQU0tRjl0ZHVVR2o3anZuWWlhMDBCMkZDbjU2X3VzY0ZOZEk2N0xnZTFpdlpObFFiV2p3YWRSaENRM2pQY2FZSEdwXzFkUXFxWlFkTnZJdmZ2eUFnR2pTLU5QVms1TDJoQ2VqSmt3?oc=5
-- -0,96 · Memory chips (Google News) · Micron shares slide as export curbs, weak China demand cloud outlook - The Lufkin Daily News (Micron, China) — https://news.google.com/rss/articles/CBMi-wFBVV95cUxOS3dLRkNySGJ1b243NE9pd1N3RGZqdmNJZnpid3IxcXBwam8tcHRvMERrYzNrbHRfUUl4SnBTa1BWNF8xbVVpdDkwN0NKUzdlQ0NCZ3hYVlMzNEFtVl9Cc2ttZnd1Qjd0SVVXdFpmTC1hNTVhcFZlSTdzc01wYTRrcHAtNnVReEFEREEzemRHanRIOWU4RDYxWURHYXU1b3lKN010Mm1WXzB6TmF1S3J3cDJpMUNhS1ZaLUxlNHB0bFFLdUlleGJZMGY1WHl6clJ2UDd5YmtNcFc2Qm92NzVqT0ZVeGxiWndzMFBIaElhdWw3SFhfWFRLb2JJTQ?oc=5
-- -0,96 · Financial Times markets · Chinese IPO applications plummet 94% in second half (China) — https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1
-- -0,94 · US stocks (Google News) · U.S. Stock Futures Slip as Micron Earnings Pull Nasdaq Lower - WSJ (Micron, US stocks) — https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3B3anRZMkhxdXlESkF1LWxvLUFGZkZfQ0d4NnZZMzJQdWpXeVdUbE1aNW5XYnc1WVBpbGFvQ1JZcERFQWNDcVZZaHpOVWQtZGNZaDVWOU5YTzR6MV94UWs3WUFKZ1A1TWxsME8yOU1fZWU4ZHMtTm5hMUluMzc0UmpIV2x0UTRGVVNTallfNkxDX0dJWFFsTGRwUjRpZnM1SGhVdWlB?oc=5
-- -0,96 · US stocks (Google News) · Nasdaq futures fall as Micron earnings disappoint investors (SPX) - Seeking Alpha (Micron, US stocks) — https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXN2b240MU4zbWdhZFdFWF9iMGdaUkEyNTlMVXRwVzNtbjVOMUlxYzBlYUx6dFdDMUpZbmtUU25jRmdzNTBFd0p5cjRTUGJMODRleFNITmNTV3Zrd2dsMHM0LXMwNU5oSTNOMVJrYlZWVkNCd1pwOGNaQTJJbFQ4STZDS3dEZ1Bu?oc=5
-- -0,95 · Memory chips (Google News) · Nasdaq futures fall as Micron earnings disappoint investors - TradingView (Micron, US stocks) — https://news.google.com/rss/articles/CBMivwFBVV95cUxONlZWcm1KcVRpWXAzRkd2elA1YWl1MlVBa3lfTEtfVFoxQjFubFQ1OTRLb3VncEZPTmw3LWI2NkZSUXZXV3JYSk43YWhPRk1UcG42VVN0bXIzZV9ib1h0cW9jeEROdHpkc0dNX1NyanhEeDh4MTVMUWo4d1Y1UzkxbFpQdE5BVm1SSmFSbWktZ2hZUzY2RERuTlpNSTZwTjBldExVdHpHS0lQODVKUDF6NzJEQUpacHR2TlEyMnA1QQ?oc=5
-- -0,92 · US stocks (Google News) · US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance (Micron, BoJ, Japan, US stocks) — https://news.google.com/rss/articles/CBMinAFBVV95cUxQWEZyMm9kaHNocXg2Ym9vT1BxeFRSUVRnRHU1VDlZUS1GVHpRSEpTWl9QMUJsUmZCNGlNOFpSMzViRlFHU1ZnUEpzX01kLXNfR2JPeEpnWmM1bFpObkRDQ1hqUkNfenhJc1RHMXVJaWtlZjlKV2t0RHlvQUpXUnYwU2ZQZTB3MmVndzJKYkZtQW5MVUpOZWo4UkFxWC0?oc=5
+- -0,91 · US stocks (Google News) · U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower - WSJ (Micron, US stocks) — https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3B3anRZMkhxdXlESkF1LWxvLUFGZkZfQ0d4NnZZMzJQdWpXeVdUbE1aNW5XYnc1WVBpbGFvQ1JZcERFQWNDcVZZaHpOVWQtZGNZaDVWOU5YTzR6MV94UWs3WUFKZ1A1TWxsME8yOU1fZWU4ZHMtTm5hMUluMzc0UmpIV2x0UTRGVVNTallfNkxDX0dJWFFsTGRwUjRpZnM1SGhVdWlB?oc=5
+- -0,89 · US stocks (Google News) · U.S. Stocks Likely To Give Back Ground On Disappointing Micron Guidance - Nasdaq (Micron, US stocks) — https://news.google.com/rss/articles/CBMimwFBVV95cUxQWkp2X0toOFBsQkQydERoU1hTX1BqR2FqaGFvOVlGSXFQQnR5bFNkSFlkVzNKT0RpWXRGeW1MNFdoekM5c2huMFBWMTkxVFpHRzhOdGZlaXJRMlNoX1hRdFdTM2FHQVJZZkFBMktvcHZySzIyWnk3TFJWdnpjWERsQkpFY2k3ZWNzZUtTNnNCaUtFYnduQXNNSG16Yw?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +59,18 @@ Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| EWW | Actions émergentes | hors univers | +1,7 % | -9,8 % | +1,5 % | -0,60 |
-| EPOL | Actions émergentes | hors univers | +3,1 % | -7,9 % | +13,9 % | -0,41 |
-| TUR | Actions émergentes | hors univers | +2,2 % | -7,4 % | -13,8 % | -1,07 |
-| EWS | Actions monde | hors univers | +0,4 % | -7,2 % | +0,1 % | -1,15 |
-| EWP | Actions monde | hors univers | +1,1 % | -6,1 % | +3,4 % | -0,60 |
-| EWH | Actions monde | hors univers | +0,9 % | -6,0 % | +2,5 % | -0,44 |
-| VLUE | Actions US | univers | +3,2 % | +1,4 % | +37,0 % | +0,50 |
-| QQQ | Actions US | hors univers | +4,5 % | +1,6 % | +9,0 % | +0,00 |
-| INDA | Actions émergentes | détenu | +0,4 % | +2,1 % | -1,9 % | +0,63 |
-| MTUM | Actions US | univers | +3,9 % | +2,7 % | +7,6 % | -0,11 |
-| QAT | Actions émergentes | hors univers | +0,0 % | +2,9 % | +0,7 % | +0,67 |
-| EWY | Actions émergentes | détenu | +4,2 % | +7,6 % | +49,7 % | +0,39 |
+| EPOL | Actions émergentes | hors univers | +0,3 % | -6,6 % | +14,2 % | -0,40 |
+| EWS | Actions monde | hors univers | -0,3 % | -6,4 % | -0,2 % | -1,12 |
+| EWW | Actions émergentes | hors univers | +0,5 % | -5,4 % | +1,9 % | -0,36 |
+| TUR | Actions émergentes | hors univers | +0,6 % | -5,4 % | -13,3 % | -0,98 |
+| EWH | Actions monde | hors univers | +0,8 % | -4,8 % | +3,2 % | -0,38 |
+| VNM | Actions émergentes | hors univers | -0,9 % | -4,7 % | -16,6 % | -0,58 |
+| QQQ | Actions US | hors univers | +1,2 % | +2,5 % | +10,4 % | +0,06 |
+| INDA | Actions émergentes | détenu | +0,1 % | +3,1 % | -1,8 % | +0,66 |
+| MTUM | Actions US | univers | +0,7 % | +3,6 % | +8,4 % | -0,06 |
+| EWY | Actions émergentes | détenu | -2,5 % | +3,8 % | +46,0 % | +0,19 |
+| ARGT | Actions émergentes | hors univers | +1,8 % | +5,3 % | -20,0 % | -0,42 |
+| QAT | Actions émergentes | hors univers | +3,3 % | +6,2 % | +4,0 % | +1,22 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -209,18 +208,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | +0,9 % | +1,1 % | -7,1 % |
-| Crédit | 16 | -0,0 % | +0,3 % | -0,6 % |
-| Obligations d'État | 12 | -0,3 % | +0,3 % | -0,7 % |
-| Thématiques | 9 | +1,3 % | -0,8 % | -13,3 % |
-| Stratégies alternatives | 15 | -0,8 % | -0,9 % | -2,1 % |
-| Actions US | 13 | +0,7 % | -1,3 % | +8,1 % |
-| Actions émergentes | 22 | +0,8 % | -1,4 % | -3,3 % |
-| Secteurs US | 17 | -0,8 % | -1,6 % | +8,3 % |
-| Devises | 9 | -0,1 % | -2,3 % | -3,4 % |
-| Matières premières | 18 | -0,4 % | -3,5 % | -4,7 % |
-| Actions monde | 18 | -0,9 % | -4,1 % | +3,3 % |
-| Crypto | 3 | -2,6 % | -27,9 % | -49,0 % |
+| Immobilier | 3 | +0,6 % | +1,9 % | -10,0 % |
+| Thématiques | 9 | +2,0 % | +1,5 % | -13,8 % |
+| Crédit | 16 | -0,2 % | +0,4 % | -0,7 % |
+| Obligations d'État | 12 | -0,9 % | +0,1 % | -0,9 % |
+| Actions US | 13 | +2,1 % | -0,2 % | +9,8 % |
+| Stratégies alternatives | 15 | +0,9 % | -1,0 % | -1,8 % |
+| Secteurs US | 17 | +2,0 % | -1,0 % | +10,0 % |
+| Actions émergentes | 22 | -0,2 % | -1,2 % | -3,0 % |
+| Matières premières | 18 | +0,3 % | -1,9 % | -4,7 % |
+| Actions monde | 18 | -0,2 % | -2,3 % | +3,9 % |
+| Devises | 9 | -0,7 % | -2,3 % | -3,4 % |
+| Crypto | 3 | -1,7 % | -26,9 % | -49,4 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

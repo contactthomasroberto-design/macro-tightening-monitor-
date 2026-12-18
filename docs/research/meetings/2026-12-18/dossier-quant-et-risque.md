@@ -5,20 +5,20 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-Rien à signaler : toutes les clôtures du desk sont à jour.
+- BIL : +0,0 % le 2026-12-18 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,6 % | 38,4 % | -17,8 pts | value 45 %, trend 26 % | — |
-| AGG | 28,5 % | 40,0 % | -11,5 pts | macro 82 %, value 12 % | tendance |
+| SPY | 20,5 % | 38,4 % | -17,9 pts | value 45 %, trend 26 % | — |
+| AGG | 28,4 % | 40,0 % | -11,6 pts | macro 83 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
-| SHY | 6,2 % | 0,0 % | +6,2 pts | trend 81 % | — |
-| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
-| XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 39 % | valeur |
-| BNO | 4,2 % | 0,0 % | +4,2 pts | trend 58 %, macro 27 % | — |
-| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 63 %, value 37 % | — |
+| SHY | 6,3 % | 0,0 % | +6,3 pts | trend 81 % | — |
+| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 71 %, value 29 % | — |
+| XLE | 5,5 % | 0,0 % | +5,5 pts | trend 49 %, macro 38 % | valeur |
+| BNO | 4,2 % | 0,0 % | +4,2 pts | trend 57 %, macro 27 % | — |
+| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 63 %, value 37 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -45,29 +45,26 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 ## Contrôle de consensus
 
-Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alerte.
+Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alerte.
 
 ## News du desk (24 h, classées par impact)
 
+- -0,88 · Bloomberg (via Google News) · US Stock Futures Slip as Micron’s Outlook Cools AI Fervor - Bloomberg.com (Micron) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjNILVVMTGVRQkRYaV9pcHRlMndjMlEtUEduRlpNMUJwdDd3TlUwQVBkZGhsSEdCcGxhMjZLZjJLUVZEdXItRlRiNHJEY2dZV05hRkhpZ1l2bnZMb0x4a1JVZzBsUnQ0YmxOME5BSHdrRlE2N2R2bmRKQVl6RDQtaTVsZVlrb19RRHc0eU9URGpSOVBGNVRZd3NVUWN1bGxJN05WS3J4ek5Cc3BfSXBkdS13?oc=5
 - -0,88 · Bloomberg (via Google News) · US Futures Fall on Micron, Bitcoin Resumes Slide: Markets Wrap - Bloomberg (Micron) — https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5
 - -0,95 · Reuters (via Google News) · Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGdjTGl6NDg3aG9qaGRzY0VRTkJnQkVpV3N6YkRocWFUT0MxM3I1LTBValBSSnJ2d1ppU05WdE9QcE4tckVTRi1vano3MWZTazN5NXZDS2RRS1Z6U20wRklLWTM5OGplNDNENmNkV3hyd0NyV1NSanZuYk02c2xQY3hOLVNIME95RWUtaDRpX0w4Rm45TUNTa25TZnZ6UXI5bGl1aVBzZklhX3Y5?oc=5
-- -0,89 · Reuters (via Google News) · Gold heads for second weekly fall on hawkish Fed signals, dollar strength - Reuters (Fed, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5
-- -0,96 · Memory chips (Google News) · Micron, BlackBerry, Progress Software And Other Big Stocks Moving Lower In Friday’s Pre-Market Session - Benzinga (Micron) — https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZ2xmSXM2MHlTVW54dTdob0FDTUN4aTlvSTdyZDJxLVdGVVRJMDNhWXRxc0FRMzdfLU1Xb01Qak5kb0NuNkFqZnJuWkttNkp6MnY0aHVMUFZiN0Qwd3JERmZYMFdTSGdMR3UzMmxPdVFlRXpySUdzcHppRW51RU1FV3lvZHhXNUVTS2laZmhrLU5GMG05WnUzS2V0T2FrS0dYOWRBZ2lxc2ZEZ3hZWE1JVXBMR1NTeWJIcnhXeklUUUlwd3lMR2JURE5qeFFuMC1fY3E4ZVh6TFBYYTl6Mk5wbHZScm1yY2dSb2hMS3drMzJjZw?oc=5
-- -0,95 · Memory chips (Google News) · Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys - Investor's Business Daily (Micron, NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTl1ZTMtcFY4ak90aER5aXpoaWJnMVp3dnVqUV9KOFAzdnotMDZXeEx3R19DcjhtakRSazNETWdSaldiQzVNX1dyWXI5ejA2bjFEckE3OXJSV0lFb1JDWlJhcGdWdkxIcG51Tm5CRTFyNmFNUmdfbzFhdnlMUEszZ0FoSUZiazJ3dDYyT1FoWXZMdjQ2UHIyWEg4aUZKNmUwYlhWNW1ZLU5yejFJbE9UZUtLOXpNQQ?oc=5
-- -0,95 · Memory chips (Google News) · US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat - Yahoo Finance (Micron, Semiconductors) — https://news.google.com/rss/articles/CBMipgFBVV95cUxNRDNXX21XbWZWTkVrYm42WFFOVm91anlFWjZxdC1MLVpvZ0w4STVWeThSRVgxWURISVNLY0tYV29XaEo2YmYxenBCcVkyM1NJMWEwZ1BvSklfRUV0bklDRG9CdnhxclQ2aWh2azBWUldtTWxpbmgyZW93UnZIN2czT1NzelNnNVR5UjNQeU12Qmk2TG5faGF0eXhxQ1BxNDhvOWZQZXFR?oc=5
-- -0,93 · Memory chips (Google News) · US Stock Futures Slip as Micron’s Outlook Cools AI Fervor - Bloomberg (Micron) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjNILVVMTGVRQkRYaV9pcHRlMndjMlEtUEduRlpNMUJwdDd3TlUwQVBkZGhsSEdCcGxhMjZLZjJLUVZEdXItRlRiNHJEY2dZV05hRkhpZ1l2bnZMb0x4a1JVZzBsUnQ0YmxOME5BSHdrRlE2N2R2bmRKQVl6RDQtaTVsZVlrb19RRHc0eU9URGpSOVBGNVRZd3NVUWN1bGxJN05WS3J4ek5Cc3BfSXBkdS13?oc=5
-- -0,96 · Memory chips (Google News) · Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump - CNBC (Micron, US stocks) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXFRWFl1U3dtQWJpZWFpNTdGa2ZOTWlqc3NIQnl5TmpNZXJmbnJQenFNOEF2Nk9mWElpc1VrVFUwNlU1elNyLXlad1doQU0tRjl0ZHVVR2o3anZuWWlhMDBCMkZDbjU2X3VzY0ZOZEk2N0xnZTFpdlpObFFiV2p3YWRSaENRM2pQY2FZSEdwXzFkUXFxWlFkTnZJdmZ2eUFnR2pTLU5QVms1TDJoQ2VqSmt3?oc=5
+- -0,96 · Memory chips (Google News) · SanDisk Plunges 10% After Micron Says Export Curbs and Weak Consumer Demand Are Hitting NAND Harder Than DRAM. Micron Is Sinking 10% Too Despite a Record Quarter - 24/7 Wall St. (Micron, Memory chips) — https://news.google.com/rss/articles/CBMiqgJBVV95cUxOblY2NXhMN3RubGppWWFtQnpCSE9GazNyVU1Jd3U3X2hmMWhta3JsSldBVU5adGN4a1Y2V0E0RV9Yd3BVckppYlZrbzR3VHdqTkdib3ZPa1BISW05cjF5Tk1DRklabV9uZjVKOTJkSktld1hHeXljLUJpR2FwXzlFeVc2VjhYc3JfMHlheVUtT3NrV244am5tdW1pUDMtc3AwOTBsVEltTEE3bG85Wk9fNGZ6ZG5qU2FIRlFWZXRuWHVyQTczdUlRSXlOcktUWmxpWmxhX0JKd185R3h0d2stbHJ2V0JRMF96b1hKd2FBay1HQ0FsYkZ1ZzRNdnRtOWxreVpkZ3MtWG5hcENBbnM2RmpPYTNTbk5JQzZqbGhBWEU3NU5mdGVTajVn?oc=5
+- -0,88 · Financial Times markets · Aluminium market squeeze hits manufacturers despite global surplus (Copper and metals) — https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc?syn-25a6b1a6=1
+- -0,96 · Memory chips (Google News) · David Tepper's Biggest Holding Was Micron as of September. Today It's Sliding 7% Despite a Record Quarter and a $36 Billion Buyback - 24/7 Wall St. (Micron) — https://news.google.com/rss/articles/CBMi_wFBVV95cUxNWnRla2RvSHhYUGFiQWdyaktDY0hYWVFaYnNZbkZlTWtacGt3TktJUThaUVB3NmhXSnQteVBmbGdkampZSHRzVDQxa1RvVER4WmJicGZ0czVKWFRMaGJWVGhYcUZYTUE5TnYwdVlaeFdJR3BUWk5RcUlDOVdsM1JxaWVmYVhFRHBCTnAzemJYb1RIR3RNZmtvQkhGd051M3hSelZTem1PbmtNaExaV3UwbE00czdZVkpUQ3liRl9jZ2pOREhnVE9aT3JObXEzcERKZGRSbllCV3FYRjVmelZwOWxsbEVGQTMtZjJVS1lEemhpc1hxT0Y0MUtWX2J5Y2s?oc=5
+- -0,93 · Memory chips (Google News) · Micron slides as consumer market weakness, looming data-center regulations cloud outlook - Reuters (Micron) — https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5
+- -0,96 · Memory chips (Google News) · Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks - Yahoo Finance (Micron, NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2JTYjMyd2hTQ1c5SkdfNkc0ZS14RlQxeEZZeU9mUk80dE4wOVhCUFRPQTcyMEdZalVlZHNHNzhnSjl5RjI3S1B4YjlzNDI5c1RLYlZ5bnR5b09OOWtpVE8xeWdGSmpzTFB5aVR4WGw3T01HWkZOc0NSYjg0aEZpRExnMWJWSTE0ZS1ZVC1vTlZGWXN5dWl3bGkteHBWUzk3VEN6d0U0dGdhYUFtUnFRaWpXYzY0ZzJsRlE?oc=5
 
 ## Paris en cours du desk
 
-- `risk-manager` · échéance 2026-12-18 · p=0.45 · contre · naïve 0.41 · AGG perd de l'argent d'ici le 18/12 (Fed qui monte, corrélation actions-obligations positive sur 52 semaines).
 - `risk-manager` · échéance 2027-01-15 · p=0.37 · contre · naïve 0.15 · SPY perd plus de 3 % d'ici le 15/01 (probabilité finale après débat). Invalidation : S&P 500 au-dessus de 7 300.
 - `risk-manager` · échéance 2027-01-22 · p=0.30 · contre · naïve 0.08 · HYG perd plus de 2 % d'ici le 22/01. Invalidation : OAS HY sous 3,20.
 - `risk-manager` · échéance 2027-01-22 · p=0.55 · contre · naïve 0.42 · AGG gagne plus de 0,5 % d'ici le 22/01 (portage et statu quo). Invalidation : 10 ans US au-dessus de 5,07 % en clôture.
 - `stress-testing-analyst` · échéance 2027-02-17 · p=0.30 · contre · naïve 0.14 · SK Hynix perd encore plus de 15 % d'ici mi-février (retournement mémoire et règle d'export).
 - `quant-researcher` · échéance 2027-02-17 · p=0.52 · du bon côté · naïve 0.64 · DBMF, le fonds de managed futures achetable qui bat notre version sans biais du survivant depuis 2019, finit positif d'ici mi-février.
-
-Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming/) : 2026-11-18-risk-manager-1.
 
 ## Mémoire des membres (partie rédigée)
 
@@ -174,11 +171,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Spread crédit IG (OAS) | 1,03 | 16/12 | +0 pb | +8 pb | +11 pb |
-| Spread haut rendement (OAS) | 3,89 | 16/12 | -2 pb | +24 pb | +46 pb |
-| VIX | 20,71 | 18/12 | +0,33 pt | -2,54 pt | -7,73 pt |
-| VIX 3 mois | 24,51 | 16/12 | -1,32 pt | +2,43 pt | +1,49 pt |
-| MOVE (volatilité des taux) | 87,84 | 17/12 | +1,28 pt | +1,75 pt | -14,04 pt |
+| Spread crédit IG (OAS) | 0,99 | 17/12 | -4 pb | +2 pb | +6 pb |
+| Spread haut rendement (OAS) | 3,71 | 17/12 | -18 pb | -5 pb | +24 pb |
+| VIX | 18,22 | 18/12 | -2,16 pt | -5,03 pt | -10,22 pt |
+| VIX 3 mois | 22,01 | 17/12 | -2,50 pt | -3,82 pt | -2,97 pt |
+| MOVE (volatilité des taux) | 88,18 | 18/12 | +0,34 pt | +0,59 pt | -9,97 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -195,20 +192,20 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
 | Baa moins Treasury 10 ans | 1,65 | 16/12/2026 | 11 | -1,0 | 1,36 / 6,16 | 2006 |
-| Spread IG (OAS ICE BofA) | 1,03 | 16/12/2026 | 94 | +1,7 | 0,73 / 1,21 | 2023 |
-| Spread haut rendement (OAS ICE BofA) | 3,89 | 16/12/2026 | 98 | +2,6 | 2,59 / 4,61 | 2023 |
+| Spread IG (OAS ICE BofA) | 0,99 | 17/12/2026 | 90 | +1,3 | 0,73 / 1,21 | 2023 |
+| Spread haut rendement (OAS ICE BofA) | 3,71 | 17/12/2026 | 96 | +2,0 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,59 | 17/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,18 | 17/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,61 | 16/12/2026 | 62 | +0,2 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 17/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,81 | 16/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 20,71 | 18/12/2026 | 67 | +0,1 | 9,14 / 82,69 | 2006 |
-| MOVE | 87,84 | 17/12/2026 | 60 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 18,22 | 18/12/2026 | 55 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 88,18 | 18/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
 | États-Unis - Japon 10 ans | 2,20 | 01/12/2026 | 57 | +0,1 | 0,53 / 3,93 | 2006 |
-| Haut rendement - IG (OAS) | 2,86 | 01/12/2026 | 100 | +2,6 | 1,83 / 2,86 | 2023 |
+| Haut rendement - IG (OAS) | 2,72 | 01/12/2026 | 97 | +2,1 | 1,83 / 2,85 | 2023 |
 

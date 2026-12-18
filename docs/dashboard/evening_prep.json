@@ -2,6 +2,22 @@
  "date": "2026-12-18",
  "alerts": [
   {
+   "id": "BAMLC0A0CM",
+   "label": "ICE BofA US corporate IG OAS",
+   "date": "2026-12-17",
+   "change": -0.040000000000000036,
+   "pct": false,
+   "z": -3.449766631532753
+  },
+  {
+   "id": "BAMLH0A0HYM2",
+   "label": "ICE BofA US high yield OAS",
+   "date": "2026-12-17",
+   "change": -0.18000000000000016,
+   "pct": false,
+   "z": -3.103586872247361
+  },
+  {
    "id": "EA_YC_2Y",
    "label": "AAA euro area govt spot rate 2Y",
    "date": "2026-12-17",
@@ -18,44 +34,60 @@
    "z": 2.327158907268759
   },
   {
-   "id": "VTIP",
-   "label": "VTIP (Obligations d'État)",
-   "date": "2026-12-17",
-   "change": -0.01601,
+   "id": "FLOT",
+   "label": "FLOT (Crédit)",
+   "date": "2026-12-18",
+   "change": -0.00344,
    "pct": true,
-   "z": -6.684662570774976
+   "z": -5.852980392322953
   },
   {
-   "id": "BNDX",
-   "label": "BNDX (Obligations d'État)",
-   "date": "2026-12-17",
-   "change": -0.02164,
+   "id": "IGOV",
+   "label": "IGOV (Obligations d'État)",
+   "date": "2026-12-18",
+   "change": -0.0346,
    "pct": true,
-   "z": -6.260695283918834
+   "z": -5.294563063206179
   },
   {
-   "id": "ETHA",
-   "label": "ETHA (Crypto)",
-   "date": "2026-12-17",
-   "change": 0.1017,
+   "id": "VNQI",
+   "label": "VNQI (Immobilier)",
+   "date": "2026-12-18",
+   "change": -0.03146,
    "pct": true,
-   "z": 3.014597322350549
+   "z": -3.628920342076386
   },
   {
-   "id": "EDV",
-   "label": "EDV (Obligations d'État)",
-   "date": "2026-12-17",
-   "change": -0.03315,
+   "id": "BIL",
+   "label": "BIL (Obligations d'État)",
+   "date": "2026-12-18",
+   "change": 0.00044,
    "pct": true,
-   "z": -2.7948374091600567
+   "z": 3.279241061601183
   },
   {
-   "id": "BND",
-   "label": "BND (Crédit)",
-   "date": "2026-12-17",
-   "change": -0.00827,
+   "id": "SHY",
+   "label": "SHY (Obligations d'État)",
+   "date": "2026-12-18",
+   "change": -0.00326,
    "pct": true,
-   "z": -2.571135527908832
+   "z": -2.7439499281242523
+  },
+  {
+   "id": "STIP",
+   "label": "STIP (Obligations d'État)",
+   "date": "2026-12-18",
+   "change": -0.00373,
+   "pct": true,
+   "z": -2.7049755295397686
+  },
+  {
+   "id": "QAT",
+   "label": "QAT (Actions émergentes)",
+   "date": "2026-12-18",
+   "change": 0.03326,
+   "pct": true,
+   "z": 2.589436643629474
   }
  ],
  "analogs": [
@@ -110,13 +142,7 @@
    "recession_12m": "non"
   }
  ],
- "bets_due": [
-  {
-   "id": "2026-11-18-risk-manager-1",
-   "agent": "risk-manager",
-   "horizon": "2026-12-18"
-  }
- ],
+ "bets_due": [],
  "dossiers": [
   {
    "desk": "Macro et stratégie",
