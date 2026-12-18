@@ -11,7 +11,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,5 % | 38,4 % | -17,9 pts | value 45 %, trend 26 % | — |
+| SPY | 20,4 % | 38,4 % | -18,0 pts | value 45 %, trend 26 % | — |
 | VGK | 6,7 % | 9,0 % | -2,3 pts | value 83 %, regime 11 % | tendance, macro |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
 | EWJ | 2,3 % | 3,3 % | -1,0 pts | regime 85 % | macro, portage |
@@ -37,14 +37,14 @@ Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,95 · US stocks (Google News) · Micron stock slumps as Wall Street says some guidance was 'underwhelming' - Yahoo Finance (Micron, US stocks) — https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUtkWnRsQVRESUdLWG5ma2R0NVhZTWtKU1YxYTZnVEJ6Nzk5ZUxFbUczVU5nSDBnc3hENGdYT3oxdExadndmTUdJN2RSZnd0RVZhalBCT3lsVzVMS05xUl9jQXJRNEhfTzBJbk5VbjJfT0VuOXk4eUh4RHBZRm5hSlhhRm5TV29DWFhUT2NxeG80eVh1WGtwaXlZVXdDMXIwRnJMUElBcXJObV81dDBjTlNOay1FVWFZMXZVa2s4ZFF3SktyOGVfSmJ2SlctdFdQ?oc=5
+- +0,54 · CNBC · Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain (Micron, US stocks) — https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html
+- -0,93 · US stocks (Google News) · Stocks Mixed on Disappointing Micron Earnings - Nasdaq (Micron, US stocks) — https://news.google.com/rss/articles/CBMif0FVX3lxTE1sRGRkZ1lRYmN3VzMxX05LWnJ2LV9Fb2ZMNS00T0RMRkRXbXpMOE4yTEZtVXJPTjQ1ZGlHMTlleV84eXJlZzlGcFZFTUxjUmVRd2hrTDlfR2FHV0JKTTVvRk1HMTJmWVNRc3BQWXRSSzBPTjYwMWJxcHJxdHRyWTQ?oc=5
+- -0,88 · US stocks (Google News) · Why Micron Stock Is Down Today - Nasdaq (Micron, US stocks) — https://news.google.com/rss/articles/CBMia0FVX3lxTE9fckJOQktRUkRoVVc0a1ZLSUJYQVcyaS1ibFYxZ0xQa0dzUzF6NmRhdWMzWmY5bThLRl94eDZiYkhlZ0tJcTgtTzZSb2RHTC1rdE1UbE1GOVpaMXlpTGpXSEdRWXRXVDBfcFFv?oc=5
 - -0,95 · US stocks (Google News) · Wall Street Futures Point Lower as Micron Revenue Guidance Weighs on Semiconductor Shares: Dow Jones, S&P, Nasdaq - Yahoo Finance (Micron, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ1A0WXFuUnNvbGJ2eFFGOU4yZ1pORWxYVkh4LV9hdE1EYlhOSmFVNVRGdmU2QlQ2NHJtbzNNTTVZQW1FT1NwakpqbHNBNmZ5Nk44S29GTmRSNFFaejhfUzZJa21McDFtRS1aT2dDVjVQa3BTaFY2LUpPNE5BMk1YT090S1RyT1NRSlZ0ME1IcXN5Qm1lTmVMby04SXA?oc=5
+- -0,83 · Memory chips (Google News) · Watch Micron Outlook Derails Wall Street Rally - Bloomberg (Micron, US stocks) — https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHltQktLX2dtQzRrMk9yXzFuYVhqTDB1NjhoNTdzeGthZ0p2SEZTTFc2bWdlQTZiM20tc2Z4dl9FemxwX01uTU5DWldaNExjMlMwLUFqM2IxcUpCdWF5c2RNRW9wSVB0c1lHRDl4d0NFMXdjQ0U1VjQyRnZuTnBJT0pvMHNoVjFnbkljZ3Nvenk5NGs?oc=5
+- -0,84 · Memory chips (Google News) · Micron delivers monster earnings, but Wall Street isn't buying it - Yahoo Finance (Micron, US stocks) — https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3FCbGNGMjJ2dGdVTUxuZzFVNVBuWlpZU2NnRENlQ3cwc09haEdUWXJKZjZTY3RnZXRMTmRYOVJpUW1SSHotellVbUd4RWJwb0VQZWhHaHl3RTBDd1NZYV9qdUtMR1BVTjcxTEhIX3NmREZ4THB6bnVvRldoTTJVbERiRWFXU1NxODJqODB6aEdNekNHb19IcGxETVRDV3NwTGZVaTZxZm0yU2tvLWE4?oc=5
 - -0,95 · Memory chips (Google News) · Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys - Investor's Business Daily (Micron, NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTl1ZTMtcFY4ak90aER5aXpoaWJnMVp3dnVqUV9KOFAzdnotMDZXeEx3R19DcjhtakRSazNETWdSaldiQzVNX1dyWXI5ejA2bjFEckE3OXJSV0lFb1JDWlJhcGdWdkxIcG51Tm5CRTFyNmFNUmdfbzFhdnlMUEszZ0FoSUZiazJ3dDYyT1FoWXZMdjQ2UHIyWEg4aUZKNmUwYlhWNW1ZLU5yejFJbE9UZUtLOXpNQQ?oc=5
-- -0,89 · Memory chips (Google News) · Micron Stock Falls Despite Record Earnings—Is Wall Street Missing the Bigger Picture? - Yahoo Finance (Micron, US stocks) — https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEp1WnlNMFpxZnhvM3VoV09fekxSRGI5enE4WFNXNXlBZVBHckRFdUdOMmRtckI3bktoWElabmFxVy1wWUMzZmY1aDJzN1BXOUVfV29XTTRLRVRScUxLTnVhbEJVT1NIMTZFNEJRWDVIMFFVN0huUWFwdmpHUmgzaU42OEIzMW51dXdvZ01SMGVnd3JQWTcxVlBFNE5JbVk?oc=5
-- -0,95 · Memory chips (Google News) · Micron shares slide as export curbs, weak China demand cloud outlook - WTVB (Micron, China) — https://news.google.com/rss/articles/CBMinwFBVV95cUxOX1M4RFJkcVZkcWdhakNSdXpPSFlQWGtxYkEyeGw1dFlaY2dYanhCMVItVTlvVUswQTQ5R2xfZkFYbnZpX1JsUm5sSzdobm9aYjdoTlhVQXF4aEZLdV83TndzeEpsT3BHUWlhS1dsYVJ6TFo0YkRFWGdxVzZ5b1BnSGtNTnEtWUxQa1hxNW5zeUVXSnRLX1lzUE5CYW45Vlk?oc=5
-- -0,92 · Memory chips (Google News) · Micron Stock Falls After Earnings Beat, $19 Billion Buyback - Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXE4aTJvV2VMcGdEM3hDeHBKbXBGOFRteTBpQzhpNW9mVjlWdkxOc19qOXE4MzZHaXZKYUN3UWNWV3RrTGo5NWNMcE5lZmR6cGFBNDZLZ0VYT2lRbU14MGZpdU82c3Jzc2hIdWhYU1phNmRKdUpCQVRSUkFSeVhaSURmZUNublJzclRfZVZsal9nbmR5dTZfS00tSUlWU2x4OFFqdXJVZldlZHdjOGU5UklhTQ?oc=5
-- -0,96 · Memory chips (Google News) · Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump - CNBC (Micron, US stocks) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXFRWFl1U3dtQWJpZWFpNTdGa2ZOTWlqc3NIQnl5TmpNZXJmbnJQenFNOEF2Nk9mWElpc1VrVFUwNlU1elNyLXlad1doQU0tRjl0ZHVVR2o3anZuWWlhMDBCMkZDbjU2X3VzY0ZOZEk2N0xnZTFpdlpObFFiV2p3YWRSaENRM2pQY2FZSEdwXzFkUXFxWlFkTnZJdmZ2eUFnR2pTLU5QVms1TDJoQ2VqSmt3?oc=5
-- -0,91 · US stocks (Google News) · U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower - WSJ (Micron, US stocks) — https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3B3anRZMkhxdXlESkF1LWxvLUFGZkZfQ0d4NnZZMzJQdWpXeVdUbE1aNW5XYnc1WVBpbGFvQ1JZcERFQWNDcVZZaHpOVWQtZGNZaDVWOU5YTzR6MV94UWs3WUFKZ1A1TWxsME8yOU1fZWU4ZHMtTm5hMUluMzc0UmpIV2x0UTRGVVNTallfNkxDX0dJWFFsTGRwUjRpZnM1SGhVdWlB?oc=5
-- -0,89 · US stocks (Google News) · U.S. Stocks Likely To Give Back Ground On Disappointing Micron Guidance - Nasdaq (Micron, US stocks) — https://news.google.com/rss/articles/CBMimwFBVV95cUxQWkp2X0toOFBsQkQydERoU1hTX1BqR2FqaGFvOVlGSXFQQnR5bFNkSFlkVzNKT0RpWXRGeW1MNFdoekM5c2huMFBWMTkxVFpHRzhOdGZlaXJRMlNoX1hRdFdTM2FHQVJZZkFBMktvcHZySzIyWnk3TFJWdnpjWERsQkpFY2k3ZWNzZUtTNnNCaUtFYnduQXNNSG16Yw?oc=5
 
 ## Paris en cours du desk
 
@@ -59,18 +59,18 @@ Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| EPOL | Actions émergentes | hors univers | +0,3 % | -6,6 % | +14,2 % | -0,40 |
-| EWS | Actions monde | hors univers | -0,3 % | -6,4 % | -0,2 % | -1,12 |
-| EWW | Actions émergentes | hors univers | +0,5 % | -5,4 % | +1,9 % | -0,36 |
-| TUR | Actions émergentes | hors univers | +0,6 % | -5,4 % | -13,3 % | -0,98 |
-| EWH | Actions monde | hors univers | +0,8 % | -4,8 % | +3,2 % | -0,38 |
-| VNM | Actions émergentes | hors univers | -0,9 % | -4,7 % | -16,6 % | -0,58 |
-| QQQ | Actions US | hors univers | +1,2 % | +2,5 % | +10,4 % | +0,06 |
-| INDA | Actions émergentes | détenu | +0,1 % | +3,1 % | -1,8 % | +0,66 |
+| EPOL | Actions émergentes | hors univers | -0,0 % | -6,9 % | +13,8 % | -0,43 |
+| EWS | Actions monde | hors univers | -0,2 % | -6,3 % | -0,1 % | -1,11 |
+| EWH | Actions monde | hors univers | +0,2 % | -5,3 % | +2,7 % | -0,43 |
+| TUR | Actions émergentes | hors univers | +0,8 % | -5,2 % | -13,1 % | -0,96 |
+| EWW | Actions émergentes | hors univers | +1,0 % | -4,9 % | +2,5 % | -0,31 |
+| VNM | Actions émergentes | hors univers | -1,0 % | -4,8 % | -16,6 % | -0,58 |
+| QQQ | Actions US | hors univers | +1,6 % | +2,8 % | +10,7 % | +0,09 |
+| INDA | Actions émergentes | détenu | -0,2 % | +2,8 % | -2,1 % | +0,62 |
 | MTUM | Actions US | univers | +0,7 % | +3,6 % | +8,4 % | -0,06 |
-| EWY | Actions émergentes | détenu | -2,5 % | +3,8 % | +46,0 % | +0,19 |
-| ARGT | Actions émergentes | hors univers | +1,8 % | +5,3 % | -20,0 % | -0,42 |
-| QAT | Actions émergentes | hors univers | +3,3 % | +6,2 % | +4,0 % | +1,22 |
+| EWY | Actions émergentes | détenu | -2,6 % | +3,7 % | +45,8 % | +0,18 |
+| ARGT | Actions émergentes | hors univers | +0,5 % | +4,0 % | -21,0 % | -0,49 |
+| QAT | Actions émergentes | hors univers | +3,0 % | +5,9 % | +3,7 % | +1,18 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -82,6 +82,7 @@ _(thèse, date, ce qui la ferait abandonner)_
 
 - 16/12/2026 : sur un marché étroit (hausse menée par Nvidia et Micron), avec des surprises d'activité US négatives et le choc IA, la qualité (QUAL) devrait faire mieux que SPY d'ici le 15/01/2027 (proposé à p=0,56, pari relatif neutre sur le niveau du marché). Abandon si QUAL est en retard de plus de 2 points sur SPY en cumul depuis le 16/12, si le S&P 500 repasse au-dessus de 7 400, ou si les données du dépôt montrent que QUAL fait moins bien que SPY dans les replis récents.
 - 16/12/2026 : pas de quatrième pari directionnel sur SPY, puisque les trois paris au 15/01 portent déjà ce risque. Le S&P 500 à 6 984,58 le 14/12 (La Nacion/AP) est sous les 7 000 du pari du 18/11 et à environ 1,1 % de l'invalidation à 6 910 du pari du 15/12. À revoir si le S&P 500 clôture sous 6 910.
+- 18/12/2026 : la condition « sous 6 910 » est remplie pour la clôture du 15/12. Les deux sources l'impliquent à 6 893,46 : 6 974,08 − 80,62 selon La Nacion/AP, et 6 902,31 − 8,85 selon Devdiscourse. Le comité doit trancher l'invalidation du pari du 15/12. Toujours pas de quatrième pari sur SPY. QUAL contre SPY reste une thèse non pariable, puisque les paris relatifs sont exclus. Abandon si les trois paris au 15/01 sont clos ou invalidés par le comité.
 
 #### Erreurs passées et leçons
 
@@ -89,8 +90,12 @@ _(date, erreur, leçon)_
 
 - 16/12/2026 : la recherche web a mélangé des articles de décembre 2025 et de décembre 2026, et a remonté une clôture du 10/12 (7 046,57, page Kalshi citant FRED) incompatible avec les autres sources. Leçon : vérifier l'année dans l'URL ou la date de l'article, et ne citer qu'une clôture recoupée par deux sources.
 - 16/12/2026 : la sous-pondération de SPY par le modèle repose à 45 % sur value, famille à IC négatif sur actions (docs/research/quant/models.md). Leçon : regarder l'IC de la famille qui porte un signal avant de s'aligner sur ce signal.
+- 18/12/2026 : j'ai vu tard que mon seuil d'invalidation avait été franchi le jour même de la création du pari. Leçon : en début de réunion, recalculer la clôture de la veille de chaque seuil d'invalidation ouvert, à partir de la variation publiée.
 
 #### Sources fiables et pièges
+
+- La Nacion/AP, « How major US stock indexes fared » : clôtures et variations en points, datées. Une clôture se déduit de la variation de la séance suivante.
+- Piège : Devdiscourse (reprise de Reuters) donne souvent des niveaux en séance (10 h 04, heure de New York), pas des clôtures.
 
 ### `europe-analyst`
 
@@ -120,13 +125,18 @@ _(date, erreur, leçon)_
 
 #### Thèses ouvertes
 
-- 15/12/2026 (rôle baissier imposé) : faiblesse de l'Asie du Nord liée au pari IA (EWT −26,4 % et EWY −15,9 % sur un mois ; indicateur avancé OCDE de la Corée −0,89 sur 3 mois). Abandon si EWY revient à environ 133 $ ou plus en clôture et que USD/KRW repasse sous 1 320.
+- 15/12/2026 (rôle baissier imposé) : faiblesse de l'Asie du Nord liée au pari IA (EWT −26,4 % et EWY −15,9 % sur un mois ; indicateur avancé OCDE de la Corée −0,89 sur 3 mois). Abandon si EWY revient à environ 133 $ ou plus en clôture et que USD/KRW repasse sous 1 320. Point du 18/12/2026 : USD/KRW à 1 349,10 le 16/12 (The Edge Malaysia/Reuters), donc la condition n'est pas remplie ; pas de pari EWY, puisque la tendance est à +0,19, le titre fait +3,8 % sur un mois et le −2,5 % du jour n'est pas vérifié.
+- 18/12/2026 (rôle baissier imposé) : la BoJ relève son taux à 1,5 % pendant que l'indicateur avancé OCDE du Japon baisse (−0,15 sur 3 mois). Proposé : EWJ en rendement négatif au 29/01/2027, à p = 0,55 (0,58 avant la critique), contre toutes les maisons publiées. Abandon si EWJ gagne plus de 4 % en clôture depuis le 18/12, ou si le JGB 10 ans passe sous 2,60 %.
 
 #### Erreurs passées et leçons
 
 - 15/12/2026 : risque de bâtir un argument baissier sur un −13,9 % d'EWY qui était un artefact (sous-jacents à environ −4 %, ADR TSMC à −0,4 %). Leçon : vérifier la cohérence ETF / sous-jacents et change avant de citer un mouvement du jour.
+- 18/12/2026 : j'avais annoncé un « mouvement inhabituel » du JGB 10 ans sans données de volatilité. La source donne +3,5 points de base sur le jour et −0,13 point sur un mois. Leçon : ne qualifier un mouvement d'inhabituel qu'avec un historique de volatilité. La thèse a dû s'appuyer sur le cycle et non sur le choc de taux. Autre point : la sous-pondération d'EWJ par le modèle repose à 85 % sur regime, dont l'IC sur actions est négatif (−0,026, t −2,07). Ce n'est donc pas un appui.
 
 #### Sources fiables et pièges
+
+- Trading Economics, page JGB 10 ans : rendement du jour, variations et brèves datées. C'est la seule source post-BoJ de moins de 72 h trouvée le 18/12/2026.
+- Piège : les recherches « BoJ December » remontent 2025 et les articles d'avant-réunion. Vérifier l'année et l'heure de chaque article par rapport à la décision.
 
 - Piège : z-scores des alertes calculés sur le cours, pas sur le rendement total, donc faussés par les détachements de dividende de décembre.
 - Recouper EWT avec l'ADR TSMC (TSM), et EWY avec SAMSUNG, HYNIX et USD/KRW (snapshot/live/data.parquet).
@@ -137,6 +147,7 @@ _(date, erreur, leçon)_
 
 - EWZ sous 28 $ au 29/01/2027 (p=0,25 ; probabilité naïve 0,20), maintenu le 15/12/2026. Abandon si EWZ clôture au-dessus de 31 $.
 - 15/12/2026 : complexe émergent hétérogène, pas en capitulation (INDA +3,6 % sur un mois, tendance +0,83). Abandon si INDA tombe sous sa moyenne mobile 50 jours en même temps qu'EEM.
+- 18/12/2026 (statu quo imposé) : rien de neuf à proposer. INDA fait +3,1 % sur un mois avec une tendance à +0,66. L'indicateur avancé de l'Inde gagne 0,56 sur 3 mois, celui de la Chine perd 1,22. MCHI est déjà à zéro dans le modèle. J'ai contesté le pari EWJ baissier : la hausse de la BoJ était attendue, et macro et carry (IC positif) soutiennent EWJ. Abandon du statu quo si EEM et INDA passent ensemble sous leur moyenne mobile 50 jours.
 
 #### Erreurs passées et leçons
 
@@ -146,6 +157,7 @@ _(date, erreur, leçon)_
 
 - Piège : cours Yahoo en séance sur les ETF pays, dont le chiffre varie au cours de la journée (−13,9 % puis −18,1 %). Utiliser une clôture.
 - Market Chameleon et Dividendmax donnent les dates de détachement des ETF iShares (vérifié le 15/12/2026). Aucune clôture du KOSPI datée trouvée en recherche web : chercher plutôt sur le site de la Bourse de Corée.
+- The Edge Malaysia (reprise de la dépêche « Emerging Markets » de Reuters) : won, roupie et indices asiatiques. Piège : la page affiche la date sans l'année (« Dec 16 »), et l'en-tête du site montre la date du jour, pas celle de l'article. Pour l'année, recouper avec le jour de la semaine indiqué dans l'index du site.
 
 
 ## Extraits du bulletin macro
@@ -156,7 +168,7 @@ Chaque publication mensuelle est comparée à la moyenne de ses 6 variations pr�
 
 | Panier | Aujourd'hui | Il y a 1 mois | Il y a 3 mois | Publications |
 |---|---|---|---|---|
-| Activité, États-Unis | **-0,25** | -0,10 | -0,04 | 29 |
+| Activité, États-Unis | **-0,18** | -0,10 | -0,04 | 30 |
 | Inflation, États-Unis | **+0,16** | +0,62 | -0,55 | 36 |
 | Activité, zone euro | **-0,16** | -0,48 | -0,04 | 3 |
 | Inflation, zone euro | **-0,50** | +0,28 | -0,32 | 18 |
@@ -208,18 +220,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | +0,6 % | +1,9 % | -10,0 % |
-| Thématiques | 9 | +2,0 % | +1,5 % | -13,8 % |
-| Crédit | 16 | -0,2 % | +0,4 % | -0,7 % |
-| Obligations d'État | 12 | -0,9 % | +0,1 % | -0,9 % |
-| Actions US | 13 | +2,1 % | -0,2 % | +9,8 % |
-| Stratégies alternatives | 15 | +0,9 % | -1,0 % | -1,8 % |
-| Secteurs US | 17 | +2,0 % | -1,0 % | +10,0 % |
-| Actions émergentes | 22 | -0,2 % | -1,2 % | -3,0 % |
-| Matières premières | 18 | +0,3 % | -1,9 % | -4,7 % |
-| Actions monde | 18 | -0,2 % | -2,3 % | +3,9 % |
-| Devises | 9 | -0,7 % | -2,3 % | -3,4 % |
-| Crypto | 3 | -1,7 % | -26,9 % | -49,4 % |
+| Thématiques | 9 | +1,6 % | +1,6 % | -13,9 % |
+| Immobilier | 3 | -0,2 % | +0,8 % | -10,2 % |
+| Crédit | 16 | -0,3 % | +0,4 % | -0,7 % |
+| Obligations d'État | 12 | -0,9 % | +0,0 % | -1,0 % |
+| Actions US | 13 | +1,8 % | -0,4 % | +9,3 % |
+| Stratégies alternatives | 15 | +0,4 % | -1,1 % | -2,1 % |
+| Actions émergentes | 22 | -0,4 % | -1,1 % | -2,9 % |
+| Secteurs US | 17 | +1,5 % | -1,3 % | +9,4 % |
+| Matières premières | 18 | +0,8 % | -1,8 % | -4,4 % |
+| Devises | 9 | -0,7 % | -2,5 % | -3,5 % |
+| Actions monde | 18 | -0,6 % | -2,6 % | +3,4 % |
+| Crypto | 3 | -1,8 % | -27,0 % | -49,5 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

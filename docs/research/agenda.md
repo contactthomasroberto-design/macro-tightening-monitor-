@@ -28,7 +28,7 @@ Note du desk : [docs/research/desk/financials-analyst.md](desk/financials-analys
 
 Note du desk : [docs/research/desk/emerging-markets-analyst.md](desk/emerging-markets-analyst.md)
 
-- desk : Indian equities : corrélation au S&P 500 en rupture (-0.45 sur 3 mois).
+- desk : Indian equities : corrélation au S&P 500 en rupture (-0.46 sur 3 mois).
 - jamais au comité
 
 ### `oil-gas-analyst` — score 3.0
@@ -63,15 +63,15 @@ Note du desk : [docs/research/desk/high-yield-credit-analyst.md](desk/high-yield
 
 Note du desk : [docs/research/desk/macro-strategist.md](desk/macro-strategist.md)
 
+- desk : [Volatility] VIX (equity vol) : 17.48 (-10.96 sur un mois, z -2.2 ; percentile 5 ans 48 %) ⚠.
 - desk : [Rates] Japan 10Y : 2.70 (-0.21 sur un mois, z -2.1 ; percentile 5 ans 91 %) ⚠.
-- desk : [Volatility] VIX (equity vol) : 18.22 (-10.22 sur un mois, z -2.1 ; percentile 5 ans 53 %) ⚠.
 
 ### `us-equity-analyst` — score 2.3
 
 Note du desk : [docs/research/desk/us-equity-analyst.md](desk/us-equity-analyst.md)
 
 - desk : US equities (S&P 500) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- desk : Mouvement anormal : VIX : 18.22 (-10.22 sur un mois, z -2.1 ; percentile 5 ans 53 %) ⚠.
+- desk : Mouvement anormal : VIX : 17.48 (-10.96 sur un mois, z -2.2 ; percentile 5 ans 48 %) ⚠.
 
 ### `volatility-tail-strategist` — score 2.1
 
@@ -114,7 +114,7 @@ Note du desk : [docs/research/desk/japan-asia-analyst.md](desk/japan-asia-analys
 
 Note du desk : [docs/research/desk/cta-trend-strategist.md](desk/cta-trend-strategist.md)
 
-- desk : Retournements de tendance sur 4 semaines : US inflation-linked Treasuries, Japanese yen, Euro, International government bonds (unhedged), Swiss franc, European equities, Copper, Gold, Emerging-market equities (broad), US Treasuries 20y+, Silver, Commodities (diversified), Brent crude oil, US Treasuries 7-10y, US dollar index (long).
+- desk : Retournements de tendance sur 4 semaines : US inflation-linked Treasuries, Japanese yen, Euro, International government bonds (unhedged), Swiss franc, European equities, Copper, Gold, Emerging-market equities (broad), US Treasuries 20y+, Silver, Brent crude oil, US Treasuries 7-10y, US dollar index (long).
 
 ### `us-economist` — score 1.1
 

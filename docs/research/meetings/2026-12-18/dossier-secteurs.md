@@ -16,7 +16,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | BNO | 4,2 % | 0,0 % | +4,2 pts | trend 57 %, macro 27 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 63 %, value 37 % | — |
 | MU | 2,6 % | 0,0 % | +2,6 pts | trend 51 %, micro 25 % | — |
-| NVDA | -2,3 % | 0,0 % | -2,3 pts | trend 71 %, micro 24 % | — |
+| NVDA | -2,2 % | 0,0 % | -2,2 pts | trend 71 %, micro 25 % | — |
 | SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 59 %, micro 15 % | — |
 | HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 70 %, micro 15 % | — |
 
@@ -39,12 +39,12 @@ Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 - -0,88 · Bloomberg (via Google News) · US Stock Futures Slip as Micron’s Outlook Cools AI Fervor - Bloomberg.com (Micron) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjNILVVMTGVRQkRYaV9pcHRlMndjMlEtUEduRlpNMUJwdDd3TlUwQVBkZGhsSEdCcGxhMjZLZjJLUVZEdXItRlRiNHJEY2dZV05hRkhpZ1l2bnZMb0x4a1JVZzBsUnQ0YmxOME5BSHdrRlE2N2R2bmRKQVl6RDQtaTVsZVlrb19RRHc0eU9URGpSOVBGNVRZd3NVUWN1bGxJN05WS3J4ek5Cc3BfSXBkdS13?oc=5
 - -0,88 · Bloomberg (via Google News) · US Futures Fall on Micron, Bitcoin Resumes Slide: Markets Wrap - Bloomberg (Micron) — https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5
-- -0,95 · Reuters (via Google News) · Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGdjTGl6NDg3aG9qaGRzY0VRTkJnQkVpV3N6YkRocWFUT0MxM3I1LTBValBSSnJ2d1ppU05WdE9QcE4tckVTRi1vano3MWZTazN5NXZDS2RRS1Z6U20wRklLWTM5OGplNDNENmNkV3hyd0NyV1NSanZuYk02c2xQY3hOLVNIME95RWUtaDRpX0w4Rm45TUNTa25TZnZ6UXI5bGl1aVBzZklhX3Y5?oc=5
-- -0,96 · Memory chips (Google News) · SanDisk Plunges 10% After Micron Says Export Curbs and Weak Consumer Demand Are Hitting NAND Harder Than DRAM. Micron Is Sinking 10% Too Despite a Record Quarter - 24/7 Wall St. (Micron, Memory chips) — https://news.google.com/rss/articles/CBMiqgJBVV95cUxOblY2NXhMN3RubGppWWFtQnpCSE9GazNyVU1Jd3U3X2hmMWhta3JsSldBVU5adGN4a1Y2V0E0RV9Yd3BVckppYlZrbzR3VHdqTkdib3ZPa1BISW05cjF5Tk1DRklabV9uZjVKOTJkSktld1hHeXljLUJpR2FwXzlFeVc2VjhYc3JfMHlheVUtT3NrV244am5tdW1pUDMtc3AwOTBsVEltTEE3bG85Wk9fNGZ6ZG5qU2FIRlFWZXRuWHVyQTczdUlRSXlOcktUWmxpWmxhX0JKd185R3h0d2stbHJ2V0JRMF96b1hKd2FBay1HQ0FsYkZ1ZzRNdnRtOWxreVpkZ3MtWG5hcENBbnM2RmpPYTNTbk5JQzZqbGhBWEU3NU5mdGVTajVn?oc=5
-- -0,88 · Financial Times markets · Aluminium market squeeze hits manufacturers despite global surplus (Copper and metals) — https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc?syn-25a6b1a6=1
-- -0,96 · Memory chips (Google News) · David Tepper's Biggest Holding Was Micron as of September. Today It's Sliding 7% Despite a Record Quarter and a $36 Billion Buyback - 24/7 Wall St. (Micron) — https://news.google.com/rss/articles/CBMi_wFBVV95cUxNWnRla2RvSHhYUGFiQWdyaktDY0hYWVFaYnNZbkZlTWtacGt3TktJUThaUVB3NmhXSnQteVBmbGdkampZSHRzVDQxa1RvVER4WmJicGZ0czVKWFRMaGJWVGhYcUZYTUE5TnYwdVlaeFdJR3BUWk5RcUlDOVdsM1JxaWVmYVhFRHBCTnAzemJYb1RIR3RNZmtvQkhGd051M3hSelZTem1PbmtNaExaV3UwbE00czdZVkpUQ3liRl9jZ2pOREhnVE9aT3JObXEzcERKZGRSbllCV3FYRjVmelZwOWxsbEVGQTMtZjJVS1lEemhpc1hxT0Y0MUtWX2J5Y2s?oc=5
-- -0,93 · Memory chips (Google News) · Micron slides as consumer market weakness, looming data-center regulations cloud outlook - Reuters (Micron) — https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5
-- -0,96 · Memory chips (Google News) · Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks - Yahoo Finance (Micron, NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2JTYjMyd2hTQ1c5SkdfNkc0ZS14RlQxeEZZeU9mUk80dE4wOVhCUFRPQTcyMEdZalVlZHNHNzhnSjl5RjI3S1B4YjlzNDI5c1RLYlZ5bnR5b09OOWtpVE8xeWdGSmpzTFB5aVR4WGw3T01HWkZOc0NSYjg0aEZpRExnMWJWSTE0ZS1ZVC1vTlZGWXN5dWl3bGkteHBWUzk3VEN6d0U0dGdhYUFtUnFRaWpXYzY0ZzJsRlE?oc=5
+- -0,93 · Memory chips (Google News) · Micron’s Sequential Growth Went 74%, 31%, 17%, Then a 7% Guide. The Slowdown, Not Demand, Sank the Stock - Yahoo Finance (Micron) — https://news.google.com/rss/articles/CBMingFBVV95cUxOa1IxdW96ZWNPZDFnMGtCSk5TQUJZMzc5VnRDd1dNMFRZUUI5MWprckpoSW9RYmtiUS1nRktBWDQ0d2hzNzdvbjl3ZjhFMGZCeF9lbndKZjVSWVpTbVlKMDk1NXdmWkFyZjZGX3ZYMWtpaEdzNVFoSEp0NUhIQWFXcHRBUjY1c2xLQy0xVGxsY3BVbHA2ZElXV0JVWDFkUQ?oc=5
+- +0,94 · Memory chips (Google News) · Micron Technology Delivers Strong Revenue Growth in Q1 2027 - AlphaStreet (Micron) — https://news.google.com/rss/articles/CBMikwFBVV95cUxQTV9UdC0tdUJ1a3NxNTA0anVVRVR6RmZZQ0VtQlR1OW1NOGxhS195bFNDXzB3eHIyWWRITjZsZDdkNHB4VjFfZmZla0xPaGpkN2hpcXZTMHVOTkgzdzV0ekVXY3g3Yy1Hc3ZLVjZ4YWEwRHJrZDRLVEdKZHhMZFgtYS05TkY2UlZjNkpqYUJBT21NdjDSAZMBQVVfeXFMUE1fVHQtLXVCdWtzcTUwNGp1VUVUekZmWUNFbUJUdTltTThsYUtfeWxTQ18wd3hyMllkSE42bGQ3ZDRweFYxX2ZmZWtMT2hqZDdoaXF2UzB1Tk5IM3c1dHpFV2N4N2MtR3N2S1Y2eGFhMERya2Q0S1RHSmR4TGRYLWEtOU5GNlJWYzZKamFCQU9tTXYw?oc=5
+- -0,95 · US stocks (Google News) · Micron stock slumps as Wall Street says some guidance was 'underwhelming' - Yahoo Finance (Micron, US stocks) — https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUtkWnRsQVRESUdLWG5ma2R0NVhZTWtKU1YxYTZnVEJ6Nzk5ZUxFbUczVU5nSDBnc3hENGdYT3oxdExadndmTUdJN2RSZnd0RVZhalBCT3lsVzVMS05xUl9jQXJRNEhfTzBJbk5VbjJfT0VuOXk4eUh4RHBZRm5hSlhhRm5TV29DWFhUT2NxeG80eVh1WGtwaXlZVXdDMXIwRnJMUElBcXJObV81dDBjTlNOay1FVWFZMXZVa2s4ZFF3SktyOGVfSmJ2SlctdFdQ?oc=5
+- +0,90 · CNBC · Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz (Oil and energy) — https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html
+- +0,90 · Memory chips (Google News) · Apple, Micron, Announce $1B Expansion In Manassas, Breakthrough In Domestic Chip Production - Patch (Micron, Semiconductors) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcktLS3JaN3l1SDc2amNpY2lOQlE4ZjhkZVlVMDRnX012Ny1nNjFMaG1MOHlaLVZlWXNmQmN0bmQ5QU1RQXdQLTRCVTRfM1pVb2JCZUZ4UlVEajlmZUZoTlhDWndld1ZqaWhEdTVUaXFaVjV5NFIwYWJVUzh1ZFROTVJKS05sbmVMQ3U4YU5TTDQ3WGEwOUNIendDNEhVbG5lZ3hQS0diTXJoOXlpNnNreWowR2RIR2tw0gHSAUFVX3lxTE1pSS1LSS1TWThwVFQxMnRpcV9ORFI5d29fV2Fid2NQSzQ5WU1mZDNtT0xEZFl6SS1DMW9SZDY5WlFIdEIzenhIVG5sbXBkSnpZTVlUS2xKWlpiSnE0aXFHWWNqVkh5ZDNIYllsQ3FKS1lYa2EwMW1HWURRTzdFWG5EUkxDb1N3OFB0UkFybzlLQkZzbzJWRUpoNTlpc2pUejNsc1c2Tk1EX3IzNFluUWYwSjhmcjhPM2tpYTZsOUZFZHpib3pKLVNuRTRqckJxTUlLUQ?oc=5
+- +0,93 · Memory chips (Google News) · Micron Forecasts Revenue to Triple as AI Skeptics Dig In - The Tech Buzz (Micron) — https://news.google.com/rss/articles/CBMikwFBVV95cUxQREJmNHZrN2tXVnFTR1BYNHhEbVBBbE5zeDhfZzhGaGd5ZWxkWndFTkdEVlZodGFEMlppa2tUTmUyRFlsTzRGVGZEYjFQa0NvY3VaQU9rVDlsSWFuUTNkTkxEUWpsZzJVZFIwbUhCazIwcmlJN2NTZGhpUFJmaVRTdFVid0l6anFxN1p2NHl3bW55dU0?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | +1,0 % | -12,2 % | -2,8 % | -0,96 |
-| XOP | Secteurs US | hors univers | +2,3 % | -6,6 % | +28,6 % | -0,25 |
-| WEAT | Matières premières | hors univers | -0,1 % | -5,5 % | +0,2 % | -0,99 |
-| SLV | Matières premières | détenu | -1,8 % | -5,2 % | -40,1 % | -0,94 |
-| CPER | Matières premières | détenu | -0,6 % | -4,8 % | -7,2 % | -0,68 |
-| UNG | Matières premières | hors univers | -1,2 % | -4,3 % | -17,2 % | -0,21 |
-| URNM | Matières premières | hors univers | -0,3 % | +3,2 % | -30,2 % | -0,48 |
-| GDXJ | Thématiques | hors univers | -0,5 % | +3,6 % | -18,0 % | -0,37 |
-| SOYB | Matières premières | hors univers | +0,4 % | +3,7 % | +21,3 % | +0,47 |
-| ITA | Secteurs US | univers | +2,1 % | +5,4 % | +2,4 % | +0,46 |
-| XLC | Secteurs US | hors univers | +2,5 % | +7,9 % | -2,4 % | +0,48 |
-| IBB | Secteurs US | hors univers | +0,4 % | +8,5 % | +32,1 % | +1,18 |
+| KRE | Secteurs US | hors univers | -0,2 % | -13,2 % | -3,9 % | -1,04 |
+| XOP | Secteurs US | hors univers | +2,1 % | -6,7 % | +28,4 % | -0,26 |
+| SLV | Matières premières | détenu | -2,0 % | -5,4 % | -40,3 % | -0,95 |
+| WEAT | Matières premières | hors univers | +0,3 % | -5,1 % | +0,6 % | -0,95 |
+| CPER | Matières premières | détenu | -0,8 % | -5,0 % | -7,4 % | -0,70 |
+| XHB | Secteurs US | hors univers | -0,1 % | -4,8 % | -6,0 % | -0,33 |
+| URNM | Matières premières | hors univers | -0,1 % | +3,4 % | -30,1 % | -0,47 |
+| GDXJ | Thématiques | hors univers | -0,7 % | +3,5 % | -18,1 % | -0,38 |
+| SOYB | Matières premières | hors univers | +0,8 % | +4,1 % | +21,8 % | +0,53 |
+| ITA | Secteurs US | univers | +2,3 % | +5,6 % | +2,6 % | +0,48 |
+| IBB | Secteurs US | hors univers | -0,5 % | +7,5 % | +31,0 % | +1,08 |
+| XLC | Secteurs US | hors univers | +2,6 % | +8,0 % | -2,3 % | +0,49 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -79,27 +79,32 @@ Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 #### Thèses ouvertes
 
-- 15/12/2026 (rôle statu quo imposé) : poche mémoire inchangée, modèle positif à 100 % d'accord sur HYNIX, SAMSUNG, MU ; catalyseur Micron le 17/12. Abandon si la chute EWY/EWT du 15/12 est confirmée par une source primaire ou si la guidance Micron passe sous 60 Md$.
+- 15/12/2026 (rôle statu quo imposé) : poche mémoire inchangée, modèle positif à 100 % d'accord sur HYNIX, SAMSUNG, MU ; catalyseur Micron le 17/12. Abandon si la chute EWY/EWT du 15/12 est confirmée par une source primaire ou si la guidance Micron passe sous 60 Md$. **18/12 : abandonnée (rôle baissier) : MU −7 à −10 % après les résultats du 17/12, guidance jugée décevante (News du desk).**
+- 18/12/2026 (rôle baissier imposé) : MU en rendement négatif du 18/12 au 22/01 proposé à 0,55, jugé plus probable que l'histoire, contre le modèle (MU +2,6 pts) et contre les maisons (+1 du 13/11). Abandon si MU reclôture au-dessus de sa clôture du 17/12, ou si HYNIX et SAMSUNG gagnent chacun plus de 5 % depuis le 18/12.
 
 #### Erreurs passées et leçons
 
 - 15/12/2026 : pari NVDA (au-dessus du cours du 17/11 fin décembre, p 0,55 contre 0,65 historique) à −19 %, très probablement perdu. Leçon : « résultats battus » ne protège pas contre une baisse sectorielle ; vérifier l'écart à la naïve.
+- 18/12/2026 : mon critère d'abandon « guidance Micron sous 60 Md$ » s'est révélé invérifiable en séance (aucune source ne chiffrait la guidance). Leçon : écrire les critères d'abandon sur des séries du magasin de données (clôture d'un titre, rendement), pas sur un chiffre d'entreprise que le dossier ne fournit pas.
 
 #### Sources fiables et pièges
 
 - Piège : EWY −13,9 % et EWT −11,0 % le 15/12 sans confirmation par TSM ADR (−0,4 %), SOXX, MU ni le won : toujours recouper les ETF pays avec les titres et la devise. Le parquet n'a pas la séance de Séoul du 15/12.
+- 18/12/2026 : les News du desk (24 h) sont la seule source fraîche sur Micron ; la recherche web sur la guidance renvoie la guidance du T1 publiée le 30/09 et des articles du 16/11 au 10/12 (plus de 72 h). Le dossier n'a pas la séance de Séoul du 18/12.
 
 ### `energy-commodities-analyst`
 
 #### Thèses ouvertes
 
-_(thèse, date, ce qui la ferait abandonner)_
+- 18/12/2026 : shorts spéculatifs encombrés sur WTI (percentile 6), gaz (2) et argent (2) au 14/12 (CFTC) : risque de rachat contre le court SLV du modèle et le pari BNO baissier d'oil-gas ; pas de pari (doublerait ou contredirait BNO). Abandon si le percentile WTI repasse au-dessus de 30 ou si l'argent CFTC sort des 10 % les plus vendeurs.
 
 #### Erreurs passées et leçons
 
-_(date, erreur, leçon)_
+- 18/12/2026 (présidence du desk) : un pari pris contre les familles les mieux notées d'une poche (trend et micro en semis) reste à probabilité modeste ; arbitrer sur l'écart à la naïve et l'exposition déjà ouverte, pas sur le récit du jour.
 
 #### Sources fiables et pièges
+
+- 18/12/2026 : fiable, le bulletin (Brent, stocks EIA, CFTC) pour le prix du jour. Piège : la recherche « Brent 18/12 » renvoie des pages Kalshi des 14-15/12 et des pages non datées (plus de 72 h) : ne pas les citer.
 
 ### `oil-gas-analyst`
 
@@ -134,6 +139,7 @@ _(date, erreur, leçon)_
 - 15/12/2026 : financières US faibles (XLF −9,6 % en un mois, z −2,7) sans stress de crédit mesuré (OAS HY 3,85 %). Queue basse XLF proposée (sous −3 % au 22/01, p 0,27 contre 0,20 historique). Abandon si OAS HY sous 3,50 %, pente 3m-10Y au-dessus de 0,80 ou XLF au-dessus de 55,50 $.
 - 16/12/2026 : rattrapage relatif des régionales proposé (KRE bat XLF d'ici le 22/01, p 0,53, taille minimale) : KRE −16,2 % sur un mois contre XLF −8,8 %, sans stress de crédit mesuré (NFCI percentile 45 %, prime obligataire excédentaire −0,07). Abandon si OAS HY au-dessus de 4,50 %, stress de St Louis au-dessus de 0 ou KRE sous-performe XLF de plus de 4 points depuis le 16/12. **17/12 : pari rejeté (paire non notable, KRE sans série) ; thèse sans pari ouvert, suivie seulement via le scanner (KRE −13,3 % sur un mois, +1,5 % sur la journée le 17/12).**
 - 17/12/2026 (statu quo défendu) : aucun nouveau pari ; hausse Fed confirmée par la H.15 du 16/12 (taux effectif 4,14 % depuis le 10/12), non nouvelle. Abandon du statu quo si un dossier montre OAS HY au-dessus de 4,50 % ou stress de St Louis au-dessus de 0.
+- 18/12/2026 (statu quo défendu) : aucun nouveau pari ; KRE +1,0 % sur la journée, −12,2 % sur un mois (scanner). Sur la mémoire (rôle), opposé au pari MU baissier : trend et micro ont leurs meilleurs IC dans la poche semis (quant/models.md) ; désaccord consigné. Mêmes critères d'abandon.
 
 #### Erreurs passées et leçons
 
@@ -145,6 +151,7 @@ _(date, erreur, leçon)_
 
 - Fiable : communiqués Fed/FDIC/OCC (federalreserve.gov), séries FRED du dépôt (OAS, pente, NFCI). Piège : signaux value et macro du modèle (IC complet value négatif, IC 13 sem. macro −0,115) ; recherches web sans article de moins de 72 h le 15/12. 16/12 : même constat ; sur les banques, la recherche web renvoie surtout des agrégateurs (ZeroHedge, FinanceFeeds, 11/12) aux chiffres divergents : à écarter sans source primaire.
 - 17/12/2026 : fiable, la H.15 quotidienne (federalreserve.gov/releases/h15) comme source de moins de 72 h. Piège : la recherche « regional bank stocks » ne renvoie que des articles de février et mars 2026 (troisième séance sans article bancaire récent) ; le domaine reuters.com est refusé par l'outil de recherche. Le dossier Secteurs ne contient ni XLF ni OAS du jour.
+- 18/12/2026 : quatrième séance sans article bancaire de moins de 72 h (le plus récent trouvé : 23/09/2026) ; ne plus consacrer de recherche web générique aux banques, viser les communiqués Fed/FDIC datés.
 
 ### `defense-industrials-analyst`
 
@@ -165,11 +172,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,31 | 18/12 | +0,2 % | +0,8 % | +2,4 % |
-| EUR/USD | 1,07 | 18/12 | +0,2 % | -0,7 % | -2,6 % |
-| USD/JPY | 161,65 | 18/12 | -0,3 % | +0,1 % | +1,4 % |
-| Brent | 88,00 | 18/12 | -1,9 % | +3,8 % | -4,3 % |
-| Or | 3667,40 | 18/12 | -1,8 % | -2,0 % | -2,0 % |
+| Dollar (DXY) | 106,36 | 18/12 | +0,3 % | +0,8 % | +2,4 % |
+| EUR/USD | 1,07 | 18/12 | +0,0 % | -0,8 % | -2,7 % |
+| USD/JPY | 161,80 | 18/12 | -0,2 % | +0,1 % | +1,5 % |
+| Brent | 88,12 | 18/12 | -1,7 % | +4,0 % | -4,2 % |
+| Or | 3670,30 | 18/12 | -1,7 % | -2,0 % | -1,9 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 
@@ -188,12 +195,12 @@ Position nette des « managed money » (contrats à terme seuls, rapport désagr
 
 | Marché | Au | Net (contrats) | Variation semaine | Part de l'intérêt ouvert | Percentile 3 ans |
 |---|---|---|---|---|---|
-| Pétrole WTI (NYMEX) | 14/12 | -7 675 | -1 755 | -0,4 % | 6 |
-| Gaz naturel (NYMEX) | 14/12 | -244 942 | +12 536 | -16,1 % | 2 |
-| Or (COMEX) | 14/12 | +107 629 | +8 778 | +29,5 % | 29 |
-| Argent (COMEX) | 14/12 | -4 428 | -1 028 | -3,9 % | 2 |
-| Cuivre (COMEX) | 14/12 | +23 183 | -243 | +7,9 % | 34 |
-| Maïs (CBOT) | 14/12 | -149 599 | -35 861 | -8,1 % | 29 |
-| Soja (CBOT) | 14/12 | +138 020 | +4 116 | +13,4 % | 76 |
-| Blé (CBOT) | 14/12 | -75 518 | +1 111 | -14,1 % | 38 |
+| Pétrole WTI (NYMEX) | 16/12 | -645 | +7 030 | -0,0 % | 7 |
+| Gaz naturel (NYMEX) | 16/12 | -238 685 | +6 257 | -15,8 % | 3 |
+| Or (COMEX) | 16/12 | +106 910 | -719 | +29,3 % | 27 |
+| Argent (COMEX) | 16/12 | -3 259 | +1 169 | -2,9 % | 4 |
+| Cuivre (COMEX) | 16/12 | +21 889 | -1 294 | +7,4 % | 32 |
+| Maïs (CBOT) | 16/12 | -186 190 | -36 591 | -10,1 % | 22 |
+| Soja (CBOT) | 16/12 | +124 382 | -13 638 | +12,4 % | 73 |
+| Blé (CBOT) | 16/12 | -81 465 | -5 947 | -14,8 % | 32 |
 

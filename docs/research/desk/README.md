@@ -1,4 +1,4 @@
-# Desk GitHub — 18/12/2026 16:48 UTC
+# Desk GitHub — 18/12/2026 21:08 UTC
 
 Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des familles de signaux sur tout l'univers, scans de tous les marchés suivis. Le comité du soir les débat.
 
@@ -8,14 +8,14 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `us-economist` | [Activité, emploi et inflation US (calcul GitHub)](us-economist.md) | Nowcast du PIB (2026Q4) : 2.6 % annualisé (68 % : 0.7 à 4.6). |
 | `central-bank-watcher` | [Banques centrales : prix de marché vs taux (calcul GitHub)](central-bank-watcher.md) | Fed funds effectif : 4.14 %. |
 | `quant-researcher` | [Robustesse du modèle et tests pré-enregistrés (calcul GitHub)](quant-researcher.md) | Deflated Sharpe 0.03 sur 10 configurations (< 0,95 : pas de preuve d'alpha au-delà de la chance). |
-| `signals-researcher` | [Contribution et cohérence des familles de signaux (calcul GitHub)](signals-researcher.md) | Poids de chaque famille dans les rendements attendus (somme des /contributions/, pt/an) : trend 33.3, macro 8.7, value 6.2, regime 5.5, carry 2.3, micro 0.9, committee 0.4, house 0.0, news 0.0. |
+| `signals-researcher` | [Contribution et cohérence des familles de signaux (calcul GitHub)](signals-researcher.md) | Poids de chaque famille dans les rendements attendus (somme des /contributions/, pt/an) : trend 33.3, macro 8.7, value 6.2, regime 5.4, carry 2.3, micro 0.9, committee 0.4, house 0.0, news 0.0. |
 | `portfolio-construction-quant` | [Construction : contraintes, brut, rotation (calcul GitHub)](portfolio-construction-quant.md) | Statut de l'optimiseur : optimal. Brut +111 % (plafond +160 %), actions nettes +53 %, 24 lignes, 2 shorts. |
 | `risk-manager` | [Risque du livre (calcul GitHub)](risk-manager.md) | Volatilité ex ante +8,0 % (60/40 +9,0 %), tracking error +4,7 %. |
 | `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-13,8 %) ; 0 hors limite. |
-| `execution-trading-analyst` | [Ordres et coûts (calcul GitHub)](execution-trading-analyst.md) | 60 ordres papier, rotation +7,3 % ; coût estimé 0.00 % de la VL (0 pb). |
+| `execution-trading-analyst` | [Ordres et coûts (calcul GitHub)](execution-trading-analyst.md) | 60 ordres papier, rotation +7,4 % ; coût estimé 0.00 % de la VL (0 pb). |
 | `data-quality-engineer` | [Fraîcheur et anomalies des données (calcul GitHub)](data-quality-engineer.md) | Dernière date de prix : 18/12/2026 ; instruments en retard de plus de 3 jours : aucun. |
-| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 6393 titres notés (FinBERT) sur 3 jours. |
-| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 2661 publications relevées sur 3 jours, 47 institutions. |
+| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 6639 titres notés (FinBERT) sur 3 jours. |
+| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 2595 publications relevées sur 3 jours, 49 institutions. |
 | `us-equity-analyst` | [Actions US : indices, styles, secteurs (calcul GitHub)](us-equity-analyst.md) | Préféré : US energy sector (+2.6 pt/an) ; le moins attractif : US aerospace and defence (+0.2 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `europe-analyst` | [Europe : actions, euro, franc, obligations (calcul GitHub)](europe-analyst.md) | Préféré : European equities (+0.3 pt/an) ; le moins attractif : Swiss franc (-0.5 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `japan-asia-analyst` | [Japon et Asie développée (calcul GitHub)](japan-asia-analyst.md) | Préféré : Korean equities (+2.4 pt/an) ; le moins attractif : Japanese yen (-0.3 pt/an). |
@@ -41,10 +41,10 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 - `us-economist` : CPI core réaccélère (3 mois +3,6 % > 12 mois +2,9 %).
 - `quant-researcher` : Deflated Sharpe sous 0,5 : rester prudent sur les tailles.
 - `us-equity-analyst` : US equities (S&P 500) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- `us-equity-analyst` : Mouvement anormal : VIX : 18.22 (-10.22 sur un mois, z -2.1 ; percentile 5 ans 53 %) ⚠.
+- `us-equity-analyst` : Mouvement anormal : VIX : 17.48 (-10.96 sur un mois, z -2.2 ; percentile 5 ans 48 %) ⚠.
 - `europe-analyst` : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `japan-asia-analyst` : Mouvement anormal : JGB 10Y : 2.70 (-0.21 sur un mois, z -2.1 ; percentile 5 ans 91 %) ⚠.
-- `emerging-markets-analyst` : Indian equities : corrélation au S&P 500 en rupture (-0.45 sur 3 mois).
+- `emerging-markets-analyst` : Indian equities : corrélation au S&P 500 en rupture (-0.46 sur 3 mois).
 - `energy-commodities-analyst` : Brent crude oil : nos signaux (positive) contredisent les vues publiées (-0.5) — à débattre.
 - `energy-commodities-analyst` : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `oil-gas-analyst` : Brent crude oil : nos signaux (positive) contredisent les vues publiées (-0.5) — à débattre.
@@ -62,8 +62,8 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 - `rates-credit-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.38 sur 3 mois).
 - `high-yield-credit-analyst` : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - `high-yield-credit-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.38 sur 3 mois).
-- `cta-trend-strategist` : Retournements de tendance sur 4 semaines : US inflation-linked Treasuries, Japanese yen, Euro, International government bonds (unhedged), Swiss franc, European equities, Copper, Gold, Emerging-market equities (broad), US Treasuries 20y+, Silver, Commodities (diversified), Brent crude oil, US Treasuries 7-10y, US dollar index (long).
+- `cta-trend-strategist` : Retournements de tendance sur 4 semaines : US inflation-linked Treasuries, Japanese yen, Euro, International government bonds (unhedged), Swiss franc, European equities, Copper, Gold, Emerging-market equities (broad), US Treasuries 20y+, Silver, Brent crude oil, US Treasuries 7-10y, US dollar index (long).
 - `volatility-tail-strategist` : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `volatility-tail-strategist` : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
+- `macro-strategist` : [Volatility] VIX (equity vol) : 17.48 (-10.96 sur un mois, z -2.2 ; percentile 5 ans 48 %) ⚠.
 - `macro-strategist` : [Rates] Japan 10Y : 2.70 (-0.21 sur un mois, z -2.1 ; percentile 5 ans 91 %) ⚠.
-- `macro-strategist` : [Volatility] VIX (equity vol) : 18.22 (-10.22 sur un mois, z -2.1 ; percentile 5 ans 53 %) ⚠.

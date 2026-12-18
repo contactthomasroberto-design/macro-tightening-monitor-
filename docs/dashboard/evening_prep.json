@@ -37,57 +37,49 @@
    "id": "FLOT",
    "label": "FLOT (Crédit)",
    "date": "2026-12-18",
-   "change": -0.00344,
+   "change": -0.00354,
    "pct": true,
-   "z": -5.852980392322953
+   "z": -5.927822557701678
   },
   {
    "id": "IGOV",
    "label": "IGOV (Obligations d'État)",
    "date": "2026-12-18",
-   "change": -0.0346,
+   "change": -0.03612,
    "pct": true,
-   "z": -5.294563063206179
+   "z": -5.421076147621425
   },
   {
    "id": "VNQI",
    "label": "VNQI (Immobilier)",
    "date": "2026-12-18",
-   "change": -0.03146,
+   "change": -0.03404,
    "pct": true,
-   "z": -3.628920342076386
-  },
-  {
-   "id": "BIL",
-   "label": "BIL (Obligations d'État)",
-   "date": "2026-12-18",
-   "change": 0.00044,
-   "pct": true,
-   "z": 3.279241061601183
-  },
-  {
-   "id": "SHY",
-   "label": "SHY (Obligations d'État)",
-   "date": "2026-12-18",
-   "change": -0.00326,
-   "pct": true,
-   "z": -2.7439499281242523
+   "z": -3.858946281309948
   },
   {
    "id": "STIP",
    "label": "STIP (Obligations d'État)",
    "date": "2026-12-18",
-   "change": -0.00373,
+   "change": -0.00387,
    "pct": true,
-   "z": -2.7049755295397686
+   "z": -2.7950111666478525
   },
   {
-   "id": "QAT",
-   "label": "QAT (Actions émergentes)",
+   "id": "SHY",
+   "label": "SHY (Obligations d'État)",
    "date": "2026-12-18",
-   "change": 0.03326,
+   "change": -0.00307,
    "pct": true,
-   "z": 2.589436643629474
+   "z": -2.601961513604365
+  },
+  {
+   "id": "BIL",
+   "label": "BIL (Obligations d'État)",
+   "date": "2026-12-18",
+   "change": 0.00033,
+   "pct": true,
+   "z": 2.51855172880187
   }
  ],
  "analogs": [

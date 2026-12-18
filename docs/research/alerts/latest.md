@@ -15,10 +15,9 @@
 
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
-| FLOT | Crédit | hors univers | -0,3 % | **-5,9** |
-| IGOV | Obligations d'État | hors univers | -3,5 % | **-5,3** |
-| VNQI | Immobilier | hors univers | -3,1 % | **-3,6** |
-| BIL | Obligations d'État | univers | +0,0 % | **+3,3** |
-| SHY | Obligations d'État | univers | -0,3 % | **-2,7** |
-| STIP | Obligations d'État | hors univers | -0,4 % | **-2,7** |
-| QAT | Actions émergentes | hors univers | +3,3 % | **+2,6** |
+| FLOT | Crédit | hors univers | -0,4 % | **-5,9** |
+| IGOV | Obligations d'État | hors univers | -3,6 % | **-5,4** |
+| VNQI | Immobilier | hors univers | -3,4 % | **-3,9** |
+| STIP | Obligations d'État | hors univers | -0,4 % | **-2,8** |
+| SHY | Obligations d'État | univers | -0,3 % | **-2,6** |
+| BIL | Obligations d'État | univers | +0,0 % | **+2,5** |

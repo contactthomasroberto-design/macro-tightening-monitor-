@@ -5,14 +5,14 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- BIL : +0,0 % le 2026-12-18 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+Rien à signaler : toutes les clôtures du desk sont à jour.
 
 ## Ce que pense le modèle (why.csv)
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,5 % | 38,4 % | -17,9 pts | value 45 %, trend 26 % | — |
-| AGG | 28,4 % | 40,0 % | -11,6 pts | macro 83 %, value 12 % | tendance |
+| SPY | 20,4 % | 38,4 % | -18,0 pts | value 45 %, trend 26 % | — |
+| AGG | 28,4 % | 40,0 % | -11,6 pts | macro 82 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
 | SHY | 6,3 % | 0,0 % | +6,3 pts | trend 81 % | — |
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 71 %, value 29 % | — |
@@ -51,12 +51,12 @@ Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 - -0,89 · Reuters (via Google News) · Gold heads for second weekly fall on hawkish Fed signals, dollar strength - Reuters (Fed, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5
 - -0,80 · Bloomberg (via Google News) · BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen - Bloomberg (Fed, BoJ, Yen) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGpTTG1OZWx6ZEFITlVIajU0UVhUTDVRLVVZQ0swLWNoTmJIX2NneHFPSzkyS1EwVTc4TXZfUDg4ckJxN3hMY2ZDajF3Um01TWFNMC02NTNXcExWbkpMblZQNlA0NC1Nd1Zzdno2NXpaaVhBc04xYWQyVXZnUG5QaG5rYTUwTVdwd2hyTjJJOGYwRFNrNnAzcnM2aDZUTGt4azZVa0lVMnRXdEdMNjdTNg?oc=5
+- +0,85 · Memory chips (Google News) · Micron Q1 Earnings Beat Estimates on Higher Prices and AI Demand - Nasdaq (Micron, Inflation, US stocks) — https://news.google.com/rss/articles/CBMimAFBVV95cUxPMVg3QzMyOEowMzUzYm1hN1lCQTlpd2tsemhvZ1ZNZlBUS09IMjl6ZGRXN0ZlS3kyYVk5amV4OHVESHpCd2NiRVFvUWU5dHp4LWExa3JOenl1bnFyMDNLc191OEN4emoxNURYbUtZVTIxdzRTcFhzM2U3R1hzVHRYU2hIeHVaYU5mNGdOLUprSHR6Ymg5LVJFUw?oc=5
 - -0,92 · US stocks (Google News) · US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance (Micron, BoJ, Japan, US stocks) — https://news.google.com/rss/articles/CBMinAFBVV95cUxQWEZyMm9kaHNocXg2Ym9vT1BxeFRSUVRnRHU1VDlZUS1GVHpRSEpTWl9QMUJsUmZCNGlNOFpSMzViRlFHU1ZnUEpzX01kLXNfR2JPeEpnWmM1bFpObkRDQ1hqUkNfenhJc1RHMXVJaWtlZjlKV2t0RHlvQUpXUnYwU2ZQZTB3MmVndzJKYkZtQW5MVUpOZWo4UkFxWC0?oc=5
+- -0,66 · Memory chips (Google News) · Import Prices “Smashed All Estimates” on Memory Chips. Micron’s Pricing Power Is Now the Fed’s Problem, Too - Yahoo Finance (Micron, Memory chips, Semiconductors, Fed, Inflation) — https://news.google.com/rss/articles/CBMipgFBVV95cUxQdjBYWDk1b1VVQmZidE83eDVLRTZTcGQ4RTRJYUwwZzZUTmlETF9VbHRrZUJOTi1TTm9qSkM4cWNqaThfZmEycFc0Y1hUQmRRaUNuSGdFWkJIeXBCMzhUeWRtVDBpSGgwYmVnQklURTQ1RmtXcWtzRWxiNnBVNnBvbV9FeUVHcUR5MXc1YmVNemdRc1RMaWtEVUFlblRJV1dSSW9qUVdB?oc=5
 - +0,81 · Japan and Asia markets (Google News) · Asian stocks rise as Micron revives AI worries and BOJ lifts rates to 1.5% - PrimeXBT (Micron, BoJ) — https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEI3OEFMdFo0TThzc3g5ZkFzR29uNlFpanNiNEoxN2hDNG9qMTZ1TjduQlVzWmgtaEQtNndZanJHQlZBalFMeDJvN1lHY3BpVWt0aFpQdVZJYzduRHVVMVFYS3dSdEhOWXowSlRkeEdTa0hVemQyUGNrWF9BS2NDemxaTUI5TmhDYzJYaE1aMTFqaHNEXzFwdlFsNTlScllWS2c?oc=5
 - -0,68 · Memory chips (Google News) · Watch US Stocks Drag Amid Micron's Lackluster Forecast; BOJ Hikes Rate - Bloomberg.com (Micron, BoJ) — https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb2RNVFRmVXZpd2ZTS2RnaDlGSGpGdnlwX1dWazlGQ2ZpbXJPWDAxWi1ub3I2SmhqS1lha1c3MFFBSWJIX2pDMkxCenNPN1hRaGpOYmpROHhoRVMxcURBOHRGd0dVR3FkdURwb2NUSS1CLXRlaFNoMVpWbmtWaG5Vak0xVWcyS212?oc=5
-- -0,92 · Memory chips (Google News) · Micron flags pressure on chip demand from export controls, China weakness - Reuters (Micron, Semiconductors, Tariffs and trade, China) — https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5
-- -0,76 · China (Google News) · Micron warns export controls, China slowdown pressuring chip demand - TradingView (Micron, Semiconductors, Tariffs and trade, China) — https://news.google.com/rss/articles/CBMiywFBVV95cUxONjhUMkhyWF9lQ0RXQ01EX3dGRlJiZHBqZnpyV3ZmdGtZNmZOMGoxVVExVFlTU3F4ZjhXMndaTXNXVVloWkJxZGxlYlpreEVNZlM1TXg5RWRieXBTaW1UZjc3UzM3ZzlSRXE2UXd3N2tHejg0Qjl4c3N1VUw1NXotWUxjYUI3WmJ0LWxfR0FjUEFrVEJ0VWFzaE01TXU5c0tMdWNNR0JnUEhaT2VPZTJWeWI0MmJTMlFNUFRacVBQaDJMMFpGak81RjFQQQ?oc=5
-- -0,94 · Gold and metals (Google News) · Gold price slides to session low $3,630/oz after final Consumer Sentiment rises to 56.4, inflation expectations drop - Kitco (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0NLZTlrSFNkWWd0TS1CaFpIQmR5NkpZekVCekNfQnBSTkRKdXpNOGdqY0Z1T2ZKUkMxVnZDNHVVT0JPVHgyenBDMWNpaGx1dmtVOGFzNzktYXdTWUVuLUlmQ0Mwc3NpMFNpQjctYjZIRzlaQ0w3UXRLRzRidHFheHhQcHdka1RSOHA4OUhhZUM3NlIxMmJjT2dFYm8td0YzNTJJUUlka3AtS3BxZHhhbUNIbHVPZkhYNnhn?oc=5
+- -0,93 · Oil and commodities (Google News) · Crude Prices Slip as Middle East Oil Flows Remain Resilient - Barchart.com (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMipgFBVV95cUxPZDlla0VMVUp4OXNmOHRqNi1iT2lGSDJ1a08wYkVJZjVJcFBkVnFxZ0ZjbnNvem5VVHl3S3ZObHdjOEhUTm5mYXlBeTh5eWJQNnRJb1lGVDZxVXBJXzJQdDdwMU50c3RTV0xvRnNmN0VBcmNaX1lmMzdXOFpJNU9SZ2FxdDRpYWRoa0VsemM1N2ZjdXlVZlRTZUF3R1BuSE1TVlZ1c2FB?oc=5
 
 ## Paris en cours du desk
 
@@ -72,6 +72,7 @@ Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 #### Thèses ouvertes
 
+- 18/12/2026 · Après la hausse BoJ du 18/12 (revue de presse du dossier ; call rate encore à 1,23 % au 16/12), le 10 ans JGB rattrape le cycle de hausses. Proposition : JP_10Y au-dessus de 2,90 % le 22/01, p=0,30, jugée PLUS probable que l'histoire (fenêtre dominée par le contrôle de la courbe : écart à la naïve en partie mécanique). Abandon si JP_10Y clôture sous 2,55 % ou si la BoJ écarte toute hausse avant avril 2027. Couverture partielle de mon pari IEF, pas une confirmation ; désaccord de `central-bank-watcher` (nouvelle vendue une fois connue). Retirer si la naïve GitHub dépasse 0,30.
 - 16/12/2026 · Le nominal baisse par le point mort, pas par le réel (10 ans −15 pb, point mort −6 pb sur une semaine ; réel 2,78 %, percentile 99), tiré par l'énergie (surprise CPI énergie −2,5, pétrole au plus bas de quatre mois selon Reuters). Proposition : T10YIE sous 2,00 % au 22/01, p=0,42, contre le modèle (long BNO/XLE par la tendance). Abandon si T10YIE clôture au-dessus de 2,20 % ou si le CPI core de décembre est à +0,4 % ou plus sur un mois. Même exposition que le pari IEF : ne pas les additionner.
 - 16/12/2026 · Mise à jour : la naïve GitHub du pari IEF est 0,30 (estimation de la veille ≈ 0,37) ; écart de 16 points, pari maintenu.
 - 15/12/2026 · Les taux longs US baissent d'ici le 22/01, par retrait partiel des +47 pb de hausses Fed intégrées (taux réel 10 ans 2,79 %, percentile 99 ; emplois −6 k). Proposition : IEF > +1 % au 22/01, p=0,46 contre une naïve estimée à ≈ 0,37. Abandon si le 10 ans clôture au-dessus de 5,05 % ou si le CPI core de décembre est à +0,4 % ou plus sur un mois.
@@ -84,8 +85,11 @@ Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 - 16/12/2026 · Erreur : ma naïve estimée pour IEF (≈ 0,37) était trop haute de 7 points face à celle de GitHub (0,30). Leçon : ne plus avancer de naïve chiffrée moi-même ; laisser GitHub la calculer.
 - 16/12/2026 · Piège : deux recherches web sans aucune source de moins de 72 h sur les taux US ; s'en tenir au dossier et le dire, plutôt que citer des articles de début décembre.
 - 16/12/2026 · Leçon : deux paris sur le même scénario (IEF et point mort) ne sont pas deux confirmations ; le signaler au comité comme une seule exposition.
+- 18/12/2026 · Leçon : sur une série longtemps administrée (JGB sous contrôle de la courbe), la naïve de 10 ans sous-estime les mouvements ; dire au comité quelle part de l'écart est mécanique et juger l'opinion face au régime récent.
 
 #### Sources fiables et pièges
+
+- 18/12/2026 · Piège : les recherches web sur la BoJ renvoient aux hausses de décembre 2025 et septembre 2026, avec des niveaux incohérents entre elles et avec le dossier ; ne rien en citer, se fier aux titres datés de la revue de presse du dossier.
 
 ### `us-economist`
 
@@ -93,6 +97,7 @@ Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 - 15/12/2026 (rôle baissier imposé) · Le vrai risque baissier pour le livre est une stagflation, pas une récession : cœur réaccélérant (CPI core +3,6 % annualisé sur 3 mois), Fed qui remonte, actions et obligations qui baissent ensemble. Confiance 25-30 %. Abandon si le PCE core (23/12) et le CPI core de décembre ralentissent sous +0,25 % sur un mois.
 - 17/12/2026 · Le recul du front end (2 ans −16 pb sur une semaine) ne se prolonge pas : Fed qui vient de monter, inscriptions 181 000, chômage 4,0 %, services et alimentation au-dessus de leur tendance. Proposition : DGS2 au-dessus de 4,50 % le 22/01, p=0,60, contre la tendance du modèle sur SHY et contre le pari IEF de `macro-strategist`. Abandon si DGS2 clôture sous 4,45 % ou si le PCE core de novembre (23/12) est sous +0,2 % sur un mois. Le pari gagne aussi dans le statu quo : le retirer si la naïve GitHub réduit l'écart sous 5 points.
+- 18/12/2026 · Mise à jour : pari DGS2 retiré le 17/12 (naïve 0,87 : à 0,60 il pariait sur une baisse des taux ; lessons.md). Thèse stagflation maintenue à 25 %, affaiblie par Michigan final en hausse avec des anticipations d'inflation en baisse (Kitco, revue de presse du 18/12). Scénario baissier du jour : resserrement mondial synchronisé (BoE 17/12, BoJ 18/12, Fed restrictive), activité US sous sa tendance. Soutien à la direction du pari JGB de `macro-strategist`, pas à son horizon. Abandon inchangé : PCE core de novembre (23/12) sous +0,25 % sur un mois.
 
 #### Erreurs passées et leçons
 
@@ -102,8 +107,11 @@ Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 - 17/12/2026 · Piège : les inscriptions de la semaine précédente diffèrent entre ma note du 15/12 (193 000) et le dossier (195 000) ; noter les révisions au lieu de les traiter comme un signal.
 - 17/12/2026 · Leçon : un pari de niveau proche du spot gagne dans le statu quo ; toujours écrire le statu quo comme contre-thèse et vérifier que la conviction diffère vraiment de la naïve.
 - 17/12/2026 · Piège : GDPNow et sentiment Michigan du dossier portent la période 10/2026 ; ne pas les utiliser comme nowcast courant.
+- 18/12/2026 · Leçon : un canal (rapatriement des capitaux japonais) n'est pas une donnée ; le présenter comme mécanisme tant que rien dans le dossier ne le mesure.
 
 #### Sources fiables et pièges
+
+- 18/12/2026 · Piège : la recherche « Michigan final décembre » renvoie aux publications de décembre 2025 et des années précédentes ; pour la lecture du jour, s'en tenir au titre Kitco de la revue de presse du dossier.
 
 ### `central-bank-watcher`
 
@@ -111,11 +119,13 @@ Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 - 15/12/2026 (rôle statu quo imposé) · La BoJ monte à 1,50 % les 17-18/12 comme prévu (sondage Reuters 70/70, sources des 6-9/12), puis rien ne bouge jusqu'à fin janvier : Fed à 4,25 %, 10 ans entre 4,75 et 5,00 %. Abandon si le 10 ans sort de cette fourchette en clôture ou si la BoJ ne monte pas.
 - 18/11/2026 · Pari call rate BoJ au-dessus de 1,40 % fin décembre (p=0,70, naïve 0,05) : devrait se réaliser après le 18/12 ; noter au post-mortem si la naïve historique est inadaptée à un événement annoncé.
+- 18/12/2026 · Hausse BoJ du 18/12 rapportée par la revue de presse du dossier (1,50 % selon PrimeXBT) ; la série JP_CALL_D s'arrête au 16/12 (1,23 %) : vérifier à l'échéance que le call rate dépasse 1,40 %. Statu quo maintenu jusqu'au 22/01 : Fed 4,25 %, BCE 2,50 %, 10 ans US 4,90 % dans la fourchette 4,75-5,00 %. Désaccord consigné avec la proposition JP_10Y au-dessus de 2,90 % de `macro-strategist` : hausse entièrement anticipée, 10 ans JGB −22 pb sur un mois, nouvelle vendue une fois connue.
 
 #### Erreurs passées et leçons
 
 - 15/12/2026 · Piège : les sources BoJ trouvées avaient 6 à 9 jours, au-delà de la fenêtre de 72 h. Leçon : les citer comme contexte et chercher en priorité une source datée du jour (communiqué, déclaration officielle).
 - 15/12/2026 · Piège : le calendrier du dossier affiche un communiqué du FOMC chaque jour du 15 au 29/12 ; c'est un artefact, pas une réunion.
+- 18/12/2026 · Piège : le jour même de la décision BoJ, deux recherches web ne donnent que des avant-papiers et des articles de septembre 2026, avec dates et niveaux incohérents ; aucune source de moins de 72 h. Leçon : ne pas citer, se fier aux titres datés de la revue de presse du dossier.
 
 #### Sources fiables et pièges
 
@@ -124,7 +134,10 @@ Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
+| Série | Période | Lecture | Dernier | Précédent | Région |
+|---|---|---|---|---|---|
+| University of Michigan 1-year inflation expectations (`MICH`) | 11/2026 | niveau | **3,70** | 4,70 | US |
+| University of Michigan consumer sentiment (`UMCSENT`) | 11/2026 | sur un an | **+1,0 %** | -10,4 % | US |
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -138,7 +151,7 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Pente 10 ans - 2 ans | 0,18 | 17/12 | -1 pb | +3 pb | -12 pb |
 | Taux réel 10 ans (TIPS) | 2,81 | 16/12 | +4 pb | +0 pb | -11 pb |
 | Point mort d'inflation 10 ans | 2,13 | 17/12 | +4 pb | +0 pb | -8 pb |
-| Prime de terme 10 ans (ACM) | 0,61 | 16/12 | +6 pb | +1 pb | -13 pb |
+| Prime de terme 10 ans (ACM) | 0,65 | 17/12 | +5 pb | +6 pb | -9 pb |
 | BCE, taux de dépôt | 2,50 | 18/12 | +0 pb | +0 pb | +0 pb |
 | Zone euro AAA 2 ans | 2,97 | 17/12 | +10 pb | -1 pb | -12 pb |
 | Zone euro AAA 10 ans | 3,21 | 17/12 | +6 pb | +1 pb | -20 pb |
@@ -163,12 +176,12 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,71 | 17/12/2026 | 96 | +2,0 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,59 | 17/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,18 | 17/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
-| Prime de terme 10 ans (ACM) | 0,61 | 16/12/2026 | 62 | +0,2 | -1,67 / 3,56 | 2006 |
+| Prime de terme 10 ans (ACM) | 0,65 | 17/12/2026 | 65 | +0,2 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 17/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,81 | 16/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 18,22 | 18/12/2026 | 55 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 88,18 | 18/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
+| VIX | 17,48 | 18/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2006 |
+| MOVE | 87,04 | 18/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
@@ -188,7 +201,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Unemployment rate | 11/2026 | niveau | **4,00** | 4,10 |
 | Nonfarm payrolls | 11/2026 | variation | **-6 k** | +144 k |
 | Initial jobless claims | 12/12/2026 | niveau | **181 000** | 195 000 |
-| University of Michigan consumer sentiment | 10/2026 | sur un an | **-10,4 %** | -12,7 % |
+| University of Michigan consumer sentiment | 11/2026 | sur un an | **+1,0 %** | -10,4 % |
 | HICP overall index | 11/2026 | sur un an | **+3,7 %** | +4,0 % |
 | HICP excl. energy | 11/2026 | sur un an | **+2,4 %** | +2,6 % |
 | Euro area unemployment rate (country group code may change with enlargement) | 10/2026 | niveau | **6,60** | 6,60 |
@@ -201,7 +214,7 @@ Chaque publication mensuelle est comparée à la moyenne de ses 6 variations pr�
 
 | Panier | Aujourd'hui | Il y a 1 mois | Il y a 3 mois | Publications |
 |---|---|---|---|---|
-| Activité, États-Unis | **-0,25** | -0,10 | -0,04 | 29 |
+| Activité, États-Unis | **-0,18** | -0,10 | -0,04 | 30 |
 | Inflation, États-Unis | **+0,16** | +0,62 | -0,55 | 36 |
 | Activité, zone euro | **-0,16** | -0,48 | -0,04 | 3 |
 | Inflation, zone euro | **-0,50** | +0,28 | -0,32 | 18 |
