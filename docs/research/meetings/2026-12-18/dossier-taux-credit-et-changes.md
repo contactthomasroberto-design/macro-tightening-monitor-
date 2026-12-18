@@ -33,20 +33,20 @@ Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,89 · Reuters (via Google News) · Gold heads for second weekly fall on hawkish Fed signals, dollar strength - Reuters (Fed, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5
+- +0,86 · Bloomberg (via Google News) · Gold Holds Gain as Dollar Softens and Risk Appetite Returns - Bloomberg (Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVFucEhDZm9MUGxLcGkta3lncmZSSXRBdlRVNjlXMUNoeG1NYmdMZWJzUFJPQTY0NXl1Z2ZZZDdzSjh3dFM3QmVxTklhaGpNNC0zVlhFLTZSczRWMUZ5bnBGbGdqR3NvckxCSTFQV2doZnhPWGxadFRkbVRfSmVOQS1rYjJwVGVRVkJpMWtCZDNhLU5kblNWWlBwOWVhSnAwcF9Rc296QzRQLXQwak1V?oc=5
+- +0,81 · Japan and Asia markets (Google News) · Asian stocks rise as Micron revives AI worries and BOJ lifts rates to 1.5% - PrimeXBT (Micron, BoJ) — https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEI3OEFMdFo0TThzc3g5ZkFzR29uNlFpanNiNEoxN2hDNG9qMTZ1TjduQlVzWmgtaEQtNndZanJHQlZBalFMeDJvN1lHY3BpVWt0aFpQdVZJYzduRHVVMVFYS3dSdEhOWXowSlRkeEdTa0hVemQyUGNrWF9BS2NDemxaTUI5TmhDYzJYaE1aMTFqaHNEXzFwdlFsNTlScllWS2c?oc=5
 - -0,95 · Bloomberg (via Google News) · Treasuries Extend Slide as Stock Rebound Saps Haven Demand - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXhKWS1GaEltZDBKa3lRS1dSc0xOeEVjVm5pVXRwNll5dXdVbms1Z0dpMjRPWlBDTXBLWDU5bTR6dExGTFB3ZXp4NGVzdzZYblFRR0oxZnVmbkpmOWdyOW1hbHl0YTE4S0d5X1RIVHBJWEdCUTJqcXdZdnhSaGpOSW9NaVRpVWNsNVZ2SWdvOHctVGlCNXJ5VnVIXy0tb2J6bXZrbzRCZw?oc=5
+- -0,79 · Reuters (via Google News) · Dollar retreats, pound rises after BoE unexpectedly leaves rates unchanged - Reuters (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5
 - -0,95 · Bloomberg (via Google News) · UK Gilts Pare Drop After BOE Surprises Market With Rates on Hold - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRzljY01icmhTbmk3ZktRSXdlbE5VaWxaV2FwQzU0MDVqSHBfdzU2ejZoQnZLd1B1bFI3bEpScjZ5SDFLc01uTjhhXzc0cGRIdThiazI5MTh3enhZcVhWMm9TV2NuQjJFYmlHVTZqOHgyc1hibGVCaTB3NFJuUU1PYTdoVGFqU1dtcEdJTC1lMDRFSjEwMkRHUHQxaWtySVJtMHB1WTBreHFCb1NSQ2t6OVBHRWhCZ24tV1hpY2ZGN3VVZw?oc=5
 - -0,94 · Reuters (via Google News) · Dollar retreats from 21-month peak ahead of central bank decisions - Reuters (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5
 - -0,84 · Reuters (via Google News) · Dollar retreats, pound falls after BoE meeting - Reuters (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5
-- -0,85 · Reuters (via Google News) · Dollar retreats, pound seesaws after BoE meeting - Reuters (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5
-- +0,86 · Bloomberg (via Google News) · Washington Signals Embrace of a Strong Dollar, Now Fueled by AI - Bloomberg.com (Dollar) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0lJN3pYZzR1OFpVQzV1MDVGNFBFNXdXYWk1dWhKSTNZOFFRRmpaalBBLU9KM3NRT1Rhc0pLSWFjZEJPalIwWnNTY2E4TzJ4bW5mQS1rS0w1QUhud3k0YmdhdXlpVHp6a3dHMEpqTjJFVHE5T3oxMmEwVHdwcmNoMkxSVV9lYnhRZ3dyNmNDeGNWOG5qWldVc3M4VUQ4M1dSanZyY1lQWEtZSHVYeXBBdUZtNmswcjA?oc=5
-- -0,86 · Reuters (via Google News) · Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5
-- -0,86 · Rates and bonds (Google News) · Nvidia Lost Half Its Value In 49 Trading Days. The Bond Market Saw It Coming. - The Wealth Advisor (NVIDIA, Rates) — https://news.google.com/rss/articles/CBMirgFBVV95cUxPYXdwRl9OZkdPSThVd1lLN3VSeW03WGNVY3EzTnJnVERodU5rWnFSYkVyZkZQUEQ1YzZ2NVI4VmxKQjZ2MGhWQkE0M2dVd3JtNXA5UVo3aWliYnJ1Q0Fxd09PM3AySTA5YmFfVWRyYnFkRmozYV9BbjNrR3BvMzIwU2tGWVRqT0Y0RmppcFlfVEtUbWdjQVFHdTVDTUd3QXgwb2I5MC1XRWowRkExUXc?oc=5
 
 ## Paris en cours du desk
 
 - `fx-strategist` · échéance 2027-01-15 · p=0.65 · du bon côté · naïve 0.69 · USD/JPY reste sous 162 mi-janvier (BoJ et risque d'intervention).
 - `rates-credit-analyst` · échéance 2027-01-15 · p=0.58 · contre · naïve 0.36 · SHY gagne plus de 0,25 % d'ici le 15/01. Invalidation : DGS2 au-dessus de 5,05 %.
-- `fx-strategist` · échéance 2027-01-15 · p=0.55 · contre · naïve 0.64 · Le DXY reste au-dessus de 106,0 le 15/01. Invalidation : DXY sous 105,0 en clôture, ou intervention japonaise confirmée.
+- `fx-strategist` · échéance 2027-01-15 · p=0.55 · du bon côté · naïve 0.64 · Le DXY reste au-dessus de 106,0 le 15/01. Invalidation : DXY sous 105,0 en clôture, ou intervention japonaise confirmée.
 - `rates-credit-analyst` · échéance 2027-01-15 · p=0.60 · du bon côté · naïve 0.86 · L'OAS haut rendement (BAMLH0A0HYM2) finit sous 4,20 le 15/01 (soit 40 % de risque d'élargissement au-delà, contre 15 % pour la naïve). Invalidation : HY − IG au-dessus de 3,00, ou stress St. Louis au-dessus de 0.
 - `rates-credit-analyst` · échéance 2027-01-22 · p=0.43 · du bon côté · naïve 0.40 · LQD finit négatif (rendement total) au 22/01 (probabilité finale après débat). Invalidation : OAS IG sous 0,90 ou 10 ans sous 4,70 %.
 
@@ -170,7 +170,7 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 16/12 | +0 pb | +8 pb | +11 pb |
 | Spread haut rendement (OAS) | 3,89 | 16/12 | -2 pb | +24 pb | +46 pb |
-| VIX | 20,38 | 17/12 | -3,39 pt | -5,85 pt | -4,18 pt |
+| VIX | 20,82 | 18/12 | +0,44 pt | -2,43 pt | -7,62 pt |
 | VIX 3 mois | 24,51 | 16/12 | -1,32 pt | +2,43 pt | +1,49 pt |
 | MOVE (volatilité des taux) | 87,84 | 17/12 | +1,28 pt | +1,75 pt | -14,04 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
@@ -180,11 +180,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 105,93 | 18/12 | -0,1 % | +0,4 % | +2,0 % |
-| EUR/USD | 1,07 | 18/12 | +0,5 % | -0,3 % | -2,2 % |
-| USD/JPY | 161,22 | 18/12 | -0,6 % | -0,2 % | +1,2 % |
-| Brent | 87,47 | 18/12 | -2,4 % | +3,2 % | -4,9 % |
-| Or | 3690,00 | 18/12 | -1,2 % | -1,4 % | -1,4 % |
+| Dollar (DXY) | 106,10 | 18/12 | +0,0 % | +0,6 % | +2,2 % |
+| EUR/USD | 1,07 | 18/12 | +0,5 % | -0,4 % | -2,3 % |
+| USD/JPY | 161,46 | 18/12 | -0,4 % | -0,1 % | +1,3 % |
+| Brent | 87,03 | 18/12 | -2,9 % | +2,7 % | -5,4 % |
+| Or | 3665,40 | 18/12 | -1,9 % | -2,1 % | -2,0 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -207,7 +207,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 17/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,81 | 16/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 20,38 | 17/12/2026 | 66 | +0,1 | 9,14 / 82,69 | 2006 |
+| VIX | 20,82 | 18/12/2026 | 68 | +0,1 | 9,14 / 82,69 | 2006 |
 | MOVE | 87,84 | 17/12/2026 | 60 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |

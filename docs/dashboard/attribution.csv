@@ -7,7 +7,7 @@ EWJ,0.002448,0.002448,0.000929,equity,Japanese equities
 EWY,0.001648,0.001648,0.0004,equity,Korean equities
 VGK,0.001604,0.001604,-2.5e-05,equity,European equities
 TSM,0.001352,0.001352,0.000756,semis,TSMC (ADR)
-HYNIX,0.001314,0.001314,0.000199,semis,SK Hynix
+HYNIX,0.001256,0.001256,0.000142,semis,SK Hynix
 UUP,0.001209,0.001209,0.0001,fx,US dollar index (long)
 EWZ,0.00088,0.00088,0.000164,equity,Brazilian equities
 ASML,0.000429,0.000429,0.000421,semis,ASML
@@ -18,9 +18,9 @@ XLV,4.4e-05,4.4e-05,-0.000202,sector,US health-care sector
 INDA,2.7e-05,2.7e-05,-6.4e-05,equity,Indian equities
 KMLM,2.3e-05,2.3e-05,5.6e-05,alt,Managed futures (KFA Mount Lucas)
 BNO,-0.00019,-0.00019,0.002191,real,Brent crude oil
-SAMSUNG,-0.000509,-0.000509,-1.6e-05,semis,Samsung Electronics
+SAMSUNG,-0.00057,-0.00057,-7.6e-05,semis,Samsung Electronics
 AGG,-0.000696,-0.000696,-0.001839,bond,US aggregate bonds
 XLE,-0.000839,-0.000839,0.000378,sector,US energy sector
 SLV,-0.001245,-0.001245,-0.001224,real,Silver
 NVDA,-0.002874,-0.002874,-0.002798,semis,NVIDIA
-TOTAL,0.032685,0.032685,0.014936,,rendement du livre papier depuis le 20/11/2026
+TOTAL,0.032566,0.032566,0.01482,,rendement du livre papier depuis le 20/11/2026

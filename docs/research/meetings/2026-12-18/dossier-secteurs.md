@@ -37,14 +37,14 @@ Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,88 · Bloomberg (via Google News) · US Futures Fall on Micron, Bitcoin Resumes Slide: Markets Wrap - Bloomberg (Micron) — https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5
+- -0,89 · Reuters (via Google News) · Gold heads for second weekly fall on hawkish Fed signals, dollar strength - Reuters (Fed, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5
 - -0,91 · BBC Business · Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing (NVIDIA, Semiconductors) — https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss
+- -0,94 · US stocks (Google News) · U.S. Stock Futures Slip as Micron Earnings Pull Nasdaq Lower - WSJ (Micron, US stocks) — https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3B3anRZMkhxdXlESkF1LWxvLUFGZkZfQ0d4NnZZMzJQdWpXeVdUbE1aNW5XYnc1WVBpbGFvQ1JZcERFQWNDcVZZaHpOVWQtZGNZaDVWOU5YTzR6MV94UWs3WUFKZ1A1TWxsME8yOU1fZWU4ZHMtTm5hMUluMzc0UmpIV2x0UTRGVVNTallfNkxDX0dJWFFsTGRwUjRpZnM1SGhVdWlB?oc=5
+- -0,95 · Memory chips (Google News) · Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade - MarketWatch (Micron) — https://news.google.com/rss/articles/CBMixAFBVV95cUxOZW1qaWdxLWFDa2gyQ3FDZXpWeFVvMVFjUlJBY04wc1lVZEozSGJxYmJWd1BXeFF2SFh0d1p2Q0g4S1I0QzZVcjRaVWhNclVqLU5mWVQ0NVRZVWFCSVhMYUZBR19VRlNsX1pyeE9QekE4UHo5dWI2ZjBITjktS1d3MVJqaUdLUnlVZFdoTi12UTRxWWdqOS1pS1VTVmVEOXg5UXVXSTRqcTN4TUxFSTdTV3pyRUNEeURDUFpfNnZGTTF5VWdR?oc=5
+- -0,95 · Memory chips (Google News) · Nasdaq futures fall as Micron earnings disappoint investors - TradingView (Micron, US stocks) — https://news.google.com/rss/articles/CBMivwFBVV95cUxONlZWcm1KcVRpWXAzRkd2elA1YWl1MlVBa3lfTEtfVFoxQjFubFQ1OTRLb3VncEZPTmw3LWI2NkZSUXZXV3JYSk43YWhPRk1UcG42VVN0bXIzZV9ib1h0cW9jeEROdHpkc0dNX1NyanhEeDh4MTVMUWo4d1Y1UzkxbFpQdE5BVm1SSmFSbWktZ2hZUzY2RERuTlpNSTZwTjBldExVdHpHS0lQODVKUDF6NzJEQUpacHR2TlEyMnA1QQ?oc=5
+- +0,86 · Bloomberg (via Google News) · Gold Holds Gain as Dollar Softens and Risk Appetite Returns - Bloomberg (Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVFucEhDZm9MUGxLcGkta3lncmZSSXRBdlRVNjlXMUNoeG1NYmdMZWJzUFJPQTY0NXl1Z2ZZZDdzSjh3dFM3QmVxTklhaGpNNC0zVlhFLTZSczRWMUZ5bnBGbGdqR3NvckxCSTFQV2doZnhPWGxadFRkbVRfSmVOQS1rYjJwVGVRVkJpMWtCZDNhLU5kblNWWlBwOWVhSnAwcF9Rc296QzRQLXQwak1V?oc=5
 - +0,65 · Bloomberg (via Google News) · Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar - Bloomberg (NVIDIA) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWFLb29EOEcwMGN4V3ZBRzlaZEJpamRSZE9qcTJ6eG1HeGN4bWlPb194QmNiNUJua0NLbFdDRHpUYVdmdmZZWjltUHZNZHBxV0I0bW5MZm15d0ZBRTJqMFBickNJSndnajUtR1EwNXpLNHVkTTBSeXlqV2h5bkM4a2NWWElKTVViRzZnS3hTYnZDbkRfTWIyVWtsbzgzcklnVHlZcEx2aDJrdjgyOVdUcjFn?oc=5
-- +0,92 · MarketWatch · Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
-- +0,73 · Reuters (via Google News) · Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs - Reuters (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5
-- -0,95 · Memory chips (Google News) · U.S. stock futures fall with Nasdaq down 1% as Micron slides past upbeat earnings - Investing.com (Micron, US stocks) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQbnk5SmdxRUdlakVMYVBtN3U5akEwTGxPLW1nOXNLZUMtTGFhVDZTZXgwdWk0VWktY2gwRGNLdTU1YnplYVNTaHVQUV85Y0g3VHVGNnh1QjZaZ0pvMjM2UWVzVlVmR1U3bDFFTW56WVVUak9vUWtVMGsycDYzZk5odGcwWDV5WkQtMUh4SUdjOUR1RXNVam4xcUlqUW41dElnV2VaNHcwNzA1S2EtdEVMVWdWaw?oc=5
-- -0,94 · Memory chips (Google News) · Micron's quarterly revenue more than quadruples, shares still plunge over 7% - Anadolu Ajansı (Micron) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRTalFhbjZLTlU5OUpLZXotRFgwT29OV09xUXlOcUt3ekdaekhGUGMxdFBQRG5lUzNla1NwdlkzMDc0MERaaWdJdFV2S1I4QlFLNzdUQkhCeG1nSGJ1alB2UUJoN2VtQnBxbUFmYTdncWNtN1RQdUdXV2dwRHNJbmpVc2R1dFdxc0JBbWdnbGFwWkhGQmMtcDM0SE5kOF9SZWkxeXZLa0Y4RHU2YzFZUQ?oc=5
-- -0,92 · Memory chips (Google News) · Micron Stock Slumps Overnight Even As Sanjay Mehrotra Talks About ‘Most Exciting’ Physical AI Opportuniti - Benzinga (Micron) — https://news.google.com/rss/articles/CBMiigFBVV95cUxOUVpXQWZRTlpxNlJKZlgtdmdlS1RqbUpFLWpCc08zQXh1OERSY0VPWGs5LW5BQVhFSXlfMFFLbzBjTk40b1hGWXhlS2Fna0dqWFVFT0dVNmtXLUxSYnhmRmlQaVZBWWdRTWNpYXozcng4V0JVSWxtWnh2LXBZbkpZbVJzdkJFV0xXSlE?oc=5
-- -0,89 · Japan and Asia markets (Google News) · Micron Sheds $64 Billion in Value Overnight Despite Record Earnings, but Asian Stocks Shrug Off the Jitte - Benzinga (Micron) — https://news.google.com/rss/articles/CBMiwgJBVV95cUxQYWxnVW5OZEtSUDM3dXhYSEVrMS1lZFRvZ2U5VEh1MzJPS3UzUTNJUlJFZ3QtT0M0NmRIbjJTVGxNb01kRWF4UE5adnJUSGp4VnJCdEMxd2toNFRiXy1yQnRxSDFGN0pkRTViQUxjMHFHa0ppcnp5T2F3Y05aSUVFMUp3eFJZUXpDRjZlRFl6Q1RMT2NCZC1xVC1jcnZZaXBaOEhhcVVjemhUTHczenhlWHA2a3p1eFdNRWJMSHlicmlJeE5KS1FNUnczSG1yZmttTGNxeDVUNGcwb3ZuNUpKZWhsSlJEYW00UThtNUtoVXBBRUx1TU00MFcweDlncjIzUXRnVEZLaFhFNlJnV1gyQVZNYVBENG13ZTBaOGRPdkpXb2dJZW5jY0sxMnhIeVBDNkNma3ZFTkcyWXQzTkhiN0N3?oc=5
 
 ## Paris en cours du desk
 
@@ -165,11 +165,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 105,93 | 18/12 | -0,1 % | +0,4 % | +2,0 % |
-| EUR/USD | 1,07 | 18/12 | +0,5 % | -0,3 % | -2,2 % |
-| USD/JPY | 161,22 | 18/12 | -0,6 % | -0,2 % | +1,2 % |
-| Brent | 87,47 | 18/12 | -2,4 % | +3,2 % | -4,9 % |
-| Or | 3690,00 | 18/12 | -1,2 % | -1,4 % | -1,4 % |
+| Dollar (DXY) | 106,10 | 18/12 | +0,0 % | +0,6 % | +2,2 % |
+| EUR/USD | 1,07 | 18/12 | +0,5 % | -0,4 % | -2,3 % |
+| USD/JPY | 161,46 | 18/12 | -0,4 % | -0,1 % | +1,3 % |
+| Brent | 87,03 | 18/12 | -2,9 % | +2,7 % | -5,4 % |
+| Or | 3665,40 | 18/12 | -1,9 % | -2,1 % | -2,0 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

@@ -23,14 +23,14 @@ Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,89 · Reuters (via Google News) · Gold heads for second weekly fall on hawkish Fed signals, dollar strength - Reuters (Fed, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5
+- -0,94 · US stocks (Google News) · U.S. Stock Futures Slip as Micron Earnings Pull Nasdaq Lower - WSJ (Micron, US stocks) — https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3B3anRZMkhxdXlESkF1LWxvLUFGZkZfQ0d4NnZZMzJQdWpXeVdUbE1aNW5XYnc1WVBpbGFvQ1JZcERFQWNDcVZZaHpOVWQtZGNZaDVWOU5YTzR6MV94UWs3WUFKZ1A1TWxsME8yOU1fZWU4ZHMtTm5hMUluMzc0UmpIV2x0UTRGVVNTallfNkxDX0dJWFFsTGRwUjRpZnM1SGhVdWlB?oc=5
+- -0,95 · Memory chips (Google News) · Nasdaq futures fall as Micron earnings disappoint investors - TradingView (Micron, US stocks) — https://news.google.com/rss/articles/CBMivwFBVV95cUxONlZWcm1KcVRpWXAzRkd2elA1YWl1MlVBa3lfTEtfVFoxQjFubFQ1OTRLb3VncEZPTmw3LWI2NkZSUXZXV3JYSk43YWhPRk1UcG42VVN0bXIzZV9ib1h0cW9jeEROdHpkc0dNX1NyanhEeDh4MTVMUWo4d1Y1UzkxbFpQdE5BVm1SSmFSbWktZ2hZUzY2RERuTlpNSTZwTjBldExVdHpHS0lQODVKUDF6NzJEQUpacHR2TlEyMnA1QQ?oc=5
+- +0,86 · Bloomberg (via Google News) · Gold Holds Gain as Dollar Softens and Risk Appetite Returns - Bloomberg (Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVFucEhDZm9MUGxLcGkta3lncmZSSXRBdlRVNjlXMUNoeG1NYmdMZWJzUFJPQTY0NXl1Z2ZZZDdzSjh3dFM3QmVxTklhaGpNNC0zVlhFLTZSczRWMUZ5bnBGbGdqR3NvckxCSTFQV2doZnhPWGxadFRkbVRfSmVOQS1rYjJwVGVRVkJpMWtCZDNhLU5kblNWWlBwOWVhSnAwcF9Rc296QzRQLXQwak1V?oc=5
 - +0,73 · Reuters (via Google News) · Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs - Reuters (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5
+- -0,88 · Memory chips (Google News) · Micron (NASDAQ:MU) Beats Estimates but Shares Slide; What It Means for Sandisk (NASDAQ:SNDK) and Where Analysts See Upside - www.foreignpolicyjournal.com (Micron, US stocks) — https://news.google.com/rss/articles/CBMi9wFBVV95cUxNemlucXhVS1lSQi0yOTRkTGtSSVF0ckM4VDlFT182UHlPNWppbUZxM2VwWWR0SmNxcVE5UFM5R0RtMFl4b1ZHcnI4a3otMTdfMzExZy15Z0pvamxYM09GRGgxaHl5S1dVQTAzU3dDdlc4U0VQWTVDVVdiNVRNUzJqV3RuS3czZ3JNRUtxUWNncXIySWNMX1JkSWdCLVlJZVd1QjB1Mjk1UXlhU1pSVXZrakN2emI1WEQ3NWVCSlhaSTFpU1hhbmVlTFNLZmpEUkg4d0wyM1h4NTBybjVBRC0tQTlXdHV3bGhjeWY2NVN2RDE1WjBBZWVJ?oc=5
 - -0,95 · Memory chips (Google News) · U.S. stock futures fall with Nasdaq down 1% as Micron slides past upbeat earnings - Investing.com (Micron, US stocks) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQbnk5SmdxRUdlakVMYVBtN3U5akEwTGxPLW1nOXNLZUMtTGFhVDZTZXgwdWk0VWktY2gwRGNLdTU1YnplYVNTaHVQUV85Y0g3VHVGNnh1QjZaZ0pvMjM2UWVzVlVmR1U3bDFFTW56WVVUak9vUWtVMGsycDYzZk5odGcwWDV5WkQtMUh4SUdjOUR1RXNVam4xcUlqUW41dElnV2VaNHcwNzA1S2EtdEVMVWdWaw?oc=5
-- -0,96 · Memory chips (Google News) · MU Stock Drops 5% After-Hours: Micron Posts Another Record Quarter, But $68B Revenue Outlook And Near-Term Demand Concerns Spook Wall Street - TradingView (Micron, US stocks) — https://news.google.com/rss/articles/CBMiowJBVV95cUxObS1heXBveV9OZG13NlVDZlRyWHdZNzE4Q3pNcEluYUVNMm9UUjJZd2RlMUs2djVGNW5MYnJUWVpEb0lmdUI2Ym1EYUVVa3dERWJZbWdVMDFVRTNhWS1zRlptaVI2blBzN1pFa2ZRMnRaY2x4RHZrNDdxa25uaHZNYnRkZG1jdGNoSFkzeDBCZThrRzd6Rzl5aVR2cnhYMnNkQ2lXQWlGd19NVnVCSElQSE5kRXF4OVpVd0Jsd0lwVkNiOGU1U0RQdmliYzM4N0RpTzdZUmNoYWhGeDE5dXhOQTF3TlFIUkFHbHlRWkRVU3d0RXFyUWN2dmdkX0VmUGhzOFAzMGVZYlAtYlVkNUF3OFlNb2lXemlkeFZ0b2ZiZ1RQWE0?oc=5
-- -0,94 · Memory chips (Google News) · Micron (MU) stock falls 8% despite record Q1 2027 earnings: Wall Street’s 2027 forecasts - Beinsure (Micron, US stocks) — https://news.google.com/rss/articles/CBMieEFVX3lxTFAyelBhd2xQdTMwSi1QUmx0NFRQVnV2RnhZUTRndEJXQjlVT2lBel9xRkdJZGpmaGZtekVONTRVdDZlaWl4YzNzdFpMOERxMFI4V3A0UlRORGY0X2ZGV1pkV0ZZSWU5dEVKZHdqNFVaWnVjU2g3dXlpSQ?oc=5
-- -0,96 · Memory chips (Google News) · Why Is Micron (NASDAQ:MU) Stock Falling After Earnings? Shares Drop 6% Despite 366% Revenue Surge - Stocks Down Under (Micron, US stocks) — https://news.google.com/rss/articles/CBMid0FVX3lxTE9WS0laLXJfOWo4VERlZHRPRTFaS25UbDlVNnBwSlBfajdrNXBmeWZlanQzQkU1NGRBcmdwVU5QaWFBVlBoQkQ2NVFrZjFuQy05TWswb1dGc05Fc2ExaXlkSTNfMmwxbEM4ekZrWjJJbElQWnJCdmVN?oc=5
-- +0,92 · Memory chips (Google News) · Micron Q1: Another Solid Report (NASDAQ:MU) - Seeking Alpha (Micron, US stocks) — https://news.google.com/rss/articles/CBMie0FVX3lxTFBydThRcXZrUTNkQlB0eEJ4THRzVHFqMGY3OGdGZzYxSThUUy1JUHNyWEZseGFaQmtrWVlqZTV1dFpjLTEyLU0zUUowZlhPckN4Nl9HUXFSM0JrMW9SdXJDUHZJVUVqTVhKaGFVZS1LMWU3YVlJQnFsS01VMA?oc=5
-- -0,94 · Memory chips (Google News) · S&P 500 After-Hours Losers: Micron, SanDisk and Dell Decline - ChartMill (Micron, US stocks) — https://news.google.com/rss/articles/CBMirAFBVV95cUxQajl0MHBDQkNaRm94X09yeDdjNFFzalZINUFXaHVWcWJ0QkN5X0ZnaGF1RTVqSjhON0k3TVlJQUpJY2taaTJLbjhIREJlSGI4ODRtemIwRzdCSC1PZ3ZOS1BtcmJQUHdEbFVabXh2STM5RkpXeG4yNWZDUWlwRDJMbERRY3BTa25jY0R5TUFlM3lEV0dXWWRjbE5aS3g3RjdIY1RkZGRrVEFYWlBQ?oc=5
-- -0,86 · Memory chips (Google News) · Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus - Yahoo Finance (Micron, US stocks) — https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVdDNC11R0JncUk2Rk1lRmZhNkd1WkRnbHJueER5aHFQcHhYZWwyeUN5VGdqTkludzJPb252V0JQdUpId0JmY1VLRXFHTlN5MHRibmZZdGFVRWwxQzA4cnlFbGJuVkIyWjVfMkhGZ05xUmJaZ1NGWFhhQkZObDcySEo1X0RvS3FpQ3lFaDZUZXl5Q3B3NkJhQTdPSElCRWJocmc?oc=5
+- +0,80 · Bloomberg (via Google News) · Copper Heads for Weekly Advance as AI Trade Spurs Profit-Taking - Bloomberg (Copper and metals) — https://news.google.com/rss/articles/CBMitAFBVV95cUxPSnZkdjhlZ1lFZXoyLWVLNDhjaW9acF85d2JnOGVQRGVqTG1fdHdyM3JnT2lCUVh6TWVidUJCdVo0TGJlUHZ2dWJoNzNIYmRyOUJkcEJCR0tCTXNrX2tiRkpZNkdiaTB3dndFWVVrSC0zTklMU1dyZjlmQUF0ZktpN0tEdWJnX0JPaGVoZk5RV0ZVZUJpQ2pEaEQ4dFB1cDVuYklrVjZVTnRCelRKSUJQYV9MUm8?oc=5
 
 ## Paris en cours du desk
 
@@ -130,7 +130,7 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 16/12 | +0 pb | +8 pb | +11 pb |
 | Spread haut rendement (OAS) | 3,89 | 16/12 | -2 pb | +24 pb | +46 pb |
-| VIX | 20,38 | 17/12 | -3,39 pt | -5,85 pt | -4,18 pt |
+| VIX | 20,82 | 18/12 | +0,44 pt | -2,43 pt | -7,62 pt |
 | VIX 3 mois | 24,51 | 16/12 | -1,32 pt | +2,43 pt | +1,49 pt |
 | MOVE (volatilité des taux) | 87,84 | 17/12 | +1,28 pt | +1,75 pt | -14,04 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
@@ -157,7 +157,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 17/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,81 | 16/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 20,38 | 17/12/2026 | 66 | +0,1 | 9,14 / 82,69 | 2006 |
+| VIX | 20,82 | 18/12/2026 | 68 | +0,1 | 9,14 / 82,69 | 2006 |
 | MOVE | 87,84 | 17/12/2026 | 60 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
