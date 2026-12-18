@@ -47,3 +47,15 @@ Le comité la relit au début de chaque séance et y ajoute au plus 3 leçons pa
 - **Avant de lire une alerte sur un ETF, la comparer à son jumeau d'un autre émetteur.** Le 17/12, VTIP (−1,60 %)
   contre STIP (−0,13 %), BND (−0,83 %) contre AGG (−0,40 %) et EDV (−3,31 %) contre TLT (−1,30 %) : une distribution
   de fin d'année Vanguard non ajustée, pas un mouvement de marché. Source : scan_universe.csv, docs/engineering/bugs.md.
+
+## 2026-12-18 (comité complet)
+- **Une condition de levée doit rester compatible avec la limite qui a motivé l'action.** Le derisk ×0,90 du
+  15/12, motivé par un stress « crise de crédit » au-delà de la limite de 15 %, prévoyait une levée « si le
+  S&P 500 dépasse 7 300 ». Le S&P 500 a clôturé à 7 301,33 le 18/12, alors que le stress calculé avec le derisk
+  est encore à −13,8 %, soit environ −15,3 % sans lui. Lever l'action aurait recréé le dépassement. Une condition
+  de levée se formule désormais sur la limite elle-même (stress recalculé sans l'action), pas sur un niveau de
+  marché. Source : archive/committee_actions.csv, calcul `portfolio` du 18/12 (forward_stress).
+- **Un pari sur un ETF coté en dollars compte le change.** Quand le yen gagne plus de 2 % en six semaines, les
+  actions japonaises baissent en yen dans 70 % des cas, mais EWJ ne finit négatif en dollars que dans 33 % des
+  cas (10 ans du dépôt, avocat du diable du 18/12). Une thèse « BoJ restrictive donc EWJ en baisse » oublie que la
+  même BoJ soutient le yen. Source : docs/research/committee/2026-12-18/avocat-du-diable.md.
