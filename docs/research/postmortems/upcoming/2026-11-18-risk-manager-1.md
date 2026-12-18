@@ -33,3 +33,5 @@
 - Pour gagner, il faut une baisse d'au moins 0,68 % à la seule séance du 18/12. Sur 10 ans, cela arrive dans 2,2 % des séances. La probabilité reste d'environ 2 %.
 - Correction : le 10 ans était à 4,84 % au 15/12 dans les données du dépôt, et non à 4,88 % (niveau du 11/12) comme écrit plus haut.
 - Rien n'est modifié. La note finale suivra la clôture du 18/12. Voir pv-quant-et-risque.md et synthese-quant-et-risque.md du 17/12.
+
+- 18/12/2026 (réunion de desk Quant et risque) : AGG à +0,37 % depuis le 18/11 au point de séance (95,19 puis 95,54, 16 h 36 UTC) ; résultat probable à l'échéance : **perdu**, sauf chute de plus de 0,37 % en fin de séance. Note définitive par GitHub à la clôture ; voir pv-quant-et-risque.md et synthese-quant-et-risque.md du 18/12.

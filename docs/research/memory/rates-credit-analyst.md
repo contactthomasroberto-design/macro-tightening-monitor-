@@ -16,6 +16,8 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 17/12/2026 : le pari « OAS HY < 4,20 » (p=0,60, naïve 0,86) était étiqueté statu quo alors que sa probabilité, sous la naïve, en fait un pari baissier sur le crédit. Leçon : comparer p à la naïve avant de nommer le sens d'un pari.
 - 17/12/2026 : alertes VTIP z −6,6 / BNDX z −6,3 / EDV z −2,5 ; la section qualité du dossier (« rien à signaler ») ne tranchait pas. Leçon : croiser d'abord les z d'ETF avec les séries macro du fichier d'alertes (aucune en alerte ce jour-là) et ne construire aucune thèse avant d'avoir vérifié la date ex-dividende.
 - 17/12/2026 : trois paris ouverts sur un même facteur (crédit qui s'élargit + front court). Leçon : aucun nouveau pari sur ce facteur tant que l'un d'eux n'est pas noté ou invalidé ; HY − IG à 2,86 (16/12), à 14 pb de l'invalidation.
+- 18/12/2026 : OAS HY −18 pb (3,71) et IG −4 pb (0,99) au 17/12, réels ; HY − IG revenu à 2,72 (28 pb de l'invalidation). Alertes FLOT/IGOV/SHY/STIP/BIL réglées en une ligne par les jumeaux (IGOV −3,46 % contre BWX −0,17 %, STIP −0,37 % contre VTIP +0,14 %) : détachement iShares. Leçon : les jumeaux d'abord, puis seulement les séries macro ; et vérifier si mon pari SHY est noté sur le cours (détachement = perte mécanique). Aucun nouveau pari (règle du 17/12 tenue).
+- 18/12/2026 : le pari LQD négatif est le plus près de son invalidation (10 ans 4,90 % au 16/12 contre 4,70 %), options Bloomberg sur ce niveau. Leçon : surveiller l'invalidation par les taux, pas seulement par le crédit.
 
 ## Sources fiables et pièges
 
@@ -25,6 +27,7 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - Piège : dans le dossier, taux Treasury datés de deux jours avant le DXY, et adjudications arrêtées au 22/10 (périmées).
 - 17/12/2026 : calendrier Vanguard DIVDAT_2026 (dates ex-dividende de décembre non rattachées aux fonds) et calendrier tiers dividendvision (BNDX ex-dividende au 01/12, page de novembre) : ni l'un ni l'autre ne suffit pour dater un détachement ; vérifier la page du fonds chez Vanguard.
 - 17/12/2026 : Journal Arta (15/12) utile pour le 10 ans en séance (4,852 % après 4,899 %), fiabilité moyenne (reprend Tradeweb).
+- 18/12/2026 : Bloomberg Government (16/12, https://news.bgov.com/banking-law/bond-traders-bet-big-on-december-rally-slashing-10-year-yields) : flux d'options visant un 10 ans sous 4,7 % ; seule source de moins de 72 h trouvée. Résultats Kalshi/Newsquawk utiles pour les niveaux mais de seconde main.
 
 <!-- auto:start (GitHub, ne pas modifier) -->
 

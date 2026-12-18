@@ -7,6 +7,7 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 15/12/2026 : financières US faibles (XLF −9,6 % en un mois, z −2,7) sans stress de crédit mesuré (OAS HY 3,85 %). Queue basse XLF proposée (sous −3 % au 22/01, p 0,27 contre 0,20 historique). Abandon si OAS HY sous 3,50 %, pente 3m-10Y au-dessus de 0,80 ou XLF au-dessus de 55,50 $.
 - 16/12/2026 : rattrapage relatif des régionales proposé (KRE bat XLF d'ici le 22/01, p 0,53, taille minimale) : KRE −16,2 % sur un mois contre XLF −8,8 %, sans stress de crédit mesuré (NFCI percentile 45 %, prime obligataire excédentaire −0,07). Abandon si OAS HY au-dessus de 4,50 %, stress de St Louis au-dessus de 0 ou KRE sous-performe XLF de plus de 4 points depuis le 16/12. **17/12 : pari rejeté (paire non notable, KRE sans série) ; thèse sans pari ouvert, suivie seulement via le scanner (KRE −13,3 % sur un mois, +1,5 % sur la journée le 17/12).**
 - 17/12/2026 (statu quo défendu) : aucun nouveau pari ; hausse Fed confirmée par la H.15 du 16/12 (taux effectif 4,14 % depuis le 10/12), non nouvelle. Abandon du statu quo si un dossier montre OAS HY au-dessus de 4,50 % ou stress de St Louis au-dessus de 0.
+- 18/12/2026 (statu quo défendu) : aucun nouveau pari ; KRE +1,0 % sur la journée, −12,2 % sur un mois (scanner). Sur la mémoire (rôle), opposé au pari MU baissier : trend et micro ont leurs meilleurs IC dans la poche semis (quant/models.md) ; désaccord consigné. Mêmes critères d'abandon.
 
 ## Erreurs passées et leçons
 
@@ -18,6 +19,7 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 
 - Fiable : communiqués Fed/FDIC/OCC (federalreserve.gov), séries FRED du dépôt (OAS, pente, NFCI). Piège : signaux value et macro du modèle (IC complet value négatif, IC 13 sem. macro −0,115) ; recherches web sans article de moins de 72 h le 15/12. 16/12 : même constat ; sur les banques, la recherche web renvoie surtout des agrégateurs (ZeroHedge, FinanceFeeds, 11/12) aux chiffres divergents : à écarter sans source primaire.
 - 17/12/2026 : fiable, la H.15 quotidienne (federalreserve.gov/releases/h15) comme source de moins de 72 h. Piège : la recherche « regional bank stocks » ne renvoie que des articles de février et mars 2026 (troisième séance sans article bancaire récent) ; le domaine reuters.com est refusé par l'outil de recherche. Le dossier Secteurs ne contient ni XLF ni OAS du jour.
+- 18/12/2026 : quatrième séance sans article bancaire de moins de 72 h (le plus récent trouvé : 23/09/2026) ; ne plus consacrer de recherche web générique aux banques, viser les communiqués Fed/FDIC datés.
 
 <!-- auto:start (GitHub, ne pas modifier) -->
 

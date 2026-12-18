@@ -4,6 +4,7 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 
 ## Thèses ouvertes
 
+- 18/12/2026 · Après la hausse BoJ du 18/12 (revue de presse du dossier ; call rate encore à 1,23 % au 16/12), le 10 ans JGB rattrape le cycle de hausses. Proposition : JP_10Y au-dessus de 2,90 % le 22/01, p=0,30, jugée PLUS probable que l'histoire (fenêtre dominée par le contrôle de la courbe : écart à la naïve en partie mécanique). Abandon si JP_10Y clôture sous 2,55 % ou si la BoJ écarte toute hausse avant avril 2027. Couverture partielle de mon pari IEF, pas une confirmation ; désaccord de `central-bank-watcher` (nouvelle vendue une fois connue). Retirer si la naïve GitHub dépasse 0,30.
 - 16/12/2026 · Le nominal baisse par le point mort, pas par le réel (10 ans −15 pb, point mort −6 pb sur une semaine ; réel 2,78 %, percentile 99), tiré par l'énergie (surprise CPI énergie −2,5, pétrole au plus bas de quatre mois selon Reuters). Proposition : T10YIE sous 2,00 % au 22/01, p=0,42, contre le modèle (long BNO/XLE par la tendance). Abandon si T10YIE clôture au-dessus de 2,20 % ou si le CPI core de décembre est à +0,4 % ou plus sur un mois. Même exposition que le pari IEF : ne pas les additionner.
 - 16/12/2026 · Mise à jour : la naïve GitHub du pari IEF est 0,30 (estimation de la veille ≈ 0,37) ; écart de 16 points, pari maintenu.
 - 15/12/2026 · Les taux longs US baissent d'ici le 22/01, par retrait partiel des +47 pb de hausses Fed intégrées (taux réel 10 ans 2,79 %, percentile 99 ; emplois −6 k). Proposition : IEF > +1 % au 22/01, p=0,46 contre une naïve estimée à ≈ 0,37. Abandon si le 10 ans clôture au-dessus de 5,05 % ou si le CPI core de décembre est à +0,4 % ou plus sur un mois.
@@ -16,8 +17,11 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 16/12/2026 · Erreur : ma naïve estimée pour IEF (≈ 0,37) était trop haute de 7 points face à celle de GitHub (0,30). Leçon : ne plus avancer de naïve chiffrée moi-même ; laisser GitHub la calculer.
 - 16/12/2026 · Piège : deux recherches web sans aucune source de moins de 72 h sur les taux US ; s'en tenir au dossier et le dire, plutôt que citer des articles de début décembre.
 - 16/12/2026 · Leçon : deux paris sur le même scénario (IEF et point mort) ne sont pas deux confirmations ; le signaler au comité comme une seule exposition.
+- 18/12/2026 · Leçon : sur une série longtemps administrée (JGB sous contrôle de la courbe), la naïve de 10 ans sous-estime les mouvements ; dire au comité quelle part de l'écart est mécanique et juger l'opinion face au régime récent.
 
 ## Sources fiables et pièges
+
+- 18/12/2026 · Piège : les recherches web sur la BoJ renvoient aux hausses de décembre 2025 et septembre 2026, avec des niveaux incohérents entre elles et avec le dossier ; ne rien en citer, se fier aux titres datés de la revue de presse du dossier.
 
 <!-- auto:start (GitHub, ne pas modifier) -->
 
