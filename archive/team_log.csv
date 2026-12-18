@@ -113,3 +113,13 @@ date,agent,status,task,summary,link
 2026-12-18,quant-researcher,terminé,Réunion du desk Quant et risque (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-18/synthese-quant-et-risque.md
 2026-12-18,risk-manager,terminé,Réunion du desk Quant et risque (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-18/synthese-quant-et-risque.md
 2026-12-18,stress-testing-analyst,terminé,Réunion du desk Quant et risque (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-18/synthese-quant-et-risque.md
+2026-12-18,chief-investment-officer,terminé,"Comité complet du 18/12 : aucune décision, 3 propositions, revue de stratégie « à surveiller »","Derisk maintenu malgré S&P > 7 300 ; premier pari noté (AGG, perdu)",docs/research/daily/2026-12-18.md
+2026-12-18,risk-manager,terminé,"Comité du 18/12 : post-mortem AGG, débat 2, revue de stratégie","Pari AGG perdu (Brier 0,203) ; avocat du diable de la revue",docs/research/postmortems/bets/2026-11-18-risk-manager-1.md
+2026-12-18,fx-strategist,terminé,Comité du 18/12 : avocat du diable contre EWJ,"EWJ jugé à 0,42 (change)",docs/research/committee/2026-12-18/avocat-du-diable.md
+2026-12-18,japan-asia-analyst,terminé,"Comité du 18/12 : EWJ négatif, débat 2","Pari enregistré à 0,55, pas de décision",docs/research/committee/2026-12-18/debat-2-facteur-japon-semis.md
+2026-12-18,semis-tech-analyst,terminé,"Comité du 18/12 : MU négatif, débats 1 et 2","Pari enregistré à 0,55, pas de décision",docs/research/committee/2026-12-18/debat-1-mu-contre-le-modele.md
+2026-12-18,financials-analyst,terminé,"Comité du 18/12 : débat 1, contre MU négatif",Fréquence conditionnelle proche de la base,docs/research/committee/2026-12-18/debat-1-mu-contre-le-modele.md
+2026-12-18,macro-strategist,terminé,"Comité du 18/12 : JP_10Y au-dessus de 2,90 %","Pari enregistré à 0,30, hors univers",docs/research/meetings/2026-12-18/synthese-macro-et-strategie.md
+2026-12-18,quant-researcher,terminé,Comité du 18/12 : revue de stratégie,Verdict « à surveiller » ; PBO à recalculer,docs/research/strategy/2026-12-18.md
+2026-12-18,stress-testing-analyst,terminé,Comité du 18/12 : revue de stratégie (statu quo),Acquis : perte maximale contre le 60/40,docs/research/strategy/2026-12-18.md
+2026-12-18,multi-strategy-analyst,terminé,Comité du 18/12 : revue de stratégie (poches),Aucune proposition de poche alternative,docs/research/strategy/2026-12-18.md
