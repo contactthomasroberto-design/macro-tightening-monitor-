@@ -6,6 +6,7 @@
 
 | Série | Date | Dernier | Variation | z |
 |---|---|---|---|---|
+| AAA euro area govt spot rate 2Y (`EA_YC_2Y`) | 17/12 | 2.97 | +10 pb | **+2,3** |
 | Japan 10Y JGB benchmark yield, daily (Ministry of Finance; replaces the monthly OECD MEI copy on FRED) (`JP_10Y`) | 17/12 | 2.70 | +9 pb | **+2,3** |
 
 ## Instruments du scanner (|z| ≥ 2,5 sur le jour, volatilité 3 mois)

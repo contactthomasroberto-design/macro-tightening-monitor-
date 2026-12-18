@@ -10,8 +10,8 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Fed, borne haute | 4,25 | 17/12 | +0 pb | +0 pb | +25 pb |
-| SOFR | 4,18 | 16/12 | -2 pb | +27 pb | +25 pb |
+| Fed, borne haute | 4,25 | 18/12 | +0 pb | +0 pb | +25 pb |
+| SOFR | 4,17 | 17/12 | -1 pb | +2 pb | +25 pb |
 | Treasury 2 ans | 4,71 | 16/12 | +4 pb | -7 pb | -12 pb |
 | Treasury 10 ans | 4,90 | 16/12 | +6 pb | -2 pb | -22 pb |
 | Treasury 30 ans | 5,30 | 16/12 | +6 pb | -1 pb | -16 pb |
@@ -20,8 +20,8 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Point mort d'inflation 10 ans | 2,13 | 17/12 | +4 pb | +0 pb | -8 pb |
 | Prime de terme 10 ans (ACM) | 0,61 | 16/12 | +6 pb | +1 pb | -13 pb |
 | BCE, taux de dépôt | 2,50 | 18/12 | +0 pb | +0 pb | +0 pb |
-| Zone euro AAA 2 ans | 2,87 | 16/12 | -5 pb | -11 pb | -23 pb |
-| Zone euro AAA 10 ans | 3,15 | 16/12 | -1 pb | -8 pb | -27 pb |
+| Zone euro AAA 2 ans | 2,97 | 17/12 | +10 pb | -1 pb | -12 pb |
+| Zone euro AAA 10 ans | 3,21 | 17/12 | +6 pb | +1 pb | -20 pb |
 | BoJ, taux au jour le jour | 1,23 | 16/12 | +0 pb | -0 pb | +0 pb |
 | JGB 2 ans | 1,86 | 17/12 | +4 pb | +4 pb | -1 pb |
 | JGB 10 ans | 2,70 | 17/12 | +9 pb | +2 pb | -22 pb |
@@ -32,7 +32,7 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 16/12 | +0 pb | +8 pb | +11 pb |
 | Spread haut rendement (OAS) | 3,89 | 16/12 | -2 pb | +24 pb | +46 pb |
-| VIX | 20,82 | 18/12 | +0,44 pt | -2,43 pt | -7,62 pt |
+| VIX | 20,71 | 18/12 | +0,33 pt | -2,54 pt | -7,73 pt |
 | VIX 3 mois | 24,51 | 16/12 | -1,32 pt | +2,43 pt | +1,49 pt |
 | MOVE (volatilité des taux) | 87,84 | 17/12 | +1,28 pt | +1,75 pt | -14,04 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,10 | 18/12 | +0,0 % | +0,6 % | +2,2 % |
-| EUR/USD | 1,07 | 18/12 | +0,5 % | -0,4 % | -2,3 % |
-| USD/JPY | 161,46 | 18/12 | -0,4 % | -0,1 % | +1,3 % |
-| Brent | 87,03 | 18/12 | -2,9 % | +2,7 % | -5,4 % |
-| Or | 3665,40 | 18/12 | -1,9 % | -2,1 % | -2,0 % |
+| Dollar (DXY) | 106,24 | 18/12 | +0,2 % | +0,7 % | +2,3 % |
+| EUR/USD | 1,07 | 18/12 | +0,2 % | -0,6 % | -2,5 % |
+| USD/JPY | 161,68 | 18/12 | -0,3 % | +0,1 % | +1,4 % |
+| Brent | 87,97 | 18/12 | -1,9 % | +3,8 % | -4,3 % |
+| Or | 3659,00 | 18/12 | -2,0 % | -2,3 % | -2,2 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -69,7 +69,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 17/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,81 | 16/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 20,82 | 18/12/2026 | 68 | +0,1 | 9,14 / 82,69 | 2006 |
+| VIX | 20,71 | 18/12/2026 | 67 | +0,1 | 9,14 / 82,69 | 2006 |
 | MOVE | 87,84 | 17/12/2026 | 60 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |

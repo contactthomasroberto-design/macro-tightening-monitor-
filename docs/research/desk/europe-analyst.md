@@ -1,6 +1,6 @@
 # Europe : actions, euro, franc, obligations (calcul GitHub)
 
-*`europe-analyst` — 18/12/2026 11:00 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`europe-analyst` — 18/12/2026 14:18 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : European equities (+0.3 pt/an) ; le moins attractif : Swiss franc (-0.5 pt/an). 1 désaccord(s) avec les vues publiées.
 
@@ -10,13 +10,13 @@
 - Swiss franc : 1 mois -3,2 %, 12 mois -8,7 %, -13 % du plus haut, vol 7 % ; familles trend -0.7, macro -0.1, regime -0.2, value -0.3 → **negative** (accord 100 %) ; vues publiées +0.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
 - Euro Stoxx 50 : 6,077 (-37 sur un mois, z -0.4 ; percentile 5 ans 89 %).
-- EUR/USD : 1.07 (-0.03 sur un mois, z -1.2 ; percentile 5 ans 27 %).
+- EUR/USD : 1.07 (-0.03 sur un mois, z -1.4 ; percentile 5 ans 25 %).
 - HICP : +3,7 % sur un an (précédent +4,0 %, au 11/2026).
 - HICP core : +2,4 % sur un an (précédent +2,6 %, au 11/2026).
 - HICP services : +3,1 % sur un an (précédent +3,3 %, au 11/2026).
 - unemployment : 6.60 (+0.00 sur un mois, z +0.0 ; percentile 5 ans 75 %).
 - ECB deposit rate : 2.50 (+0.00 sur un mois, z +0.3 ; percentile 5 ans 61 %).
-- euro 2Y AAA : 2.87 (-0.23 sur un mois, z -1.2 ; percentile 5 ans 79 %).
+- euro 2Y AAA : 2.97 (-0.12 sur un mois, z -0.7 ; percentile 5 ans 86 %).
 - Bund 10Y (moyenne mensuelle BCE) : 3.29 (-0.12 sur un mois, z -0.9 ; percentile 5 ans 97 %).
 - BTP-Bund spread (moyenne mensuelle BCE) : 1.20 (-0.06 sur un mois, z -0.4 ; percentile 5 ans 38 %).
 - OAT-Bund spread (moyenne mensuelle BCE) : 1.52 (+0.04 sur un mois, z +0.2 ; percentile 5 ans 100 %).

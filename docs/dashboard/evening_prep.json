@@ -2,6 +2,14 @@
  "date": "2026-12-18",
  "alerts": [
   {
+   "id": "EA_YC_2Y",
+   "label": "AAA euro area govt spot rate 2Y",
+   "date": "2026-12-17",
+   "change": 0.10230440610000002,
+   "pct": false,
+   "z": 2.348791793671525
+  },
+  {
    "id": "JP_10Y",
    "label": "Japan 10Y JGB benchmark yield, daily (Ministry of Finance; replaces the monthly OECD MEI copy on FRED)",
    "date": "2026-12-17",

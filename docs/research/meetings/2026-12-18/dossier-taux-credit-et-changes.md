@@ -34,13 +34,13 @@ Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,89 · Reuters (via Google News) · Gold heads for second weekly fall on hawkish Fed signals, dollar strength - Reuters (Fed, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5
+- -0,80 · Bloomberg (via Google News) · BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen - Bloomberg (Fed, BoJ, Yen) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGpTTG1OZWx6ZEFITlVIajU0UVhUTDVRLVVZQ0swLWNoTmJIX2NneHFPSzkyS1EwVTc4TXZfUDg4ckJxN3hMY2ZDajF3Um01TWFNMC02NTNXcExWbkpMblZQNlA0NC1Nd1Zzdno2NXpaaVhBc04xYWQyVXZnUG5QaG5rYTUwTVdwd2hyTjJJOGYwRFNrNnAzcnM2aDZUTGt4azZVa0lVMnRXdEdMNjdTNg?oc=5
+- -0,92 · US stocks (Google News) · US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance (Micron, BoJ, Japan, US stocks) — https://news.google.com/rss/articles/CBMinAFBVV95cUxQWEZyMm9kaHNocXg2Ym9vT1BxeFRSUVRnRHU1VDlZUS1GVHpRSEpTWl9QMUJsUmZCNGlNOFpSMzViRlFHU1ZnUEpzX01kLXNfR2JPeEpnWmM1bFpObkRDQ1hqUkNfenhJc1RHMXVJaWtlZjlKV2t0RHlvQUpXUnYwU2ZQZTB3MmVndzJKYkZtQW5MVUpOZWo4UkFxWC0?oc=5
 - +0,86 · Bloomberg (via Google News) · Gold Holds Gain as Dollar Softens and Risk Appetite Returns - Bloomberg (Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVFucEhDZm9MUGxLcGkta3lncmZSSXRBdlRVNjlXMUNoeG1NYmdMZWJzUFJPQTY0NXl1Z2ZZZDdzSjh3dFM3QmVxTklhaGpNNC0zVlhFLTZSczRWMUZ5bnBGbGdqR3NvckxCSTFQV2doZnhPWGxadFRkbVRfSmVOQS1rYjJwVGVRVkJpMWtCZDNhLU5kblNWWlBwOWVhSnAwcF9Rc296QzRQLXQwak1V?oc=5
+- +0,90 · Bloomberg (via Google News) · SMBC Nikko Set to Regain Top Yen Bond Ranking After 6 Years - Bloomberg (Yen) — https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXlWdVB2M2NPQUhIT0RRVnJaNGlyRnU2RFdZc18wazE4dDh1WHRSVGFSUXF0V1BFdkJyajJndFRjOHRLdVVKUDJXcWwwbkhfWFpra3VIT3J3YkVjeFZuWHhxWXRNZ2ZDbWdjUDRhdmJkYnpIWFNwTkJwN2oxUDJTWWxIWENSVVVSbFRVeGItTzlrY1Y0amNFTXJfYkN1WFd3d1o1V2Q4bjQ4SGh6WVJQYTBn?oc=5
 - +0,81 · Japan and Asia markets (Google News) · Asian stocks rise as Micron revives AI worries and BOJ lifts rates to 1.5% - PrimeXBT (Micron, BoJ) — https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEI3OEFMdFo0TThzc3g5ZkFzR29uNlFpanNiNEoxN2hDNG9qMTZ1TjduQlVzWmgtaEQtNndZanJHQlZBalFMeDJvN1lHY3BpVWt0aFpQdVZJYzduRHVVMVFYS3dSdEhOWXowSlRkeEdTa0hVemQyUGNrWF9BS2NDemxaTUI5TmhDYzJYaE1aMTFqaHNEXzFwdlFsNTlScllWS2c?oc=5
 - -0,95 · Bloomberg (via Google News) · Treasuries Extend Slide as Stock Rebound Saps Haven Demand - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMipwFBVV95cUxNYXhKWS1GaEltZDBKa3lRS1dSc0xOeEVjVm5pVXRwNll5dXdVbms1Z0dpMjRPWlBDTXBLWDU5bTR6dExGTFB3ZXp4NGVzdzZYblFRR0oxZnVmbkpmOWdyOW1hbHl0YTE4S0d5X1RIVHBJWEdCUTJqcXdZdnhSaGpOSW9NaVRpVWNsNVZ2SWdvOHctVGlCNXJ5VnVIXy0tb2J6bXZrbzRCZw?oc=5
 - -0,79 · Reuters (via Google News) · Dollar retreats, pound rises after BoE unexpectedly leaves rates unchanged - Reuters (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5
-- -0,95 · Bloomberg (via Google News) · UK Gilts Pare Drop After BOE Surprises Market With Rates on Hold - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRzljY01icmhTbmk3ZktRSXdlbE5VaWxaV2FwQzU0MDVqSHBfdzU2ejZoQnZLd1B1bFI3bEpScjZ5SDFLc01uTjhhXzc0cGRIdThiazI5MTh3enhZcVhWMm9TV2NuQjJFYmlHVTZqOHgyc1hibGVCaTB3NFJuUU1PYTdoVGFqU1dtcEdJTC1lMDRFSjEwMkRHUHQxaWtySVJtMHB1WTBreHFCb1NSQ2t6OVBHRWhCZ24tV1hpY2ZGN3VVZw?oc=5
-- -0,94 · Reuters (via Google News) · Dollar retreats from 21-month peak ahead of central bank decisions - Reuters (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5
-- -0,84 · Reuters (via Google News) · Dollar retreats, pound falls after BoE meeting - Reuters (Dollar) — https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5
 
 ## Paris en cours du desk
 
@@ -148,8 +148,8 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Fed, borne haute | 4,25 | 17/12 | +0 pb | +0 pb | +25 pb |
-| SOFR | 4,18 | 16/12 | -2 pb | +27 pb | +25 pb |
+| Fed, borne haute | 4,25 | 18/12 | +0 pb | +0 pb | +25 pb |
+| SOFR | 4,17 | 17/12 | -1 pb | +2 pb | +25 pb |
 | Treasury 2 ans | 4,71 | 16/12 | +4 pb | -7 pb | -12 pb |
 | Treasury 10 ans | 4,90 | 16/12 | +6 pb | -2 pb | -22 pb |
 | Treasury 30 ans | 5,30 | 16/12 | +6 pb | -1 pb | -16 pb |
@@ -158,8 +158,8 @@ _(date, erreur, leçon)_
 | Point mort d'inflation 10 ans | 2,13 | 17/12 | +4 pb | +0 pb | -8 pb |
 | Prime de terme 10 ans (ACM) | 0,61 | 16/12 | +6 pb | +1 pb | -13 pb |
 | BCE, taux de dépôt | 2,50 | 18/12 | +0 pb | +0 pb | +0 pb |
-| Zone euro AAA 2 ans | 2,87 | 16/12 | -5 pb | -11 pb | -23 pb |
-| Zone euro AAA 10 ans | 3,15 | 16/12 | -1 pb | -8 pb | -27 pb |
+| Zone euro AAA 2 ans | 2,97 | 17/12 | +10 pb | -1 pb | -12 pb |
+| Zone euro AAA 10 ans | 3,21 | 17/12 | +6 pb | +1 pb | -20 pb |
 | BoJ, taux au jour le jour | 1,23 | 16/12 | +0 pb | -0 pb | +0 pb |
 | JGB 2 ans | 1,86 | 17/12 | +4 pb | +4 pb | -1 pb |
 | JGB 10 ans | 2,70 | 17/12 | +9 pb | +2 pb | -22 pb |
@@ -170,7 +170,7 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 1,03 | 16/12 | +0 pb | +8 pb | +11 pb |
 | Spread haut rendement (OAS) | 3,89 | 16/12 | -2 pb | +24 pb | +46 pb |
-| VIX | 20,82 | 18/12 | +0,44 pt | -2,43 pt | -7,62 pt |
+| VIX | 20,71 | 18/12 | +0,33 pt | -2,54 pt | -7,73 pt |
 | VIX 3 mois | 24,51 | 16/12 | -1,32 pt | +2,43 pt | +1,49 pt |
 | MOVE (volatilité des taux) | 87,84 | 17/12 | +1,28 pt | +1,75 pt | -14,04 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
@@ -180,11 +180,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,10 | 18/12 | +0,0 % | +0,6 % | +2,2 % |
-| EUR/USD | 1,07 | 18/12 | +0,5 % | -0,4 % | -2,3 % |
-| USD/JPY | 161,46 | 18/12 | -0,4 % | -0,1 % | +1,3 % |
-| Brent | 87,03 | 18/12 | -2,9 % | +2,7 % | -5,4 % |
-| Or | 3665,40 | 18/12 | -1,9 % | -2,1 % | -2,0 % |
+| Dollar (DXY) | 106,24 | 18/12 | +0,2 % | +0,7 % | +2,3 % |
+| EUR/USD | 1,07 | 18/12 | +0,2 % | -0,6 % | -2,5 % |
+| USD/JPY | 161,68 | 18/12 | -0,3 % | +0,1 % | +1,4 % |
+| Brent | 87,97 | 18/12 | -1,9 % | +3,8 % | -4,3 % |
+| Or | 3659,00 | 18/12 | -2,0 % | -2,3 % | -2,2 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -207,7 +207,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 17/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,81 | 16/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 20,82 | 18/12/2026 | 68 | +0,1 | 9,14 / 82,69 | 2006 |
+| VIX | 20,71 | 18/12/2026 | 67 | +0,1 | 9,14 / 82,69 | 2006 |
 | MOVE | 87,84 | 17/12/2026 | 60 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
