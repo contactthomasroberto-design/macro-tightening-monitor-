@@ -11,14 +11,14 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,8 % | 38,4 % | -17,6 pts | value 45 %, trend 26 % | — |
-| AGG | 29,0 % | 40,0 % | -11,0 pts | macro 83 %, value 12 % | tendance |
+| SPY | 20,6 % | 38,4 % | -17,8 pts | value 45 %, trend 26 % | — |
+| AGG | 28,5 % | 40,0 % | -11,5 pts | macro 82 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
+| SHY | 6,2 % | 0,0 % | +6,2 pts | trend 81 % | — |
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
-| SHY | 5,6 % | 0,0 % | +5,6 pts | trend 81 % | — |
-| XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 38 % | valeur |
-| BNO | 4,1 % | 0,0 % | +4,1 pts | trend 58 %, macro 27 % | — |
-| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 63 %, value 37 % | — |
+| XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 39 % | valeur |
+| BNO | 4,2 % | 0,0 % | +4,2 pts | trend 58 %, macro 27 % | — |
+| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 63 %, value 37 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -56,7 +56,7 @@ Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alert
 - +0,94 · Memory chips (Google News) · Micron to build $25.5B advanced chip packaging hub in Marcy, boosting Upstate jobs - WSTM (Micron, Semiconductors, Recession and jobs) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPQnhMTWJ0NUdKbXFncU50ckdZSUhLWEQ1TXgzUU8xWVIxc1E2aWJzUk9ybDZWVHVtZ19VVEdPWTZDUlRyNUFkbkplUzYxVmw5TGt4aWRaVDFwcWRaNFYyeW1HSVJ5X3lKczlVR1U4NThlUy1iY24tUHRObUNOZk92cHhYTFpZclBMVkNJcmJlVlpfYkt0MFBGWHNuUjJCc080VlctRWR4YWNQQmFGWUN1X21WYw?oc=5
 - -0,86 · Reuters (via Google News) · Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5
 - -0,86 · Rates and bonds (Google News) · Nvidia Lost Half Its Value In 49 Trading Days. The Bond Market Saw It Coming. - The Wealth Advisor (NVIDIA, Rates) — https://news.google.com/rss/articles/CBMirgFBVV95cUxPYXdwRl9OZkdPSThVd1lLN3VSeW03WGNVY3EzTnJnVERodU5rWnFSYkVyZkZQUEQ1YzZ2NVI4VmxKQjZ2MGhWQkE0M2dVd3JtNXA5UVo3aWliYnJ1Q0Fxd09PM3AySTA5YmFfVWRyYnFkRmozYV9BbjNrR3BvMzIwU2tGWVRqT0Y0RmppcFlfVEtUbWdjQVFHdTVDTUd3QXgwb2I5MC1XRWowRkExUXc?oc=5
-- +0,71 · Memory chips (Google News) · Micron announces $25 billion HBM packaging facility in New York state — site expected to begin production in 2031, create 18,000 jobs - Tom's Hardware (Micron, Memory chips, Recession and jobs) — https://news.google.com/rss/articles/CBMimgJBVV95cUxNRWI0WmNQelBEUUZUekE3aTVQYWlmSlduSHFOU1FMbkUwSC0yV1ZlOFRHVEUtMXVDTHlIai04djZhR2R6cGtGV0RXNGpSYUVVdjhOSkViMDBTTEo5OTZfdVgycHdhVGZ5YlBUb3lyRTJBeDkxSFMwT0ZlN3A5UW5ESjJxU0hVNEllVENLNFVkNWlrUDUyVEs3WGg5WE1MV2NiQlY2T3dXYmxUbldlNExIN25zTDlYQUFrUlh1YkZObUVwY3dxV3JNcUZEUHpULTRPRnBTX28ybkUycW1rc3FEWU82ZGdiRFpCVWpCdE54RW1tbFotemQ4ZHNLZVRicWpQdGJvWksxUWNXeFRqVlJ4TmRPZHBNRl9DMFE?oc=5
+- -0,91 · Oil and commodities (Google News) · Oil prices edge lower after two days of sharp gains - Anadolu Ajansı (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMimAFBVV95cUxQTEd6SHprdGphalNkS1RRdnh0YXVnYllyZ1Y1MjNqNTNNQU1TREs5SjE2RE9LMTlRb29LeE1iWHpjNWZxZmp6X1NJb2xSbjVLZXJETlpRa09WYi1DbnZtaGlmVTFlNDdPeTUxZHdXRVBrYWVqWFZiT05UMmp3NnllX1dja3ktZlB3aV9kWEZBS2t4MXB1R1lLUg?oc=5
 
 ## Paris en cours du desk
 

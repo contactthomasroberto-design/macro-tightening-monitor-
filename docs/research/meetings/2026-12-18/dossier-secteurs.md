@@ -12,12 +12,12 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
-| XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 38 % | valeur |
-| BNO | 4,1 % | 0,0 % | +4,1 pts | trend 58 %, macro 27 % | — |
-| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 63 %, value 37 % | — |
+| XLE | 5,3 % | 0,0 % | +5,3 pts | trend 49 %, macro 39 % | valeur |
+| BNO | 4,2 % | 0,0 % | +4,2 pts | trend 58 %, macro 27 % | — |
+| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 63 %, value 37 % | — |
 | MU | 2,6 % | 0,0 % | +2,6 pts | trend 51 %, micro 25 % | — |
-| NVDA | -2,4 % | 0,0 % | -2,4 pts | trend 71 %, micro 24 % | — |
-| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 59 %, micro 15 % | — |
+| NVDA | -2,3 % | 0,0 % | -2,3 pts | trend 71 %, micro 24 % | — |
+| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 59 %, macro 15 % | — |
 | HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 70 %, micro 15 % | — |
 
 ## Maisons publiées (6 derniers mois)
@@ -38,20 +38,20 @@ Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,91 · BBC Business · Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing (NVIDIA, Semiconductors) — https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss
+- +0,65 · Bloomberg (via Google News) · Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar - Bloomberg (NVIDIA) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQYWFLb29EOEcwMGN4V3ZBRzlaZEJpamRSZE9qcTJ6eG1HeGN4bWlPb194QmNiNUJua0NLbFdDRHpUYVdmdmZZWjltUHZNZHBxV0I0bW5MZm15d0ZBRTJqMFBickNJSndnajUtR1EwNXpLNHVkTTBSeXlqV2h5bkM4a2NWWElKTVViRzZnS3hTYnZDbkRfTWIyVWtsbzgzcklnVHlZcEx2aDJrdjgyOVdUcjFn?oc=5
 - +0,92 · MarketWatch · Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
 - +0,73 · Reuters (via Google News) · Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs - Reuters (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5
-- -0,73 · Reuters (via Google News) · Foxconn cooperating with police after reported Nvidia chip theft in Taiwan - Reuters (NVIDIA, Semiconductors, Korea and Taiwan) — https://news.google.com/rss/articles/CBMixAFBVV95cUxOd1RtX1VUZjAzWEJkWXlILUp2RmNzSWFuTllvMVQwRU9FRzE3XzFLVlVWVjNHUWhKY1dDd05QMUdUWDVlOXpoeHpXZ2EzMUJPd1RDcUJDU0xkX3ZteXRjZi1ra2R5ak1icm1uZThtbHR2QkIxU2tPRXdadEFMeXBQVG04bFh1UGpGcUR0SDk3RzV6bGtDOElqVHdsZHpyb21UT083dHdESDdXaGktY3MtWU5qM2RyLUZDcFBsVXE4dzVXakFt?oc=5
-- +0,89 · MarketWatch · Nvidia’s stock heads for for its biggest gain since the day of Jensen Huang’s return (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
-- -0,96 · Japan and Asia markets (Google News) · Seoul shares open lower on Micron's downbeat sales outlook - The Korea Times (Micron, Korea and Taiwan) — https://news.google.com/rss/articles/CBMipgFBVV95cUxOdEpiVXhDcmxEd0ZOZHJtdHA5aHVoOEFiN05VYVJRRTBTUEhWWGxOVEtyMWdSbHpoanJyMmhqaVhLVUpKSWVKaGJEeElnSVdxTThNSW1ESzhZNG1TVVZndFRwbVAxSVBkanVtV09zYVd3enhMb0ZUX3E2TVNvX1lkRkpQYUk4ZGs5VEhZUUtfeUlYQ3MtTWxxUnNOZDdNNDAxYUhzeWt30gGrAUFVX3lxTE9kRVAyUUp6VWwxYXNiOG5TeEl2R1R1em5SOTktMy1WMTF4bWFMSTE1VzFkVjhndVloYm11Wjg2a3pHdmM0Mm5UaEdEVHBNMEFaRV8zOUdGUDdCM0ZqcXdRTXNDQlBJU2thcHd2VUdvZjhhdmVwQmdGZ09sR1dhdlVNTEpyVjU2T01TbG0wMXp1bVpWZG56YllrdU9tTWRmbTd4eDl3aEN5NXhmNA?oc=5
-- -0,95 · Memory chips (Google News) · Samsung, SK hynix stocks dip as Micron signals cracks in NAND demand - Korea JoongAng Daily (SK Hynix, Samsung, Micron, Memory chips, Korea and Taiwan) — https://news.google.com/rss/articles/CBMivAFBVV95cUxOSkFhWVFsMW4zU1dGYjZkUkdIX2pTU1hkMEQ2N2tHREY0c3lTU3NfU2tvT3RRQk9GVFBzMWV4cGtXdE5qVUdheG9panY3M01PUzFPWGt3R0JFN2pVRWo4eW5UOXBEdG9UQTVxc3BVMnRtNWJUdU9rSGVvck1JTmJ0UklkM0lFM25NUXJiWUhrVEl4cDhVYTBsRDBoMFpiMzhYSm51b2JrbkdCakZ5UE02Z0N2RldXVF9Ib0REcA?oc=5
-- +0,87 · MarketWatch · Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories
+- -0,95 · Memory chips (Google News) · U.S. stock futures fall with Nasdaq down 1% as Micron slides past upbeat earnings - Investing.com (Micron, US stocks) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQbnk5SmdxRUdlakVMYVBtN3U5akEwTGxPLW1nOXNLZUMtTGFhVDZTZXgwdWk0VWktY2gwRGNLdTU1YnplYVNTaHVQUV85Y0g3VHVGNnh1QjZaZ0pvMjM2UWVzVlVmR1U3bDFFTW56WVVUak9vUWtVMGsycDYzZk5odGcwWDV5WkQtMUh4SUdjOUR1RXNVam4xcUlqUW41dElnV2VaNHcwNzA1S2EtdEVMVWdWaw?oc=5
+- -0,94 · Memory chips (Google News) · Micron's quarterly revenue more than quadruples, shares still plunge over 7% - Anadolu Ajansı (Micron) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRTalFhbjZLTlU5OUpLZXotRFgwT29OV09xUXlOcUt3ekdaekhGUGMxdFBQRG5lUzNla1NwdlkzMDc0MERaaWdJdFV2S1I4QlFLNzdUQkhCeG1nSGJ1alB2UUJoN2VtQnBxbUFmYTdncWNtN1RQdUdXV2dwRHNJbmpVc2R1dFdxc0JBbWdnbGFwWkhGQmMtcDM0SE5kOF9SZWkxeXZLa0Y4RHU2YzFZUQ?oc=5
+- -0,92 · Memory chips (Google News) · Micron Stock Slumps Overnight Even As Sanjay Mehrotra Talks About ‘Most Exciting’ Physical AI Opportuniti - Benzinga (Micron) — https://news.google.com/rss/articles/CBMiigFBVV95cUxOUVpXQWZRTlpxNlJKZlgtdmdlS1RqbUpFLWpCc08zQXh1OERSY0VPWGs5LW5BQVhFSXlfMFFLbzBjTk40b1hGWXhlS2Fna0dqWFVFT0dVNmtXLUxSYnhmRmlQaVZBWWdRTWNpYXozcng4V0JVSWxtWnh2LXBZbkpZbVJzdkJFV0xXSlE?oc=5
+- -0,89 · Japan and Asia markets (Google News) · Micron Sheds $64 Billion in Value Overnight Despite Record Earnings, but Asian Stocks Shrug Off the Jitte - Benzinga (Micron) — https://news.google.com/rss/articles/CBMiwgJBVV95cUxQYWxnVW5OZEtSUDM3dXhYSEVrMS1lZFRvZ2U5VEh1MzJPS3UzUTNJUlJFZ3QtT0M0NmRIbjJTVGxNb01kRWF4UE5adnJUSGp4VnJCdEMxd2toNFRiXy1yQnRxSDFGN0pkRTViQUxjMHFHa0ppcnp5T2F3Y05aSUVFMUp3eFJZUXpDRjZlRFl6Q1RMT2NCZC1xVC1jcnZZaXBaOEhhcVVjemhUTHczenhlWHA2a3p1eFdNRWJMSHlicmlJeE5KS1FNUnczSG1yZmttTGNxeDVUNGcwb3ZuNUpKZWhsSlJEYW00UThtNUtoVXBBRUx1TU00MFcweDlncjIzUXRnVEZLaFhFNlJnV1gyQVZNYVBENG13ZTBaOGRPdkpXb2dJZW5jY0sxMnhIeVBDNkNma3ZFTkcyWXQzTkhiN0N3?oc=5
 
 ## Paris en cours du desk
 
 - `semis-tech-analyst` · échéance 2026-12-31 · p=0.55 · contre · naïve 0.65 · Nvidia finit l'année au-dessus de son cours du 17/11 après des résultats battus.
 - `metals-analyst` · échéance 2027-01-15 · p=0.55 · du bon côté · naïve 0.77 · GLD ne perd pas plus de 2 % d'ici le 15/01 (stabilisation). Invalidation : GLD sous 310 $ ou taux réel 10 ans au-dessus de 3,00 %.
 - `metals-analyst` · échéance 2027-01-15 · p=0.55 · du bon côté · naïve 0.57 · CPER finit positif au 15/01 (rebond après z −2,3). Invalidation : CPER sous 29,5 $ ou SPY sous 660 $.
-- `financials-analyst` · échéance 2027-01-22 · p=0.42 · contre · naïve 0.49 · XLF gagne plus de 2 % d'ici le 22/01 (rebond après z −2,3, allègement du capital bancaire). Invalidation : XLF sous 50,50 $ ou OAS HY au-dessus de 4,50 %.
+- `financials-analyst` · échéance 2027-01-22 · p=0.42 · du bon côté · naïve 0.49 · XLF gagne plus de 2 % d'ici le 22/01 (rebond après z −2,3, allègement du capital bancaire). Invalidation : XLF sous 50,50 $ ou OAS HY au-dessus de 4,50 %.
 - `financials-analyst` · échéance 2027-01-22 · p=0.45 · du bon côté · naïve 0.40 · LQD finit négatif (rendement total) au 22/01. Invalidation : OAS IG sous 0,90 % avec un 10 ans sous 4,60 %, ou LQD au-dessus de 106,50 $.
 - `financials-analyst` · échéance 2027-01-22 · p=0.27 · contre · naïve 0.20 · XLF perd plus de 3 % d'ici le 22/01 (pente 3 mois-10 ans comprimée, prime obligataire excédentaire). Invalidation : XLF au-dessus de 55,50 $ en clôture, ou OAS HY sous 3,50 %, ou pente 3 mois-10 ans au-dessus de 0,80.
 - `oil-gas-analyst` · échéance 2027-01-29 · p=0.40 · contre · naïve 0.26 · BNO perd plus de 5 % d'ici fin janvier : la prime physique a disparu, l'excédent AIE arrive.
@@ -60,18 +60,18 @@ Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | +0,5 % | -16,1 % | -5,0 % | -1,22 |
-| XOP | Secteurs US | hors univers | +0,5 % | -15,1 % | +22,6 % | -0,85 |
-| CPER | Matières premières | détenu | +0,4 % | -12,2 % | -9,5 % | -1,00 |
-| PPLT | Matières premières | hors univers | -1,7 % | -10,7 % | -37,5 % | -1,08 |
-| COPX | Thématiques | hors univers | +0,5 % | -10,2 % | -17,8 % | -0,93 |
-| XLE | Secteurs US | détenu | +0,4 % | -10,2 % | +30,4 % | -0,40 |
-| XLRE | Secteurs US | hors univers | +0,6 % | -1,1 % | +11,1 % | +0,26 |
-| SOYB | Matières premières | hors univers | +0,0 % | +0,6 % | +18,6 % | +0,07 |
-| ITA | Secteurs US | univers | -1,5 % | +0,7 % | -1,6 % | +0,00 |
-| XLC | Secteurs US | hors univers | +0,7 % | +1,9 % | -6,7 % | -0,09 |
-| IBB | Secteurs US | hors univers | +1,3 % | +4,8 % | +29,2 % | +0,85 |
-| UNG | Matières premières | hors univers | +0,8 % | +11,4 % | -10,8 % | +0,22 |
+| KRE | Secteurs US | hors univers | +1,3 % | -13,4 % | -3,7 % | -1,06 |
+| XOP | Secteurs US | hors univers | +2,6 % | -11,8 % | +25,8 % | -0,55 |
+| CPER | Matières premières | détenu | +3,1 % | -9,3 % | -6,6 % | -0,81 |
+| WEAT | Matières premières | hors univers | +0,8 % | -8,9 % | +0,3 % | -1,12 |
+| SLV | Matières premières | détenu | +2,7 % | -7,9 % | -39,0 % | -0,96 |
+| XLE | Secteurs US | détenu | +2,6 % | -7,4 % | +33,9 % | -0,06 |
+| SMH | Secteurs US | hors univers | +8,3 % | +1,8 % | +30,0 % | +0,02 |
+| SOYB | Matières premières | hors univers | +1,9 % | +2,1 % | +20,8 % | +0,37 |
+| UNG | Matières premières | hors univers | -6,0 % | +2,4 % | -16,2 % | -0,05 |
+| ITA | Secteurs US | univers | +2,0 % | +2,9 % | +0,3 % | +0,23 |
+| XLC | Secteurs US | hors univers | +2,1 % | +5,6 % | -4,7 % | +0,32 |
+| IBB | Secteurs US | hors univers | +1,8 % | +7,2 % | +31,6 % | +1,12 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -165,11 +165,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,02 | 18/12 | -0,6 % | +0,3 % | +2,4 % |
-| EUR/USD | 1,07 | 18/12 | +0,6 % | -0,2 % | -2,2 % |
-| USD/JPY | 161,31 | 18/12 | -0,5 % | -0,2 % | +1,2 % |
-| Brent | 87,36 | 18/12 | +1,4 % | -3,1 % | -6,2 % |
-| Or | 3713,90 | 18/12 | +2,1 % | -0,9 % | -3,9 % |
+| Dollar (DXY) | 105,93 | 18/12 | -0,1 % | +0,4 % | +2,0 % |
+| EUR/USD | 1,07 | 18/12 | +0,5 % | -0,3 % | -2,2 % |
+| USD/JPY | 161,22 | 18/12 | -0,6 % | -0,2 % | +1,2 % |
+| Brent | 87,47 | 18/12 | -2,4 % | +3,2 % | -4,9 % |
+| Or | 3690,00 | 18/12 | -1,2 % | -1,4 % | -1,4 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

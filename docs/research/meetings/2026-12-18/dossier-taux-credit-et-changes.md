@@ -11,9 +11,9 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| AGG | 29,0 % | 40,0 % | -11,0 pts | macro 83 %, value 12 % | tendance |
+| AGG | 28,5 % | 40,0 % | -11,5 pts | macro 82 %, value 12 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 66 %, carry 24 % | — |
-| SHY | 5,6 % | 0,0 % | +5,6 pts | trend 81 % | — |
+| SHY | 6,2 % | 0,0 % | +6,2 pts | trend 81 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -46,7 +46,7 @@ Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alert
 
 - `fx-strategist` · échéance 2027-01-15 · p=0.65 · du bon côté · naïve 0.69 · USD/JPY reste sous 162 mi-janvier (BoJ et risque d'intervention).
 - `rates-credit-analyst` · échéance 2027-01-15 · p=0.58 · contre · naïve 0.36 · SHY gagne plus de 0,25 % d'ici le 15/01. Invalidation : DGS2 au-dessus de 5,05 %.
-- `fx-strategist` · échéance 2027-01-15 · p=0.55 · du bon côté · naïve 0.64 · Le DXY reste au-dessus de 106,0 le 15/01. Invalidation : DXY sous 105,0 en clôture, ou intervention japonaise confirmée.
+- `fx-strategist` · échéance 2027-01-15 · p=0.55 · contre · naïve 0.64 · Le DXY reste au-dessus de 106,0 le 15/01. Invalidation : DXY sous 105,0 en clôture, ou intervention japonaise confirmée.
 - `rates-credit-analyst` · échéance 2027-01-15 · p=0.60 · du bon côté · naïve 0.86 · L'OAS haut rendement (BAMLH0A0HYM2) finit sous 4,20 le 15/01 (soit 40 % de risque d'élargissement au-delà, contre 15 % pour la naïve). Invalidation : HY − IG au-dessus de 3,00, ou stress St. Louis au-dessus de 0.
 - `rates-credit-analyst` · échéance 2027-01-22 · p=0.43 · du bon côté · naïve 0.40 · LQD finit négatif (rendement total) au 22/01 (probabilité finale après débat). Invalidation : OAS IG sous 0,90 ou 10 ans sous 4,70 %.
 
@@ -54,18 +54,18 @@ Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| FXA | Devises | hors univers | -0,7 % | -4,9 % | -3,0 % | -1,48 |
-| FXF | Devises | univers | -0,6 % | -3,8 % | -9,7 % | -1,37 |
-| FXB | Devises | hors univers | -0,7 % | -3,1 % | -3,5 % | -1,07 |
-| FXE | Devises | univers | -0,9 % | -2,9 % | -8,4 % | -1,59 |
-| UDN | Devises | hors univers | -0,8 % | -2,8 % | -6,6 % | -1,42 |
-| PFF | Crédit | hors univers | +0,6 % | -2,0 % | -8,4 % | -1,29 |
-| MBB | Crédit | hors univers | -0,3 % | +1,9 % | +0,3 % | +0,57 |
-| BNDX | Obligations d'État | hors univers | -0,1 % | +2,0 % | +2,1 % | +1,32 |
-| IEF | Obligations d'État | univers | -0,4 % | +2,1 % | -1,0 % | +0,54 |
-| UUP | Devises | détenu | +0,8 % | +3,2 % | +12,8 % | +2,00 |
-| TLT | Obligations d'État | univers | -0,8 % | +3,3 % | -2,3 % | +0,31 |
-| EDV | Obligations d'État | hors univers | -1,5 % | +5,0 % | -4,5 % | +0,26 |
+| FXA | Devises | hors univers | +1,0 % | -4,0 % | -2,0 % | -1,27 |
+| FXF | Devises | univers | +0,7 % | -3,2 % | -9,1 % | -1,24 |
+| FXB | Devises | hors univers | +0,3 % | -3,1 % | -3,2 % | -1,07 |
+| FXE | Devises | univers | +0,5 % | -2,5 % | -7,9 % | -1,45 |
+| UDN | Devises | hors univers | +0,6 % | -2,3 % | -6,0 % | -1,26 |
+| FXY | Devises | univers | +0,4 % | -1,4 % | -3,4 % | -0,53 |
+| LQD | Crédit | univers | -0,2 % | +1,1 % | -2,0 % | +0,11 |
+| IEF | Obligations d'État | univers | -0,7 % | +1,2 % | -1,7 % | +0,29 |
+| EDV | Obligations d'État | hors univers | -3,3 % | +1,2 % | -7,6 % | -0,14 |
+| TLT | Obligations d'État | univers | -1,3 % | +1,7 % | -3,5 % | +0,07 |
+| CWB | Crédit | hors univers | +2,2 % | +1,7 % | +3,9 % | -0,22 |
+| UUP | Devises | détenu | -0,5 % | +2,7 % | +12,2 % | +1,83 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -180,11 +180,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,02 | 18/12 | -0,6 % | +0,3 % | +2,4 % |
-| EUR/USD | 1,07 | 18/12 | +0,6 % | -0,2 % | -2,2 % |
-| USD/JPY | 161,31 | 18/12 | -0,5 % | -0,2 % | +1,2 % |
-| Brent | 87,36 | 18/12 | +1,4 % | -3,1 % | -6,2 % |
-| Or | 3713,90 | 18/12 | +2,1 % | -0,9 % | -3,9 % |
+| Dollar (DXY) | 105,93 | 18/12 | -0,1 % | +0,4 % | +2,0 % |
+| EUR/USD | 1,07 | 18/12 | +0,5 % | -0,3 % | -2,2 % |
+| USD/JPY | 161,22 | 18/12 | -0,6 % | -0,2 % | +1,2 % |
+| Brent | 87,47 | 18/12 | -2,4 % | +3,2 % | -4,9 % |
+| Or | 3690,00 | 18/12 | -1,2 % | -1,4 % | -1,4 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 

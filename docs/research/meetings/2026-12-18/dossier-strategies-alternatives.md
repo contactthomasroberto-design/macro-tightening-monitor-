@@ -24,38 +24,38 @@ Dernière séance (2026-12-17) : 2 paris, 1 défensifs, 1 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - +0,73 · Reuters (via Google News) · Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs - Reuters (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5
+- -0,95 · Memory chips (Google News) · U.S. stock futures fall with Nasdaq down 1% as Micron slides past upbeat earnings - Investing.com (Micron, US stocks) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQbnk5SmdxRUdlakVMYVBtN3U5akEwTGxPLW1nOXNLZUMtTGFhVDZTZXgwdWk0VWktY2gwRGNLdTU1YnplYVNTaHVQUV85Y0g3VHVGNnh1QjZaZ0pvMjM2UWVzVlVmR1U3bDFFTW56WVVUak9vUWtVMGsycDYzZk5odGcwWDV5WkQtMUh4SUdjOUR1RXNVam4xcUlqUW41dElnV2VaNHcwNzA1S2EtdEVMVWdWaw?oc=5
 - -0,96 · Memory chips (Google News) · MU Stock Drops 5% After-Hours: Micron Posts Another Record Quarter, But $68B Revenue Outlook And Near-Term Demand Concerns Spook Wall Street - TradingView (Micron, US stocks) — https://news.google.com/rss/articles/CBMiowJBVV95cUxObS1heXBveV9OZG13NlVDZlRyWHdZNzE4Q3pNcEluYUVNMm9UUjJZd2RlMUs2djVGNW5MYnJUWVpEb0lmdUI2Ym1EYUVVa3dERWJZbWdVMDFVRTNhWS1zRlptaVI2blBzN1pFa2ZRMnRaY2x4RHZrNDdxa25uaHZNYnRkZG1jdGNoSFkzeDBCZThrRzd6Rzl5aVR2cnhYMnNkQ2lXQWlGd19NVnVCSElQSE5kRXF4OVpVd0Jsd0lwVkNiOGU1U0RQdmliYzM4N0RpTzdZUmNoYWhGeDE5dXhOQTF3TlFIUkFHbHlRWkRVU3d0RXFyUWN2dmdkX0VmUGhzOFAzMGVZYlAtYlVkNUF3OFlNb2lXemlkeFZ0b2ZiZ1RQWE0?oc=5
 - -0,94 · Memory chips (Google News) · Micron (MU) stock falls 8% despite record Q1 2027 earnings: Wall Street’s 2027 forecasts - Beinsure (Micron, US stocks) — https://news.google.com/rss/articles/CBMieEFVX3lxTFAyelBhd2xQdTMwSi1QUmx0NFRQVnV2RnhZUTRndEJXQjlVT2lBel9xRkdJZGpmaGZtekVONTRVdDZlaWl4YzNzdFpMOERxMFI4V3A0UlRORGY0X2ZGV1pkV0ZZSWU5dEVKZHdqNFVaWnVjU2g3dXlpSQ?oc=5
+- -0,96 · Memory chips (Google News) · Why Is Micron (NASDAQ:MU) Stock Falling After Earnings? Shares Drop 6% Despite 366% Revenue Surge - Stocks Down Under (Micron, US stocks) — https://news.google.com/rss/articles/CBMid0FVX3lxTE9WS0laLXJfOWo4VERlZHRPRTFaS25UbDlVNnBwSlBfajdrNXBmeWZlanQzQkU1NGRBcmdwVU5QaWFBVlBoQkQ2NVFrZjFuQy05TWswb1dGc05Fc2ExaXlkSTNfMmwxbEM4ekZrWjJJbElQWnJCdmVN?oc=5
 - +0,92 · Memory chips (Google News) · Micron Q1: Another Solid Report (NASDAQ:MU) - Seeking Alpha (Micron, US stocks) — https://news.google.com/rss/articles/CBMie0FVX3lxTFBydThRcXZrUTNkQlB0eEJ4THRzVHFqMGY3OGdGZzYxSThUUy1JUHNyWEZseGFaQmtrWVlqZTV1dFpjLTEyLU0zUUowZlhPckN4Nl9HUXFSM0JrMW9SdXJDUHZJVUVqTVhKaGFVZS1LMWU3YVlJQnFsS01VMA?oc=5
 - -0,94 · Memory chips (Google News) · S&P 500 After-Hours Losers: Micron, SanDisk and Dell Decline - ChartMill (Micron, US stocks) — https://news.google.com/rss/articles/CBMirAFBVV95cUxQajl0MHBDQkNaRm94X09yeDdjNFFzalZINUFXaHVWcWJ0QkN5X0ZnaGF1RTVqSjhON0k3TVlJQUpJY2taaTJLbjhIREJlSGI4ODRtemIwRzdCSC1PZ3ZOS1BtcmJQUHdEbFVabXh2STM5RkpXeG4yNWZDUWlwRDJMbERRY3BTa25jY0R5TUFlM3lEV0dXWWRjbE5aS3g3RjdIY1RkZGRrVEFYWlBQ?oc=5
-- -0,93 · Memory chips (Google News) · Micron Stock Slips Despite Record Q1 Earnings, Revenue: Details - Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ2k0RE1qQTZZUjNac21ObFpKMmpFR2I2LXVLYUtsckl0UmhPWmRDWEJsNlJFWi1wcFAtZURDMGNvVWdrQWVXbElIOHIyMU95N3RCWnZja1AyOS1QVnFLLXFOb09VLUZzNmN0SmhWTF9jZHY3Yjg3OFk1MEpBd2M2dG1Ua1o1RzBBclE?oc=5
-- +0,84 · US stocks (Google News) · Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings - Nasdaq (Micron, NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMitgFBVV95cUxOLXNiQXdaR3JwOVNvMEZuYzMwOEVuQXp6R3UybWQzZmtfeVU0a004UWRYYlNEUEZVSnMzNkUxTzNDcEhGRG9ObzF6cTdpRGRxNHc4TXp4QjhBanE3NVRUa25URXJ6M1hwMnFINVlac21Ed2U4eFVZVEV3bUdQdFhUeWJqTU9LM01oNXVYczIzcl9PZzVQTnlUMnRVZnNDckJOcUFKTWV3TkNiNURpM1BXb1h2UVNiQQ?oc=5
-- +0,86 · US stocks (Google News) · Wall Street rallies as Nvidia fears ease and confidence returns to AI trade - CNN (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMidEFVX3lxTE8xT0psVjV0ZjZsc04wR3k3LUlQOXl4UkZEWEZnWVdpYU1UTzJISE0tcVhMU05xMFBDNFRJVHlMQlBQQ2g4T1N0cTlsRWt1TS1nVmp3ZV9UVlFvUDhBVFBZRmV2S0JVV1ZPeFBNd1BmRzkzOThE?oc=5
+- -0,86 · Memory chips (Google News) · Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus - Yahoo Finance (Micron, US stocks) — https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVdDNC11R0JncUk2Rk1lRmZhNkd1WkRnbHJueER5aHFQcHhYZWwyeUN5VGdqTkludzJPb252V0JQdUpId0JmY1VLRXFHTlN5MHRibmZZdGFVRWwxQzA4cnlFbGJuVkIyWjVfMkhGZ05xUmJaZ1NGWFhhQkZObDcySEo1X0RvS3FpQ3lFaDZUZXl5Q3B3NkJhQTdPSElCRWJocmc?oc=5
 
 ## Paris en cours du desk
 
 - `volatility-tail-strategist` · échéance 2027-01-15 · p=0.70 · du bon côté · naïve 0.88 · SPY reste au-dessus de −4 % au 15/01. Invalidation : S&P 500 sous 6 800 ou VIX au-dessus de 30 deux jours de suite.
 - `volatility-tail-strategist` · échéance 2027-01-15 · p=0.58 · du bon côté · naïve 0.60 · VIXM finit négatif au 15/01. Invalidation : VIX au-dessus de 30 en clôture ou inversion durable de la courbe.
-- `cta-trend-strategist` · échéance 2027-01-15 · p=0.38 · contre · naïve 0.29 · VIXM perd plus de 5 % d'ici le 15/01 (retour à la moyenne après +10,5 % en un mois, contango). Invalidation : VIX au-dessus de 30 en clôture, ou VIX/VIX3M au-dessus de 1,00 deux clôtures de suite, ou OAS HY au-dessus de 4,20.
-- `multi-strategy-analyst` · échéance 2027-01-15 · p=0.60 · contre · naïve 0.61 · MNA finit positif au 15/01 (arbitrage de fusion). Invalidation : MNA en baisse de plus de 1,5 % depuis le 16/12, ou OAS HY au-dessus de 4,20, ou VIX au-dessus de 30 en clôture.
+- `cta-trend-strategist` · échéance 2027-01-15 · p=0.38 · du bon côté · naïve 0.29 · VIXM perd plus de 5 % d'ici le 15/01 (retour à la moyenne après +10,5 % en un mois, contango). Invalidation : VIX au-dessus de 30 en clôture, ou VIX/VIX3M au-dessus de 1,00 deux clôtures de suite, ou OAS HY au-dessus de 4,20.
+- `multi-strategy-analyst` · échéance 2027-01-15 · p=0.60 · du bon côté · naïve 0.61 · MNA finit positif au 15/01 (arbitrage de fusion). Invalidation : MNA en baisse de plus de 1,5 % depuis le 16/12, ou OAS HY au-dessus de 4,20, ou VIX au-dessus de 30 en clôture.
 - `volatility-tail-strategist` · échéance 2027-01-15 · p=0.55 · du bon côté · naïve 0.83 · Le VIX (VIXCLS) reste au-dessus de 20 le 15/01. Invalidation : OAS HY sous 3,65 en clôture, ou VIX sous 17 deux clôtures de suite.
 
 ## Scanner : instruments du desk (classés par 1 mois)
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| IBIT | Crypto | hors univers | -3,5 % | -32,7 % | -50,1 % | -1,68 |
-| BITO | Crypto | hors univers | -3,5 % | -32,7 % | -51,6 % | -1,69 |
-| ETHA | Crypto | hors univers | -3,5 % | -25,7 % | -54,6 % | -1,12 |
-| CTA | Stratégies alternatives | univers | -0,1 % | -8,0 % | -7,2 % | -1,24 |
-| BIZD | Stratégies alternatives | hors univers | -0,6 % | -6,2 % | -10,2 % | -1,01 |
-| PSP | Stratégies alternatives | hors univers | -0,1 % | -5,9 % | -15,1 % | -0,71 |
-| DBMF | Stratégies alternatives | univers | +1,1 % | -1,1 % | +14,9 % | +0,36 |
-| KMLM | Stratégies alternatives | détenu | +2,2 % | -1,0 % | +13,1 % | +0,03 |
-| MNA | Stratégies alternatives | univers | +0,3 % | -0,2 % | +2,4 % | +0,09 |
-| TAIL | Stratégies alternatives | univers | -1,5 % | +5,5 % | -5,6 % | +0,56 |
-| VIXM | Stratégies alternatives | univers | -1,4 % | +7,3 % | -3,5 % | +0,47 |
-| VIXY | Stratégies alternatives | hors univers | -3,7 % | +9,9 % | -16,2 % | +0,28 |
+| BITO | Crypto | hors univers | +5,3 % | -27,9 % | -49,0 % | -1,57 |
+| IBIT | Crypto | hors univers | +5,2 % | -27,9 % | -47,5 % | -1,56 |
+| ETHA | Crypto | hors univers | +10,2 % | -17,1 % | -49,9 % | -0,95 |
+| VIXY | Stratégies alternatives | hors univers | -9,4 % | -7,4 % | -24,1 % | -0,13 |
+| CTA | Stratégies alternatives | univers | +1,4 % | -6,5 % | -5,9 % | -1,08 |
+| BTAL | Stratégies alternatives | univers | -2,9 % | -4,3 % | -9,7 % | -0,19 |
+| KMLM | Stratégies alternatives | détenu | +0,4 % | -0,3 % | +13,5 % | +0,14 |
+| QAI | Stratégies alternatives | univers | +1,0 % | +0,3 % | +5,1 % | +0,06 |
+| MNA | Stratégies alternatives | univers | +0,4 % | +0,5 % | +2,7 % | +0,32 |
+| TAIL | Stratégies alternatives | univers | -3,3 % | +0,6 % | -8,7 % | -0,02 |
+| VNQ | Immobilier | détenu | +1,1 % | +1,1 % | +11,5 % | +0,50 |
+| REM | Immobilier | hors univers | +3,7 % | +1,8 % | -23,8 % | -0,87 |
 
 ## Mémoire des membres (partie rédigée)
 

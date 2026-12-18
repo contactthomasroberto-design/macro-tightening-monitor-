@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,02 | 18/12 | -0,6 % | +0,3 % | +2,4 % |
-| EUR/USD | 1,07 | 18/12 | +0,6 % | -0,2 % | -2,2 % |
-| USD/JPY | 161,31 | 18/12 | -0,5 % | -0,2 % | +1,2 % |
-| Brent | 87,36 | 18/12 | +1,4 % | -3,1 % | -6,2 % |
-| Or | 3713,90 | 18/12 | +2,1 % | -0,9 % | -3,9 % |
+| Dollar (DXY) | 105,93 | 18/12 | -0,1 % | +0,4 % | +2,0 % |
+| EUR/USD | 1,07 | 18/12 | +0,5 % | -0,3 % | -2,2 % |
+| USD/JPY | 161,22 | 18/12 | -0,6 % | -0,2 % | +1,2 % |
+| Brent | 87,47 | 18/12 | -2,4 % | +3,2 % | -4,9 % |
+| Or | 3690,00 | 18/12 | -1,2 % | -1,4 % | -1,4 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -209,18 +209,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Obligations d'État | 12 | +0,2 % | +0,8 % | -0,3 % |
-| Crédit | 16 | -0,2 % | -0,0 % | -0,4 % |
-| Stratégies alternatives | 15 | -0,4 % | -1,5 % | -2,6 % |
-| Immobilier | 3 | -1,7 % | -2,7 % | -7,9 % |
-| Devises | 9 | -1,9 % | -2,8 % | -3,7 % |
-| Actions émergentes | 22 | -2,4 % | -4,1 % | -5,3 % |
-| Thématiques | 9 | -4,7 % | -4,3 % | -15,1 % |
-| Actions US | 13 | -4,3 % | -4,7 % | +6,0 % |
-| Secteurs US | 17 | -4,1 % | -5,3 % | +7,1 % |
-| Matières premières | 18 | -3,7 % | -5,3 % | -6,3 % |
-| Actions monde | 18 | -5,4 % | -6,3 % | +2,0 % |
-| Crypto | 3 | -12,7 % | -32,7 % | -51,6 % |
+| Immobilier | 3 | +0,9 % | +1,1 % | -7,1 % |
+| Crédit | 16 | -0,0 % | +0,3 % | -0,6 % |
+| Obligations d'État | 12 | -0,3 % | +0,3 % | -0,7 % |
+| Thématiques | 9 | +1,3 % | -0,8 % | -13,3 % |
+| Stratégies alternatives | 15 | -0,8 % | -0,9 % | -2,1 % |
+| Actions US | 13 | +0,7 % | -1,3 % | +8,1 % |
+| Actions émergentes | 22 | +0,8 % | -1,4 % | -3,3 % |
+| Secteurs US | 17 | -0,8 % | -1,6 % | +8,3 % |
+| Devises | 9 | -0,1 % | -2,3 % | -3,4 % |
+| Matières premières | 18 | -0,4 % | -3,5 % | -4,7 % |
+| Actions monde | 18 | -0,9 % | -4,1 % | +3,3 % |
+| Crypto | 3 | -2,6 % | -27,9 % | -49,0 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

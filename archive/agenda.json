@@ -2,7 +2,6 @@
  "date": "2026-12-18",
  "mode": "comité complet (hebdomadaire)",
  "analysts": [
-  "us-equity-analyst",
   "rates-credit-analyst",
   "financials-analyst",
   "emerging-markets-analyst",
@@ -10,6 +9,7 @@
   "metals-analyst",
   "energy-commodities-analyst",
   "high-yield-credit-analyst",
+  "us-equity-analyst",
   "volatility-tail-strategist",
   "central-bank-watcher",
   "defense-industrials-analyst",
@@ -17,11 +17,11 @@
   "fx-strategist",
   "japan-asia-analyst",
   "macro-strategist",
-  "multi-strategy-analyst",
   "us-economist",
   "europe-analyst",
   "semis-tech-analyst",
-  "cta-trend-strategist"
+  "cta-trend-strategist",
+  "multi-strategy-analyst"
  ],
  "always": [
   "chief-investment-officer",
