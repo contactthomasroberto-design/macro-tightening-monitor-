@@ -51,12 +51,12 @@ Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 - -0,88 · Bloomberg (via Google News) · US Stock Futures Slip as Micron’s Outlook Cools AI Fervor - Bloomberg.com (Micron) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjNILVVMTGVRQkRYaV9pcHRlMndjMlEtUEduRlpNMUJwdDd3TlUwQVBkZGhsSEdCcGxhMjZLZjJLUVZEdXItRlRiNHJEY2dZV05hRkhpZ1l2bnZMb0x4a1JVZzBsUnQ0YmxOME5BSHdrRlE2N2R2bmRKQVl6RDQtaTVsZVlrb19RRHc0eU9URGpSOVBGNVRZd3NVUWN1bGxJN05WS3J4ek5Cc3BfSXBkdS13?oc=5
 - -0,88 · Bloomberg (via Google News) · US Futures Fall on Micron, Bitcoin Resumes Slide: Markets Wrap - Bloomberg (Micron) — https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5
+- +0,88 · Reuters (via Google News) · Stock indexes up more than 1%; yen briefly strengthens after BoJ hike - Reuters (BoJ, Yen) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5
+- +0,92 · Memory chips (Google News) · News | Micron boosts upstate New York expansion plans to $125 billion - CoStar (Micron) — https://news.google.com/rss/articles/CBMipgFBVV95cUxPR2VsWlZFSnV0anVtSDZBRF9hY19HTTQteUppaFd4RXlOMW9pcUNJTWhVNXY4SFZjU1M0Y1lTZnl2c1FEZHNBOVdIUXBJNHpRZHI1eFotTDNfVDkzSFRoQjhHem00YUxjTlRfV2ZtZ05KMTVFa3lqcVBQcUJiRktMeFJKemdYOU14WXhyZ19rV1lBVjVoaWhYVXM1YWp1ZHVfd29tN2Jn?oc=5
+- +0,90 · Memory chips (Google News) · Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing — company is already sold out for 2027 and half of 2028 - Tom's Hardware (Micron) — https://news.google.com/rss/articles/CBMiuwJBVV95cUxObVpsVWhmaW9tbHFCYjVhbDNyWjBXZG5CUEtSb1JfMEh4Xy1RVTVKRDdjYkZGVHlDZkhNOEMwNHBlbktYeFVDUy1nQlN6ZGtOYlBEM19yMEdTUEVUcGdkVUJpNUEyekJuaGl4Y2I0czQ4OEVBUm9LNzA2cGpqalhsdzFLU1R0elh4MFU4VGpKbHhLalJQaXA2aXdnY2tiblZzdlppaUo4dDVKRjdKa1JzdG5jT2xzNURaZlQwYm1iY21qR0E2MHdTZHhHclFXM25wWUxFbWw4dGdQbjBDQlRpZWF3Q1ZjcHdUOGxGOWJKNVZ6elp1WFpLRUVZSE9iNVktaE5ZOXRWVWdzaEctN29aZjJIRTl5UGJWM192SUt1d2tMNEhSLWstMXBtVl96aE5US1dGUXZPLXEtNUU?oc=5
 - -0,93 · Memory chips (Google News) · Micron’s Sequential Growth Went 74%, 31%, 17%, Then a 7% Guide. The Slowdown, Not Demand, Sank the Stock - Yahoo Finance (Micron) — https://news.google.com/rss/articles/CBMingFBVV95cUxOa1IxdW96ZWNPZDFnMGtCSk5TQUJZMzc5VnRDd1dNMFRZUUI5MWprckpoSW9RYmtiUS1nRktBWDQ0d2hzNzdvbjl3ZjhFMGZCeF9lbndKZjVSWVpTbVlKMDk1NXdmWkFyZjZGX3ZYMWtpaEdzNVFoSEp0NUhIQWFXcHRBUjY1c2xLQy0xVGxsY3BVbHA2ZElXV0JVWDFkUQ?oc=5
 - +0,94 · Memory chips (Google News) · Micron Technology Delivers Strong Revenue Growth in Q1 2027 - AlphaStreet (Micron) — https://news.google.com/rss/articles/CBMikwFBVV95cUxQTV9UdC0tdUJ1a3NxNTA0anVVRVR6RmZZQ0VtQlR1OW1NOGxhS195bFNDXzB3eHIyWWRITjZsZDdkNHB4VjFfZmZla0xPaGpkN2hpcXZTMHVOTkgzdzV0ekVXY3g3Yy1Hc3ZLVjZ4YWEwRHJrZDRLVEdKZHhMZFgtYS05TkY2UlZjNkpqYUJBT21NdjDSAZMBQVVfeXFMUE1fVHQtLXVCdWtzcTUwNGp1VUVUekZmWUNFbUJUdTltTThsYUtfeWxTQ18wd3hyMllkSE42bGQ3ZDRweFYxX2ZmZWtMT2hqZDdoaXF2UzB1Tk5IM3c1dHpFV2N4N2MtR3N2S1Y2eGFhMERya2Q0S1RHSmR4TGRYLWEtOU5GNlJWYzZKamFCQU9tTXYw?oc=5
 - -0,95 · US stocks (Google News) · Micron stock slumps as Wall Street says some guidance was 'underwhelming' - Yahoo Finance (Micron, US stocks) — https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUtkWnRsQVRESUdLWG5ma2R0NVhZTWtKU1YxYTZnVEJ6Nzk5ZUxFbUczVU5nSDBnc3hENGdYT3oxdExadndmTUdJN2RSZnd0RVZhalBCT3lsVzVMS05xUl9jQXJRNEhfTzBJbk5VbjJfT0VuOXk4eUh4RHBZRm5hSlhhRm5TV29DWFhUT2NxeG80eVh1WGtwaXlZVXdDMXIwRnJMUElBcXJObV81dDBjTlNOay1FVWFZMXZVa2s4ZFF3SktyOGVfSmJ2SlctdFdQ?oc=5
-- +0,90 · CNBC · Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz (Oil and energy) — https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html
-- +0,90 · Memory chips (Google News) · Apple, Micron, Announce $1B Expansion In Manassas, Breakthrough In Domestic Chip Production - Patch (Micron, Semiconductors) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcktLS3JaN3l1SDc2amNpY2lOQlE4ZjhkZVlVMDRnX012Ny1nNjFMaG1MOHlaLVZlWXNmQmN0bmQ5QU1RQXdQLTRCVTRfM1pVb2JCZUZ4UlVEajlmZUZoTlhDWndld1ZqaWhEdTVUaXFaVjV5NFIwYWJVUzh1ZFROTVJKS05sbmVMQ3U4YU5TTDQ3WGEwOUNIendDNEhVbG5lZ3hQS0diTXJoOXlpNnNreWowR2RIR2tw0gHSAUFVX3lxTE1pSS1LSS1TWThwVFQxMnRpcV9ORFI5d29fV2Fid2NQSzQ5WU1mZDNtT0xEZFl6SS1DMW9SZDY5WlFIdEIzenhIVG5sbXBkSnpZTVlUS2xKWlpiSnE0aXFHWWNqVkh5ZDNIYllsQ3FKS1lYa2EwMW1HWURRTzdFWG5EUkxDb1N3OFB0UkFybzlLQkZzbzJWRUpoNTlpc2pUejNsc1c2Tk1EX3IzNFluUWYwSjhmcjhPM2tpYTZsOUZFZHpib3pKLVNuRTRqckJxTUlLUQ?oc=5
-- +0,93 · Memory chips (Google News) · Micron Forecasts Revenue to Triple as AI Skeptics Dig In - The Tech Buzz (Micron) — https://news.google.com/rss/articles/CBMikwFBVV95cUxQREJmNHZrN2tXVnFTR1BYNHhEbVBBbE5zeDhfZzhGaGd5ZWxkWndFTkdEVlZodGFEMlppa2tUTmUyRFlsTzRGVGZEYjFQa0NvY3VaQU9rVDlsSWFuUTNkTkxEUWpsZzJVZFIwbUhCazIwcmlJN2NTZGhpUFJmaVRTdFVid0l6anFxN1p2NHl3bW55dU0?oc=5
 
 ## Paris en cours du desk
 
@@ -187,7 +187,7 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,99 | 17/12 | -4 pb | +2 pb | +6 pb |
 | Spread haut rendement (OAS) | 3,71 | 17/12 | -18 pb | -5 pb | +24 pb |
-| VIX | 17,48 | 18/12 | -2,90 pt | -5,77 pt | -10,96 pt |
+| VIX | 17,39 | 18/12 | -2,99 pt | -5,86 pt | -11,05 pt |
 | VIX 3 mois | 22,01 | 17/12 | -2,50 pt | -3,82 pt | -2,97 pt |
 | MOVE (volatilité des taux) | 87,04 | 18/12 | -0,80 pt | -0,55 pt | -11,11 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
@@ -212,14 +212,14 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Pente 10 ans - 2 ans | 0,18 | 17/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,65 | 17/12/2026 | 65 | +0,2 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 17/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
-| Taux réel 10 ans | 2,81 | 16/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
+| Taux réel 10 ans | 2,86 | 17/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,48 | 18/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2006 |
+| VIX | 17,39 | 18/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2006 |
 | MOVE | 87,04 | 18/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
-| États-Unis - Japon 10 ans | 2,20 | 01/12/2026 | 57 | +0,1 | 0,53 / 3,93 | 2006 |
+| États-Unis - Japon 10 ans | 2,29 | 01/12/2026 | 62 | +0,2 | 0,53 / 3,93 | 2006 |
 | Haut rendement - IG (OAS) | 2,72 | 01/12/2026 | 97 | +2,1 | 1,83 / 2,85 | 2023 |
 

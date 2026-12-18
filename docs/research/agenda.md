@@ -63,7 +63,7 @@ Note du desk : [docs/research/desk/high-yield-credit-analyst.md](desk/high-yield
 
 Note du desk : [docs/research/desk/macro-strategist.md](desk/macro-strategist.md)
 
-- desk : [Volatility] VIX (equity vol) : 17.48 (-10.96 sur un mois, z -2.2 ; percentile 5 ans 48 %) ⚠.
+- desk : [Volatility] VIX (equity vol) : 17.39 (-11.05 sur un mois, z -2.3 ; percentile 5 ans 47 %) ⚠.
 - desk : [Rates] Japan 10Y : 2.70 (-0.21 sur un mois, z -2.1 ; percentile 5 ans 91 %) ⚠.
 
 ### `us-equity-analyst` — score 2.3
@@ -71,7 +71,7 @@ Note du desk : [docs/research/desk/macro-strategist.md](desk/macro-strategist.md
 Note du desk : [docs/research/desk/us-equity-analyst.md](desk/us-equity-analyst.md)
 
 - desk : US equities (S&P 500) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- desk : Mouvement anormal : VIX : 17.48 (-10.96 sur un mois, z -2.2 ; percentile 5 ans 48 %) ⚠.
+- desk : Mouvement anormal : VIX : 17.39 (-11.05 sur un mois, z -2.3 ; percentile 5 ans 47 %) ⚠.
 
 ### `volatility-tail-strategist` — score 2.1
 

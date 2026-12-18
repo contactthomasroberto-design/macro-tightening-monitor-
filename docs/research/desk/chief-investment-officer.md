@@ -1,6 +1,6 @@
 # Synthèse du desk GitHub (calcul GitHub)
 
-*`chief-investment-officer` — 18/12/2026 21:08 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`chief-investment-officer` — 18/12/2026 21:59 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : 29 point(s) à arbitrer au comité de ce soir.
 
@@ -12,7 +12,7 @@
 - us-economist : CPI core réaccélère (3 mois +3,6 % > 12 mois +2,9 %).
 - quant-researcher : Deflated Sharpe sous 0,5 : rester prudent sur les tailles.
 - us-equity-analyst : US equities (S&P 500) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- us-equity-analyst : Mouvement anormal : VIX : 17.48 (-10.96 sur un mois, z -2.2 ; percentile 5 ans 48 %) ⚠.
+- us-equity-analyst : Mouvement anormal : VIX : 17.39 (-11.05 sur un mois, z -2.3 ; percentile 5 ans 47 %) ⚠.
 - europe-analyst : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - japan-asia-analyst : Mouvement anormal : JGB 10Y : 2.70 (-0.21 sur un mois, z -2.1 ; percentile 5 ans 91 %) ⚠.
 - emerging-markets-analyst : Indian equities : corrélation au S&P 500 en rupture (-0.46 sur 3 mois).
@@ -36,5 +36,5 @@
 - cta-trend-strategist : Retournements de tendance sur 4 semaines : US inflation-linked Treasuries, Japanese yen, Euro, International government bonds (unhedged), Swiss franc, European equities, Copper, Gold, Emerging-market equities (broad), US Treasuries 20y+, Silver, Brent crude oil, US Treasuries 7-10y, US dollar index (long).
 - volatility-tail-strategist : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - volatility-tail-strategist : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
-- macro-strategist : [Volatility] VIX (equity vol) : 17.48 (-10.96 sur un mois, z -2.2 ; percentile 5 ans 48 %) ⚠.
+- macro-strategist : [Volatility] VIX (equity vol) : 17.39 (-11.05 sur un mois, z -2.3 ; percentile 5 ans 47 %) ⚠.
 - macro-strategist : [Rates] Japan 10Y : 2.70 (-0.21 sur un mois, z -2.1 ; percentile 5 ans 91 %) ⚠.

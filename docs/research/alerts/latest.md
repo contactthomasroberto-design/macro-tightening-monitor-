@@ -15,7 +15,7 @@
 
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
-| FLOT | Crédit | hors univers | -0,4 % | **-5,9** |
+| FLOT | Crédit | hors univers | -0,4 % | **-6,0** |
 | IGOV | Obligations d'État | hors univers | -3,6 % | **-5,4** |
 | VNQI | Immobilier | hors univers | -3,4 % | **-3,9** |
 | STIP | Obligations d'État | hors univers | -0,4 % | **-2,8** |

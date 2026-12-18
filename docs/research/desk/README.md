@@ -1,4 +1,4 @@
-# Desk GitHub — 18/12/2026 21:08 UTC
+# Desk GitHub — 18/12/2026 21:59 UTC
 
 Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des familles de signaux sur tout l'univers, scans de tous les marchés suivis. Le comité du soir les débat.
 
@@ -14,9 +14,9 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-13,8 %) ; 0 hors limite. |
 | `execution-trading-analyst` | [Ordres et coûts (calcul GitHub)](execution-trading-analyst.md) | 60 ordres papier, rotation +7,4 % ; coût estimé 0.00 % de la VL (0 pb). |
 | `data-quality-engineer` | [Fraîcheur et anomalies des données (calcul GitHub)](data-quality-engineer.md) | Dernière date de prix : 18/12/2026 ; instruments en retard de plus de 3 jours : aucun. |
-| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 6639 titres notés (FinBERT) sur 3 jours. |
-| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 2595 publications relevées sur 3 jours, 49 institutions. |
-| `us-equity-analyst` | [Actions US : indices, styles, secteurs (calcul GitHub)](us-equity-analyst.md) | Préféré : US energy sector (+2.6 pt/an) ; le moins attractif : US aerospace and defence (+0.2 pt/an). 1 désaccord(s) avec les vues publiées. |
+| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 6656 titres notés (FinBERT) sur 3 jours. |
+| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 2566 publications relevées sur 3 jours, 49 institutions. |
+| `us-equity-analyst` | [Actions US : indices, styles, secteurs (calcul GitHub)](us-equity-analyst.md) | Préféré : US energy sector (+2.6 pt/an) ; le moins attractif : US aerospace and defence (+0.3 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `europe-analyst` | [Europe : actions, euro, franc, obligations (calcul GitHub)](europe-analyst.md) | Préféré : European equities (+0.3 pt/an) ; le moins attractif : Swiss franc (-0.5 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `japan-asia-analyst` | [Japon et Asie développée (calcul GitHub)](japan-asia-analyst.md) | Préféré : Korean equities (+2.4 pt/an) ; le moins attractif : Japanese yen (-0.3 pt/an). |
 | `emerging-markets-analyst` | [Émergents : actions et dette (calcul GitHub)](emerging-markets-analyst.md) | Préféré : Emerging-market equities (broad) (+0.9 pt/an) ; le moins attractif : Chinese equities (-0.4 pt/an). |
@@ -25,7 +25,7 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `oil-gas-analyst` | [Pétrole et gaz (calcul GitHub)](oil-gas-analyst.md) | Préféré : Brent crude oil (+3.7 pt/an) ; le moins attractif : US energy sector (+2.6 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `metals-analyst` | [Métaux précieux et industriels (calcul GitHub)](metals-analyst.md) | Préféré : Copper (+0.5 pt/an) ; le moins attractif : Silver (-1.7 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `financials-analyst` | [Financières et immobilier (calcul GitHub)](financials-analyst.md) | Préféré : US real estate (REITs) (+0.8 pt/an) ; le moins attractif : US investment-grade credit (-0.0 pt/an). 1 désaccord(s) avec les vues publiées. |
-| `defense-industrials-analyst` | [Défense et infrastructures (calcul GitHub)](defense-industrials-analyst.md) | Préféré : Global infrastructure (+0.6 pt/an) ; le moins attractif : US aerospace and defence (+0.2 pt/an). |
+| `defense-industrials-analyst` | [Défense et infrastructures (calcul GitHub)](defense-industrials-analyst.md) | Préféré : Global infrastructure (+0.6 pt/an) ; le moins attractif : US aerospace and defence (+0.3 pt/an). |
 | `rates-credit-analyst` | [Taux et crédit (calcul GitHub)](rates-credit-analyst.md) | Préféré : US high yield (+0.2 pt/an) ; le moins attractif : International government bonds (unhedged) (-0.4 pt/an). 2 désaccord(s) avec les vues publiées. |
 | `high-yield-credit-analyst` | [Haut rendement (calcul GitHub)](high-yield-credit-analyst.md) | Préféré : US high yield (+0.2 pt/an) ; le moins attractif : US investment-grade credit (-0.0 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `em-debt-analyst` | [Dette émergente (calcul GitHub)](em-debt-analyst.md) | Préféré : EM sovereign debt (USD) (+0.0 pt/an) ; le moins attractif : EM local-currency debt (-0.2 pt/an). |
@@ -41,7 +41,7 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 - `us-economist` : CPI core réaccélère (3 mois +3,6 % > 12 mois +2,9 %).
 - `quant-researcher` : Deflated Sharpe sous 0,5 : rester prudent sur les tailles.
 - `us-equity-analyst` : US equities (S&P 500) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- `us-equity-analyst` : Mouvement anormal : VIX : 17.48 (-10.96 sur un mois, z -2.2 ; percentile 5 ans 48 %) ⚠.
+- `us-equity-analyst` : Mouvement anormal : VIX : 17.39 (-11.05 sur un mois, z -2.3 ; percentile 5 ans 47 %) ⚠.
 - `europe-analyst` : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `japan-asia-analyst` : Mouvement anormal : JGB 10Y : 2.70 (-0.21 sur un mois, z -2.1 ; percentile 5 ans 91 %) ⚠.
 - `emerging-markets-analyst` : Indian equities : corrélation au S&P 500 en rupture (-0.46 sur 3 mois).
@@ -65,5 +65,5 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 - `cta-trend-strategist` : Retournements de tendance sur 4 semaines : US inflation-linked Treasuries, Japanese yen, Euro, International government bonds (unhedged), Swiss franc, European equities, Copper, Gold, Emerging-market equities (broad), US Treasuries 20y+, Silver, Brent crude oil, US Treasuries 7-10y, US dollar index (long).
 - `volatility-tail-strategist` : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `volatility-tail-strategist` : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
-- `macro-strategist` : [Volatility] VIX (equity vol) : 17.48 (-10.96 sur un mois, z -2.2 ; percentile 5 ans 48 %) ⚠.
+- `macro-strategist` : [Volatility] VIX (equity vol) : 17.39 (-11.05 sur un mois, z -2.3 ; percentile 5 ans 47 %) ⚠.
 - `macro-strategist` : [Rates] Japan 10Y : 2.70 (-0.21 sur un mois, z -2.1 ; percentile 5 ans 91 %) ⚠.

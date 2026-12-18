@@ -1,14 +1,14 @@
 # Régime macro mondial et facteurs (calcul GitHub)
 
-*`macro-strategist` — 18/12/2026 21:08 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`macro-strategist` — 18/12/2026 21:59 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Régime growth up, inflation up ; recession -0.55, inflation +0.68, stress -0.13
 
 - Régime croissance/inflation : **growth up, inflation up** depuis 11/2026.
 - Facteurs macro du modèle (−1 à +1) : recession -0.55, inflation +0.68, stress -0.13.
 - Variation sur 3 mois : recession +0.06, inflation +1.20, stress +0.40.
-- 10 ans US : 4.90% (-0.25 sur un mois, au 16/12).
-- 10 ans réel : 2.81% (-0.10 sur un mois, au 16/12).
+- 10 ans US : 4.99% (-0.13 sur un mois, au 17/12).
+- 10 ans réel : 2.86% (-0.06 sur un mois, au 17/12).
 - pente 10-2 ans : 0.18pt (-0.11 sur un mois, au 17/12).
 - spread HY : 3.71pt (+0.28 sur un mois, au 17/12).
 - VIX : 20.38 (-5.08 sur un mois, au 17/12).

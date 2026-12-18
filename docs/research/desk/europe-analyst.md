@@ -1,16 +1,16 @@
 # Europe : actions, euro, franc, obligations (calcul GitHub)
 
-*`europe-analyst` — 18/12/2026 21:08 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`europe-analyst` — 18/12/2026 21:59 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : European equities (+0.3 pt/an) ; le moins attractif : Swiss franc (-0.5 pt/an). 1 désaccord(s) avec les vues publiées.
 
-- European equities : 1 mois -3,7 %, 12 mois +2,4 %, -11 % du plus haut, vol 18 % ; familles trend +0.1, macro +0.3, regime +0.1, value -0.5, house +0.1 → **positive** (accord 80 %) ; vues publiées +0.1 (4) ; poids +6,7 % (-2,3 % vs 60/40).
+- European equities : 1 mois -3,8 %, 12 mois +2,3 %, -11 % du plus haut, vol 18 % ; familles trend +0.1, macro +0.3, regime +0.1, value -0.5, house +0.1 → **positive** (accord 80 %) ; vues publiées +0.1 (4) ; poids +6,7 % (-2,3 % vs 60/40).
 - International government bonds (unhedged) : 1 mois -0,8 %, 12 mois -5,3 %, -8 % du plus haut, vol 7 % ; familles trend -0.5, macro -0.2, regime -0.0, house +0.5 → **negative** (accord 75 %) ; vues publiées +0.5 (1) ; poids +0,0 % (+0,0 % vs 60/40).
-- Euro : 1 mois -2,7 %, 12 mois -8,1 %, -11 % du plus haut, vol 6 % ; familles trend -0.8, macro +0.0, regime -0.4, value +0.3, carry -0.8, house -1.0 → **negative** (accord 67 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
-- Swiss franc : 1 mois -3,0 %, 12 mois -9,1 %, -13 % du plus haut, vol 7 % ; familles trend -0.7, macro -0.1, regime -0.3, value -0.3 → **negative** (accord 100 %) ; vues publiées +0.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- Euro : 1 mois -2,8 %, 12 mois -8,2 %, -11 % du plus haut, vol 6 % ; familles trend -0.8, macro +0.0, regime -0.4, value +0.3, carry -0.8, house -1.0 → **negative** (accord 67 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- Swiss franc : 1 mois -3,1 %, 12 mois -9,2 %, -13 % du plus haut, vol 7 % ; familles trend -0.7, macro -0.1, regime -0.3, value -0.3 → **negative** (accord 100 %) ; vues publiées +0.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
 - Euro Stoxx 50 : 6,121 (+7 sur un mois, z -0.2 ; percentile 5 ans 90 %).
-- EUR/USD : 1.07 (-0.03 sur un mois, z -1.5 ; percentile 5 ans 24 %).
+- EUR/USD : 1.07 (-0.03 sur un mois, z -1.5 ; percentile 5 ans 23 %).
 - HICP : +3,7 % sur un an (précédent +4,0 %, au 11/2026).
 - HICP core : +2,4 % sur un an (précédent +2,6 %, au 11/2026).
 - HICP services : +3,1 % sur un an (précédent +3,3 %, au 11/2026).
@@ -30,7 +30,7 @@
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| VGK | European equities | -3.7% | -7.5% | +2.4% | -11.1% | +17.8% | +0.3 | positive | +80.0% | +0.1 | 4 | +6.7% | -2.3% | +7% | -1.25 | +83% | +0.69 | +0.70 | +0.01 |
-| BWX | International government bonds (unhedged) | -0.8% | -2.8% | -5.3% | -7.9% | +6.7% | -0.4 | negative | +75.0% | +0.5 | 1 | +0.0% | +0.0% | -4% | -0.37 | +25% | +0.05 | +0.09 | -0.03 |
-| FXE | Euro | -2.7% | -6.5% | -8.1% | -10.6% | +6.0% | -0.4 | negative | +66.7% | -1.0 | 1 | +0.0% | +0.0% | -6% | -1.48 | +57% | +0.02 | +0.05 | +0.02 |
-| FXF | Swiss franc | -3.0% | -5.7% | -9.1% | -12.7% | +7.1% | -0.5 | negative | +100.0% | +0.0 | 1 | +0.0% | +0.0% | -6% | -1.36 | +53% | -0.05 | -0.10 | +0.12 |
+| VGK | European equities | -3.8% | -7.6% | +2.3% | -11.1% | +17.8% | +0.3 | positive | +80.0% | +0.1 | 4 | +6.7% | -2.3% | +7% | -1.27 | +83% | +0.69 | +0.70 | +0.01 |
+| BWX | International government bonds (unhedged) | -0.8% | -2.9% | -5.3% | -8.0% | +6.7% | -0.4 | negative | +75.0% | +0.5 | 1 | +0.0% | +0.0% | -4% | -0.40 | +25% | +0.05 | +0.09 | -0.04 |
+| FXE | Euro | -2.8% | -6.6% | -8.2% | -10.7% | +6.0% | -0.4 | negative | +66.7% | -1.0 | 1 | +0.0% | +0.0% | -6% | -1.53 | +57% | +0.02 | +0.05 | +0.02 |
+| FXF | Swiss franc | -3.1% | -5.8% | -9.2% | -12.8% | +7.1% | -0.5 | negative | +100.0% | +0.0 | 1 | +0.0% | +0.0% | -6% | -1.39 | +53% | -0.05 | -0.10 | +0.12 |

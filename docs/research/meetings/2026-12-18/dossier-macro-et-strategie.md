@@ -49,6 +49,7 @@ Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- +0,88 · Reuters (via Google News) · Stock indexes up more than 1%; yen briefly strengthens after BoJ hike - Reuters (BoJ, Yen) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5
 - -0,89 · Reuters (via Google News) · Gold heads for second weekly fall on hawkish Fed signals, dollar strength - Reuters (Fed, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5
 - -0,80 · Bloomberg (via Google News) · BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen - Bloomberg (Fed, BoJ, Yen) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGpTTG1OZWx6ZEFITlVIajU0UVhUTDVRLVVZQ0swLWNoTmJIX2NneHFPSzkyS1EwVTc4TXZfUDg4ckJxN3hMY2ZDajF3Um01TWFNMC02NTNXcExWbkpMblZQNlA0NC1Nd1Zzdno2NXpaaVhBc04xYWQyVXZnUG5QaG5rYTUwTVdwd2hyTjJJOGYwRFNrNnAzcnM2aDZUTGt4azZVa0lVMnRXdEdMNjdTNg?oc=5
 - +0,85 · Memory chips (Google News) · Micron Q1 Earnings Beat Estimates on Higher Prices and AI Demand - Nasdaq (Micron, Inflation, US stocks) — https://news.google.com/rss/articles/CBMimAFBVV95cUxPMVg3QzMyOEowMzUzYm1hN1lCQTlpd2tsemhvZ1ZNZlBUS09IMjl6ZGRXN0ZlS3kyYVk5amV4OHVESHpCd2NiRVFvUWU5dHp4LWExa3JOenl1bnFyMDNLc191OEN4emoxNURYbUtZVTIxdzRTcFhzM2U3R1hzVHRYU2hIeHVaYU5mNGdOLUprSHR6Ymg5LVJFUw?oc=5
@@ -56,7 +57,6 @@ Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 - -0,66 · Memory chips (Google News) · Import Prices “Smashed All Estimates” on Memory Chips. Micron’s Pricing Power Is Now the Fed’s Problem, Too - Yahoo Finance (Micron, Memory chips, Semiconductors, Fed, Inflation) — https://news.google.com/rss/articles/CBMipgFBVV95cUxQdjBYWDk1b1VVQmZidE83eDVLRTZTcGQ4RTRJYUwwZzZUTmlETF9VbHRrZUJOTi1TTm9qSkM4cWNqaThfZmEycFc0Y1hUQmRRaUNuSGdFWkJIeXBCMzhUeWRtVDBpSGgwYmVnQklURTQ1RmtXcWtzRWxiNnBVNnBvbV9FeUVHcUR5MXc1YmVNemdRc1RMaWtEVUFlblRJV1dSSW9qUVdB?oc=5
 - +0,81 · Japan and Asia markets (Google News) · Asian stocks rise as Micron revives AI worries and BOJ lifts rates to 1.5% - PrimeXBT (Micron, BoJ) — https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEI3OEFMdFo0TThzc3g5ZkFzR29uNlFpanNiNEoxN2hDNG9qMTZ1TjduQlVzWmgtaEQtNndZanJHQlZBalFMeDJvN1lHY3BpVWt0aFpQdVZJYzduRHVVMVFYS3dSdEhOWXowSlRkeEdTa0hVemQyUGNrWF9BS2NDemxaTUI5TmhDYzJYaE1aMTFqaHNEXzFwdlFsNTlScllWS2c?oc=5
 - -0,68 · Memory chips (Google News) · Watch US Stocks Drag Amid Micron's Lackluster Forecast; BOJ Hikes Rate - Bloomberg.com (Micron, BoJ) — https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb2RNVFRmVXZpd2ZTS2RnaDlGSGpGdnlwX1dWazlGQ2ZpbXJPWDAxWi1ub3I2SmhqS1lha1c3MFFBSWJIX2pDMkxCenNPN1hRaGpOYmpROHhoRVMxcURBOHRGd0dVR3FkdURwb2NUSS1CLXRlaFNoMVpWbmtWaG5Vak0xVWcyS212?oc=5
-- -0,93 · Oil and commodities (Google News) · Crude Prices Slip as Middle East Oil Flows Remain Resilient - Barchart.com (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMipgFBVV95cUxPZDlla0VMVUp4OXNmOHRqNi1iT2lGSDJ1a08wYkVJZjVJcFBkVnFxZ0ZjbnNvem5VVHl3S3ZObHdjOEhUTm5mYXlBeTh5eWJQNnRJb1lGVDZxVXBJXzJQdDdwMU50c3RTV0xvRnNmN0VBcmNaX1lmMzdXOFpJNU9SZ2FxdDRpYWRoa0VsemM1N2ZjdXlVZlRTZUF3R1BuSE1TVlZ1c2FB?oc=5
 
 ## Paris en cours du desk
 
@@ -134,10 +134,7 @@ Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-| Série | Période | Lecture | Dernier | Précédent | Région |
-|---|---|---|---|---|---|
-| University of Michigan 1-year inflation expectations (`MICH`) | 11/2026 | niveau | **3,70** | 4,70 | US |
-| University of Michigan consumer sentiment (`UMCSENT`) | 11/2026 | sur un an | **+1,0 %** | -10,4 % | US |
+Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -145,11 +142,11 @@ Dernière séance (2026-12-17) : 1 paris, 1 défensifs, 0 offensifs. Pas d'alert
 |---|---|---|---|---|---|
 | Fed, borne haute | 4,25 | 18/12 | +0 pb | +0 pb | +25 pb |
 | SOFR | 4,17 | 17/12 | -1 pb | +2 pb | +25 pb |
-| Treasury 2 ans | 4,71 | 16/12 | +4 pb | -7 pb | -12 pb |
-| Treasury 10 ans | 4,90 | 16/12 | +6 pb | -2 pb | -22 pb |
-| Treasury 30 ans | 5,30 | 16/12 | +6 pb | -1 pb | -16 pb |
+| Treasury 2 ans | 4,81 | 17/12 | +10 pb | +3 pb | +1 pb |
+| Treasury 10 ans | 4,99 | 17/12 | +9 pb | +6 pb | -11 pb |
+| Treasury 30 ans | 5,38 | 17/12 | +8 pb | +8 pb | -8 pb |
 | Pente 10 ans - 2 ans | 0,18 | 17/12 | -1 pb | +3 pb | -12 pb |
-| Taux réel 10 ans (TIPS) | 2,81 | 16/12 | +4 pb | +0 pb | -11 pb |
+| Taux réel 10 ans (TIPS) | 2,86 | 17/12 | +5 pb | +6 pb | -3 pb |
 | Point mort d'inflation 10 ans | 2,13 | 17/12 | +4 pb | +0 pb | -8 pb |
 | Prime de terme 10 ans (ACM) | 0,65 | 17/12 | +5 pb | +6 pb | -9 pb |
 | BCE, taux de dépôt | 2,50 | 18/12 | +0 pb | +0 pb | +0 pb |
@@ -178,15 +175,15 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Pente 10 ans - 2 ans | 0,18 | 17/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,65 | 17/12/2026 | 65 | +0,2 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 17/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
-| Taux réel 10 ans | 2,81 | 16/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
+| Taux réel 10 ans | 2,86 | 17/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,48 | 18/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2006 |
+| VIX | 17,39 | 18/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2006 |
 | MOVE | 87,04 | 18/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
-| États-Unis - Japon 10 ans | 2,20 | 01/12/2026 | 57 | +0,1 | 0,53 / 3,93 | 2006 |
+| États-Unis - Japon 10 ans | 2,29 | 01/12/2026 | 62 | +0,2 | 0,53 / 3,93 | 2006 |
 | Haut rendement - IG (OAS) | 2,72 | 01/12/2026 | 97 | +2,1 | 1,83 / 2,85 | 2023 |
 
 ## 5. Croissance et inflation en un coup d'œil
