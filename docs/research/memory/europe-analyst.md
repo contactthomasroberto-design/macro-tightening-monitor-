@@ -28,8 +28,9 @@ _(date, erreur, leçon)_
 
 ## Mes paris (mis à jour par GitHub)
 
-1 en cours, 0 notés.
+2 en cours, 0 notés.
 
+- 2026-12-17 → 2027-01-28 · p=0.20 · **en cours** · Pari de queue : VGK perd plus de 6 % d'ici le 28/01. Invalidation : Euro Stoxx 50 au-dessus de 6 154 en clôture, ou EUR/USD au-dessus de 1,10, ou BCE qui annonce la fin du cycle de hausses.
 - 2026-11-18 → 2027-02-17 · p=0.55 · **en cours** · Les actions européennes (VGK) finissent positives d'ici mi-février malgré le risque France.
 
 <!-- auto:end -->

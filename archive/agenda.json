@@ -1,18 +1,38 @@
 {
- "date": "2026-12-17",
- "mode": "séance courte",
+ "date": "2026-12-18",
+ "mode": "comité complet (hebdomadaire)",
  "analysts": [
+  "us-equity-analyst",
   "rates-credit-analyst",
-  "volatility-tail-strategist",
   "financials-analyst",
+  "emerging-markets-analyst",
+  "oil-gas-analyst",
+  "metals-analyst",
+  "energy-commodities-analyst",
+  "high-yield-credit-analyst",
+  "volatility-tail-strategist",
+  "central-bank-watcher",
+  "defense-industrials-analyst",
+  "em-debt-analyst",
+  "fx-strategist",
+  "japan-asia-analyst",
+  "macro-strategist",
+  "multi-strategy-analyst",
   "us-economist",
-  "europe-analyst"
+  "europe-analyst",
+  "semis-tech-analyst",
+  "cta-trend-strategist"
  ],
  "always": [
   "chief-investment-officer",
   "risk-manager"
  ],
- "quants": [],
- "debates": 2,
- "strategy_review": false
+ "quants": [
+  "quant-researcher",
+  "signals-researcher",
+  "portfolio-construction-quant",
+  "stress-testing-analyst"
+ ],
+ "debates": 4,
+ "strategy_review": true
 }

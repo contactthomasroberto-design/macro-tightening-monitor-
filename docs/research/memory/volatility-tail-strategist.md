@@ -29,9 +29,10 @@ _(date, erreur, leçon)_
 
 ## Mes paris (mis à jour par GitHub)
 
-2 en cours, 0 notés.
+3 en cours, 0 notés.
 
 - 2026-12-15 → 2027-01-15 · p=0.70 · **en cours** · SPY reste au-dessus de −4 % au 15/01. Invalidation : S&P 500 sous 6 800 ou VIX au-dessus de 30 deux jours de suite.
 - 2026-12-15 → 2027-01-15 · p=0.58 · **en cours** · VIXM finit négatif au 15/01. Invalidation : VIX au-dessus de 30 en clôture ou inversion durable de la courbe.
+- 2026-12-17 → 2027-01-15 · p=0.55 · **en cours** · Le VIX (VIXCLS) reste au-dessus de 20 le 15/01. Invalidation : OAS HY sous 3,65 en clôture, ou VIX sous 17 deux clôtures de suite.
 
 <!-- auto:end -->
