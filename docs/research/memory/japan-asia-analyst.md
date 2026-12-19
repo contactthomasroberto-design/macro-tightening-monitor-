@@ -24,6 +24,8 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 
 ## Mes paris (mis à jour par GitHub)
 
-Aucun pari enregistré.
+1 en cours, 0 notés.
+
+- 2026-12-18 → 2027-01-29 · p=0.55 · **en cours** · EWJ finit négatif au 29/01 (BoJ qui resserre, indicateur avancé OCDE du Japon en baisse). Invalidation : EWJ en hausse de plus de 4 % depuis le 18/12, ou JGB 10 ans sous 2,60 %.
 
 <!-- auto:end -->

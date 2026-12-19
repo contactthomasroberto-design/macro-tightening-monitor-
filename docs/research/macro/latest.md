@@ -1,4 +1,4 @@
-# Bulletin macro — 18/12/2026
+# Bulletin macro — 19/12/2026
 
 Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/series.yaml : FRED, BCE, BoJ, NY Fed, Yahoo…). Des faits et leurs sources : aucune prévision, aucune opinion. Portefeuille modèle sur papier.
 
@@ -15,11 +15,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Treasury 2 ans | 4,81 | 17/12 | +10 pb | +3 pb | +1 pb |
 | Treasury 10 ans | 4,99 | 17/12 | +9 pb | +6 pb | -11 pb |
 | Treasury 30 ans | 5,38 | 17/12 | +8 pb | +8 pb | -8 pb |
-| Pente 10 ans - 2 ans | 0,18 | 17/12 | -1 pb | +3 pb | -12 pb |
+| Pente 10 ans - 2 ans | 0,17 | 18/12 | -1 pb | +3 pb | -10 pb |
 | Taux réel 10 ans (TIPS) | 2,86 | 17/12 | +5 pb | +6 pb | -3 pb |
-| Point mort d'inflation 10 ans | 2,13 | 17/12 | +4 pb | +0 pb | -8 pb |
+| Point mort d'inflation 10 ans | 2,14 | 18/12 | +1 pb | +5 pb | -5 pb |
 | Prime de terme 10 ans (ACM) | 0,65 | 17/12 | +5 pb | +6 pb | -9 pb |
-| BCE, taux de dépôt | 2,50 | 18/12 | +0 pb | +0 pb | +0 pb |
+| BCE, taux de dépôt | 2,50 | 19/12 | +0 pb | +0 pb | +0 pb |
 | Zone euro AAA 2 ans | 2,97 | 17/12 | +10 pb | -1 pb | -12 pb |
 | Zone euro AAA 10 ans | 3,21 | 17/12 | +6 pb | +1 pb | -20 pb |
 | BoJ, taux au jour le jour | 1,23 | 16/12 | +0 pb | -0 pb | +0 pb |
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,45 | 18/12 | +0,4 % | +0,9 % | +2,5 % |
-| EUR/USD | 1,07 | 18/12 | -0,0 % | -0,9 % | -2,8 % |
-| USD/JPY | 161,80 | 18/12 | -0,2 % | +0,1 % | +1,5 % |
-| Brent | 88,14 | 18/12 | -1,7 % | +4,0 % | -4,1 % |
-| Or | 3672,00 | 18/12 | -1,7 % | -1,9 % | -1,9 % |
+| Dollar (DXY) | 106,44 | 18/12 | +0,4 % | +0,9 % | +2,5 % |
+| EUR/USD | 1,07 | 18/12 | +0,6 % | -0,3 % | -2,2 % |
+| USD/JPY | 161,50 | 18/12 | -0,4 % | -0,0 % | +1,3 % |
+| Brent | 88,23 | 18/12 | -1,6 % | +4,1 % | -4,0 % |
+| Or | 3675,10 | 18/12 | -1,6 % | -1,8 % | -1,8 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -60,13 +60,13 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
-| Baa moins Treasury 10 ans | 1,65 | 16/12/2026 | 11 | -1,0 | 1,36 / 6,16 | 2006 |
+| Baa moins Treasury 10 ans | 1,59 | 17/12/2026 | 8 | -1,1 | 1,36 / 6,16 | 2006 |
 | Spread IG (OAS ICE BofA) | 0,99 | 17/12/2026 | 90 | +1,3 | 0,73 / 1,21 | 2023 |
 | Spread haut rendement (OAS ICE BofA) | 3,71 | 17/12/2026 | 96 | +2,0 | 2,59 / 4,61 | 2023 |
-| Pente 10 ans - 3 mois | 0,59 | 17/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
-| Pente 10 ans - 2 ans | 0,18 | 17/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
+| Pente 10 ans - 3 mois | 0,56 | 18/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
+| Pente 10 ans - 2 ans | 0,17 | 18/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,65 | 17/12/2026 | 65 | +0,2 | -1,67 / 3,56 | 2006 |
-| Inflation anticipée 5 ans dans 5 ans | 2,15 | 17/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
+| Inflation anticipée 5 ans dans 5 ans | 2,15 | 18/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 17/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
 | VIX | 17,39 | 18/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2006 |
@@ -228,8 +228,6 @@ Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest
 
 | Date | Publication |
 |---|---|
-| Fri 18/12 | Fed (communiqué du FOMC) |
-| Fri 18/12 | Sentiment des consommateurs (Michigan) |
 | Sat 19/12 | Fed (communiqué du FOMC) |
 | Sun 20/12 | Fed (communiqué du FOMC) |
 | Mon 21/12 | Fed (communiqué du FOMC) |

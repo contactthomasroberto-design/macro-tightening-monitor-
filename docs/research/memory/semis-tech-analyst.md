@@ -21,8 +21,9 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 
 ## Mes paris (mis à jour par GitHub)
 
-1 en cours, 0 notés.
+2 en cours, 0 notés.
 
 - 2026-11-18 → 2026-12-31 · p=0.55 · **en cours** · Nvidia finit l'année au-dessus de son cours du 17/11 après des résultats battus.
+- 2026-12-18 → 2027-01-22 · p=0.55 · **en cours** · MU finit négatif au 22/01 (guidance du 17/12 décevante). Invalidation : MU qui reclôture au-dessus de sa clôture du 17/12, ou HYNIX et SAMSUNG tous deux à plus de +5 % depuis le 18/12.
 
 <!-- auto:end -->

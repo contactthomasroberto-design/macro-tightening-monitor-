@@ -27,10 +27,11 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 
 ## Mes paris (mis à jour par GitHub)
 
-3 en cours, 0 notés.
+4 en cours, 0 notés.
 
 - 2026-12-15 → 2027-01-22 · p=0.46 · **en cours** · IEF gagne plus de 1 % d'ici le 22/01 (retrait partiel des hausses intégrées, taux réel au percentile 99). Invalidation : DGS10 au-dessus de 5,05 % en clôture, ou CPI core de décembre à +0,4 % ou plus sur un mois.
 - 2026-12-16 → 2027-01-22 · p=0.42 · **en cours** · Le point mort d'inflation 10 ans US (T10YIE) finit sous 2,00 % le 22/01. Invalidation : T10YIE au-dessus de 2,20 % en clôture, ou CPI core de décembre à +0,4 % ou plus sur un mois.
+- 2026-12-18 → 2027-01-22 · p=0.30 · **en cours** · Le JGB 10 ans (JP_10Y) finit au-dessus de 2,90 % le 22/01. Invalidation : JP_10Y sous 2,55 % en clôture, ou BoJ qui écarte toute nouvelle hausse avant avril 2027.
 - 2026-11-18 → 2027-02-17 · p=0.65 · **en cours** · Le taux réel 10 ans US reste au-dessus de 2,70 % mi-février.
 
 <!-- auto:end -->
