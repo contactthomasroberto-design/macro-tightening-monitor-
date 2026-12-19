@@ -1,17 +1,17 @@
-# Laboratoire de construction (H66-H69), 2026-12-17
+# Laboratoire de construction (H66-H69), 2026-12-19
 
 ## H66 : chaque famille mesurée actif par actif, à plusieurs horizons
 
-IC en série temporelle (rang du score contre rendement futur normalisé par la volatilité), dates non chevauchantes ; t sur les mêmes dates. Lecture fixée avant le calcul : « lente » si |t| à 13 ou 26 semaines dépasse |t| à 1 semaine ; « sans preuve » si |t| < 2 à tous les horizons.
+IC en série temporelle (rang du score contre rendement futur normalisé par la volatilité), dates non chevauchantes ; t sur les mêmes dates. Lecture fixée avant le premier calcul : « lente » si l'IC à 26 semaines est positif et dépasse l'IC à 1 semaine ; « sans preuve » si |t| < 2 à tous les horizons.
 
 | famille | IC 1 sem. | IC 13 sem. | IC 26 sem. | t 1 sem. | t 26 sem. | lecture |
 |---|---|---|---|---|---|---|
-| carry | 0.020 | -0.005 | 0.035 | 0.036 | 0.294 | sans preuve |
-| macro | -0.004 | -0.010 | -0.049 | 0.703 | -0.013 | sans preuve |
-| micro | 0.011 | 0.034 | 0.062 | 0.822 | 1.044 | sans preuve |
-| regime | -0.026 | 0.058 | 0.192 | -0.092 | 0.445 | sans preuve |
-| trend | 0.035 | 0.003 | -0.069 | 5.720 | 2.241 | rapide |
-| value | 0.008 | 0.018 | -0.002 | 0.731 | -0.475 | sans preuve |
+| carry | 0.068 | nan | nan | 0.242 | nan | rapide |
+| macro | -0.004 | -0.010 | -0.028 | 0.771 | 0.111 | sans preuve |
+| micro | 0.011 | 0.034 | 0.061 | 0.792 | 1.006 | sans preuve |
+| regime | nan | nan | nan | nan | nan | rapide |
+| trend | 0.034 | 0.002 | -0.069 | 2.640 | 1.163 | rapide |
+| value | 0.008 | 0.021 | -0.001 | 0.727 | -0.479 | sans preuve |
 
 Détail par classe d'actifs : `archive/quant_lab/family_ic_horizons.csv`.
 
@@ -21,9 +21,9 @@ Corrélation mensuelle des rendements excédentaires (périodes communes). Lectu
 
 | index | TREND actuel | TREND H68 | mois |
 |---|---|---|---|
-| AQR TSMOM | 0.406 | 0.390 | 388.000 |
-| DBMF | 0.651 | 0.672 | 90.000 |
-| KMLM | 0.393 | 0.381 | 71.000 |
+| AQR TSMOM | 0.390 | 0.390 | 388.000 |
+| DBMF | 0.672 | 0.672 | 90.000 |
+| KMLM | 0.381 | 0.381 | 71.000 |
 
 Verdict H67 : **implémentation suspecte**.
 
@@ -33,17 +33,17 @@ Même signal, mêmes marchés, mêmes coûts ; seul le dimensionnement change. C
 
 | index | from | annual return | volatility | Sharpe | max drawdown |
 |---|---|---|---|---|---|
-| actuel (cible/√n) | 1994-01 | 0.021 | 0.121 | 0.167 | -0.398 |
-| H68 (covariance) | 1994-01 | 0.023 | 0.104 | 0.187 | -0.328 |
+| actuel (cible/√n) | 1994-01 | 0.022 | 0.104 | 0.181 | -0.328 |
+| H68 (covariance) | 1994-01 | 0.022 | 0.104 | 0.181 | -0.328 |
 
-Verdict H68 : **confirmé**.
+Verdict H68 : **non confirmé**.
 
 Effet sur le modèle (information, pas un critère) :
 
 | index | annual return | volatility | Sharpe | Sharpe since 2019 | max drawdown |
 |---|---|---|---|---|---|
-| Modèle sans sélection, TREND actuel | 0.069 | 0.093 | 0.580 | 0.558 | -0.188 |
-| Modèle sans sélection, TREND H68 | 0.069 | 0.094 | 0.573 | 0.561 | -0.189 |
+| Modèle sans sélection, TREND actuel | 0.076 | 0.094 | 0.697 | 0.645 | -0.193 |
+| Modèle sans sélection, TREND H68 | 0.076 | 0.094 | 0.697 | 0.645 | -0.193 |
 
 ## H69 : le modèle bat-il une allocation sans vues ?
 
@@ -51,9 +51,9 @@ ERC et HRP sans liquidités, sans stratégies maison ni sélection du gérant, r
 
 | index | annual return | volatility | Sharpe | Sharpe since 2019 | max drawdown |
 |---|---|---|---|---|---|
-| Modèle sans sélection | 0.069 | 0.093 | 0.580 | 0.558 | -0.188 |
-| ERC à la volatilité du 60/40 | 0.044 | 0.050 | 0.543 | 0.455 | -0.179 |
-| HRP à la volatilité du 60/40 | 0.025 | 0.038 | 0.230 | -0.134 | -0.118 |
-| 60/40 | 0.064 | 0.113 | 0.454 | 0.539 | -0.382 |
+| Modèle sans sélection | 0.076 | 0.094 | 0.697 | 0.645 | -0.193 |
+| ERC à la volatilité du 60/40 | 0.048 | 0.051 | 0.699 | 0.444 | -0.179 |
+| HRP à la volatilité du 60/40 | 0.030 | 0.038 | 0.465 | -0.136 | -0.118 |
+| 60/40 | 0.065 | 0.113 | 0.502 | 0.561 | -0.382 |
 
-Verdict H69 : **le modèle bat les deux références**.
+Verdict H69 : **le modèle ne bat pas les deux références**.
