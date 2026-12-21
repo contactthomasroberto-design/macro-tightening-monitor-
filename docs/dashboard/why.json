@@ -1,19 +1,19 @@
 {
  "as_of": "2026-12-21",
  "sentences": [
-  "Les écarts du livre contre le 60/40 sont portés par les familles de signaux suivantes : tendance 41 %, valeur 22 %, macro 19 %, régime 7 %.",
+  "Les écarts du livre contre le 60/40 sont portés par les familles de signaux suivantes : tendance 41 %, valeur 21 %, macro 19 %, régime 7 %.",
   "US equities (S&P 500) (SPY) : sous-pondéré de 17,6 pts contre le 60/40 (20,8 % contre 38,4 %). Porté par : valeur 58 %, comité 15 %, tendance 14 %. Les signaux n'expliquent qu'une partie de l'écart ; le reste vient des contraintes et du budget de risque.",
   "US aggregate bonds (AGG) : sous-pondéré de 11,6 pts contre le 60/40 (28,4 % contre 40,0 %). Aucune famille de signaux ne le porte directement : l'écart vient des contraintes, du budget de risque, de la couverture ou de la diversification entre lignes corrélées.",
   "US dollar index (long) (UUP) : acheté hors indice de 8,0 pts contre le 60/40 (8,0 % contre 0,0 %). Porté par : tendance 65 %, portage 25 %. Freiné par : valeur."
  ],
  "family_shares": {
-  "trend": 0.4093,
-  "value": 0.2163,
-  "macro": 0.1874,
-  "regime": 0.0681,
-  "committee": 0.0462,
-  "micro": 0.0364,
-  "carry": 0.0363
+  "trend": 0.4091,
+  "value": 0.2149,
+  "macro": 0.1908,
+  "regime": 0.0688,
+  "committee": 0.0454,
+  "carry": 0.0358,
+  "micro": 0.0353
  },
  "confidence": {
   "trend": 0.3,
@@ -27,7 +27,7 @@
  "committee_weight": 0.05,
  "families_active": 7,
  "families_budget": 7,
- "tested_share": 0.9538,
+ "tested_share": 0.9546,
  "untested": [
   "committee"
  ]

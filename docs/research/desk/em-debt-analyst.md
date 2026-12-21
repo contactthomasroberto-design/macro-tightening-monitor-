@@ -1,11 +1,11 @@
 # Dette émergente (calcul GitHub)
 
-*`em-debt-analyst` — 21/12/2026 07:37 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`em-debt-analyst` — 21/12/2026 11:08 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : EM sovereign debt (USD) (+0.1 pt/an) ; le moins attractif : EM local-currency debt (-0.1 pt/an).
 
-- EM sovereign debt (USD) : 1 mois -0,2 %, 12 mois -1,7 %, -4 % du plus haut, vol 7 % ; familles trend -0.2, macro +0.3, regime +0.1 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
-- EM local-currency debt : 1 mois -0,6 %, 12 mois -1,3 %, -6 % du plus haut, vol 7 % ; familles trend -0.2, macro +0.3, regime +0.3 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
+- EM sovereign debt (USD) : 1 mois -0,2 %, 12 mois -1,7 %, -4 % du plus haut, vol 7 % ; familles trend -0.2, macro +0.4, regime +0.1 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
+- EM local-currency debt : 1 mois -0,6 %, 12 mois -1,3 %, -6 % du plus haut, vol 7 % ; familles trend -0.2, macro +0.4, regime +0.3 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
 - broad dollar : 125 (+3 sur un mois, z +1.8 ; percentile 5 ans 89 %).
 - UST 10Y : 4.99 (-0.11 sur un mois, z -0.6 ; percentile 5 ans 97 %).

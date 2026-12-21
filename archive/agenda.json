@@ -3,9 +3,9 @@
  "mode": "séance courte",
  "analysts": [
   "rates-credit-analyst",
+  "high-yield-credit-analyst",
   "financials-analyst",
   "energy-commodities-analyst",
-  "high-yield-credit-analyst",
   "volatility-tail-strategist"
  ],
  "always": [

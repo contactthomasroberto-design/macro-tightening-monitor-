@@ -2,7 +2,7 @@
 
 **Mode : séance courte.** Calculé par GitHub, sans IA, à partir du desk, des paris en cours et du temps écoulé depuis le dernier passage de chaque analyste (src/macro/agenda.py).
 
-- Siègent : `chief-investment-officer`, `risk-manager`, `rates-credit-analyst`, `financials-analyst`, `energy-commodities-analyst`, `high-yield-credit-analyst`, `volatility-tail-strategist`
+- Siègent : `chief-investment-officer`, `risk-manager`, `rates-credit-analyst`, `high-yield-credit-analyst`, `financials-analyst`, `energy-commodities-analyst`, `volatility-tail-strategist`
 - Débats : 2 sujets au plus ; revue de stratégie : non (vendredi)
 
 ## Dossier de chaque analyste retenu
@@ -11,10 +11,18 @@
 
 Note du desk : [docs/research/desk/rates-credit-analyst.md](desk/rates-credit-analyst.md)
 
+- desk : US high yield : nos signaux (positive) contredisent les vues publiées (-1.0) — à débattre.
 - desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - desk : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - desk : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.40 sur 3 mois).
-- desk : US Treasuries 7-10y : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
+
+### `high-yield-credit-analyst` — score 3.4
+
+Note du desk : [docs/research/desk/high-yield-credit-analyst.md](desk/high-yield-credit-analyst.md)
+
+- desk : US high yield : nos signaux (positive) contredisent les vues publiées (-1.0) — à débattre.
+- desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
+- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
 
 ### `financials-analyst` — score 3.3
 
@@ -31,13 +39,6 @@ Note du desk : [docs/research/desk/energy-commodities-analyst.md](desk/energy-co
 - desk : Brent crude oil : nos signaux (positive) contredisent les vues publiées (-0.5) — à débattre.
 - desk : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 
-### `high-yield-credit-analyst` — score 2.4
-
-Note du desk : [docs/research/desk/high-yield-credit-analyst.md](desk/high-yield-credit-analyst.md)
-
-- desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
-- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
-
 ### `volatility-tail-strategist` — score 2.3
 
 Note du desk : [docs/research/desk/volatility-tail-strategist.md](desk/volatility-tail-strategist.md)
@@ -49,10 +50,10 @@ Note du desk : [docs/research/desk/volatility-tail-strategist.md](desk/volatilit
 
 | Analyste | Points du desk | Paris à échéance | Jours sans comité | Score |
 |---|---|---|---|---|
-| `rates-credit-analyst` | 8 | 0 | 2 | 4.3 |
+| `rates-credit-analyst` | 9 | 0 | 2 | 4.3 |
+| `high-yield-credit-analyst` | 3 | 0 | 3 | 3.4 |
 | `financials-analyst` | 3 | 0 | 2 | 3.3 |
 | `energy-commodities-analyst` | 2 | 0 | 3 | 2.4 |
-| `high-yield-credit-analyst` | 2 | 0 | 3 | 2.4 |
 | `us-equity-analyst` | 2 | 0 | 2 | 2.3 |
 | `volatility-tail-strategist` | 2 | 0 | 2 | 2.3 |
 | `us-economist` | 1 | 0 | 3 | 1.4 |

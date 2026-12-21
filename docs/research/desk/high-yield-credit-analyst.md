@@ -1,11 +1,11 @@
 # Haut rendement (calcul GitHub)
 
-*`high-yield-credit-analyst` — 21/12/2026 07:37 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`high-yield-credit-analyst` — 21/12/2026 11:08 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
-**En bref** : Préféré : US high yield (+0.2 pt/an) ; le moins attractif : US investment-grade credit (-0.0 pt/an). 1 désaccord(s) avec les vues publiées.
+**En bref** : Préféré : US high yield (+0.2 pt/an) ; le moins attractif : US investment-grade credit (-0.0 pt/an). 2 désaccord(s) avec les vues publiées.
 
-- US high yield : 1 mois +0,3 %, 12 mois +0,5 %, -2 % du plus haut, vol 4 % ; familles trend -0.0, macro +0.4, regime +0.1, carry +0.5, house -1.0 → **negative** (accord 40 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
-- US investment-grade credit : 1 mois +0,9 %, 12 mois -2,0 %, -3 % du plus haut, vol 6 % ; familles trend -0.4, macro +0.3, regime +0.4, carry +0.1, house -0.2 → **positive** (accord 60 %) ; vues publiées -0.2 (2) ; poids +0,0 % (+0,0 % vs 60/40).
+- US high yield : 1 mois +0,3 %, 12 mois +0,5 %, -2 % du plus haut, vol 4 % ; familles trend -0.0, macro +0.6, regime +0.1, carry +0.5, house -1.0 → **positive** (accord 60 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- US investment-grade credit : 1 mois +0,9 %, 12 mois -2,0 %, -3 % du plus haut, vol 6 % ; familles trend -0.4, macro +0.4, regime +0.4, carry +0.1, house -0.2 → **positive** (accord 60 %) ; vues publiées -0.2 (2) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
 - HY OAS : 3.71 (+0.28 sur un mois, z +0.9 ; percentile 5 ans 96 %).
 - IG OAS : 0.99 (+0.06 sur un mois, z +0.9 ; percentile 5 ans 90 %).
@@ -17,10 +17,11 @@
 
 **À surveiller / à débattre**
 
+- US high yield : nos signaux (positive) contredisent les vues publiées (-1.0) — à débattre.
 - US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - US investment-grade credit : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| HYG | US high yield | +0.3% | -1.4% | +0.5% | -2.4% | +4.0% | +0.2 | negative | +40.0% | -1.0 | 1 | +0.0% | +0.0% | +0% | -0.23 | +86% | +0.22 | +0.75 | -0.14 |
+| HYG | US high yield | +0.3% | -1.4% | +0.5% | -2.4% | +4.0% | +0.2 | positive | +60.0% | -1.0 | 1 | +0.0% | +0.0% | +0% | -0.23 | +86% | +0.22 | +0.75 | -0.14 |
 | LQD | US investment-grade credit | +0.9% | -0.1% | -2.0% | -3.5% | +6.1% | -0.0 | positive | +60.0% | -0.2 | 2 | +0.0% | +0.0% | -2% | +0.35 | +76% | +0.13 | +0.32 | -0.36 |

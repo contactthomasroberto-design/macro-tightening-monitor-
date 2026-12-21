@@ -11,7 +11,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| VNQ | 2,9 % | 0,0 % | +2,9 pts | trend 89 %, macro 10 % | régime |
+| VNQ | 2,9 % | 0,0 % | +2,9 pts | trend 89 % | régime |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -23,14 +23,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,94 · Financial Times markets · Anglo American shuts Chilean copper mine as pollution crisis deepens (Copper and metals) — https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1
+- -0,90 · Reuters (via Google News) · Rupee ends subdued trading session a tad lower as traders gauge oil, flows - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTBWcmVxTjVyTHNYRVhhdFppTm9GZ2lPc0N1UTJiTXF2TTc3UUxUMUEyRTN4S1k5THdDeUFleEM5OWlnUnJEQllIZy1aaHFoRWU4MjNmMzQwVy0xZkpSR2YybE9LX1JOZUNzM1ZsQVhaTzBlMjZ0N2kyQjBLaWRlZEdkWFltREJmVGhfN3RCTzBsdFRyVkN6OWhkREgyaUUtalNNaGM0NFUtMXphcVpv?oc=5
 - -0,94 · Reuters (via Google News) · Indian shares fall tracking higher crude; state banks, pharma drag - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5
+- -0,91 · Bloomberg (via Google News) · Malaysia’s Palm Oil Glut Squeezes Growers as Mills Cut Buying - Bloomberg.com (Oil and energy) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQSFdDMm1id18xTmVDdThQMy14S1FONExTVlVZXzNRQTdQUDliVU1zeW9GOWk5V0haVDZzWWgxSXVPWU00YVVkWHpUODA3eEZ4ek9hUTl1OGRKY1N0UHQ2MENJZTFNbkFiQXZfRHhrcnlNd2lsaEhOV2h1eWdWYzVUemtyXzQ2Z1h4UGdBc2JqU0JCSWJCRVp4dTJJbXZvdURnMmxuendsQWFHeWVFVlNYUUd3?oc=5
 - -0,83 · Bloomberg (via Google News) · Copper Extends Rebound on Weaker Dollar and Supply Disruptions - Bloomberg.com (Dollar, Copper and metals) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWkxbERaUUcxWk9Gcnl6VHZyWXEyY3BiQlJQVEdfQ0J0R09PUklxT213ZmxfUkFiNi1mWk82aFdmd2l1aGNheVNKQks2c3hSS3BLek5CVzhUdDFQa3E1NVpuY0c3Vzlld01LRmJCN28xV0Q5dkc2UnRiQ295VHBzNUJqQlBCYlo0Z3o2VDNmRXF4OEFlbV91N0VtTDdPVC1WMkJ2eGp5VWJWUkNBVmRCamFBZw?oc=5
 - -0,91 · Reuters (via Google News) · Two oil tankers struck by drone at Iraq's Basra ports, say sources - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5
+- -0,62 · US stocks (Google News) · A Former Top Wall Street Semiconductor Analyst Just Issued a Major Warning on Nvidia and Other AI Infrastructure Stocks. Is Now the Time to Sell? - The Motley Fool (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMilAJBVV95cUxNM2k4RmpKX081bXEyYk5XbTZvOC1BVVVzdHI0Y0l1V0x2ZXNUb3V1ZkN6RnY1bHRBYzhBb2VSMW45Z0puVGpPdGs4a3MzYzZXUy1VLWJSUFFUTm10d1ZZNGZ3YjZkRjVlOTF4TzFsU0ZwendfbTc2cDhOUjdBYjZDem1VSS1zcVV4ZFBRbXYxSzBxS0NVbUNNQTJWbllWMkhIcVlYU3U1YXk4djBkRGhKR1NzSFd6dDN5S1lnUTRfSWxQM2xtVEV2MFBxc3ZaMXd6eUNqeldjanB4aU9NN2xwQXhhdW1kaWlWU1ZoeWVJdElIV2hsRVRwamFPbEZILUloODg2R3V0TVQ4NW90VGtGRTZLV2E?oc=5
 - +0,92 · Rates and bonds (Google News) · Wall Street's 2027 Outlook: AI Earnings Growth Meets 5% Treasury Yields as Nvidia (NASDAQ:NVDA) Halves From Peak - kalkine.com (NVIDIA, Rates, US stocks) — https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZk96eWJKNVJSUGVtZDZiS2UzcVE1T0tTeURmWHBZd3VZeWdnQkxYX3BjTUZDVjEyMWlkeUNvLXJRY1h1enFWVUVKaWNjWGYxM28yZW92eTdyWGt4aExsVUxJSXhEeDNJdFdWdVBzMkhLZnBnRGRmYndsNENBeElraEJVS3FleFFTVm5tcERxbVowN2hnSVpyZzlMYnFPcUhRRUgwY1ZVZ3ZBNzVLdy1WVVplZ1lXUWdsWF9QLWZzVkNsQ3BOcDRsUFBHMFYyQzExMHA0bF9mN1Y0ZDg4?oc=5
-- +0,77 · Bloomberg (via Google News) · Iran Accelerates Energy Saving Actions as US Blockade Bites - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMirwFBVV95cUxQN2VrWFgzal9taDJEa2lSalh0czJkelU2d3NjZW5wRi10dzV2ZXFIOUUzMkNFc1Fqa1NkUVBNSXQwcmh3Tm16Z0tJVGVOemYxTUl6LW8wZjA3enVZa2RxZWhQQ1c0MEVrZkFSeldaUGxkd2dZTENwM2w5UnZOVjV3R2JiR2s2a0dHZHI2X3dWSlQ0UHVyVUlZamNJckR5TkRiWk1kVTdJbkJmQjdqeE9B?oc=5
-- -0,95 · Gold and metals (Google News) · Gold Futures Fall To Rs 1.25 Lakh/10 Grams; Silver Declines To Rs 1.51 Lakh/Kg - ETV Bharat (Gold and silver) — https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ0p5dnV1amlwUDVwMUpBQkdvdVNwSGNIWTA4MHVpTEFtRGx5dVNpTjRpeWxaT01FV3lQandCOHR4cHktQUF0cm1zYUt4WDg5TFRyY0xISUY2V01NN0lvM21QN29PSlpBU1NUbHVUS2ZERVd3U2JubWJNdFAtRkFudE02VDBTUmlkYkpiYzZzT2czVUlkNHU2S1k5c19vY2Z4MHR2dnVTR19DWHktYW93VlFrdER5Nk53aTVKc295U0XSAcYBQVVfeXFMTzRKSFR0Z1hKNVh1VnBsOW5CNUI4NExaZ0dPTUdCajRySEpXNzZhWDdoenF5TXZhRXkyYjkwa1g5UmI5dWZ6a1h3UGZIZGN3dENlQXZsRUNESmVGOXk1ZXlGdHZhWkw3Z0lrdWs2MUtzWjdTSnlJYndpVFh0d21SWVM4NUhQOHlldF9BQlJIVHpDTzRDd2hJMDVBajdyVzFSQnhhOEJKSERPOWJHQXM0LUVaQ0JKYVBVZnJsbVZwVkJVRzg2RFJn?oc=5
-- -0,67 · Memory chips (Google News) · Micron: Record Revenue And EPS In Fiscal 2027 Q1 Does Little To Assuage Investor AI Anxiety (NASDAQ:MU) - Seeking Alpha (Micron, US stocks) — https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQXJOeUNRMW5MQTNvU0RHWG9uRkhFdFVXLVdHUkdsV1h4RkdZajlUTE40QWc3eWp6eDc1aG5BajI5SnZoX21GOHNoRk0tX3BibXlrVmljZm0ydnJCMnZSb0FmMlQyYnp6NHFVd0NlWDJBejE1ckN2UjNTRFpRZmlsb2pONGhxbW5ENldESVhRQ3AtX1NJY1YydTRaNGhZc2dPY0lUZ2tLZW9LV2ZpVDl4ZkNHczZLZHFnc19vclozaUJwQjVKdHFnS3k3aXlkX2ZQZGtwR3ZJVHV5WjNfbU51WmxnVHFra0hUTlZaSFhQRUo?oc=5
-- -0,96 · Gold and metals (Google News) · Gold Futures Decline to Rs 1.25 Lakh Amid Weak Demand - Rediff Money (Gold and silver) — https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMHhJN25lTktqdE52ZE1NY21SYVdJQ0xoVW5sVVF6R1JHR2d1ZFFKNm5PUXc5a05aQ0RnTTREWlRxTWI1UWFUUWRQWkE3LVZ1ZFZXeExIcnZFUHZLTFVTRUxzNi1CZmZ3SlZOZGp2RDZ1d05vaUM0Q2JabXRHWlRSX29IRnlBVndUNGpGOEFEUzZLaURteEdoQWFRNmRNYnAyRTZPRmlrX2TSAa4BQVVfeXFMTTVqUy1FRHdYRzctSFZEUzFiSGh1SzNCZm9jNm5ZbVQyM3lLSU5JUVpSems2U05TSzk1MXdOMUJKVG1nay12NW9fWXhRQWxwRlExUncwWmtvMjdtWnZZR1NoX2dQVW45ZHNRVTdiOWJXbHFmZUxERjFZZ1FtSGYxR0lLaWxMZWhjazB5YkEzdDRUTmJFM3BEbjFBRUZpbng1NHdJLW9yMnJsQmhRYjBB?oc=5
 
 ## Paris en cours du desk
 
@@ -139,7 +139,7 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,99 | 17/12 | -4 pb | +2 pb | +6 pb |
 | Spread haut rendement (OAS) | 3,71 | 17/12 | -18 pb | -5 pb | +24 pb |
-| VIX | 17,39 | 18/12 | -2,99 pt | -5,86 pt | -11,05 pt |
+| VIX | 17,69 | 21/12 | +0,30 pt | -6,92 pt | -18,20 pt |
 | VIX 3 mois | 22,01 | 17/12 | -2,50 pt | -3,82 pt | -2,97 pt |
 | MOVE (volatilité des taux) | 87,04 | 18/12 | -0,80 pt | -0,55 pt | -11,11 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
@@ -166,7 +166,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 18/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 17/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,39 | 18/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2006 |
+| VIX | 17,69 | 21/12/2026 | 52 | -0,2 | 9,14 / 82,69 | 2006 |
 | MOVE | 87,04 | 18/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |

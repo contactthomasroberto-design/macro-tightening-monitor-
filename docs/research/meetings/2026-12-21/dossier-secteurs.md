@@ -12,13 +12,13 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
-| XLE | 5,4 % | 0,0 % | +5,4 pts | macro 43 %, trend 43 % | valeur |
-| BNO | 4,2 % | 0,0 % | +4,2 pts | trend 58 %, macro 27 % | — |
+| XLE | 5,4 % | 0,0 % | +5,4 pts | macro 44 %, trend 42 % | valeur |
+| BNO | 4,2 % | 0,0 % | +4,2 pts | trend 57 %, macro 29 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 67 %, value 33 % | — |
-| MU | 2,1 % | 0,0 % | +2,1 pts | trend 45 %, micro 32 % | — |
+| MU | 2,1 % | 0,0 % | +2,1 pts | trend 44 %, micro 31 % | — |
 | NVDA | -1,8 % | 0,0 % | -1,8 pts | trend 71 %, micro 24 % | — |
-| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 50 %, micro 19 % | — |
-| HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 78 %, macro 10 % | — |
+| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 47 %, macro 22 % | — |
+| HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 75 %, macro 13 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -40,11 +40,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,89 · Reuters (via Google News) · Shares climb in Asia, traders wary on Nvidia, inflation - Reuters (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
 - -0,93 · Bloomberg (via Google News) · Lutnick Faces Fresh Republican Criticism Over Nvidia Chips - Bloomberg.com (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzBoOEhwU1U1anVYS2lGeEVYQU9fSzRzN2VyemlNUFhfbXZxa0M5STBzOFdISVBzTFV4RjliOTdDVlFPdWFnWHBRanRzM3MwT0pFWU1uZmVTM3NkRHNhZmJBdy0wSUJjeVJjQnBWdTRUa3pEMnI5cFB4ZDlVUnR1QnpOaWtRSlVGVVJUNF82RXBUVjZCRThqSjBVSmdNSkdtYW8yQm5NZFhHOHFRYmc?oc=5
 - -0,91 · CNBC · Nvidia customer Megaspeed could face further action in Singapore (NVIDIA) — https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html
+- -0,94 · Financial Times markets · Anglo American shuts Chilean copper mine as pollution crisis deepens (Copper and metals) — https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1
+- -0,90 · Reuters (via Google News) · Rupee ends subdued trading session a tad lower as traders gauge oil, flows - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTBWcmVxTjVyTHNYRVhhdFppTm9GZ2lPc0N1UTJiTXF2TTc3UUxUMUEyRTN4S1k5THdDeUFleEM5OWlnUnJEQllIZy1aaHFoRWU4MjNmMzQwVy0xZkpSR2YybE9LX1JOZUNzM1ZsQVhaTzBlMjZ0N2kyQjBLaWRlZEdkWFltREJmVGhfN3RCTzBsdFRyVkN6OWhkREgyaUUtalNNaGM0NFUtMXphcVpv?oc=5
 - -0,94 · Reuters (via Google News) · Indian shares fall tracking higher crude; state banks, pharma drag - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5
-- -0,93 · Bloomberg (via Google News) · Japan Chip-Gear Stocks Fall on Worries Over US Export Curbs - Bloomberg.com (Semiconductors, Japan) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPWk1VZ3dlejJ2NlVIOFkybm5RU0g3QXpNTnRiQ05qMkdGWHFvd1pJMUt1bWhmanpTZkFsT014Tmhjc2FXa0xwSU9VMmlJY3BmTDNGNUp5VC1yZWVCcHZkTVkzS1l4ZHFMWndpY0pfbENOQ3M4WEc0MlRyY1h3cS1kUjk2NGN1ZFhvMXR1SGQ1MGZfOHlweFcxdnFPbVpYVlVJc3E0Zlp2QWU3ZldEQW42M3hRNA?oc=5
-- -0,96 · Memory chips (Google News) · Micron's Stock Falls Despite Record Results, Echoing Samsung and SK Hynix - 조선일보 (SK Hynix, Samsung, Micron) — https://news.google.com/rss/articles/CBMijgFBVV95cUxQTXB1XzQtMXNQbFVKQVNZOWs3c1RfT01RVkRpT2hSUElrVXBQZDNYWVJyZ256dXZ3VzMxRHpsRHRpYzVXZkpwLVhuNkNQeWhzOWRvV0lLQlZDdlJlNkV5N0V4OFVvNjFRbHNsSjlybl9Zek9nT2NtYVdac1NwWUVqU3hDOS0xTzhQckNOaE1B?oc=5
-- -0,96 · Memory chips (Google News) · Micron Stock Falls Despite Record Results, Echoing Samsung and SK Hynix - 조선일보 (SK Hynix, Samsung, Micron) — https://news.google.com/rss/articles/CBMijgFBVV95cUxQTXB1XzQtMXNQbFVKQVNZOWs3c1RfT01RVkRpT2hSUElrVXBQZDNYWVJyZ256dXZ3VzMxRHpsRHRpYzVXZkpwLVhuNkNQeWhzOWRvV0lLQlZDdlJlNkV5N0V4OFVvNjFRbHNsSjlybl9Zek9nT2NtYVdac1NwWUVqU3hDOS0xTzhQckNOaE1B?oc=5
-- -0,83 · Bloomberg (via Google News) · Copper Extends Rebound on Weaker Dollar and Supply Disruptions - Bloomberg.com (Dollar, Copper and metals) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWkxbERaUUcxWk9Gcnl6VHZyWXEyY3BiQlJQVEdfQ0J0R09PUklxT213ZmxfUkFiNi1mWk82aFdmd2l1aGNheVNKQks2c3hSS3BLek5CVzhUdDFQa3E1NVpuY0c3Vzlld01LRmJCN28xV0Q5dkc2UnRiQ295VHBzNUJqQlBCYlo0Z3o2VDNmRXF4OEFlbV91N0VtTDdPVC1WMkJ2eGp5VWJWUkNBVmRCamFBZw?oc=5
+- -0,91 · Bloomberg (via Google News) · Malaysia’s Palm Oil Glut Squeezes Growers as Mills Cut Buying - Bloomberg.com (Oil and energy) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQSFdDMm1id18xTmVDdThQMy14S1FONExTVlVZXzNRQTdQUDliVU1zeW9GOWk5V0haVDZzWWgxSXVPWU00YVVkWHpUODA3eEZ4ek9hUTl1OGRKY1N0UHQ2MENJZTFNbkFiQXZfRHhrcnlNd2lsaEhOV2h1eWdWYzVUemtyXzQ2Z1h4UGdBc2JqU0JCSWJCRVp4dTJJbXZvdURnMmxuendsQWFHeWVFVlNYUUd3?oc=5
+- -0,94 · Memory chips (Google News) · Each HBM Generation Is “an Increasing Headwind to Supply Growth,” Says Micron’s CEO. A DRAM Glut Keeps Receding - TIKR.com (Micron, Memory chips) — https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUtVSUVSLTRkWU0xNmRVa1ZjckEzMURrNHVXb3Z1R0VQVlRrWlBWNXlRM01XUFN4VnRNd2Utc1pzdzk1ZVo3aFdiNEcwZDY0OWktOU9BWHlzX3BUUld5dHpSWl94dVl6OXI4SDgxNEJHUVBPaFFrY19BcTZrakhyWGk0cF9wRGNxT0J6OXpLdTQ5NU95WjVscE1kQ2I2VndwemlXdWZzV3VQb1BMODQ0Qm9oZm94WVl4WmQybXQzQWRuSE51MDFsWk1idW5UUQ?oc=5
 
 ## Paris en cours du desk
 
@@ -173,11 +173,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,35 | 21/12 | +0,1 % | +0,4 % | +2,4 % |
-| EUR/USD | 1,07 | 21/12 | -0,4 % | -0,9 % | -2,6 % |
-| USD/JPY | 161,83 | 21/12 | +0,2 % | +0,3 % | +1,3 % |
-| Brent | 87,62 | 21/12 | -2,7 % | +3,3 % | -4,7 % |
-| Or | 3665,40 | 21/12 | -0,3 % | -0,7 % | -0,5 % |
+| Dollar (DXY) | 106,17 | 21/12 | -0,1 % | +0,2 % | +2,2 % |
+| EUR/USD | 1,07 | 21/12 | -0,2 % | -0,7 % | -2,4 % |
+| USD/JPY | 161,49 | 21/12 | -0,0 % | +0,1 % | +1,1 % |
+| Brent | 87,78 | 21/12 | -2,5 % | +3,5 % | -4,6 % |
+| Or | 3661,00 | 21/12 | -0,5 % | -0,8 % | -0,7 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

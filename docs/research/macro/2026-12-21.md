@@ -32,7 +32,7 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,99 | 17/12 | -4 pb | +2 pb | +6 pb |
 | Spread haut rendement (OAS) | 3,71 | 17/12 | -18 pb | -5 pb | +24 pb |
-| VIX | 17,39 | 18/12 | -2,99 pt | -5,86 pt | -11,05 pt |
+| VIX | 17,69 | 21/12 | +0,30 pt | -6,92 pt | -18,20 pt |
 | VIX 3 mois | 22,01 | 17/12 | -2,50 pt | -3,82 pt | -2,97 pt |
 | MOVE (volatilité des taux) | 87,04 | 18/12 | -0,80 pt | -0,55 pt | -11,11 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,35 | 21/12 | +0,1 % | +0,4 % | +2,4 % |
-| EUR/USD | 1,07 | 21/12 | -0,4 % | -0,9 % | -2,6 % |
-| USD/JPY | 161,83 | 21/12 | +0,2 % | +0,3 % | +1,3 % |
-| Brent | 87,62 | 21/12 | -2,7 % | +3,3 % | -4,7 % |
-| Or | 3665,40 | 21/12 | -0,3 % | -0,7 % | -0,5 % |
+| Dollar (DXY) | 106,17 | 21/12 | -0,1 % | +0,2 % | +2,2 % |
+| EUR/USD | 1,07 | 21/12 | -0,2 % | -0,7 % | -2,4 % |
+| USD/JPY | 161,49 | 21/12 | -0,0 % | +0,1 % | +1,1 % |
+| Brent | 87,78 | 21/12 | -2,5 % | +3,5 % | -4,6 % |
+| Or | 3661,00 | 21/12 | -0,5 % | -0,8 % | -0,7 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -69,7 +69,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 18/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 17/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,39 | 18/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2006 |
+| VIX | 17,69 | 21/12/2026 | 52 | -0,2 | 9,14 / 82,69 | 2006 |
 | MOVE | 87,04 | 18/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
@@ -140,8 +140,8 @@ Sources : BNS (data.snb.ch), Banque d'Angleterre (base IADB).
 
 | Banque | Taux | Au | Taux précédent | Dernier jour à ce taux précédent |
 |---|---|---|---|---|
-| BNS, taux directeur | 0,00 | 01/10/2026 | 0,25 | 01/05/2025 |
-| Banque d'Angleterre, taux directeur | 4,00 | 17/12/2026 | 3,75 | 04/11/2026 |
+| BNS, taux directeur | 0,00 | 01/11/2026 | 0,25 | 01/05/2025 |
+| Banque d'Angleterre, taux directeur | 4,00 | 18/12/2026 | 3,75 | 04/11/2026 |
 
 ## 5 quater. Indicateurs avancés de l'OCDE (CLI, amplitude ajustée)
 

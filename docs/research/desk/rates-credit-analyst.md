@@ -1,13 +1,13 @@
 # Taux et crédit (calcul GitHub)
 
-*`rates-credit-analyst` — 21/12/2026 07:37 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`rates-credit-analyst` — 21/12/2026 11:08 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
-**En bref** : Préféré : US high yield (+0.2 pt/an) ; le moins attractif : International government bonds (unhedged) (-0.4 pt/an). 2 désaccord(s) avec les vues publiées.
+**En bref** : Préféré : US high yield (+0.2 pt/an) ; le moins attractif : International government bonds (unhedged) (-0.4 pt/an). 3 désaccord(s) avec les vues publiées.
 
-- US high yield : 1 mois +0,3 %, 12 mois +0,5 %, -2 % du plus haut, vol 4 % ; familles trend -0.0, macro +0.4, regime +0.1, carry +0.5, house -1.0 → **negative** (accord 40 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- US high yield : 1 mois +0,3 %, 12 mois +0,5 %, -2 % du plus haut, vol 4 % ; familles trend -0.0, macro +0.6, regime +0.1, carry +0.5, house -1.0 → **positive** (accord 60 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - US inflation-linked Treasuries : 1 mois +0,1 %, 12 mois -1,3 %, -3 % du plus haut, vol 4 % ; familles trend -0.1, macro +0.3, regime -0.1, carry +0.8 → **positive** (accord 50 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - US Treasuries 1-3y : 1 mois +0,4 %, 12 mois +1,6 %, -0 % du plus haut, vol 2 % ; familles trend +0.8, macro -0.1, regime +0.4, carry +0.2, house +1.0, committee +0.5 → **positive** (accord 83 %) ; vues publiées +1.0 (1) ; poids +5,1 % (+5,1 % vs 60/40).
-- US investment-grade credit : 1 mois +0,9 %, 12 mois -2,0 %, -3 % du plus haut, vol 6 % ; familles trend -0.4, macro +0.3, regime +0.4, carry +0.1, house -0.2 → **positive** (accord 60 %) ; vues publiées -0.2 (2) ; poids +0,0 % (+0,0 % vs 60/40).
+- US investment-grade credit : 1 mois +0,9 %, 12 mois -2,0 %, -3 % du plus haut, vol 6 % ; familles trend -0.4, macro +0.4, regime +0.4, carry +0.1, house -0.2 → **positive** (accord 60 %) ; vues publiées -0.2 (2) ; poids +0,0 % (+0,0 % vs 60/40).
 - US aggregate bonds : 1 mois +0,7 %, 12 mois -0,4 %, -2 % du plus haut, vol 5 % ; familles trend -0.1, macro -0.4, regime +0.2, carry +0.3 → **positive** (accord 50 %) ; vues publiées +0.0 (3) ; poids +28,4 % (-11,6 % vs 60/40).
 - US Treasuries 7-10y : 1 mois +1,0 %, 12 mois -1,8 %, -4 % du plus haut, vol 7 % ; familles trend -0.3, macro -0.6, regime +0.3, carry +0.3, house +0.1, committee +0.2 → **positive** (accord 67 %) ; vues publiées +0.1 (4) ; poids +0,0 % (+0,0 % vs 60/40).
 - US Treasuries 20y+ : 1 mois +1,0 %, 12 mois -4,2 %, -8 % du plus haut, vol 12 % ; familles trend -0.4, macro -0.6, regime +0.2, carry +0.5, house -0.5 → **negative** (accord 60 %) ; vues publiées -0.5 (1) ; poids +0,0 % (+0,0 % vs 60/40).
@@ -33,6 +33,7 @@
 
 **À surveiller / à débattre**
 
+- US high yield : nos signaux (positive) contredisent les vues publiées (-1.0) — à débattre.
 - US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.40 sur 3 mois).
@@ -44,7 +45,7 @@
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| HYG | US high yield | +0.3% | -1.4% | +0.5% | -2.4% | +4.0% | +0.2 | negative | +40.0% | -1.0 | 1 | +0.0% | +0.0% | +0% | -0.23 | +86% | +0.22 | +0.75 | -0.14 |
+| HYG | US high yield | +0.3% | -1.4% | +0.5% | -2.4% | +4.0% | +0.2 | positive | +60.0% | -1.0 | 1 | +0.0% | +0.0% | +0% | -0.23 | +86% | +0.22 | +0.75 | -0.14 |
 | TIP | US inflation-linked Treasuries | +0.1% | -0.4% | -1.3% | -2.9% | +4.5% | +0.1 | positive | +50.0% |  | 0 | +0.0% | +0.0% | -1% | -0.19 | +72% | +0.03 | +0.10 | -0.48 |
 | SHY | US Treasuries 1-3y | +0.4% | +1.0% | +1.6% | -0.2% | +1.8% | +0.0 | positive | +83.3% | +1.0 | 1 | +5.1% | +5.1% | +1% | +0.09 | +99% | -0.00 | -0.01 | -0.40 |
 | LQD | US investment-grade credit | +0.9% | -0.1% | -2.0% | -3.5% | +6.1% | -0.0 | positive | +60.0% | -0.2 | 2 | +0.0% | +0.0% | -2% | +0.35 | +76% | +0.13 | +0.32 | -0.36 |

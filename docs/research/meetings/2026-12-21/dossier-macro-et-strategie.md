@@ -12,12 +12,12 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | SPY | 20,8 % | 38,4 % | -17,6 pts | value 58 %, committee 15 % | — |
-| AGG | 28,4 % | 40,0 % | -11,6 pts | macro 83 %, value 11 % | tendance |
+| AGG | 28,4 % | 40,0 % | -11,6 pts | macro 84 %, value 11 % | tendance |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 65 %, carry 25 % | valeur |
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
-| XLE | 5,4 % | 0,0 % | +5,4 pts | macro 43 %, trend 43 % | valeur |
+| XLE | 5,4 % | 0,0 % | +5,4 pts | macro 44 %, trend 42 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 81 % | — |
-| BNO | 4,2 % | 0,0 % | +4,2 pts | trend 58 %, macro 27 % | — |
+| BNO | 4,2 % | 0,0 % | +4,2 pts | trend 57 %, macro 29 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 67 %, value 33 % | — |
 
 ## Maisons publiées (6 derniers mois)
@@ -52,11 +52,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,89 · Reuters (via Google News) · Shares climb in Asia, traders wary on Nvidia, inflation - Reuters (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
 - -0,82 · US stocks (Google News) · Shares rise in Asia, inflation and Nvidia remain a risk - 朝日新聞 (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSY1ZCdDJFU0lrVzBiZFFBLXJnTkFkUjJ2N3ZzUzdpM2dWa3RHVjduQUNvMEl6M2R5eHo2ZEpwb2pKRVhmVW8wM0pQd1BlYm9ZTmc0Mnh3?oc=5
 - +0,92 · Rates and bonds (Google News) · Wall Street's 2027 Outlook: AI Earnings Growth Meets 5% Treasury Yields as Nvidia (NASDAQ:NVDA) Halves From Peak - kalkine.com (NVIDIA, Rates, US stocks) — https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZk96eWJKNVJSUGVtZDZiS2UzcVE1T0tTeURmWHBZd3VZeWdnQkxYX3BjTUZDVjEyMWlkeUNvLXJRY1h1enFWVUVKaWNjWGYxM28yZW92eTdyWGt4aExsVUxJSXhEeDNJdFdWdVBzMkhLZnBnRGRmYndsNENBeElraEJVS3FleFFTVm5tcERxbVowN2hnSVpyZzlMYnFPcUhRRUgwY1ZVZ3ZBNzVLdy1WVVplZ1lXUWdsWF9QLWZzVkNsQ3BOcDRsUFBHMFYyQzExMHA0bF9mN1Y0ZDg4?oc=5
-- -0,95 · Gold and metals (Google News) · Gold Prices Face Biggest Yearly Decline In Over A Decade - Outlook Money (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMilwFBVV95cUxNRmZTbU9CbDItNG9CNjZYUk9MTUR4bENuVFRUQUFLclVHUm9sLVc0cHM0RGVpeFRpMnJPM1AtRTc4clpwVEowNzItSEtEdWhzSks5Z3JGcmRqSEVxdXFUTHhta0Vfb2wzNzlPNXZUNGZ2ZVphaVZWYzJ3NTJheTIxemR3SmxnUGRGd25hYV9IdEt6OFoxRWI00gGkAUFVX3lxTE95eXBSUWxGRndTMk1hSDkzTG9sS2lMemdnNDJCc2JkdUNMamhWU25IdW9TdjNmRzdVV09LcW5JZ2V6bm01RGNrMDBkVENZaVYzU25xTHQtQXNoT1FBMEJhb08wS1kzZFVTeGwzTUZkdnkyTFN4WVR5VGUwR21abkctQmZ6dHgyQnh5WHhHWHNRU1IwRlNhdGN5LTdhVFV6bFFLel9z?oc=5
-- -0,95 · Japan and Asia markets (Google News) · Stock markets decline in early trade on rising crude oil prices - The New Indian Express (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYmFDWFgxc2J1eGFuVWxoZHk4TGRjLUREVDk5b3B6RmZVMzRSTnJHRVpGdkJZR0dVNGx2aGdsOFdVd2xfNlZBZUpOb05UYUU1VnA5M01QdE9vWjNOQmtXTFpuZ19uSUh6cTR0ZXJHVXpBbTJfd19aREFFdHVrOGJWay1DR01FRkJ2VlVfSDdleWg2NEswaTVValZ0TUFWLUZjeWxrMU5oeklTRFpzRVg1UzR4bmZwSVRq0gHGAUFVX3lxTE05ZHd2dHl3WU02SGdqcVY1bERjSmE5MW1aSkVLZXZKVEs5QllibFNXN2NZMUg0eVF1VTNObEJxYi1CaG9RaENuYkJLdEV6QXVJanFTeDhINnE4T1NNSHlna3NWZGpZQjF3YW9TU1BKMThUMFdDWTduXzVuR2tzend0Qmh1UFQwcE9rUjF1OWRWeFR6YmN4bzlFQjdvWjBhQUEzRXYzOXRSWEQzOF9uYW5ybm1DckJma2tpbXhIYTlIWHZwd0t0dw?oc=5
-- +0,89 · Oil and commodities (Google News) · Fuel Prices Near Pre-Crisis Levels as Global Oil Supply Rises - Daily Tribune (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMid0FVX3lxTE4za2F4WDI2N3QzWlVGbzl0UnZubmgxdDJyaktPSHNGMXQ5SHB6TmVXNVl0cERVUWZTS2pTN2ZFeXVrQXpTRzdmT0UzSGt2V0J4RkNnd1h2UFFWSmZJNGpseGFJaks4S1U0eUlhblFnQWhWb3dfZ2VN?oc=5
-- -0,91 · Gold and metals (Google News) · Video : Good News! Gold Prices Drop in Hyderabad | Today's 22K, 24K Gold & Silver Rates - Telugu360 (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOENsWmptMlhkdTV0UFQtUU1XVXpnc3NwV2hpblM1QkMzMXVkSE1tZzR5eUU0cllOQVY1WHVMWG1aUkNwOHFkdkJOWnA1Z0FoVndZMUxYTkN4TUZhWFpJWU5UeXhqRVJEeUJEZGxhT04xYV9WcWtGLVFPOUJHQkQ1SGFaS2tQRlhpT1FMZl9kVXE2OVh5eEZNM1pIY3VHZ2g5T1c2T2M4UnA?oc=5
-- -0,92 · Oil and commodities (Google News) · High fuel prices drive residents of Çil Axa to use burnt oil for heating amid health warnings - ANHA (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMiugFBVV95cUxNWEJ6RFZvai02MllBbUtnTnhKbXVYOGJIMnpWVDhIN0dFSXF1eXY1V2oxZEZId2d6dWJBMTlvZlR3MDl3d2NPQ1RXWkZEWDBSNkNDMjZWbXpoU2xSMkEzLWd0em1ZVmx4NExTaFk4ZTVrVVk5RzNBTnl1ZzlXMi1BZzR0bHRCcjg5eTJoMVVES0VHMHF0N1d4bl95MUtQeFpnYWZ3c2M2MzJneGI4U0dSanAxb1ZmU2tsZ2c?oc=5
+- -0,96 · Gold and metals (Google News) · Shafaq News..Gold prices drop in Baghdad and Erbil - شفق نيوز (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMie0FVX3lxTE5UMlROU3lqMkxXdkZhQkVENGM2M3JPM21ZeVJRMFhfaW5GbU9MUHRPZ3dnbzVBdkItNlFOZmtRckpFODZKal9wNFd3RjBrOC1NRkllbkd2UDlNWWJQTHZqSkNNdXNYTU44RFJmV2RpanQ0SFBxZWE1NDdCZw?oc=5
+- -0,93 · Oil and commodities (Google News) · Crude Oil Prices Drop in Asian Trade Amid Supply Glut Concerns, Middle East Tensions - APAC Media (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVhmeW04YWduS0VJSi1vY0djS1pMRWE3VXZUcVJQb1VvTkpIZ2hwUkdLWWpXZjFHWmpVemtrSnY1MlZPeGFFODV6TDZkcmNfME9JMGVoeVpublkyaFczYnFaZ2UweS1YNmpfSmZvS2xkQll5OFNtWHFLaHJNX3hSMzlURW5vSWJ3MklNNFM1NHhvczVDckZ4U2hvMlFmaDg2eXR0SUx1RlVHbWtjaDZWaC1hYkVYZjg?oc=5
+- -0,90 · Oil and commodities (Google News) · The Indian Rupee Slipped As Oil Prices Kept The Pressure On - Finimize (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUc3WjJ5bkJadXhub1JwVGVrbXdhaFpzOE5POWIwRDVGSHdfeGpnQ3MzU1RIcWZFby1JVTRqak4xWjFveExjV0Y4cS1CWll1TEJTdmxXTnN1cmd4aDZiVTJ0T3h3ZVFzNW52eWJPNkRtaGJpYTFiUkFaX1VVOEN4RTNhUy1iNmJxM3lJZGhpNVdfUQ?oc=5
+- -0,96 · Rates and bonds (Google News) · Secondary Bond market yields drop week on week - Daily FT (Rates) — https://news.google.com/rss/articles/CBMimAFBVV95cUxORkVnY3ZPc2pqZnBWRkhOMTNIWjdUMFd2WTRDOEowY0lrR0xUalBHY21mTlRpVjBaY0dmYmpDSXhJaEd6bTQtN0tycEtpdk5paVpfX0Q1ZlZQaGFDOG5Ic1VPUGs1RWVscXRKWlA5NEZ4VUZWY2Rka0tJWmdHazhPbjhtRnAyb1JrUkd3NTRKSDlXUkJoeUNGRQ?oc=5
+- -0,96 · Oil and commodities (Google News) · LG Electronics India Share Price Falls Nearly 8% as Copper Prices Rise; Biggest Intraday Fall Since Listing - Kotak Neo (Inflation, Copper and metals, Emerging markets) — https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQkVySHZUSWZTWGZua3RHWTVCZVM5UFFFZmxEMU9FS05sNDUxU2o5QlpadDFQTmRIcGdnNjBUNFY0TzZSdHI1S0JURUFGMFR1SUtNRDE4cUh4cXpLNE8yVGFVbUxMbVp1dzBpVDRSMVppT2tNNkVZYnB5V3VTNk1WZnZoYWtUbDRRMjdXcHdWZkVCazdxZHpuMkN3SEpzX3ZsSE5VRktRTEZsWEFzbk1iQWxnbXZYUG05YVJtOV85d1RvWVU3LTZEd1NDd1lYY1NBd3Y1WkxvN2ktNDdmTHJyNEpVSE9qQQ?oc=5
 
 ## Paris en cours du desk
 
@@ -178,7 +178,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 18/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 17/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,39 | 18/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2006 |
+| VIX | 17,69 | 21/12/2026 | 52 | -0,2 | 9,14 / 82,69 | 2006 |
 | MOVE | 87,04 | 18/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
@@ -249,8 +249,8 @@ Sources : BNS (data.snb.ch), Banque d'Angleterre (base IADB).
 
 | Banque | Taux | Au | Taux précédent | Dernier jour à ce taux précédent |
 |---|---|---|---|---|
-| BNS, taux directeur | 0,00 | 01/10/2026 | 0,25 | 01/05/2025 |
-| Banque d'Angleterre, taux directeur | 4,00 | 17/12/2026 | 3,75 | 04/11/2026 |
+| BNS, taux directeur | 0,00 | 01/11/2026 | 0,25 | 01/05/2025 |
+| Banque d'Angleterre, taux directeur | 4,00 | 18/12/2026 | 3,75 | 04/11/2026 |
 
 ## 5 quater. Indicateurs avancés de l'OCDE (CLI, amplitude ajustée)
 
