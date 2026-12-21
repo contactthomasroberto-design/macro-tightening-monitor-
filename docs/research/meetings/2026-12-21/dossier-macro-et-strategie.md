@@ -5,7 +5,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-Rien à signaler : toutes les clôtures du desk sont à jour.
+- UUP : -2,7 % le 2026-12-21 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -50,13 +50,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,89 · Reuters (via Google News) · Shares climb in Asia, traders wary on Nvidia, inflation - Reuters (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
+- -0,90 · Reuters (via Google News) · Gold slips on hawkish Fed rate outlook ahead of US inflation data - Reuters (Fed, Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
+- -0,62 · Reuters (via Google News) · Dollar nudges down as market awaits inflation data, minutes later this week - Reuters (Inflation, Dollar) — https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5
 - -0,82 · US stocks (Google News) · Shares rise in Asia, inflation and Nvidia remain a risk - 朝日新聞 (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSY1ZCdDJFU0lrVzBiZFFBLXJnTkFkUjJ2N3ZzUzdpM2dWa3RHVjduQUNvMEl6M2R5eHo2ZEpwb2pKRVhmVW8wM0pQd1BlYm9ZTmc0Mnh3?oc=5
-- +0,92 · Rates and bonds (Google News) · Wall Street's 2027 Outlook: AI Earnings Growth Meets 5% Treasury Yields as Nvidia (NASDAQ:NVDA) Halves From Peak - kalkine.com (NVIDIA, Rates, US stocks) — https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZk96eWJKNVJSUGVtZDZiS2UzcVE1T0tTeURmWHBZd3VZeWdnQkxYX3BjTUZDVjEyMWlkeUNvLXJRY1h1enFWVUVKaWNjWGYxM28yZW92eTdyWGt4aExsVUxJSXhEeDNJdFdWdVBzMkhLZnBnRGRmYndsNENBeElraEJVS3FleFFTVm5tcERxbVowN2hnSVpyZzlMYnFPcUhRRUgwY1ZVZ3ZBNzVLdy1WVVplZ1lXUWdsWF9QLWZzVkNsQ3BOcDRsUFBHMFYyQzExMHA0bF9mN1Y0ZDg4?oc=5
-- -0,96 · Gold and metals (Google News) · Shafaq News..Gold prices drop in Baghdad and Erbil - شفق نيوز (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMie0FVX3lxTE5UMlROU3lqMkxXdkZhQkVENGM2M3JPM21ZeVJRMFhfaW5GbU9MUHRPZ3dnbzVBdkItNlFOZmtRckpFODZKal9wNFd3RjBrOC1NRkllbkd2UDlNWWJQTHZqSkNNdXNYTU44RFJmV2RpanQ0SFBxZWE1NDdCZw?oc=5
-- -0,93 · Oil and commodities (Google News) · Crude Oil Prices Drop in Asian Trade Amid Supply Glut Concerns, Middle East Tensions - APAC Media (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVhmeW04YWduS0VJSi1vY0djS1pMRWE3VXZUcVJQb1VvTkpIZ2hwUkdLWWpXZjFHWmpVemtrSnY1MlZPeGFFODV6TDZkcmNfME9JMGVoeVpublkyaFczYnFaZ2UweS1YNmpfSmZvS2xkQll5OFNtWHFLaHJNX3hSMzlURW5vSWJ3MklNNFM1NHhvczVDckZ4U2hvMlFmaDg2eXR0SUx1RlVHbWtjaDZWaC1hYkVYZjg?oc=5
-- -0,90 · Oil and commodities (Google News) · The Indian Rupee Slipped As Oil Prices Kept The Pressure On - Finimize (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMikgFBVV95cUxNbUc3WjJ5bkJadXhub1JwVGVrbXdhaFpzOE5POWIwRDVGSHdfeGpnQ3MzU1RIcWZFby1JVTRqak4xWjFveExjV0Y4cS1CWll1TEJTdmxXTnN1cmd4aDZiVTJ0T3h3ZVFzNW52eWJPNkRtaGJpYTFiUkFaX1VVOEN4RTNhUy1iNmJxM3lJZGhpNVdfUQ?oc=5
-- -0,96 · Rates and bonds (Google News) · Secondary Bond market yields drop week on week - Daily FT (Rates) — https://news.google.com/rss/articles/CBMimAFBVV95cUxORkVnY3ZPc2pqZnBWRkhOMTNIWjdUMFd2WTRDOEowY0lrR0xUalBHY21mTlRpVjBaY0dmYmpDSXhJaEd6bTQtN0tycEtpdk5paVpfX0Q1ZlZQaGFDOG5Ic1VPUGs1RWVscXRKWlA5NEZ4VUZWY2Rka0tJWmdHazhPbjhtRnAyb1JrUkd3NTRKSDlXUkJoeUNGRQ?oc=5
-- -0,96 · Oil and commodities (Google News) · LG Electronics India Share Price Falls Nearly 8% as Copper Prices Rise; Biggest Intraday Fall Since Listing - Kotak Neo (Inflation, Copper and metals, Emerging markets) — https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQkVySHZUSWZTWGZua3RHWTVCZVM5UFFFZmxEMU9FS05sNDUxU2o5QlpadDFQTmRIcGdnNjBUNFY0TzZSdHI1S0JURUFGMFR1SUtNRDE4cUh4cXpLNE8yVGFVbUxMbVp1dzBpVDRSMVppT2tNNkVZYnB5V3VTNk1WZnZoYWtUbDRRMjdXcHdWZkVCazdxZHpuMkN3SEpzX3ZsSE5VRktRTEZsWEFzbk1iQWxnbXZYUG05YVJtOV85d1RvWVU3LTZEd1NDd1lYY1NBd3Y1WkxvN2ktNDdmTHJyNEpVSE9qQQ?oc=5
+- -0,96 · Gold and metals (Google News) · Gold prices today, Monday, December 21, 2026: Gold prices down nearly 16% year over year this morning - Yahoo Finance (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiggJBVV95cUxNeTBUQ2Q2a1ZjT3B0RzVJSDRieTV0TXg3M3ZvUDlIdTZnRlNPREhtVXFKSUpocHpuV2FhZVJNNldzNEVndUNpVlVWVVFoS0lReU4xZUc0bmlCMmJSSUp6aG9qSFFQRU5WMjAyRnNQSEc4akRyVW5WV3FVb1YxbmROUUVFeE9EQnNzSFFCLWRvV0JJQ0RqWHFleHN4WWw1TTFzS3NGOHI4Y2hSdFN0Vk80d21MbmRubmJreWx1ZkJLcTZCQmw1bkNKdmhtQVRZSzkwalczV1BWLXpCYXRuSlAxemYxZHNENXdROE5GNG5xMlUyRFdkY09ZdTVkMFBZaXBHaXc?oc=5
+- -0,95 · Gold and metals (Google News) · Silver prices today, Monday, December 21, 2026: Silver price sliding ahead of holiday shortened week - Yahoo Finance (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiggJBVV95cUxPM29QY0huOVRnQnF1OG1FV2pVUV83cmp2Q0I0anVUX1hOTHVGVF9nbjFIejJSNmNwS0VVcERWdExPOG56eG1pZThoMm1POElSUFdWMlRKa1lBRDR3LTlyZHR1Vmx3aFBka3U3eV91d1VCMFl1T2VLUlpkbWxEV3FHUnZhQl9OQ2ROa2Z3MldxY0dDcWJWbm5nUGxMVXl3aHMwX2JGSDZYMDVRbTVuZUxkbDdYcWY0UXNDb0NQOW9zMTRHVVJRWllVZVo1NkVzbnlJc1pad2MxamlnYXljS0NwcF9kV0Nid0NuZGVYR28xMFZGU2ZVaDNzbkxCdkNSSElWbnc?oc=5
+- -0,91 · Rates and bonds (Google News) · Gold Prices Slip ₹500 To ₹1,28,800 Per 10 Grams In Delhi As Firm US Dollar Weighs On Bullion - Free Press Journal (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMWF3QXA0NlNucUZ3aWlmMkp4R0Utel84dmJSLVFxMUNveDQ3anhqUXFVeko2dW1WdUR4aUh2Vm1Mcm1fX29RbmtpckdqUDh3MlQ4Sy10OElKQW14VUphQ21ETzhtRElmQlZ5U2VtblJHT3I5akhIX1o1NEpVRVJLSFNKRmN6WkxQd3ZnUTdLSmU1SExUb0ZzNkRQSjI0QzdNRXNtMldnRmRtVk5Dc1gxOUV3cE81TUV1ZXRYWTd5N2M2b05ScUN4btIBzgFBVV95cUxNNU1uU2VwTDlUWmYzTmloUGh5b0hhVDV2ajJiMWRVa3ZPUzBmcG0zb1BteENLd2JMWTd1dVc1MmpRSlhoQTIyOUJMM3J5dGRjb2d3RDZuNUo5T1V0Q2w4akN6clRFRV93a0RTSTBYb2tUMEZzRWtYOTNzWXpUS19tT1QtdGxscmF4OHJiYW83bWhnY1JiUDBNMkhaeTVmSFVUcWNtOWVqVlJaZ1dCRzl6cHd3WWsxcGhoS0FRYVlKRkJtaFlxRXNDWFJnOTJtQQ?oc=5
+- -0,95 · Oil and commodities (Google News) · Sensex falls 377 points, Nifty declines 166 points amid crude oil prices, PSU bank sell-off - The Hindu (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaTA5UmJtVURYNzJ5US1BbV9pQWs0LXdVUXF6UkFFaGtnWUFuVEVUaFgxamVHaWU5d2FlM0JqRTFTVnBxLVJZVjRwQ1hqZlRuT0VPRE9pdW52YmNLcmZWdDg0WmJWYjQxdWwxY0I5d1BXUDhGN2F6OHB6dzB6TjIwdXlqUkJGUnFza0FJR2VFakROaVhTdkY2R1R5QXU2aUJKdFo2N3NsT0tQT2RWT0JtcUU0bWp6eHRrdGd1encwRW1UTk1EMERScHFsbzM4M21OQVhrbU1zNmtZa1XSAeIBQVVfeXFMUG5mNmtKbk1uXzFFTXRnNUV4dkh5ck1OSEdvVTZQR19Xbk1DMVV0U2IwR3RQMFRfUDRmY1Q1bzB6ekFXbHI0VHZyR3dBbmtibGhFdnFnV19Za1EtVHZhTmFYV2Q3dldUV3IydDVaNEY5MXpHTjVwTnRuQjBGal9JTmI5cF9pNVQ4amNGZkxSZklwU09fWUl3Y2drQy1XMzNhTG9kWVdxVVU1dTZXejl1YlBYbVJ4WGRwcmZNbmFKOTYyMDgweVplcXYwQURqNGN1SXZPdUM1Y2VUZGdCUWNfUDJBQQ?oc=5
 
 ## Paris en cours du desk
 
@@ -141,8 +141,8 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Fed, borne haute | 4,25 | 20/12 | +0 pb | +0 pb | +25 pb |
-| SOFR | 4,17 | 17/12 | -1 pb | +2 pb | +25 pb |
+| Fed, borne haute | 4,25 | 21/12 | +0 pb | +0 pb | +25 pb |
+| SOFR | 4,18 | 18/12 | +1 pb | +5 pb | +28 pb |
 | Treasury 2 ans | 4,81 | 17/12 | +10 pb | +3 pb | +1 pb |
 | Treasury 10 ans | 4,99 | 17/12 | +9 pb | +6 pb | -11 pb |
 | Treasury 30 ans | 5,38 | 17/12 | +8 pb | +8 pb | -8 pb |
@@ -151,8 +151,8 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Point mort d'inflation 10 ans | 2,14 | 18/12 | +1 pb | +5 pb | -5 pb |
 | Prime de terme 10 ans (ACM) | 0,65 | 17/12 | +5 pb | +6 pb | -9 pb |
 | BCE, taux de dépôt | 2,50 | 21/12 | +0 pb | +0 pb | +0 pb |
-| Zone euro AAA 2 ans | 2,97 | 17/12 | +10 pb | -1 pb | -12 pb |
-| Zone euro AAA 10 ans | 3,21 | 17/12 | +6 pb | +1 pb | -20 pb |
+| Zone euro AAA 2 ans | 2,97 | 18/12 | -0 pb | +5 pb | -16 pb |
+| Zone euro AAA 10 ans | 3,24 | 18/12 | +2 pb | +7 pb | -21 pb |
 | BoJ, taux au jour le jour | 1,23 | 17/12 | +0 pb | +0 pb | +0 pb |
 | JGB 2 ans | 1,87 | 18/12 | +1 pb | +7 pb | -0 pb |
 | JGB 10 ans | 2,73 | 18/12 | +3 pb | +15 pb | -18 pb |
@@ -178,8 +178,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 18/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 17/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,69 | 21/12/2026 | 52 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 87,04 | 18/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,37 | 21/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2006 |
+| MOVE | 87,76 | 21/12/2026 | 60 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

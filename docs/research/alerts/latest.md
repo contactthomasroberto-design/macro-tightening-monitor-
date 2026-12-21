@@ -9,10 +9,15 @@
 | ICE BofA US corporate IG OAS (`BAMLC0A0CM`) | 17/12 | 0.99 | -4 pb | **-3,4** |
 | ICE BofA US high yield OAS (`BAMLH0A0HYM2`) | 17/12 | 3.71 | -18 pb | **-3,1** |
 | Moody's Baa yield minus 10-year Treasury (`BAA10Y`) | 17/12 | 1.59 | -6 pb | **-2,7** |
-| AAA euro area govt spot rate 2Y (`EA_YC_2Y`) | 17/12 | 2.97 | +10 pb | **+2,3** |
 
 ## Instruments du scanner (|z| ≥ 2,5 sur le jour, volatilité 3 mois)
 
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
-| BIL | Obligations d'État | détenu | +0,0 % | **+2,5** |
+| PDBC | Matières premières | hors univers | -17,3 % | **-7,1** |
+| UDN | Devises | hors univers | -3,5 % | **-6,1** |
+| UUP | Devises | détenu | -2,7 % | **-5,4** |
+| DBA | Matières premières | hors univers | -2,0 % | **-3,0** |
+| DBB | Matières premières | hors univers | -3,5 % | **-2,7** |
+| BKLN | Crédit | hors univers | -0,6 % | **-2,6** |
+| VNM | Actions émergentes | hors univers | -3,2 % | **-2,5** |

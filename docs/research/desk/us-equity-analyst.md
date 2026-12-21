@@ -1,6 +1,6 @@
 # Actions US : indices, styles, secteurs (calcul GitHub)
 
-*`us-equity-analyst` — 21/12/2026 11:08 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`us-equity-analyst` — 21/12/2026 14:36 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US energy sector (+2.7 pt/an) ; le moins attractif : US aerospace and defence (+0.6 pt/an). 1 désaccord(s) avec les vues publiées.
 
@@ -23,7 +23,7 @@
 - Alphabet : 282 (+0 sur un mois, z -0.2 ; percentile 5 ans 79 %).
 - Amazon : 264 (-3 sur un mois, z -0.4 ; percentile 5 ans 97 %).
 - Meta : 712 (+97 sur un mois, z +1.4 ; percentile 5 ans 92 %).
-- VIX : 17.69 (-18.20 sur un mois, z -3.6 ; percentile 5 ans 50 %) ⚠.
+- VIX : 17.37 (-18.52 sur un mois, z -3.7 ; percentile 5 ans 47 %) ⚠.
 - S&P futures: leveraged funds net : -176,284 (+56,153 sur un mois, z +0.7 ; percentile 5 ans 92 %).
 - S&P futures: asset managers net : 890,877 (-25,673 sur un mois, z -0.5 ; percentile 5 ans 53 %).
 - Valeur relative candidate : long US energy sector / short US aerospace and defence — écart de vues +2.1 pt/an, corrélation 1 an -0.16, ratio à z +0.5 sur un an .
@@ -31,7 +31,7 @@
 **À surveiller / à débattre**
 
 - US equities (S&P 500) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- Mouvement anormal : VIX : 17.69 (-18.20 sur un mois, z -3.6 ; percentile 5 ans 50 %) ⚠.
+- Mouvement anormal : VIX : 17.37 (-18.52 sur un mois, z -3.7 ; percentile 5 ans 47 %) ⚠.
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|

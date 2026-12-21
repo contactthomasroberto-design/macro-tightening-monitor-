@@ -40,11 +40,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,89 · Reuters (via Google News) · Shares climb in Asia, traders wary on Nvidia, inflation - Reuters (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
 - -0,93 · Bloomberg (via Google News) · Lutnick Faces Fresh Republican Criticism Over Nvidia Chips - Bloomberg.com (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzBoOEhwU1U1anVYS2lGeEVYQU9fSzRzN2VyemlNUFhfbXZxa0M5STBzOFdISVBzTFV4RjliOTdDVlFPdWFnWHBRanRzM3MwT0pFWU1uZmVTM3NkRHNhZmJBdy0wSUJjeVJjQnBWdTRUa3pEMnI5cFB4ZDlVUnR1QnpOaWtRSlVGVVJUNF82RXBUVjZCRThqSjBVSmdNSkdtYW8yQm5NZFhHOHFRYmc?oc=5
 - -0,91 · CNBC · Nvidia customer Megaspeed could face further action in Singapore (NVIDIA) — https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html
+- -0,90 · Bloomberg (via Google News) · Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low - Bloomberg.com (Oil and energy) — https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3NWZ2lmZEdUemNWNWNXZzFZOHVVUzJaTVpFWTlpZnJmZndBMGp2cmptbjZHTWgzd3J4eTZ1bHJ4TVZYLWhsa21KdzZiNnZmdmZNd2VkbjJjeV9Rd0VqcDFYdmFSbGllX1lwdzR4VXRwVU8zbzNTLTlEdmdZbi0ycE41WVg5cHZTQzVwb1pMNkEyNG5ZR200T2cyNmJmSkRBVXh1cTdWQ3QybmhxQ1RQOEx5NA?oc=5
 - -0,94 · Financial Times markets · Anglo American shuts Chilean copper mine as pollution crisis deepens (Copper and metals) — https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1
+- -0,51 · Reuters (via Google News) · Nvidia's troubles spur shareholder push for boardroom changes - Reuters (NVIDIA) — https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1h0ZnhZZE9jOEFOZ0duR3FmNWY1UW1wVlB0WGJ1cGw1TVRMSk1JcERrcXNqdjAzTVVLMC1idFhBVWllNml6VmZlZXRyZFRDWlg1T2NCeFVfaXlLdDFwTUV1MHRoSURDRE9wTlVIdTR3V2JTNFIyRW1HU2pPbFVtOXU3VjNvV0xVRUdXeUJFODVZaGROSy1kcWY2a1JoVFFmSjZ0WHZrRUdETDM2clE?oc=5
+- -0,90 · Reuters (via Google News) · Gold slips on hawkish Fed rate outlook ahead of US inflation data - Reuters (Fed, Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
 - -0,90 · Reuters (via Google News) · Rupee ends subdued trading session a tad lower as traders gauge oil, flows - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTBWcmVxTjVyTHNYRVhhdFppTm9GZ2lPc0N1UTJiTXF2TTc3UUxUMUEyRTN4S1k5THdDeUFleEM5OWlnUnJEQllIZy1aaHFoRWU4MjNmMzQwVy0xZkpSR2YybE9LX1JOZUNzM1ZsQVhaTzBlMjZ0N2kyQjBLaWRlZEdkWFltREJmVGhfN3RCTzBsdFRyVkN6OWhkREgyaUUtalNNaGM0NFUtMXphcVpv?oc=5
-- -0,94 · Reuters (via Google News) · Indian shares fall tracking higher crude; state banks, pharma drag - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5
-- -0,91 · Bloomberg (via Google News) · Malaysia’s Palm Oil Glut Squeezes Growers as Mills Cut Buying - Bloomberg.com (Oil and energy) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQSFdDMm1id18xTmVDdThQMy14S1FONExTVlVZXzNRQTdQUDliVU1zeW9GOWk5V0haVDZzWWgxSXVPWU00YVVkWHpUODA3eEZ4ek9hUTl1OGRKY1N0UHQ2MENJZTFNbkFiQXZfRHhrcnlNd2lsaEhOV2h1eWdWYzVUemtyXzQ2Z1h4UGdBc2JqU0JCSWJCRVp4dTJJbXZvdURnMmxuendsQWFHeWVFVlNYUUd3?oc=5
-- -0,94 · Memory chips (Google News) · Each HBM Generation Is “an Increasing Headwind to Supply Growth,” Says Micron’s CEO. A DRAM Glut Keeps Receding - TIKR.com (Micron, Memory chips) — https://news.google.com/rss/articles/CBMizgFBVV95cUxPOUtVSUVSLTRkWU0xNmRVa1ZjckEzMURrNHVXb3Z1R0VQVlRrWlBWNXlRM01XUFN4VnRNd2Utc1pzdzk1ZVo3aFdiNEcwZDY0OWktOU9BWHlzX3BUUld5dHpSWl94dVl6OXI4SDgxNEJHUVBPaFFrY19BcTZrakhyWGk0cF9wRGNxT0J6OXpLdTQ5NU95WjVscE1kQ2I2VndwemlXdWZzV3VQb1BMODQ0Qm9oZm94WVl4WmQybXQzQWRuSE51MDFsWk1idW5UUQ?oc=5
 
 ## Paris en cours du desk
 
@@ -61,18 +61,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | -0,2 % | -13,2 % | -3,9 % | -1,05 |
-| XOP | Secteurs US | hors univers | +2,1 % | -6,7 % | +28,4 % | -0,26 |
-| SLV | Matières premières | détenu | -2,0 % | -5,4 % | -40,2 % | -0,94 |
-| CPER | Matières premières | univers | -0,8 % | -5,1 % | -7,4 % | -0,70 |
-| WEAT | Matières premières | hors univers | +0,4 % | -5,1 % | +0,7 % | -0,94 |
-| XHB | Secteurs US | hors univers | -0,1 % | -4,8 % | -6,0 % | -0,32 |
-| URNM | Matières premières | hors univers | -0,1 % | +3,4 % | -30,1 % | -0,47 |
-| GDXJ | Thématiques | hors univers | -0,7 % | +3,5 % | -18,1 % | -0,38 |
-| SOYB | Matières premières | hors univers | +1,0 % | +4,3 % | +22,0 % | +0,56 |
-| ITA | Secteurs US | univers | +2,4 % | +5,7 % | +2,8 % | +0,49 |
-| IBB | Secteurs US | hors univers | -0,5 % | +7,5 % | +31,0 % | +1,08 |
-| XLC | Secteurs US | hors univers | +2,6 % | +8,0 % | -2,3 % | +0,49 |
+| PDBC | Matières premières | hors univers | -17,3 % | -18,4 % | +8,7 % | -1,75 |
+| KRE | Secteurs US | hors univers | -1,0 % | -12,5 % | -4,9 % | -1,03 |
+| DBB | Matières premières | hors univers | -3,5 % | -6,4 % | -7,1 % | -1,13 |
+| XOP | Secteurs US | hors univers | -0,3 % | -6,1 % | +28,0 % | -0,18 |
+| WEAT | Matières premières | hors univers | +1,2 % | -5,2 % | +1,9 % | -0,88 |
+| DBC | Matières premières | univers | -2,7 % | -4,2 % | +27,0 % | -0,19 |
+| URNM | Matières premières | hors univers | +1,3 % | +8,1 % | -29,2 % | -0,37 |
+| GDXJ | Thématiques | hors univers | -0,3 % | +8,3 % | -18,3 % | -0,31 |
+| ITA | Secteurs US | univers | +1,2 % | +8,8 % | +4,0 % | +0,73 |
+| IBB | Secteurs US | hors univers | +0,4 % | +8,9 % | +31,5 % | +1,14 |
+| URA | Thématiques | hors univers | +3,2 % | +9,0 % | -26,8 % | -0,38 |
+| XLC | Secteurs US | hors univers | +1,5 % | +12,6 % | -0,8 % | +0,91 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -173,11 +173,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,17 | 21/12 | -0,1 % | +0,2 % | +2,2 % |
+| Dollar (DXY) | 106,12 | 21/12 | -0,2 % | +0,2 % | +2,1 % |
 | EUR/USD | 1,07 | 21/12 | -0,2 % | -0,7 % | -2,4 % |
-| USD/JPY | 161,49 | 21/12 | -0,0 % | +0,1 % | +1,1 % |
-| Brent | 87,78 | 21/12 | -2,5 % | +3,5 % | -4,6 % |
-| Or | 3661,00 | 21/12 | -0,5 % | -0,8 % | -0,7 % |
+| USD/JPY | 161,72 | 21/12 | +0,1 % | +0,2 % | +1,3 % |
+| Brent | 88,77 | 21/12 | -1,4 % | +4,7 % | -3,5 % |
+| Or | 3639,40 | 21/12 | -1,0 % | -1,4 % | -1,3 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

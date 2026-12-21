@@ -26,20 +26,60 @@
    "z": -2.6598322886617196
   },
   {
-   "id": "EA_YC_2Y",
-   "label": "AAA euro area govt spot rate 2Y",
-   "date": "2026-12-17",
-   "change": 0.10230440610000002,
-   "pct": false,
-   "z": 2.348791793671525
+   "id": "PDBC",
+   "label": "PDBC (Matières premières)",
+   "date": "2026-12-21",
+   "change": -0.17305,
+   "pct": true,
+   "z": -7.091444024674389
   },
   {
-   "id": "BIL",
-   "label": "BIL (Obligations d'État)",
-   "date": "2026-12-18",
-   "change": 0.00033,
+   "id": "UDN",
+   "label": "UDN (Devises)",
+   "date": "2026-12-21",
+   "change": -0.03548,
    "pct": true,
-   "z": 2.51855172880187
+   "z": -6.138719772200872
+  },
+  {
+   "id": "UUP",
+   "label": "UUP (Devises)",
+   "date": "2026-12-21",
+   "change": -0.02706,
+   "pct": true,
+   "z": -5.355494113756975
+  },
+  {
+   "id": "DBA",
+   "label": "DBA (Matières premières)",
+   "date": "2026-12-21",
+   "change": -0.0202,
+   "pct": true,
+   "z": -3.01660450518371
+  },
+  {
+   "id": "DBB",
+   "label": "DBB (Matières premières)",
+   "date": "2026-12-21",
+   "change": -0.03531,
+   "pct": true,
+   "z": -2.7248498991888783
+  },
+  {
+   "id": "BKLN",
+   "label": "BKLN (Crédit)",
+   "date": "2026-12-21",
+   "change": -0.00559,
+   "pct": true,
+   "z": -2.5977312345757135
+  },
+  {
+   "id": "VNM",
+   "label": "VNM (Actions émergentes)",
+   "date": "2026-12-21",
+   "change": -0.03235,
+   "pct": true,
+   "z": -2.5252769938908193
   }
  ],
  "analogs": [

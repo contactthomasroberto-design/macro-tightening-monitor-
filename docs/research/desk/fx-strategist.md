@@ -1,6 +1,6 @@
 # Changes (calcul GitHub)
 
-*`fx-strategist` — 21/12/2026 11:08 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`fx-strategist` — 21/12/2026 14:36 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US dollar index (long) (+0.4 pt/an) ; le moins attractif : Swiss franc (-0.6 pt/an).
 
@@ -12,8 +12,8 @@
 - DXY : 106 (+2 sur un mois, z +1.2 ; percentile 5 ans 85 %).
 - broad dollar : 125 (+3 sur un mois, z +1.8 ; percentile 5 ans 89 %).
 - EUR/USD : 1.07 (-0.03 sur un mois, z -1.3 ; percentile 5 ans 27 %).
-- USD/JPY : 161 (+2 sur un mois, z +0.4 ; percentile 5 ans 97 %).
-- USD/KRW : 1,334 (-1 sur un mois, z -0.1 ; percentile 5 ans 39 %).
+- USD/JPY : 162 (+2 sur un mois, z +0.4 ; percentile 5 ans 98 %).
+- USD/KRW : 1,334 (-0 sur un mois, z -0.0 ; percentile 5 ans 39 %).
 - US-euro 2Y differential : 1.84 (+0.13 sur un mois, z +0.8 ; percentile 5 ans 54 %).
 - US-Japan 2Y differential : 2.94 (+0.02 sur un mois, z +0.3 ; percentile 5 ans 36 %).
 - EUR futures: leveraged net : -79,224 (-23,001 sur un mois, z -0.9 ; percentile 5 ans 1 %).
