@@ -324,8 +324,8 @@ date,agent,status,task,summary,link
 2026-12-21,stress-testing-analyst,terminé,Stress tests prospectifs et crises rejouées (calcul GitHub),"Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-14,3 %) ; 0 hors limite.",docs/research/desk/stress-testing-analyst.md
 2026-12-21,execution-trading-analyst,terminé,Ordres et coûts (calcul GitHub),"60 ordres papier, rotation +0,6 % ; coût estimé 0.00 % de la VL (0 pb).",docs/research/desk/execution-trading-analyst.md
 2026-12-21,data-quality-engineer,terminé,Fraîcheur et anomalies des données (calcul GitHub),Dernière date de prix : 21/12/2026 ; instruments en retard de plus de 3 jours : aucun.,docs/research/desk/data-quality-engineer.md
-2026-12-21,news-desk-analyst,terminé,News notées : pression par actif (calcul GitHub),3709 titres notés (FinBERT) sur 3 jours.,docs/research/desk/news-desk-analyst.md
-2026-12-21,research-librarian,terminé,Veille des publications (calcul GitHub),"1980 publications relevées sur 3 jours, 44 institutions.",docs/research/desk/research-librarian.md
+2026-12-21,news-desk-analyst,terminé,News notées : pression par actif (calcul GitHub),3758 titres notés (FinBERT) sur 3 jours.,docs/research/desk/news-desk-analyst.md
+2026-12-21,research-librarian,terminé,Veille des publications (calcul GitHub),"1971 publications relevées sur 3 jours, 44 institutions.",docs/research/desk/research-librarian.md
 2026-12-21,us-equity-analyst,terminé,"Actions US : indices, styles, secteurs (calcul GitHub)",Préféré : US energy sector (+2.7 pt/an) ; le moins attractif : US aerospace and defence (+0.6 pt/an). 1 désaccord(s) avec les vues publiées.,docs/research/desk/us-equity-analyst.md
 2026-12-21,europe-analyst,terminé,"Europe : actions, euro, franc, obligations (calcul GitHub)",Préféré : European equities (+0.6 pt/an) ; le moins attractif : Swiss franc (-0.6 pt/an). 1 désaccord(s) avec les vues publiées.,docs/research/desk/europe-analyst.md
 2026-12-21,japan-asia-analyst,terminé,Japon et Asie développée (calcul GitHub),Préféré : Korean equities (+2.7 pt/an) ; le moins attractif : Japanese yen (-0.4 pt/an).,docs/research/desk/japan-asia-analyst.md

@@ -37,10 +37,10 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,90 · Reuters (via Google News) · Gold slips on hawkish Fed rate outlook ahead of US inflation data - Reuters (Fed, Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
 - +0,79 · Bloomberg (via Google News) · No. 1 Stock Market in 2026 Gets Surprise Lift From Euro Adoption - Bloomberg.com (Euro) — https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1k2R1JnQ3RsT19lNF8xd05wZTFuWHZ6UUZHTU55bjlRdnNHOGFFMERGQ3FPZGNwSmwxMWRmZ1Vzc3ZHQ3VGcHhJc19GSGU5V3d4S0U1Nkg0cDdYMkZOYWp2MFVreXVCb3FRYTJEMkMtbEtiMHI2ay1tblp4di1ueGNEdnRyXzVWZmtsVENKQmZjLUhyaGhRZlFjS3lMei1lVVVSbzZONk05QnZuUGNrSGpJLXo?oc=5
 - -0,85 · Reuters (via Google News) · Dollar retreats from highs as traders prepare to stand down for holidays - Reuters (Dollar) — https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5
+- -0,96 · Rates and bonds (Google News) · Gold Sits 35% Below Its January Record as Treasury Yields Top 5% - PrimeXBT (Rates, Gold and silver) — https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEJvYWdiZHJwSzQteEVNNlJTZkZjVHZmbnFodUZwMmRsWEl4SGhWNjRuU3VwVDNtWks5QmRxM2xfaTkzMnJKek5TakxHWWxZTDZzNVdISGhBckR5SGctVE5iT0JSc094QjVKQzlHa1g2U3dkajExbHNub3pXaW84aG13VVowNWVvLXFIUHFrUG1KakU?oc=5
 - -0,83 · Bloomberg (via Google News) · Copper Extends Rebound on Weaker Dollar and Supply Disruptions - Bloomberg.com (Dollar, Copper and metals) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWkxbERaUUcxWk9Gcnl6VHZyWXEyY3BiQlJQVEdfQ0J0R09PUklxT213ZmxfUkFiNi1mWk82aFdmd2l1aGNheVNKQks2c3hSS3BLek5CVzhUdDFQa3E1NVpuY0c3Vzlld01LRmJCN28xV0Q5dkc2UnRiQ295VHBzNUJqQlBCYlo0Z3o2VDNmRXF4OEFlbV91N0VtTDdPVC1WMkJ2eGp5VWJWUkNBVmRCamFBZw?oc=5
 - -0,94 · US stocks (Google News) · Treasuries Notably Lower Ahead Of Key Inflation Data - Nasdaq (Inflation, Rates, US stocks) — https://news.google.com/rss/articles/CBMiiAFBVV95cUxOellpc25hRXR3V1FEUEFwdDkxWTg1Vy12LV9hYm4tVGxBR0tEYWlaUGFwZDlCSnRGWk4wYklRQzhkLWg0NXlUNTV3TnVPR2lQRFFlUmJsMG94RUExUEhxNWhlNHZJNHY2NWdzamZ5SmQ5T1VrLTJHZGl6bnk1eXRNVnFQOW1TcHZl?oc=5
 - -0,95 · Gold and metals (Google News) · Gold prices drop to 3,618 dollars despite the weakness of the US dollar - المتداول العربي (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMixAFBVV95cUxNbFRXalRyNG9oYlhfQ0tlTGdhQ1pDOVgwUmEtbzdHMnJvSENteGdCZ2l2MlhfWlUtZmtKZHNqMGFjQU9sczR2YXZlRlYzQ2RiMG4xbnlXeHdudTA3c2FKSC16Qy1BZ3I4SzVwazRWaUdqSXh6ZjRHUXlDVVF6d2VwM1lBbGZLelZ5LVBvdGlXdVV5bmx6UHhsdTVLWWtWc0hmd2pJMzRwZlF2N0NnbUhsdHFGSi1rLXNBNWxFRHgyNWcyUmpF?oc=5
-- -0,62 · Reuters (via Google News) · Dollar nudges down as market awaits inflation data, minutes later this week - Reuters (Inflation, Dollar) — https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5
 
 ## Paris en cours du desk
 
@@ -189,11 +189,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,16 | 21/12 | -0,1 % | +0,2 % | +2,2 % |
+| Dollar (DXY) | 106,14 | 21/12 | -0,1 % | +0,2 % | +2,2 % |
 | EUR/USD | 1,07 | 21/12 | -0,2 % | -0,7 % | -2,4 % |
-| USD/JPY | 161,59 | 21/12 | +0,1 % | +0,1 % | +1,2 % |
-| Brent | 88,73 | 21/12 | -1,4 % | +4,7 % | -3,5 % |
-| Or | 3634,60 | 21/12 | -1,2 % | -1,5 % | -1,4 % |
+| USD/JPY | 161,67 | 21/12 | +0,1 % | +0,2 % | +1,2 % |
+| Brent | 88,71 | 21/12 | -1,5 % | +4,6 % | -3,6 % |
+| Or | 3640,00 | 21/12 | -1,0 % | -1,3 % | -1,2 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 

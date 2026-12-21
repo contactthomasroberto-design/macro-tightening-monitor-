@@ -1,6 +1,6 @@
 # Volatilité, couverture et protection en baisse (calcul GitHub)
 
-*`volatility-tail-strategist` — 21/12/2026 22:25 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`volatility-tail-strategist` — 21/12/2026 23:35 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Downturn protection (in-house crisis offset) (-0.3 pt/an) ; le moins attractif : Long volatility (mid-term VIX futures, VIXM) (-1.9 pt/an). 1 désaccord(s) avec les vues publiées.
 
@@ -16,7 +16,7 @@
 - **Marché au sens large**
 - VIX : 17.39 (-11.05 sur un mois, z -2.3 ; percentile 5 ans 47 %) ⚠.
 - VIX 3 mois : 20.29 (-4.00 sur un mois, z -1.2 ; percentile 5 ans 52 %).
-- Valeur relative candidate : long Downturn protection (in-house crisis offset) / short Long volatility (mid-term VIX futures, VIXM) — écart de vues +1.7 pt/an, corrélation 1 an +0.27, ratio à z +0.8 sur un an .
+- Valeur relative candidate : long Downturn protection (in-house crisis offset) / short Long volatility (mid-term VIX futures, VIXM) — écart de vues +1.7 pt/an, corrélation 1 an +0.28, ratio à z +0.8 sur un an .
 
 **À surveiller / à débattre**
 
