@@ -32,9 +32,9 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,97 | 18/12 | -2 pb | -2 pb | +3 pb |
 | Spread haut rendement (OAS) | 3,65 | 18/12 | -6 pb | -15 pb | +13 pb |
-| VIX | 17,86 | 21/12 | +0,47 pt | -6,75 pt | -18,03 pt |
+| VIX | 17,03 | 21/12 | -0,36 pt | -7,58 pt | -18,86 pt |
 | VIX 3 mois | 20,29 | 18/12 | -1,72 pt | -3,93 pt | -4,00 pt |
-| MOVE (volatilité des taux) | 86,89 | 21/12 | -0,15 pt | -5,47 pt | -9,15 pt |
+| MOVE (volatilité des taux) | 86,94 | 21/12 | -0,10 pt | -5,42 pt | -9,10 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,23 | 21/12 | -0,1 % | +0,3 % | +2,2 % |
-| EUR/USD | 1,07 | 21/12 | -0,3 % | -0,8 % | -2,5 % |
-| USD/JPY | 161,68 | 21/12 | +0,1 % | +0,2 % | +1,2 % |
-| Brent | 87,89 | 21/12 | -2,4 % | +3,7 % | -4,4 % |
-| Or | 3639,20 | 21/12 | -1,1 % | -1,4 % | -1,3 % |
+| Dollar (DXY) | 106,15 | 21/12 | -0,1 % | +0,2 % | +2,2 % |
+| EUR/USD | 1,07 | 21/12 | -0,3 % | -0,8 % | -2,4 % |
+| USD/JPY | 161,67 | 21/12 | +0,1 % | +0,2 % | +1,2 % |
+| Brent | 88,53 | 21/12 | -1,7 % | +4,4 % | -3,8 % |
+| Or | 3636,80 | 21/12 | -1,1 % | -1,4 % | -1,3 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -69,8 +69,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 18/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 17/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,86 | 21/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,89 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,03 | 21/12/2026 | 47 | -0,3 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,94 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

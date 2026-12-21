@@ -23,6 +23,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,83 · Reuters (via Google News) · Gold slips to near three-week low as rate-hike bets lift yields - Reuters (Rates, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
 - -0,84 · Reuters (via Google News) · More than 30 gold miners killed by collapse in eastern Sudan - Reuters (Gold and silver) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNMENjUGlQdWo3RVpqLUF4Z0JLRDJMS0FsMFZ3TFlXRndnREF3YkZvVHFsYjBEelI3WEM0SUdoSklZSXJ2eTFPb2ZXdWRSMWtZSGx1ampHcUo1b3BuS0RCMXZ5LTIzOVl1NmJqMXFXLTQyT0M2X0RZbDVZZjRhYnJCTzFtRVhBaWhyNjFyQ0Y5RDFpWl9PMG9CWDRZTjQwTkd0dG1lU295THFpX2MyZFVGT1dqSllTeldCemFWUjA5NA?oc=5
 - -0,90 · Bloomberg (via Google News) · Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low - Bloomberg.com (Oil and energy) — https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3NWZ2lmZEdUemNWNWNXZzFZOHVVUzJaTVpFWTlpZnJmZndBMGp2cmptbjZHTWgzd3J4eTZ1bHJ4TVZYLWhsa21KdzZiNnZmdmZNd2VkbjJjeV9Rd0VqcDFYdmFSbGllX1lwdzR4VXRwVU8zbzNTLTlEdmdZbi0ycE41WVg5cHZTQzVwb1pMNkEyNG5ZR200T2cyNmJmSkRBVXh1cTdWQ3QybmhxQ1RQOEx5NA?oc=5
 - -0,94 · Financial Times markets · Anglo American shuts Chilean copper mine as pollution crisis deepens (Copper and metals) — https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1
@@ -30,7 +31,6 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,90 · Reuters (via Google News) · Gold slips on hawkish Fed rate outlook ahead of US inflation data - Reuters (Fed, Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
 - -0,90 · Reuters (via Google News) · Rupee ends subdued trading session a tad lower as traders gauge oil, flows - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTBWcmVxTjVyTHNYRVhhdFppTm9GZ2lPc0N1UTJiTXF2TTc3UUxUMUEyRTN4S1k5THdDeUFleEM5OWlnUnJEQllIZy1aaHFoRWU4MjNmMzQwVy0xZkpSR2YybE9LX1JOZUNzM1ZsQVhaTzBlMjZ0N2kyQjBLaWRlZEdkWFltREJmVGhfN3RCTzBsdFRyVkN6OWhkREgyaUUtalNNaGM0NFUtMXphcVpv?oc=5
 - +0,77 · Reuters (via Google News) · Wall Street rises as megacaps extend rally, offset chip weakness - Reuters (Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5
-- -0,94 · Reuters (via Google News) · Indian shares fall tracking higher crude; state banks, pharma drag - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5
 
 ## Paris en cours du desk
 
@@ -139,9 +139,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,97 | 18/12 | -2 pb | -2 pb | +3 pb |
 | Spread haut rendement (OAS) | 3,65 | 18/12 | -6 pb | -15 pb | +13 pb |
-| VIX | 17,86 | 21/12 | +0,47 pt | -6,75 pt | -18,03 pt |
+| VIX | 17,03 | 21/12 | -0,36 pt | -7,58 pt | -18,86 pt |
 | VIX 3 mois | 20,29 | 18/12 | -1,72 pt | -3,93 pt | -4,00 pt |
-| MOVE (volatilité des taux) | 86,89 | 21/12 | -0,15 pt | -5,47 pt | -9,15 pt |
+| MOVE (volatilité des taux) | 86,94 | 21/12 | -0,10 pt | -5,42 pt | -9,10 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -166,8 +166,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 18/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 17/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,86 | 21/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,89 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,03 | 21/12/2026 | 47 | -0,3 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,94 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

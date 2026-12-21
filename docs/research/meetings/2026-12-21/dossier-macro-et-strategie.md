@@ -13,8 +13,8 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 |---|---|---|---|---|---|
 | SPY | 20,8 % | 38,4 % | -17,6 pts | value 59 %, committee 15 % | — |
 | AGG | 28,4 % | 40,0 % | -11,6 pts | macro 84 %, value 11 % | tendance |
-| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 61 %, carry 28 % | valeur |
-| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 69 %, value 30 % | — |
+| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 62 %, carry 28 % | valeur |
+| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 30 % | — |
 | XLE | 5,4 % | 0,0 % | +5,4 pts | macro 43 %, trend 43 % | valeur |
 | SHY | 5,4 % | 0,0 % | +5,4 pts | trend 81 % | — |
 | BNO | 4,2 % | 0,0 % | +4,2 pts | trend 57 %, macro 28 % | — |
@@ -50,13 +50,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,89 · Reuters (via Google News) · Shares climb in Asia, traders wary on Nvidia, inflation - Reuters (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
+- -0,83 · Reuters (via Google News) · Gold slips to near three-week low as rate-hike bets lift yields - Reuters (Rates, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
 - -0,90 · Reuters (via Google News) · Gold slips on hawkish Fed rate outlook ahead of US inflation data - Reuters (Fed, Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
 - -0,62 · Reuters (via Google News) · Dollar nudges down as market awaits inflation data, minutes later this week - Reuters (Inflation, Dollar) — https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5
+- -0,92 · Oil and commodities (Google News) · US Dollar Weakens Against Canada's Loonie as Bond Yields, Oil Prices Edge Higher - marketscreener.com (Inflation, Oil and energy, Rates, Dollar) — https://news.google.com/rss/articles/CBMizAFBVV95cUxQSzFUOHFuTUhKZFY5T05KZW8zcnVUSmJKZnFsM2F4d1o3elpQVGVzYnIwWkVhT3NpMVcwMEJjNy1CRklWWlF0VGpNRGo5bUdtY1JvdTVRbmJsOHRZODJ3aXpWUTdEU2JuaXFjT2pTNmg4UGpfUkpjV1pOMS1ndHp4elU1NEZqWVdISXBQM2NxRHVTREFLeTVacWV0QTJxUVpxdzF3dG5rMlNLWWtsWVEyN1RxeUlRajFEQnQ3dUdPUW0zM0lrcE5OQ0ZVbjg?oc=5
 - -0,52 · Reuters (via Google News) · Gold falls as yields climb on rate-hike bets; US inflation data awaited - Reuters (Inflation, Rates, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
+- -0,92 · US stocks (Google News) · Unilever PLC Announces Cancellation of Treasury Shares - Nasdaq (Rates, US stocks) — https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYnI3TU9UN1pXcnI5c2NJWnNtNkxtS3pHRUU2cFY1UzFDc2JtWV9aVkRGSUVGdU1RYVNBX2ZqOXhQYUp4WkNaR1J6VGFVWjgyUkY4aDZRZ1E4QzBvajI2b3pIWGVqYVhPa2UzQ1VyY0Jhal9aMHJSRWRrcnVJVDM0S1NxV3ZIbzlTLWhR?oc=5
 - -0,82 · US stocks (Google News) · Shares rise in Asia, inflation and Nvidia remain a risk - 朝日新聞 (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSY1ZCdDJFU0lrVzBiZFFBLXJnTkFkUjJ2N3ZzUzdpM2dWa3RHVjduQUNvMEl6M2R5eHo2ZEpwb2pKRVhmVW8wM0pQd1BlYm9ZTmc0Mnh3?oc=5
-- -0,94 · Oil and commodities (Google News) · Down over $1 since early November, Natrona County gas prices continue to tumble - Oil City News (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTy0xTGliSDRPWmlLaFFtbFcxbmJGY0xjcDhNTDNvdHNaTWUzdFVBX0VhOE00eEVWSU9wcl82dEJ1c01ZdVFRUEdEZllhekJyajlXZU1fQ1BTZ2VCTGt0MUt0OVJKOGVJOHc4NmVhNkM1aW9ENFBBcGlQWWQtek5XWi1HUzZTZFJqQU5ldEpLUG44bTAwR05maVNQY3Vpd3BJRmNsQW13MGRDVDZnUkdHbG9fNXhBWTJnOThxSTdZNWdrSFV2NFlzVU5tQVkxT3k2SlBF?oc=5
-- -0,94 · Oil and commodities (Google News) · Stock markets decline amid elevated crude oil prices; SBI among top losers - Rediff.com (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeTRZVklMRXF1dlVIRWsyS2dzYWNVenNFSmtjWFBHWjRMTTR6VVQ2MU1veFg4YjFRdmRlRFduMTk5dUhPQmFjenBJcmZhVTd5eDNwM1EtSEhkcHZYSVJzZTJKbTJjZENZamhFVGl5WGh1YnIwa1Rxak0zNDNUaTNyMllZSjNnUWhyWlpwZ3p4NWpiMkk1S1FXeGVaN3RPSS1HcGtFcFVTd3hCNXZGTmhCbHdLSzJvRUF5U20xX2pDblB4OG9odDNZSHU0M3pCc0RrUmhGOHZBOHdVdlBFR3Nqdms2ZTMxY043czJpcmVn0gHwAUFVX3lxTE1naG45bkhhTXRNb2EwdFRnVmNLcko0SDRrUzc4Qmd2Tm1pWDFZYy1QZXJPcDZtM0Y0QUZpczBPMlNXeTl2T3V0czhSNUp0M0pldnVIMnRMMm9lVVVtWWJqX3RwMjdZVHJObVhhZ1h4OTNFX01TMm1pSVFmXzR6b1dGRTNmaUVVVTRsMWdkdDhxZnJ1cUczNFdEX3dpQ2x3QmhIaExwd3ZlRjVxSUIzN0ZIYkc0bm92SEVtdzU1UUkxMEtLYlRxc3RpV1lLbWl3NnVYRDU4cFRKMm5BeXQ2REIwZGkxeU1ielJXSExkMXMzdw?oc=5
-- -0,88 · Oil and commodities (Google News) · Russia's LNG Output Remains Flat at 32.9 Million Tons as EU Ban Looms - Crude Oil Prices Today | OilPrice.com (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUJuSTRhN1AzZE1QZ0VXbE1ocnRPbW9nR2c1LXdmRUhqeTJjZXFDTTJxX0NoSG9SUnB4aTBKOHZEdV81bFZjeG5WZm4tVm9QajVEZkNBLUZUMENGZXRwLWxsaExKU2p6MG9mOWMwNDZaMFlHbWV4XzZLc3dqdnFQZy1oeFRfOFZvcFhDZXFDeU8tdXJmSzB5X1c5RWo0dnpyOUlJZGRNekpFTS1zZ29BNTlCakx5NTR2QzZLOGowOG_SAcYBQVVfeXFMTTVkcWhHVGF4c3lkZ1NDQ0xOT2hIYk5mdVJfdzJfa01ucmlRWjVlSVFwODZPbkZuT2tnSTlSbjFwSloxOVc3YWFvQ3RpMmUxTnlUSUhOSVpfaU1VczVscl80S2Ftcng4QTV2cUZfbUJQTzZ4dHpzLTNBdkFHTkhxdU04YU8wV3lVd0FFNTFnWVkxVElzVXRiQnFyRkJ2ejhUWnBXYURiZmVnczJnOXR0bEZ5UFBuUnQweXgzWk53alJsZ0pjVmZR?oc=5
 
 ## Paris en cours du desk
 
@@ -178,8 +178,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 18/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 17/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,86 | 21/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,89 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,03 | 21/12/2026 | 47 | -0,3 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,94 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

@@ -13,8 +13,8 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 |---|---|---|---|---|---|
 | SPY | 20,8 % | 38,4 % | -17,6 pts | value 59 %, committee 15 % | — |
 | AGG | 28,4 % | 40,0 % | -11,6 pts | macro 84 %, value 11 % | tendance |
-| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 61 %, carry 28 % | valeur |
-| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 69 %, value 30 % | — |
+| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 62 %, carry 28 % | valeur |
+| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 30 % | — |
 | XLE | 5,4 % | 0,0 % | +5,4 pts | macro 43 %, trend 43 % | valeur |
 | SHY | 5,4 % | 0,0 % | +5,4 pts | trend 81 % | — |
 | BNO | 4,2 % | 0,0 % | +4,2 pts | trend 57 %, macro 28 % | — |
@@ -50,13 +50,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,89 · Reuters (via Google News) · Shares climb in Asia, traders wary on Nvidia, inflation - Reuters (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
+- +0,88 · Financial Times markets · Argentina taps China facility to ease debt repayment concerns (China) — https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b?syn-25a6b1a6=1
+- -0,83 · Reuters (via Google News) · Gold slips to near three-week low as rate-hike bets lift yields - Reuters (Rates, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
 - -0,93 · Bloomberg (via Google News) · Lutnick Faces Fresh Republican Criticism Over Nvidia Chips - Bloomberg.com (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzBoOEhwU1U1anVYS2lGeEVYQU9fSzRzN2VyemlNUFhfbXZxa0M5STBzOFdISVBzTFV4RjliOTdDVlFPdWFnWHBRanRzM3MwT0pFWU1uZmVTM3NkRHNhZmJBdy0wSUJjeVJjQnBWdTRUa3pEMnI5cFB4ZDlVUnR1QnpOaWtRSlVGVVJUNF82RXBUVjZCRThqSjBVSmdNSkdtYW8yQm5NZFhHOHFRYmc?oc=5
+- +0,56 · CNBC · AI chip export control bills up for House vote in Nvidia scandal's wake (NVIDIA, Semiconductors) — https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
 - +0,88 · Reuters (via Google News) · AbbVie signs up to $2.2 billion deal with China's Raynovent for obesity drug - Reuters (China) — https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEpSNnhucGgzZHlSTGZkM1RfdjVzWWMycXZ3TjFGSkhTdHBwRm1id1VzVTVvVjlkLWNTM0N0UVZPRV9fTno1TGc0aTV3WGRSQUtmRkZiUFJuWlhVV2xmcTgzck0zNC0yLV9LQ1dmc3JKRHRXT1BOdHJuZHJZSmRqc05OWUVHbXB2UmdQM21MT3NPakh3cG55UWxRZnN2ZFJxTUVqbzZvMUVGSFJGVG9XZkRuWWFYLWdxaEVNelFYYw?oc=5
+- -0,94 · Memory chips (Google News) · Micron Stock Fell 34% As Sales Doubled. Peak In? - Trefis (Micron) — https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmtHWk9XR0lWNW5YQ0JScEdzakFkNXhuclp4MGtBVGJ3ZzN4MkU2M1RfTjlQS21CZWhqeHczZFc4QW52NVNpNlhjQy0tUkpaM2xHdGRuV0hleEJMdkVQa2Z3eHVGODBfaXFPZXVVU0N3NGozZGdsWU9iSjJfU2hsQVFXaUc5RFpMTTZtNlhRZ3FGMEJpa0Mzd2dzN1RhUm9BdndnM2Jtbw?oc=5
 - -0,84 · Reuters (via Google News) · More than 30 gold miners killed by collapse in eastern Sudan - Reuters (Gold and silver) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNMENjUGlQdWo3RVpqLUF4Z0JLRDJMS0FsMFZ3TFlXRndnREF3YkZvVHFsYjBEelI3WEM0SUdoSklZSXJ2eTFPb2ZXdWRSMWtZSGx1ampHcUo1b3BuS0RCMXZ5LTIzOVl1NmJqMXFXLTQyT0M2X0RZbDVZZjRhYnJCTzFtRVhBaWhyNjFyQ0Y5RDFpWl9PMG9CWDRZTjQwTkd0dG1lU295THFpX2MyZFVGT1dqSllTeldCemFWUjA5NA?oc=5
-- -0,91 · CNBC · Nvidia customer Megaspeed could face further action in Singapore (NVIDIA) — https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html
-- -0,95 · Memory chips (Google News) · SanDisk Stock Slides 4% as Wells Fargo Slashes Target and Micron's Weak NAND Outlook Weighs on Memory Makers - International Business Times Australia (Micron, Memory chips) — https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlM2T3l6OU9mekY4UlllUnRfT3NaT0hJWDRoZjJZOUZqQzlUeE9ueWdQMmx2SF9JUF9DSjBNeGdadTZuQ19zX0pjUk1Na010QjlXcFhyRHFxUDR0ZlNYbFRMTi1SSG5zM0NySUZGMlkxNVZmWHpJVFpsTnU4SDFoMkt2MmlCUlZndmdabjlqVQ?oc=5
-- -0,95 · Memory chips (Google News) · Micron shares slide 1.9% as Argus cuts price target to $1,200 - PrimeXBT (Micron) — https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2pHSFNDWnVBdW1tYmZDb1preDEwR2t3alN2VFEwQ3NqbDBCMUI3aExxeWFRaGltdmxqQTZGOGNMZUVvUHhfVF9jcV9UR2s2dXFKYkdzLU9KbGRQemVXdWlEUWxocXE4bWc2VzhiM3NiUWJJTWVCYVJLVERDNEJPTlE5NTdMU0F0blpKT1NR?oc=5
-- -0,90 · Bloomberg (via Google News) · Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low - Bloomberg.com (Oil and energy) — https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3NWZ2lmZEdUemNWNWNXZzFZOHVVUzJaTVpFWTlpZnJmZndBMGp2cmptbjZHTWgzd3J4eTZ1bHJ4TVZYLWhsa21KdzZiNnZmdmZNd2VkbjJjeV9Rd0VqcDFYdmFSbGllX1lwdzR4VXRwVU8zbzNTLTlEdmdZbi0ycE41WVg5cHZTQzVwb1pMNkEyNG5ZR200T2cyNmJmSkRBVXh1cTdWQ3QybmhxQ1RQOEx5NA?oc=5
 
 ## Paris en cours du desk
 
@@ -187,9 +187,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,97 | 18/12 | -2 pb | -2 pb | +3 pb |
 | Spread haut rendement (OAS) | 3,65 | 18/12 | -6 pb | -15 pb | +13 pb |
-| VIX | 17,86 | 21/12 | +0,47 pt | -6,75 pt | -18,03 pt |
+| VIX | 17,03 | 21/12 | -0,36 pt | -7,58 pt | -18,86 pt |
 | VIX 3 mois | 20,29 | 18/12 | -1,72 pt | -3,93 pt | -4,00 pt |
-| MOVE (volatilité des taux) | 86,89 | 21/12 | -0,15 pt | -5,47 pt | -9,15 pt |
+| MOVE (volatilité des taux) | 86,94 | 21/12 | -0,10 pt | -5,42 pt | -9,10 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -214,8 +214,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 18/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 17/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,86 | 21/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,89 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,03 | 21/12/2026 | 47 | -0,3 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,94 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

@@ -11,7 +11,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 69 %, value 30 % | — |
+| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 30 % | — |
 | XLE | 5,4 % | 0,0 % | +5,4 pts | macro 43 %, trend 43 % | valeur |
 | BNO | 4,2 % | 0,0 % | +4,2 pts | trend 57 %, macro 28 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 68 %, value 32 % | — |
@@ -38,13 +38,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,89 · Reuters (via Google News) · Shares climb in Asia, traders wary on Nvidia, inflation - Reuters (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
+- -0,83 · Reuters (via Google News) · Gold slips to near three-week low as rate-hike bets lift yields - Reuters (Rates, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
 - -0,93 · Bloomberg (via Google News) · Lutnick Faces Fresh Republican Criticism Over Nvidia Chips - Bloomberg.com (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzBoOEhwU1U1anVYS2lGeEVYQU9fSzRzN2VyemlNUFhfbXZxa0M5STBzOFdISVBzTFV4RjliOTdDVlFPdWFnWHBRanRzM3MwT0pFWU1uZmVTM3NkRHNhZmJBdy0wSUJjeVJjQnBWdTRUa3pEMnI5cFB4ZDlVUnR1QnpOaWtRSlVGVVJUNF82RXBUVjZCRThqSjBVSmdNSkdtYW8yQm5NZFhHOHFRYmc?oc=5
+- +0,56 · CNBC · AI chip export control bills up for House vote in Nvidia scandal's wake (NVIDIA, Semiconductors) — https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
+- -0,94 · Memory chips (Google News) · Micron Stock Fell 34% As Sales Doubled. Peak In? - Trefis (Micron) — https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmtHWk9XR0lWNW5YQ0JScEdzakFkNXhuclp4MGtBVGJ3ZzN4MkU2M1RfTjlQS21CZWhqeHczZFc4QW52NVNpNlhjQy0tUkpaM2xHdGRuV0hleEJMdkVQa2Z3eHVGODBfaXFPZXVVU0N3NGozZGdsWU9iSjJfU2hsQVFXaUc5RFpMTTZtNlhRZ3FGMEJpa0Mzd2dzN1RhUm9BdndnM2Jtbw?oc=5
 - -0,84 · Reuters (via Google News) · More than 30 gold miners killed by collapse in eastern Sudan - Reuters (Gold and silver) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNMENjUGlQdWo3RVpqLUF4Z0JLRDJMS0FsMFZ3TFlXRndnREF3YkZvVHFsYjBEelI3WEM0SUdoSklZSXJ2eTFPb2ZXdWRSMWtZSGx1ampHcUo1b3BuS0RCMXZ5LTIzOVl1NmJqMXFXLTQyT0M2X0RZbDVZZjRhYnJCTzFtRVhBaWhyNjFyQ0Y5RDFpWl9PMG9CWDRZTjQwTkd0dG1lU295THFpX2MyZFVGT1dqSllTeldCemFWUjA5NA?oc=5
 - -0,91 · CNBC · Nvidia customer Megaspeed could face further action in Singapore (NVIDIA) — https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html
 - -0,95 · Memory chips (Google News) · SanDisk Stock Slides 4% as Wells Fargo Slashes Target and Micron's Weak NAND Outlook Weighs on Memory Makers - International Business Times Australia (Micron, Memory chips) — https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlM2T3l6OU9mekY4UlllUnRfT3NaT0hJWDRoZjJZOUZqQzlUeE9ueWdQMmx2SF9JUF9DSjBNeGdadTZuQ19zX0pjUk1Na010QjlXcFhyRHFxUDR0ZlNYbFRMTi1SSG5zM0NySUZGMlkxNVZmWHpJVFpsTnU4SDFoMkt2MmlCUlZndmdabjlqVQ?oc=5
-- -0,95 · Memory chips (Google News) · Micron shares slide 1.9% as Argus cuts price target to $1,200 - PrimeXBT (Micron) — https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2pHSFNDWnVBdW1tYmZDb1preDEwR2t3alN2VFEwQ3NqbDBCMUI3aExxeWFRaGltdmxqQTZGOGNMZUVvUHhfVF9jcV9UR2s2dXFKYkdzLU9KbGRQemVXdWlEUWxocXE4bWc2VzhiM3NiUWJJTWVCYVJLVERDNEJPTlE5NTdMU0F0blpKT1NR?oc=5
-- -0,90 · Bloomberg (via Google News) · Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low - Bloomberg.com (Oil and energy) — https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3NWZ2lmZEdUemNWNWNXZzFZOHVVUzJaTVpFWTlpZnJmZndBMGp2cmptbjZHTWgzd3J4eTZ1bHJ4TVZYLWhsa21KdzZiNnZmdmZNd2VkbjJjeV9Rd0VqcDFYdmFSbGllX1lwdzR4VXRwVU8zbzNTLTlEdmdZbi0ycE41WVg5cHZTQzVwb1pMNkEyNG5ZR200T2cyNmJmSkRBVXh1cTdWQ3QybmhxQ1RQOEx5NA?oc=5
-- -0,94 · Financial Times markets · Anglo American shuts Chilean copper mine as pollution crisis deepens (Copper and metals) — https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1
 
 ## Paris en cours du desk
 
@@ -173,11 +173,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,23 | 21/12 | -0,1 % | +0,3 % | +2,2 % |
-| EUR/USD | 1,07 | 21/12 | -0,3 % | -0,8 % | -2,5 % |
-| USD/JPY | 161,68 | 21/12 | +0,1 % | +0,2 % | +1,2 % |
-| Brent | 87,89 | 21/12 | -2,4 % | +3,7 % | -4,4 % |
-| Or | 3639,20 | 21/12 | -1,1 % | -1,4 % | -1,3 % |
+| Dollar (DXY) | 106,15 | 21/12 | -0,1 % | +0,2 % | +2,2 % |
+| EUR/USD | 1,07 | 21/12 | -0,3 % | -0,8 % | -2,4 % |
+| USD/JPY | 161,67 | 21/12 | +0,1 % | +0,2 % | +1,2 % |
+| Brent | 88,53 | 21/12 | -1,7 % | +4,4 % | -3,8 % |
+| Or | 3636,80 | 21/12 | -1,1 % | -1,4 % | -1,3 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

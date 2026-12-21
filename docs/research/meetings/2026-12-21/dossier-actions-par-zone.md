@@ -12,7 +12,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | SPY | 20,8 % | 38,4 % | -17,6 pts | value 59 %, committee 15 % | — |
-| VGK | 6,7 % | 9,0 % | -2,3 pts | value 84 %, regime 11 % | tendance, macro |
+| VGK | 6,7 % | 9,0 % | -2,3 pts | value 84 %, regime 10 % | tendance, macro |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
 | EWY | 0,1 % | 0,8 % | -0,7 pts | micro 100 % | tendance, macro, régime, valeur |
 
@@ -37,6 +37,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- +0,88 · Financial Times markets · Argentina taps China facility to ease debt repayment concerns (China) — https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b?syn-25a6b1a6=1
 - +0,88 · Reuters (via Google News) · AbbVie signs up to $2.2 billion deal with China's Raynovent for obesity drug - Reuters (China) — https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEpSNnhucGgzZHlSTGZkM1RfdjVzWWMycXZ3TjFGSkhTdHBwRm1id1VzVTVvVjlkLWNTM0N0UVZPRV9fTno1TGc0aTV3WGRSQUtmRkZiUFJuWlhVV2xmcTgzck0zNC0yLV9LQ1dmc3JKRHRXT1BOdHJuZHJZSmRqc05OWUVHbXB2UmdQM21MT3NPakh3cG55UWxRZnN2ZFJxTUVqbzZvMUVGSFJGVG9XZkRuWWFYLWdxaEVNelFYYw?oc=5
 - -0,94 · Memory chips (Google News) · SK Hynix ADR falls nearly on China demand concerns - StreetInsider (SK Hynix, China) — https://news.google.com/rss/articles/CBMipwFBVV95cUxOVzZKWWJMU3Y5OFd0R1FEXzNrN0tIc0ZObHJYemtRLVlvRk54SHVIY3E5cFlQLXJIR2tNZnEzWGFveXRUVWc2cjIzM0l0dEdQcjd3c2o2dnA0OVBPRUNjUVpvVGJLbDFsUUZaWHlONTdhc0xuaUd6QjlVS2JFX1lPMXRGYlJ2YkhPeWVucWVxbU0yT2V1VnVFUVJWM1dfMWFodTNlVEwxcw?oc=5
 - -0,95 · Memory chips (Google News) · Micron Says Zero China Strategic Deals as 2027 Sales Share Slips Below 10% - BigGo Finance (Micron, China) — https://news.google.com/rss/articles/CBMidkFVX3lxTE1xWmNvV3pweWZNcHRuNXJvVXZET0dlN2NhSGdjRlJ2NWFMSDZQOUtXWUVFNGF1VlI3LWduOGg0Z2JwNWJLb0VOamJfRlVyOGVld2hpcEpCTFY1UDNDcXc4Tm5lRDN0WW9RT0NNajVKVmFoTkZadGc?oc=5
@@ -44,7 +45,6 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - +0,77 · Reuters (via Google News) · Wall Street rises as megacaps extend rally, offset chip weakness - Reuters (Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5
 - -0,96 · Memory chips (Google News) · Micron's US$9 billion Japan expansion strains local infrastructure - digitimes (Micron, Japan) — https://news.google.com/rss/articles/CBMiowFBVV95cUxOb3VpUHFfbkVnN01XNnllYkc1ZElCRDJERWlhcHlyazJHeWhjQWE1SVpnYWFiVHlvdnVyRHZhMVZLWlFGTXFJbFU1NVVZcXlyUENrSlJlaTVmMThBaWw4RjlxYjkzcjhiNV9IdHBGb1Bubjl5YTBoZGhSWU54bk1ySVoyOHRFMTRxanBIU0ZJYUFsU2VpcWFyUUhmUDlkR3dpMzNF?oc=5
 - -0,93 · Bloomberg (via Google News) · Japan Chip-Gear Stocks Fall on Worries Over US Export Curbs - Bloomberg.com (Semiconductors, Japan) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPWk1VZ3dlejJ2NlVIOFkybm5RU0g3QXpNTnRiQ05qMkdGWHFvd1pJMUt1bWhmanpTZkFsT014Tmhjc2FXa0xwSU9VMmlJY3BmTDNGNUp5VC1yZWVCcHZkTVkzS1l4ZHFMWndpY0pfbENOQ3M4WEc0MlRyY1h3cS1kUjk2NGN1ZFhvMXR1SGQ1MGZfOHlweFcxdnFPbVpYVlVJc3E0Zlp2QWU3ZldEQW42M3hRNA?oc=5
-- -0,81 · BBC Business · China threatens measures against US laws to restrict AI chip exports (Semiconductors, China) — https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss
 
 ## Paris en cours du desk
 

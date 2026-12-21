@@ -12,7 +12,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | AGG | 28,4 % | 40,0 % | -11,6 pts | macro 84 %, value 11 % | tendance |
-| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 61 %, carry 28 % | valeur |
+| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 62 %, carry 28 % | valeur |
 | SHY | 5,4 % | 0,0 % | +5,4 pts | trend 81 % | — |
 
 ## Maisons publiées (6 derniers mois)
@@ -33,14 +33,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,83 · Reuters (via Google News) · Gold slips to near three-week low as rate-hike bets lift yields - Reuters (Rates, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
 - -0,90 · Reuters (via Google News) · Gold slips on hawkish Fed rate outlook ahead of US inflation data - Reuters (Fed, Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
 - +0,79 · Bloomberg (via Google News) · No. 1 Stock Market in 2026 Gets Surprise Lift From Euro Adoption - Bloomberg.com (Euro) — https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1k2R1JnQ3RsT19lNF8xd05wZTFuWHZ6UUZHTU55bjlRdnNHOGFFMERGQ3FPZGNwSmwxMWRmZ1Vzc3ZHQ3VGcHhJc19GSGU5V3d4S0U1Nkg0cDdYMkZOYWp2MFVreXVCb3FRYTJEMkMtbEtiMHI2ay1tblp4di1ueGNEdnRyXzVWZmtsVENKQmZjLUhyaGhRZlFjS3lMei1lVVVSbzZONk05QnZuUGNrSGpJLXo?oc=5
 - -0,85 · Reuters (via Google News) · Dollar retreats from highs as traders prepare to stand down for holidays - Reuters (Dollar) — https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5
 - -0,83 · Bloomberg (via Google News) · Copper Extends Rebound on Weaker Dollar and Supply Disruptions - Bloomberg.com (Dollar, Copper and metals) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWkxbERaUUcxWk9Gcnl6VHZyWXEyY3BiQlJQVEdfQ0J0R09PUklxT213ZmxfUkFiNi1mWk82aFdmd2l1aGNheVNKQks2c3hSS3BLek5CVzhUdDFQa3E1NVpuY0c3Vzlld01LRmJCN28xV0Q5dkc2UnRiQ295VHBzNUJqQlBCYlo0Z3o2VDNmRXF4OEFlbV91N0VtTDdPVC1WMkJ2eGp5VWJWUkNBVmRCamFBZw?oc=5
 - -0,62 · Reuters (via Google News) · Dollar nudges down as market awaits inflation data, minutes later this week - Reuters (Inflation, Dollar) — https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5
+- -0,92 · Oil and commodities (Google News) · US Dollar Weakens Against Canada's Loonie as Bond Yields, Oil Prices Edge Higher - marketscreener.com (Inflation, Oil and energy, Rates, Dollar) — https://news.google.com/rss/articles/CBMizAFBVV95cUxQSzFUOHFuTUhKZFY5T05KZW8zcnVUSmJKZnFsM2F4d1o3elpQVGVzYnIwWkVhT3NpMVcwMEJjNy1CRklWWlF0VGpNRGo5bUdtY1JvdTVRbmJsOHRZODJ3aXpWUTdEU2JuaXFjT2pTNmg4UGpfUkpjV1pOMS1ndHp4elU1NEZqWVdISXBQM2NxRHVTREFLeTVacWV0QTJxUVpxdzF3dG5rMlNLWWtsWVEyN1RxeUlRajFEQnQ3dUdPUW0zM0lrcE5OQ0ZVbjg?oc=5
 - -0,52 · Reuters (via Google News) · Gold falls as yields climb on rate-hike bets; US inflation data awaited - Reuters (Inflation, Rates, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
-- -0,93 · Credit (Google News) · Junk Bonds Add to AI Debt, Swiss Logs 101 Cyberattacks, and Burnham Moves to Scrap the House of Lords - Peak Prosperity (Credit) — https://news.google.com/rss/articles/CBMixgFBVV95cUxONlBlYTZNaENOTjJEQVNQRXRMNGdEU2JxUllFMVdVbWJiekh3b3plUjQzTUJfWWctWFA1ZEppbmdwUWtaWE40Tl9NbGFGZFVoWVJOR054cTRYVFJ3VmM3R3BnbVBXSDJsNlZXa2I0aDZUZk1XcXJJOWxHcHdGYlRNdkd2cWE0SkRSMGsyS1l4TENRNVdHOEQ4eExOYTlCVExFeXJOLU45LWUyMzZ5dnh6UHozZG5zU1JmVFVsclFQR3RrcU1DWmc?oc=5
-- +0,91 · Europe markets (Google News) · Euro zone consumer confidence rises to -16.1 in December - TradingView (Euro, Europe) — https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVDVFMnlwWGxTUWg2ZVEyN1VTR2hiblEwaE9HRURNWWJMMEFDaWItNS1tcGlvX0dHSnVnZ3pSSV9ZY0wyZGxyNGhOTmZPYUhFZnMtWndlYWxJb1FMSEI5aVlWUndxRS1HX1ZuZFZVcGZBMmRWOUxmblNDTnQ3V1VFdTVVSU5SOEdDSEF2R2IxcXBPdFd6QVU4Rkw1czZNTUNaMnd1N3V1UnlnVTk3NWMybkp5NS1lYVRSOXN4TUktVzBKTDQ?oc=5
 
 ## Paris en cours du desk
 
@@ -179,9 +179,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,97 | 18/12 | -2 pb | -2 pb | +3 pb |
 | Spread haut rendement (OAS) | 3,65 | 18/12 | -6 pb | -15 pb | +13 pb |
-| VIX | 17,86 | 21/12 | +0,47 pt | -6,75 pt | -18,03 pt |
+| VIX | 17,03 | 21/12 | -0,36 pt | -7,58 pt | -18,86 pt |
 | VIX 3 mois | 20,29 | 18/12 | -1,72 pt | -3,93 pt | -4,00 pt |
-| MOVE (volatilité des taux) | 86,89 | 21/12 | -0,15 pt | -5,47 pt | -9,15 pt |
+| MOVE (volatilité des taux) | 86,94 | 21/12 | -0,10 pt | -5,42 pt | -9,10 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -189,11 +189,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,23 | 21/12 | -0,1 % | +0,3 % | +2,2 % |
-| EUR/USD | 1,07 | 21/12 | -0,3 % | -0,8 % | -2,5 % |
-| USD/JPY | 161,68 | 21/12 | +0,1 % | +0,2 % | +1,2 % |
-| Brent | 87,89 | 21/12 | -2,4 % | +3,7 % | -4,4 % |
-| Or | 3639,20 | 21/12 | -1,1 % | -1,4 % | -1,3 % |
+| Dollar (DXY) | 106,15 | 21/12 | -0,1 % | +0,2 % | +2,2 % |
+| EUR/USD | 1,07 | 21/12 | -0,3 % | -0,8 % | -2,4 % |
+| USD/JPY | 161,67 | 21/12 | +0,1 % | +0,2 % | +1,2 % |
+| Brent | 88,53 | 21/12 | -1,7 % | +4,4 % | -3,8 % |
+| Or | 3636,80 | 21/12 | -1,1 % | -1,4 % | -1,3 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -216,8 +216,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 18/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 17/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,86 | 21/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,89 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,03 | 21/12/2026 | 47 | -0,3 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,94 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
