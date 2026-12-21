@@ -12,12 +12,12 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 30 % | — |
-| XLE | 5,4 % | 0,0 % | +5,4 pts | macro 43 %, trend 43 % | valeur |
+| XLE | 5,4 % | 0,0 % | +5,4 pts | macro 43 %, trend 42 % | valeur |
 | BNO | 4,2 % | 0,0 % | +4,2 pts | trend 57 %, macro 28 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 68 %, value 32 % | — |
 | MU | 2,1 % | 0,0 % | +2,1 pts | trend 44 %, micro 31 % | — |
 | NVDA | -1,8 % | 0,0 % | -1,8 pts | trend 71 %, micro 24 % | — |
-| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 47 %, macro 22 % | — |
+| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 48 %, macro 21 % | — |
 | HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 75 %, macro 13 % | — |
 
 ## Maisons publiées (6 derniers mois)
@@ -38,13 +38,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,89 · Reuters (via Google News) · Shares climb in Asia, traders wary on Nvidia, inflation - Reuters (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
+- +0,93 · Memory chips (Google News) · 'I Think There's Another Leg Higher Here,' Says CNBC Halftime Report's Jim Lebenthal as He Buys More Micron. The Stock Is Up 178% This Year - 24/7 Wall St. (Micron) — https://news.google.com/rss/articles/CBMihwJBVV95cUxNaWpnWnltMnB5VklrTTJNRWhsVFI2MHhpUzlCZ3U3QWRySS1MazRzME1XbDdUSThuV3F5VzIxeFY2ajdDOU1PdVFTVDhtcHZuYk5PSUExVlNUREVHUTU5VnFhckswMUFSWkJzX3BaMHFQSXROWmVQeVJWbTZrTjYtanhPOGVkQXlPcm5ZU3lnWHItTGQ3dDdCMXJwNUVDYTBHSV9DUkpWVHBFQTBOcmJWR3FPbDVKWUlLWHY3TFV2ckdxVEZJX1daYktBbmQ2dnlNcFhQcmdOZ0xsdU1BV2R3VGxySGt1YUo0OExJSGV1SDBUV2lDY1Exdkk0S0E0bTc1aEhEWEJkWQ?oc=5
 - -0,83 · Reuters (via Google News) · Gold slips to near three-week low as rate-hike bets lift yields - Reuters (Rates, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
+- +0,91 · Memory chips (Google News) · SK hynix Stock Rises 1.8% With DRAM and HBM Booked Through 2029 - TradingView (SK Hynix, Memory chips) — https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDRyRkM0MkVkVmQySzFnRm1aSWdYdjRhVUNLbzhyczJMa09jVmhpdmlOeXBhTDhoYUJWOE8zYlp6TGNlbEtfY2tWQThtWTdWTjU3Y3h4MlN5d3kzWFY1Q3FDemZiVFpOYU85eXNuSndPVVBhenl3U2lPZTFYekJFN3Bvc0lPeXZxaV9fblVIRUFwUHJSOHZaZ2RmdlVkellINUY1WGxxeU5nZlZaTXowU2hnT215UVdHNEowZlBVcw?oc=5
 - -0,93 · Bloomberg (via Google News) · Lutnick Faces Fresh Republican Criticism Over Nvidia Chips - Bloomberg.com (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzBoOEhwU1U1anVYS2lGeEVYQU9fSzRzN2VyemlNUFhfbXZxa0M5STBzOFdISVBzTFV4RjliOTdDVlFPdWFnWHBRanRzM3MwT0pFWU1uZmVTM3NkRHNhZmJBdy0wSUJjeVJjQnBWdTRUa3pEMnI5cFB4ZDlVUnR1QnpOaWtRSlVGVVJUNF82RXBUVjZCRThqSjBVSmdNSkdtYW8yQm5NZFhHOHFRYmc?oc=5
 - +0,56 · CNBC · AI chip export control bills up for House vote in Nvidia scandal's wake (NVIDIA, Semiconductors) — https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
 - -0,94 · Memory chips (Google News) · Micron Stock Fell 34% As Sales Doubled. Peak In? - Trefis (Micron) — https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmtHWk9XR0lWNW5YQ0JScEdzakFkNXhuclp4MGtBVGJ3ZzN4MkU2M1RfTjlQS21CZWhqeHczZFc4QW52NVNpNlhjQy0tUkpaM2xHdGRuV0hleEJMdkVQa2Z3eHVGODBfaXFPZXVVU0N3NGozZGdsWU9iSjJfU2hsQVFXaUc5RFpMTTZtNlhRZ3FGMEJpa0Mzd2dzN1RhUm9BdndnM2Jtbw?oc=5
 - -0,84 · Reuters (via Google News) · More than 30 gold miners killed by collapse in eastern Sudan - Reuters (Gold and silver) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNMENjUGlQdWo3RVpqLUF4Z0JLRDJMS0FsMFZ3TFlXRndnREF3YkZvVHFsYjBEelI3WEM0SUdoSklZSXJ2eTFPb2ZXdWRSMWtZSGx1ampHcUo1b3BuS0RCMXZ5LTIzOVl1NmJqMXFXLTQyT0M2X0RZbDVZZjRhYnJCTzFtRVhBaWhyNjFyQ0Y5RDFpWl9PMG9CWDRZTjQwTkd0dG1lU295THFpX2MyZFVGT1dqSllTeldCemFWUjA5NA?oc=5
-- -0,91 · CNBC · Nvidia customer Megaspeed could face further action in Singapore (NVIDIA) — https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html
-- -0,95 · Memory chips (Google News) · SanDisk Stock Slides 4% as Wells Fargo Slashes Target and Micron's Weak NAND Outlook Weighs on Memory Makers - International Business Times Australia (Micron, Memory chips) — https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlM2T3l6OU9mekY4UlllUnRfT3NaT0hJWDRoZjJZOUZqQzlUeE9ueWdQMmx2SF9JUF9DSjBNeGdadTZuQ19zX0pjUk1Na010QjlXcFhyRHFxUDR0ZlNYbFRMTi1SSG5zM0NySUZGMlkxNVZmWHpJVFpsTnU4SDFoMkt2MmlCUlZndmdabjlqVQ?oc=5
 
 ## Paris en cours du desk
 
@@ -61,18 +61,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| PDBC | Matières premières | hors univers | -17,4 % | -18,5 % | +8,6 % | -1,76 |
-| KRE | Secteurs US | hors univers | -0,7 % | -12,3 % | -4,6 % | -1,01 |
-| DBB | Matières premières | hors univers | -3,8 % | -6,6 % | -7,4 % | -1,16 |
-| XOP | Secteurs US | hors univers | +0,1 % | -5,7 % | +28,5 % | -0,15 |
-| WEAT | Matières premières | hors univers | +1,3 % | -5,1 % | +2,0 % | -0,87 |
-| DBC | Matières premières | univers | -2,7 % | -4,2 % | +26,9 % | -0,20 |
-| SOYB | Matières premières | hors univers | +1,4 % | +6,4 % | +23,8 % | +0,84 |
-| GDX | Thématiques | hors univers | -0,6 % | +6,4 % | -10,7 % | -0,25 |
-| IBB | Secteurs US | hors univers | +0,6 % | +9,0 % | +31,8 % | +1,15 |
-| GDXJ | Thématiques | hors univers | +0,5 % | +9,1 % | -17,7 % | -0,28 |
-| ITA | Secteurs US | univers | +2,0 % | +9,7 % | +4,8 % | +0,81 |
-| XLC | Secteurs US | hors univers | +1,6 % | +12,7 % | -0,8 % | +0,92 |
+| PDBC | Matières premières | hors univers | -17,0 % | -18,1 % | +9,1 % | -1,72 |
+| KRE | Secteurs US | hors univers | -0,8 % | -12,4 % | -4,7 % | -1,02 |
+| DBB | Matières premières | hors univers | -3,4 % | -6,3 % | -7,0 % | -1,12 |
+| XOP | Secteurs US | hors univers | +0,3 % | -5,6 % | +28,8 % | -0,13 |
+| WEAT | Matières premières | hors univers | +1,2 % | -5,2 % | +1,9 % | -0,88 |
+| SLV | Matières premières | détenu | -1,6 % | -4,4 % | -41,2 % | -0,95 |
+| GDX | Thématiques | hors univers | -0,8 % | +6,2 % | -10,8 % | -0,26 |
+| SOYB | Matières premières | hors univers | +1,8 % | +6,7 % | +24,2 % | +0,90 |
+| IBB | Secteurs US | hors univers | +0,1 % | +8,5 % | +31,1 % | +1,10 |
+| GDXJ | Thématiques | hors univers | +0,1 % | +8,8 % | -18,0 % | -0,29 |
+| ITA | Secteurs US | univers | +1,9 % | +9,6 % | +4,7 % | +0,81 |
+| XLC | Secteurs US | hors univers | +1,1 % | +12,1 % | -1,2 % | +0,86 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -173,11 +173,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,15 | 21/12 | -0,1 % | +0,2 % | +2,2 % |
+| Dollar (DXY) | 106,19 | 21/12 | -0,1 % | +0,3 % | +2,2 % |
 | EUR/USD | 1,07 | 21/12 | -0,3 % | -0,8 % | -2,4 % |
-| USD/JPY | 161,67 | 21/12 | +0,1 % | +0,2 % | +1,2 % |
-| Brent | 88,53 | 21/12 | -1,7 % | +4,4 % | -3,8 % |
-| Or | 3636,80 | 21/12 | -1,1 % | -1,4 % | -1,3 % |
+| USD/JPY | 161,69 | 21/12 | +0,1 % | +0,2 % | +1,2 % |
+| Brent | 88,73 | 21/12 | -1,4 % | +4,7 % | -3,5 % |
+| Or | 3633,80 | 21/12 | -1,2 % | -1,5 % | -1,4 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

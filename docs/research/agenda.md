@@ -22,7 +22,7 @@ Note du desk : [docs/research/desk/high-yield-credit-analyst.md](desk/high-yield
 
 - desk : US high yield : nos signaux (positive) contredisent les vues publiées (-1.0) — à débattre.
 - desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
-- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
+- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.37 sur 3 mois).
 
 ### `financials-analyst` — score 3.3
 
@@ -30,7 +30,7 @@ Note du desk : [docs/research/desk/financials-analyst.md](desk/financials-analys
 
 - desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - desk : Mouvement anormal : St Louis financial stress : -0.22 (+0.64 sur un mois, z +2.4 ; percentile 5 ans 82 %) ⚠.
-- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.36 sur 3 mois).
+- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.37 sur 3 mois).
 
 ### `volatility-tail-strategist` — score 3.3
 

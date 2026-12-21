@@ -1,4 +1,4 @@
-# Santé du système — 21/12/2026 20:16 UTC
+# Santé du système — 21/12/2026 21:57 UTC
 
 11 contrôles OK sur 13. Généré par scripts/health_check.py à chaque rafraîchissement ; l'équipe ingénierie corrige chaque échec avec un test (docs/engineering/bugs.md).
 
