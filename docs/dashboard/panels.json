@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-18",
- "generated": "2026-12-19T01:11:21+00:00",
+ "as_of": "2026-12-21",
+ "generated": "2026-12-21T07:36:48+00:00",
  "panels": [
   {
    "section": "Portefeuille",
@@ -15,13 +15,6 @@
    "title": "Budget de risque par classe d'actifs",
    "kind": "table",
    "note": "Part du risque ex ante et réalisée sur 3 ans."
-  },
-  {
-   "section": "Portefeuille",
-   "id": "pf_trades",
-   "title": "Ordres à passer au prochain rééquilibrage",
-   "kind": "table",
-   "note": ""
   },
   {
    "section": "Portefeuille",

@@ -7,15 +7,15 @@
 | Classe | Instruments | Détenus | 1 semaine | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
 | Thématiques | 9 | 0 | +1,6 % | +1,6 % | -13,8 % | -0,38 |
-| Immobilier | 3 | 1 | -0,3 % | +0,8 % | -10,2 % | -0,81 |
-| Crédit | 16 | 1 | -0,3 % | +0,4 % | -0,7 % | -0,11 |
-| Obligations d'État | 12 | 0 | -0,9 % | +0,0 % | -1,0 % | -0,01 |
-| Actions US | 13 | 1 | +1,8 % | -0,4 % | +9,2 % | +0,02 |
-| Stratégies alternatives | 15 | 1 | +0,6 % | -0,9 % | -2,1 % | -0,21 |
+| Immobilier | 3 | 1 | +0,1 % | +0,8 % | -6,8 % | -0,26 |
+| Crédit | 16 | 1 | -0,0 % | +0,4 % | -0,5 % | -0,04 |
+| Obligations d'État | 12 | 2 | -0,8 % | +0,2 % | -0,8 % | +0,03 |
+| Actions US | 13 | 1 | +1,8 % | -0,2 % | +9,2 % | +0,05 |
+| Stratégies alternatives | 15 | 1 | +0,6 % | -0,6 % | -2,1 % | -0,21 |
 | Actions émergentes | 22 | 5 | -0,4 % | -1,2 % | -2,9 % | -0,42 |
 | Secteurs US | 17 | 2 | +1,5 % | -1,3 % | +9,3 % | +0,14 |
 | Matières premières | 18 | 3 | +0,7 % | -1,8 % | -4,4 % | -0,59 |
-| Devises | 9 | 1 | -0,8 % | -2,6 % | -3,5 % | -1,00 |
+| Devises | 9 | 1 | -0,8 % | -2,6 % | -3,5 % | -1,01 |
 | Actions monde | 18 | 2 | -0,6 % | -2,6 % | +3,4 % | -0,34 |
 | Crypto | 3 | 0 | -1,7 % | -27,0 % | -49,5 % | -1,59 |
 
@@ -40,41 +40,41 @@
 
 | Code | Classe | Statut | 1 semaine | 1 mois | Depuis le 1er janv. | Tendance | z 1 mois |
 |---|---|---|---|---|---|---|---|
-| BIL | Obligations d'État | univers | +0,1 % | +0,3 % | +3,6 % | +10,06 | +5.2 |
+| BIL | Obligations d'État | détenu | +0,1 % | +0,3 % | +3,6 % | +10,13 | +5.2 |
 
 ## Hors portefeuille : tendance la plus forte et la plus faible
 
 | Code | Classe | Statut | 1 semaine | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| BIL | Obligations d'État | univers | +0,1 % | +0,3 % | +3,6 % | +10,06 |
+| FLOT | Crédit | hors univers | +0,0 % | +0,3 % | +4,0 % | +1,66 |
 | QAT | Actions émergentes | hors univers | +2,4 % | +5,9 % | +3,7 % | +1,18 |
 | IBB | Secteurs US | hors univers | +1,1 % | +7,5 % | +31,0 % | +1,08 |
 | BKLN | Crédit | hors univers | +0,3 % | +0,9 % | +3,8 % | +1,05 |
-| FLOT | Crédit | hors univers | -0,4 % | -0,1 % | +3,6 % | +1,02 |
 | SCHD | Actions US | hors univers | +0,5 % | -0,7 % | +28,7 % | +0,78 |
+| STIP | Obligations d'État | hors univers | +0,1 % | +0,3 % | +1,8 % | +0,77 |
 | USO | Matières premières | hors univers | +6,0 % | +0,4 % | +97,5 % | +0,76 |
 | MLPX | Stratégies alternatives | hors univers | +3,0 % | +2,9 % | +25,4 % | +0,71 |
 | BITO | Crypto | hors univers | -1,7 % | -27,0 % | -49,5 % | -1,60 |
 | IBIT | Crypto | hors univers | -1,8 % | -27,0 % | -48,0 % | -1,59 |
 | FXE | Devises | univers | -1,0 % | -2,8 % | -8,5 % | -1,56 |
-| IGOV | Obligations d'État | hors univers | -4,5 % | -4,0 % | -9,0 % | -1,36 |
 | UDN | Devises | hors univers | -1,0 % | -2,6 % | -6,5 % | -1,35 |
+| FXF | Devises | univers | -0,8 % | -3,1 % | -9,4 % | -1,27 |
 
 ## Diversification : une tranche de 5 % sur 3 ans (non détenus)
 
-Sharpe du livre seul sur la période : 1.25. Sans coûts, période choisie après coup : à tester dans le labo avant toute décision.
+Sharpe du livre seul sur la période : 1.24. Sans coûts, période choisie après coup : à tester dans le labo avant toute décision.
 
 | Code | Classe | Statut | Δ Sharpe | Δ perte max | Corrélation au livre |
 |---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | +0.254 | +2,88 % | -0,80 |
-| USO | Matières premières | hors univers | +0.133 | +0,12 % | -0,02 |
-| VIXM | Stratégies alternatives | univers | +0.101 | +1,39 % | -0,73 |
-| MLPX | Stratégies alternatives | hors univers | +0.069 | +0,20 % | +0,33 |
-| GSG | Matières premières | hors univers | +0.068 | -0,02 % | +0,10 |
+| VIXY | Stratégies alternatives | hors univers | +0.266 | +2,81 % | -0,80 |
+| USO | Matières premières | hors univers | +0.138 | +0,03 % | -0,01 |
+| VIXM | Stratégies alternatives | univers | +0.105 | +1,38 % | -0,73 |
+| GSG | Matières premières | hors univers | +0.070 | -0,02 % | +0,10 |
+| MLPX | Stratégies alternatives | hors univers | +0.069 | +0,11 % | +0,33 |
 | IAU | Matières premières | hors univers | +0.055 | -0,33 % | +0,35 |
-| GLD | Matières premières | univers | +0.055 | -0,33 % | +0,35 |
-| EPU | Actions émergentes | hors univers | +0.052 | -0,62 % | +0,62 |
-| EWP | Actions monde | hors univers | +0.052 | +0,25 % | +0,57 |
-| GDX | Thématiques | hors univers | +0.050 | -0,65 % | +0,45 |
+| GDX | Thématiques | hors univers | +0.054 | -0,65 % | +0,45 |
+| EPU | Actions émergentes | hors univers | +0.053 | -0,63 % | +0,62 |
+| EWP | Actions monde | hors univers | +0.052 | +0,24 % | +0,57 |
+| GDXJ | Thématiques | hors univers | +0.046 | -0,97 % | +0,47 |
 
 Source des prix : Yahoo Finance (API chart, usage personnel), clôtures ajustées, 3 ans. Portefeuille modèle sur papier, aucune recommandation.

@@ -1,4 +1,4 @@
-# Santé du système — 19/12/2026 01:12 UTC
+# Santé du système — 21/12/2026 07:39 UTC
 
 11 contrôles OK sur 13. Généré par scripts/health_check.py à chaque rafraîchissement ; l'équipe ingénierie corrige chaque échec avec un test (docs/engineering/bugs.md).
 
@@ -12,7 +12,7 @@
 | view family 'micro' produces views | ✅ | 6 instruments |
 | view family 'house' produces views | ✅ | 30 instruments |
 | regime series is computed | ✅ | 4102 weeks |
-| regime used by the model is not dated after the as-of date | ✅ | label 'growth up, inflation up' at 2026-12-18 |
+| regime used by the model is not dated after the as-of date | ✅ | label 'growth up, inflation up' at 2026-12-25 |
 | no non-positive raw prices (masked in the model, to clean at the source) | ❌ | HYNIX |
 | universe prices less than a week old | ✅ | none |
 | monthly macro series without missing months (36 months) | ❌ | CPIAUCSL: 2025-10; CPILFESL: 2025-10; UNRATE: 2025-10 (changes must use calendar months, see desk.monthly_change) |

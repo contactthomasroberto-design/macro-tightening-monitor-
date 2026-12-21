@@ -1,13 +1,13 @@
 # News notées : pression par actif (calcul GitHub)
 
-*`news-desk-analyst` — 19/12/2026 01:11 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`news-desk-analyst` — 21/12/2026 07:37 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
-**En bref** : 6795 titres notés (FinBERT) sur 3 jours.
+**En bref** : 3714 titres notés (FinBERT) sur 3 jours.
 
-- 6795 titres notés (FinBERT) sur 3 jours.
-- Gold : score -0.21 sur 658 titres.
-- Silver : score -0.21 sur 658 titres.
-- Tail-risk ETF (Treasuries + puts) : score -0.21 sur 18 titres.
-- Samsung Electronics : score +0.09 sur 642 titres.
-- ASML : score +0.13 sur 458 titres.
-- TSMC (ADR) : score +0.16 sur 488 titres.
+- 3714 titres notés (FinBERT) sur 3 jours.
+- Copper : score -0.27 sur 54 titres.
+- US inflation-linked Treasuries : score -0.17 sur 625 titres.
+- Euro : score -0.16 sur 81 titres.
+- Japanese yen : score +0.11 sur 111 titres.
+- Taiwanese equities : score +0.26 sur 178 titres.
+- Korean equities : score +0.26 sur 178 titres.

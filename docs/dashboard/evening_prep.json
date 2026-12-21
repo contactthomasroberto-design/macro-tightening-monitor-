@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-21",
  "alerts": [
   {
    "id": "BAMLC0A0CM",
@@ -32,54 +32,6 @@
    "change": 0.10230440610000002,
    "pct": false,
    "z": 2.348791793671525
-  },
-  {
-   "id": "JP_10Y",
-   "label": "Japan 10Y JGB benchmark yield, daily (Ministry of Finance; replaces the monthly OECD MEI copy on FRED)",
-   "date": "2026-12-17",
-   "change": 0.08700000000000019,
-   "pct": false,
-   "z": 2.327158907268759
-  },
-  {
-   "id": "FLOT",
-   "label": "FLOT (Crédit)",
-   "date": "2026-12-18",
-   "change": -0.00373,
-   "pct": true,
-   "z": -6.048203712117011
-  },
-  {
-   "id": "IGOV",
-   "label": "IGOV (Obligations d'État)",
-   "date": "2026-12-18",
-   "change": -0.03612,
-   "pct": true,
-   "z": -5.421076147621425
-  },
-  {
-   "id": "VNQI",
-   "label": "VNQI (Immobilier)",
-   "date": "2026-12-18",
-   "change": -0.03404,
-   "pct": true,
-   "z": -3.858946281309948
-  },
-  {
-   "id": "STIP",
-   "label": "STIP (Obligations d'État)",
-   "date": "2026-12-18",
-   "change": -0.00382,
-   "pct": true,
-   "z": -2.763929810829554
-  },
-  {
-   "id": "SHY",
-   "label": "SHY (Obligations d'État)",
-   "date": "2026-12-18",
-   "change": -0.00307,
-   "pct": true,
-   "z": -2.601961513604365
   },
   {
    "id": "BIL",
@@ -151,8 +103,8 @@
     "us-economist",
     "central-bank-watcher"
    ],
-   "path": "docs/research/meetings/2026-12-19/dossier-macro-et-strategie.md",
-   "synthese": "docs/research/meetings/2026-12-19/synthese-macro-et-strategie.md"
+   "path": "docs/research/meetings/2026-12-21/dossier-macro-et-strategie.md",
+   "synthese": "docs/research/meetings/2026-12-21/synthese-macro-et-strategie.md"
   },
   {
    "desk": "Actions par zone",
@@ -162,8 +114,8 @@
     "japan-asia-analyst",
     "emerging-markets-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-19/dossier-actions-par-zone.md",
-   "synthese": "docs/research/meetings/2026-12-19/synthese-actions-par-zone.md"
+   "path": "docs/research/meetings/2026-12-21/dossier-actions-par-zone.md",
+   "synthese": "docs/research/meetings/2026-12-21/synthese-actions-par-zone.md"
   },
   {
    "desk": "Secteurs",
@@ -175,8 +127,8 @@
     "financials-analyst",
     "defense-industrials-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-19/dossier-secteurs.md",
-   "synthese": "docs/research/meetings/2026-12-19/synthese-secteurs.md"
+   "path": "docs/research/meetings/2026-12-21/dossier-secteurs.md",
+   "synthese": "docs/research/meetings/2026-12-21/synthese-secteurs.md"
   },
   {
    "desk": "Taux, crédit et changes",
@@ -186,8 +138,8 @@
     "em-debt-analyst",
     "fx-strategist"
    ],
-   "path": "docs/research/meetings/2026-12-19/dossier-taux-credit-et-changes.md",
-   "synthese": "docs/research/meetings/2026-12-19/synthese-taux-credit-et-changes.md"
+   "path": "docs/research/meetings/2026-12-21/dossier-taux-credit-et-changes.md",
+   "synthese": "docs/research/meetings/2026-12-21/synthese-taux-credit-et-changes.md"
   },
   {
    "desk": "Stratégies alternatives",
@@ -196,8 +148,8 @@
     "volatility-tail-strategist",
     "multi-strategy-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-19/dossier-strategies-alternatives.md",
-   "synthese": "docs/research/meetings/2026-12-19/synthese-strategies-alternatives.md"
+   "path": "docs/research/meetings/2026-12-21/dossier-strategies-alternatives.md",
+   "synthese": "docs/research/meetings/2026-12-21/synthese-strategies-alternatives.md"
   },
   {
    "desk": "Quant et risque",
@@ -209,8 +161,8 @@
     "risk-manager",
     "stress-testing-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-19/dossier-quant-et-risque.md",
-   "synthese": "docs/research/meetings/2026-12-19/synthese-quant-et-risque.md"
+   "path": "docs/research/meetings/2026-12-21/dossier-quant-et-risque.md",
+   "synthese": "docs/research/meetings/2026-12-21/synthese-quant-et-risque.md"
   }
  ]
 }
