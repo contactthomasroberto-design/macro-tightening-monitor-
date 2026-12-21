@@ -12,10 +12,10 @@
 
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
-| PDBC | Matières premières | hors univers | -17,5 % | **-7,1** |
-| UDN | Devises | hors univers | -3,6 % | **-6,2** |
-| UUP | Devises | détenu | -2,6 % | **-5,2** |
+| PDBC | Matières premières | hors univers | -17,4 % | **-7,1** |
+| UDN | Devises | hors univers | -3,5 % | **-6,1** |
+| UUP | Devises | détenu | -2,6 % | **-5,3** |
 | DBA | Matières premières | hors univers | -1,9 % | **-2,9** |
-| VNM | Actions émergentes | hors univers | -3,7 % | **-2,9** |
-| DBB | Matières premières | hors univers | -3,7 % | **-2,9** |
+| DBB | Matières premières | hors univers | -3,8 % | **-2,9** |
+| VNM | Actions émergentes | hors univers | -3,6 % | **-2,8** |
 | BKLN | Crédit | hors univers | -0,6 % | **-2,7** |

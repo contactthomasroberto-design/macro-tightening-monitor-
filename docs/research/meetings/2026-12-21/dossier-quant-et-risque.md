@@ -55,8 +55,8 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,84 · Reuters (via Google News) · More than 30 gold miners killed by collapse in eastern Sudan - Reuters (Gold and silver) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNMENjUGlQdWo3RVpqLUF4Z0JLRDJMS0FsMFZ3TFlXRndnREF3YkZvVHFsYjBEelI3WEM0SUdoSklZSXJ2eTFPb2ZXdWRSMWtZSGx1ampHcUo1b3BuS0RCMXZ5LTIzOVl1NmJqMXFXLTQyT0M2X0RZbDVZZjRhYnJCTzFtRVhBaWhyNjFyQ0Y5RDFpWl9PMG9CWDRZTjQwTkd0dG1lU295THFpX2MyZFVGT1dqSllTeldCemFWUjA5NA?oc=5
 - -0,91 · CNBC · Nvidia customer Megaspeed could face further action in Singapore (NVIDIA) — https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html
 - -0,95 · Memory chips (Google News) · SanDisk Stock Slides 4% as Wells Fargo Slashes Target and Micron's Weak NAND Outlook Weighs on Memory Makers - International Business Times Australia (Micron, Memory chips) — https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlM2T3l6OU9mekY4UlllUnRfT3NaT0hJWDRoZjJZOUZqQzlUeE9ueWdQMmx2SF9JUF9DSjBNeGdadTZuQ19zX0pjUk1Na010QjlXcFhyRHFxUDR0ZlNYbFRMTi1SSG5zM0NySUZGMlkxNVZmWHpJVFpsTnU4SDFoMkt2MmlCUlZndmdabjlqVQ?oc=5
+- -0,95 · Memory chips (Google News) · Micron shares slide 1.9% as Argus cuts price target to $1,200 - PrimeXBT (Micron) — https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2pHSFNDWnVBdW1tYmZDb1preDEwR2t3alN2VFEwQ3NqbDBCMUI3aExxeWFRaGltdmxqQTZGOGNMZUVvUHhfVF9jcV9UR2s2dXFKYkdzLU9KbGRQemVXdWlEUWxocXE4bWc2VzhiM3NiUWJJTWVCYVJLVERDNEJPTlE5NTdMU0F0blpKT1NR?oc=5
 - -0,90 · Bloomberg (via Google News) · Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low - Bloomberg.com (Oil and energy) — https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3NWZ2lmZEdUemNWNWNXZzFZOHVVUzJaTVpFWTlpZnJmZndBMGp2cmptbjZHTWgzd3J4eTZ1bHJ4TVZYLWhsa21KdzZiNnZmdmZNd2VkbjJjeV9Rd0VqcDFYdmFSbGllX1lwdzR4VXRwVU8zbzNTLTlEdmdZbi0ycE41WVg5cHZTQzVwb1pMNkEyNG5ZR200T2cyNmJmSkRBVXh1cTdWQ3QybmhxQ1RQOEx5NA?oc=5
-- -0,94 · Financial Times markets · Anglo American shuts Chilean copper mine as pollution crisis deepens (Copper and metals) — https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1
 
 ## Paris en cours du desk
 
@@ -187,9 +187,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,97 | 18/12 | -2 pb | -2 pb | +3 pb |
 | Spread haut rendement (OAS) | 3,65 | 18/12 | -6 pb | -15 pb | +13 pb |
-| VIX | 17,67 | 21/12 | +0,28 pt | -6,94 pt | -18,22 pt |
+| VIX | 17,86 | 21/12 | +0,47 pt | -6,75 pt | -18,03 pt |
 | VIX 3 mois | 20,29 | 18/12 | -1,72 pt | -3,93 pt | -4,00 pt |
-| MOVE (volatilité des taux) | 86,87 | 21/12 | -0,17 pt | -5,49 pt | -9,17 pt |
+| MOVE (volatilité des taux) | 86,89 | 21/12 | -0,15 pt | -5,47 pt | -9,15 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -210,12 +210,12 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,65 | 18/12/2026 | 95 | +1,8 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,56 | 18/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,17 | 18/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
-| Prime de terme 10 ans (ACM) | 0,65 | 17/12/2026 | 65 | +0,2 | -1,67 / 3,56 | 2006 |
+| Prime de terme 10 ans (ACM) | 0,64 | 18/12/2026 | 63 | +0,2 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 18/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 17/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,67 | 21/12/2026 | 52 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,87 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,86 | 21/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,89 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

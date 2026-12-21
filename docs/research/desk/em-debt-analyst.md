@@ -1,10 +1,10 @@
 # Dette émergente (calcul GitHub)
 
-*`em-debt-analyst` — 21/12/2026 17:13 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`em-debt-analyst` — 21/12/2026 17:42 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : EM sovereign debt (USD) (+0.1 pt/an) ; le moins attractif : EM local-currency debt (-0.1 pt/an).
 
-- EM sovereign debt (USD) : 1 mois +0,3 %, 12 mois -1,7 %, -4 % du plus haut, vol 7 % ; familles trend -0.2, macro +0.4, regime +0.1 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
+- EM sovereign debt (USD) : 1 mois +0,3 %, 12 mois -1,6 %, -4 % du plus haut, vol 7 % ; familles trend -0.2, macro +0.4, regime +0.1 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - EM local-currency debt : 1 mois +0,2 %, 12 mois -1,3 %, -6 % du plus haut, vol 7 % ; familles trend -0.2, macro +0.4, regime +0.3 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
 - broad dollar : 125 (+3 sur un mois, z +1.8 ; percentile 5 ans 89 %).
@@ -14,5 +14,5 @@
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| EMB | EM sovereign debt (USD) | +0.3% | -1.3% | -1.7% | -4.3% | +6.5% | +0.1 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -2% | -0.17 | +79% | +0.25 | +0.60 | -0.13 |
-| EMLC | EM local-currency debt | +0.2% | -2.9% | -1.3% | -5.7% | +6.7% | -0.1 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -1% | -0.13 | +80% | +0.19 | +0.42 | +0.02 |
+| EMB | EM sovereign debt (USD) | +0.3% | -1.3% | -1.6% | -4.3% | +6.5% | +0.1 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -2% | -0.16 | +79% | +0.25 | +0.60 | -0.13 |
+| EMLC | EM local-currency debt | +0.2% | -2.9% | -1.3% | -5.7% | +6.7% | -0.1 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -1% | -0.14 | +80% | +0.19 | +0.42 | +0.02 |

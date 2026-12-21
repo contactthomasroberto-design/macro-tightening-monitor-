@@ -13,49 +13,49 @@
    "id": "PDBC",
    "label": "PDBC (Matières premières)",
    "date": "2026-12-21",
-   "change": -0.17496,
+   "change": -0.17381,
    "pct": true,
-   "z": -7.107515664721357
+   "z": -7.098035121055822
   },
   {
    "id": "UDN",
    "label": "UDN (Devises)",
    "date": "2026-12-21",
-   "change": -0.03607,
+   "change": -0.03548,
    "pct": true,
-   "z": -6.180845193659312
+   "z": -6.138719772200872
   },
   {
    "id": "UUP",
    "label": "UUP (Devises)",
    "date": "2026-12-21",
-   "change": -0.02591,
+   "change": -0.02624,
    "pct": true,
-   "z": -5.231601358663207
+   "z": -5.268080010294791
   },
   {
    "id": "DBA",
    "label": "DBA (Matières premières)",
    "date": "2026-12-21",
-   "change": -0.01925,
+   "change": -0.01943,
    "pct": true,
-   "z": -2.8926947787576696
-  },
-  {
-   "id": "VNM",
-   "label": "VNM (Actions émergentes)",
-   "date": "2026-12-21",
-   "change": -0.03737,
-   "pct": true,
-   "z": -2.870839909828216
+   "z": -2.9164304826390883
   },
   {
    "id": "DBB",
    "label": "DBB (Matières premières)",
    "date": "2026-12-21",
-   "change": -0.03735,
+   "change": -0.03803,
    "pct": true,
-   "z": -2.8637599923182706
+   "z": -2.9095741199996064
+  },
+  {
+   "id": "VNM",
+   "label": "VNM (Actions émergentes)",
+   "date": "2026-12-21",
+   "change": -0.03643,
+   "pct": true,
+   "z": -2.8074582337613387
   },
   {
    "id": "BKLN",

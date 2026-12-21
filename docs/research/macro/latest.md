@@ -4,9 +4,7 @@ Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/s
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-| Série | Période | Lecture | Dernier | Précédent | Région |
-|---|---|---|---|---|---|
-| Fed Board FCI-G one-year lookback (`FCIG_1Y`) | 11/2026 | niveau | **0,16** | -0,05 | US |
+Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -20,7 +18,7 @@ Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/s
 | Pente 10 ans - 2 ans | 0,17 | 18/12 | -1 pb | +3 pb | -10 pb |
 | Taux réel 10 ans (TIPS) | 2,86 | 17/12 | +5 pb | +6 pb | -3 pb |
 | Point mort d'inflation 10 ans | 2,14 | 18/12 | +1 pb | +5 pb | -5 pb |
-| Prime de terme 10 ans (ACM) | 0,65 | 17/12 | +5 pb | +6 pb | -9 pb |
+| Prime de terme 10 ans (ACM) | 0,64 | 18/12 | -2 pb | +8 pb | -5 pb |
 | BCE, taux de dépôt | 2,50 | 21/12 | +0 pb | +0 pb | +0 pb |
 | Zone euro AAA 2 ans | 2,97 | 18/12 | -0 pb | +5 pb | -16 pb |
 | Zone euro AAA 10 ans | 3,24 | 18/12 | +2 pb | +7 pb | -21 pb |
@@ -34,9 +32,9 @@ Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/s
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,97 | 18/12 | -2 pb | -2 pb | +3 pb |
 | Spread haut rendement (OAS) | 3,65 | 18/12 | -6 pb | -15 pb | +13 pb |
-| VIX | 17,67 | 21/12 | +0,28 pt | -6,94 pt | -18,22 pt |
+| VIX | 17,86 | 21/12 | +0,47 pt | -6,75 pt | -18,03 pt |
 | VIX 3 mois | 20,29 | 18/12 | -1,72 pt | -3,93 pt | -4,00 pt |
-| MOVE (volatilité des taux) | 86,87 | 21/12 | -0,17 pt | -5,49 pt | -9,17 pt |
+| MOVE (volatilité des taux) | 86,89 | 21/12 | -0,15 pt | -5,47 pt | -9,15 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -44,11 +42,11 @@ Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/s
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,21 | 21/12 | -0,1 % | +0,3 % | +2,2 % |
+| Dollar (DXY) | 106,23 | 21/12 | -0,1 % | +0,3 % | +2,2 % |
 | EUR/USD | 1,07 | 21/12 | -0,3 % | -0,8 % | -2,5 % |
-| USD/JPY | 161,66 | 21/12 | +0,1 % | +0,2 % | +1,2 % |
-| Brent | 88,23 | 21/12 | -2,0 % | +4,1 % | -4,1 % |
-| Or | 3643,60 | 21/12 | -0,9 % | -1,2 % | -1,1 % |
+| USD/JPY | 161,68 | 21/12 | +0,1 % | +0,2 % | +1,2 % |
+| Brent | 87,89 | 21/12 | -2,4 % | +3,7 % | -4,4 % |
+| Or | 3639,20 | 21/12 | -1,1 % | -1,4 % | -1,3 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -67,12 +65,12 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,65 | 18/12/2026 | 95 | +1,8 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,56 | 18/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,17 | 18/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
-| Prime de terme 10 ans (ACM) | 0,65 | 17/12/2026 | 65 | +0,2 | -1,67 / 3,56 | 2006 |
+| Prime de terme 10 ans (ACM) | 0,64 | 18/12/2026 | 63 | +0,2 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 18/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 17/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,67 | 21/12/2026 | 52 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,87 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,86 | 21/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,89 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
@@ -211,18 +209,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Thématiques | 9 | +3,1 % | +3,0 % | -13,3 % |
-| Immobilier | 3 | -0,3 % | +1,8 % | -6,8 % |
-| Actions US | 13 | +2,7 % | +1,4 % | +9,1 % |
-| Actions émergentes | 22 | +1,2 % | +0,8 % | -3,4 % |
-| Crédit | 16 | -0,1 % | +0,3 % | -0,7 % |
-| Stratégies alternatives | 15 | +0,2 % | +0,2 % | -1,8 % |
-| Obligations d'État | 12 | -0,9 % | +0,1 % | -0,9 % |
-| Actions monde | 18 | +1,4 % | +0,0 % | +4,3 % |
-| Secteurs US | 17 | +2,0 % | -0,1 % | +8,5 % |
-| Matières premières | 18 | +1,1 % | -1,4 % | -5,2 % |
+| Thématiques | 9 | +3,3 % | +3,1 % | -13,2 % |
+| Immobilier | 3 | +0,4 % | +2,2 % | -6,7 % |
+| Actions US | 13 | +2,9 % | +1,6 % | +9,4 % |
+| Actions émergentes | 22 | +1,2 % | +0,9 % | -3,3 % |
+| Crédit | 16 | -0,1 % | +0,4 % | -0,7 % |
+| Actions monde | 18 | +1,6 % | +0,2 % | +4,5 % |
+| Stratégies alternatives | 15 | +0,4 % | +0,1 % | -2,0 % |
+| Secteurs US | 17 | +2,2 % | +0,1 % | +8,7 % |
+| Obligations d'État | 12 | -1,0 % | +0,1 % | -0,9 % |
+| Matières premières | 18 | +0,9 % | -1,4 % | -5,3 % |
 | Devises | 9 | -0,0 % | -2,3 % | -3,4 % |
-| Crypto | 3 | -3,0 % | -27,4 % | -50,2 % |
+| Crypto | 3 | -3,3 % | -27,6 % | -50,3 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

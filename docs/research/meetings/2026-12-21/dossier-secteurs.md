@@ -42,9 +42,9 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,84 · Reuters (via Google News) · More than 30 gold miners killed by collapse in eastern Sudan - Reuters (Gold and silver) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNMENjUGlQdWo3RVpqLUF4Z0JLRDJMS0FsMFZ3TFlXRndnREF3YkZvVHFsYjBEelI3WEM0SUdoSklZSXJ2eTFPb2ZXdWRSMWtZSGx1ampHcUo1b3BuS0RCMXZ5LTIzOVl1NmJqMXFXLTQyT0M2X0RZbDVZZjRhYnJCTzFtRVhBaWhyNjFyQ0Y5RDFpWl9PMG9CWDRZTjQwTkd0dG1lU295THFpX2MyZFVGT1dqSllTeldCemFWUjA5NA?oc=5
 - -0,91 · CNBC · Nvidia customer Megaspeed could face further action in Singapore (NVIDIA) — https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html
 - -0,95 · Memory chips (Google News) · SanDisk Stock Slides 4% as Wells Fargo Slashes Target and Micron's Weak NAND Outlook Weighs on Memory Makers - International Business Times Australia (Micron, Memory chips) — https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlM2T3l6OU9mekY4UlllUnRfT3NaT0hJWDRoZjJZOUZqQzlUeE9ueWdQMmx2SF9JUF9DSjBNeGdadTZuQ19zX0pjUk1Na010QjlXcFhyRHFxUDR0ZlNYbFRMTi1SSG5zM0NySUZGMlkxNVZmWHpJVFpsTnU4SDFoMkt2MmlCUlZndmdabjlqVQ?oc=5
+- -0,95 · Memory chips (Google News) · Micron shares slide 1.9% as Argus cuts price target to $1,200 - PrimeXBT (Micron) — https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2pHSFNDWnVBdW1tYmZDb1preDEwR2t3alN2VFEwQ3NqbDBCMUI3aExxeWFRaGltdmxqQTZGOGNMZUVvUHhfVF9jcV9UR2s2dXFKYkdzLU9KbGRQemVXdWlEUWxocXE4bWc2VzhiM3NiUWJJTWVCYVJLVERDNEJPTlE5NTdMU0F0blpKT1NR?oc=5
 - -0,90 · Bloomberg (via Google News) · Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low - Bloomberg.com (Oil and energy) — https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3NWZ2lmZEdUemNWNWNXZzFZOHVVUzJaTVpFWTlpZnJmZndBMGp2cmptbjZHTWgzd3J4eTZ1bHJ4TVZYLWhsa21KdzZiNnZmdmZNd2VkbjJjeV9Rd0VqcDFYdmFSbGllX1lwdzR4VXRwVU8zbzNTLTlEdmdZbi0ycE41WVg5cHZTQzVwb1pMNkEyNG5ZR200T2cyNmJmSkRBVXh1cTdWQ3QybmhxQ1RQOEx5NA?oc=5
 - -0,94 · Financial Times markets · Anglo American shuts Chilean copper mine as pollution crisis deepens (Copper and metals) — https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1
-- -0,94 · Memory chips (Google News) · SK Hynix ADR falls nearly on China demand concerns - StreetInsider (SK Hynix, China) — https://news.google.com/rss/articles/CBMipwFBVV95cUxOVzZKWWJMU3Y5OFd0R1FEXzNrN0tIc0ZObHJYemtRLVlvRk54SHVIY3E5cFlQLXJIR2tNZnEzWGFveXRUVWc2cjIzM0l0dEdQcjd3c2o2dnA0OVBPRUNjUVpvVGJLbDFsUUZaWHlONTdhc0xuaUd6QjlVS2JFX1lPMXRGYlJ2YkhPeWVucWVxbU0yT2V1VnVFUVJWM1dfMWFodTNlVEwxcw?oc=5
 
 ## Paris en cours du desk
 
@@ -61,18 +61,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| PDBC | Matières premières | hors univers | -17,5 % | -18,6 % | +8,4 % | -1,76 |
+| PDBC | Matières premières | hors univers | -17,4 % | -18,5 % | +8,6 % | -1,76 |
 | KRE | Secteurs US | hors univers | -0,7 % | -12,3 % | -4,6 % | -1,01 |
-| DBB | Matières premières | hors univers | -3,7 % | -6,6 % | -7,3 % | -1,15 |
-| XOP | Secteurs US | hors univers | +0,4 % | -5,5 % | +28,8 % | -0,13 |
-| WEAT | Matières premières | hors univers | +1,4 % | -5,0 % | +2,2 % | -0,86 |
-| DBC | Matières premières | univers | -2,8 % | -4,3 % | +26,8 % | -0,21 |
-| GDX | Thématiques | hors univers | -0,8 % | +6,2 % | -10,9 % | -0,26 |
-| SOYB | Matières premières | hors univers | +1,8 % | +6,7 % | +24,2 % | +0,90 |
-| GDXJ | Thématiques | hors univers | +0,2 % | +8,8 % | -17,9 % | -0,29 |
-| IBB | Secteurs US | hors univers | +0,4 % | +8,8 % | +31,5 % | +1,13 |
-| ITA | Secteurs US | univers | +1,6 % | +9,3 % | +4,4 % | +0,78 |
-| XLC | Secteurs US | hors univers | +1,3 % | +12,4 % | -1,0 % | +0,89 |
+| DBB | Matières premières | hors univers | -3,8 % | -6,6 % | -7,4 % | -1,16 |
+| XOP | Secteurs US | hors univers | +0,1 % | -5,7 % | +28,5 % | -0,15 |
+| WEAT | Matières premières | hors univers | +1,3 % | -5,1 % | +2,0 % | -0,87 |
+| DBC | Matières premières | univers | -2,7 % | -4,2 % | +26,9 % | -0,20 |
+| SOYB | Matières premières | hors univers | +1,4 % | +6,4 % | +23,8 % | +0,84 |
+| GDX | Thématiques | hors univers | -0,6 % | +6,4 % | -10,7 % | -0,25 |
+| IBB | Secteurs US | hors univers | +0,6 % | +9,0 % | +31,8 % | +1,15 |
+| GDXJ | Thématiques | hors univers | +0,5 % | +9,1 % | -17,7 % | -0,28 |
+| ITA | Secteurs US | univers | +2,0 % | +9,7 % | +4,8 % | +0,81 |
+| XLC | Secteurs US | hors univers | +1,6 % | +12,7 % | -0,8 % | +0,92 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -173,11 +173,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,21 | 21/12 | -0,1 % | +0,3 % | +2,2 % |
+| Dollar (DXY) | 106,23 | 21/12 | -0,1 % | +0,3 % | +2,2 % |
 | EUR/USD | 1,07 | 21/12 | -0,3 % | -0,8 % | -2,5 % |
-| USD/JPY | 161,66 | 21/12 | +0,1 % | +0,2 % | +1,2 % |
-| Brent | 88,23 | 21/12 | -2,0 % | +4,1 % | -4,1 % |
-| Or | 3643,60 | 21/12 | -0,9 % | -1,2 % | -1,1 % |
+| USD/JPY | 161,68 | 21/12 | +0,1 % | +0,2 % | +1,2 % |
+| Brent | 87,89 | 21/12 | -2,4 % | +3,7 % | -4,4 % |
+| Or | 3639,20 | 21/12 | -1,1 % | -1,4 % | -1,3 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 
