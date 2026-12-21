@@ -1,16 +1,16 @@
 # Pétrole et gaz (calcul GitHub)
 
-*`oil-gas-analyst` — 21/12/2026 14:36 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`oil-gas-analyst` — 21/12/2026 17:13 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Brent crude oil (+3.6 pt/an) ; le moins attractif : US energy sector (+2.7 pt/an). 1 désaccord(s) avec les vues publiées.
 
-- Brent crude oil : 1 mois +1,9 %, 12 mois +114,3 %, -17 % du plus haut, vol 44 % ; familles trend +1.0, macro +0.6, regime +0.3, house -0.5 → **positive** (accord 75 %) ; vues publiées -0.5 (2) ; poids +4,2 % (+4,2 % vs 60/40).
-- US energy sector : 1 mois -2,0 %, 12 mois +40,0 %, -14 % du plus haut, vol 27 % ; familles trend +0.9, macro +0.5, regime +0.2, value -0.6 → **positive** (accord 75 %) ; poids +5,4 % (+5,4 % vs 60/40).
+- Brent crude oil : 1 mois +0,4 %, 12 mois +111,6 %, -17 % du plus haut, vol 44 % ; familles trend +1.0, macro +0.6, regime +0.3, house -0.5 → **positive** (accord 75 %) ; vues publiées -0.5 (2) ; poids +4,2 % (+4,2 % vs 60/40).
+- US energy sector : 1 mois -0,7 %, 12 mois +41,0 %, -14 % du plus haut, vol 27 % ; familles trend +0.9, macro +0.5, regime +0.2, value -0.6 → **positive** (accord 75 %) ; poids +5,4 % (+5,4 % vs 60/40).
 - **Marché au sens large**
-- Brent future : 89 (-4 sur un mois, z -0.5 ; percentile 5 ans 68 %).
+- Brent future : 88 (-4 sur un mois, z -0.5 ; percentile 5 ans 67 %).
 - Brent spot : 83 (-10 sur un mois, z -0.9 ; percentile 5 ans 52 %).
 - US CPI energy : +14,1 % sur un an (précédent +21,2 %, au 11/2026).
-- Valeur relative candidate : long Brent crude oil / short US energy sector — écart de vues +0.9 pt/an, corrélation 1 an +0.63, ratio à z +1.0 sur un an .
+- Valeur relative candidate : long Brent crude oil / short US energy sector — écart de vues +0.8 pt/an, corrélation 1 an +0.63, ratio à z +1.0 sur un an .
 
 **À surveiller / à débattre**
 
@@ -18,5 +18,5 @@
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BNO | Brent crude oil | +1.9% | +2.1% | +114.3% | -17.2% | +43.7% | +3.6 | positive | +75.0% | -0.5 | 2 | +4.2% | +4.2% | +108% | -0.07 | +96% | -0.14 | -0.06 | -0.15 |
-| XLE | US energy sector | -2.0% | -2.8% | +40.0% | -14.2% | +26.6% | +2.7 | positive | +75.0% |  | 0 | +5.4% | +5.4% | +41% | -0.59 | +93% | +0.42 | +0.31 | -0.12 |
+| BNO | Brent crude oil | +0.4% | -2.1% | +111.6% | -17.2% | +43.6% | +3.6 | positive | +75.0% | -0.5 | 2 | +4.2% | +4.2% | +113% | -0.20 | +96% | -0.14 | -0.06 | -0.15 |
+| XLE | US energy sector | -0.7% | -3.0% | +41.0% | -13.6% | +26.5% | +2.7 | positive | +75.0% |  | 0 | +5.4% | +5.4% | +42% | -0.36 | +93% | +0.42 | +0.31 | -0.12 |

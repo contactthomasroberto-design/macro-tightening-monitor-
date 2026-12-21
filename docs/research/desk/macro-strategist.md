@@ -1,6 +1,6 @@
 # Régime macro mondial et facteurs (calcul GitHub)
 
-*`macro-strategist` — 21/12/2026 14:36 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`macro-strategist` — 21/12/2026 17:13 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Régime growth up, inflation up ; recession -0.55, inflation +0.68, stress -0.37
 
@@ -10,6 +10,6 @@
 - 10 ans US : 4.99% (-0.13 sur un mois, au 17/12).
 - 10 ans réel : 2.86% (-0.06 sur un mois, au 17/12).
 - pente 10-2 ans : 0.17pt (-0.13 sur un mois, au 18/12).
-- spread HY : 3.71pt (+0.28 sur un mois, au 17/12).
-- VIX : 20.38 (-5.08 sur un mois, au 17/12).
+- spread HY : 3.65pt (+0.18 sur un mois, au 18/12).
+- VIX : 17.39 (-7.17 sur un mois, au 18/12).
 - dollar large : 125.16 (+3.50 sur un mois, au 11/12).

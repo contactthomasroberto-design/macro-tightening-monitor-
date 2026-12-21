@@ -11,10 +11,10 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
-| XLE | 5,4 % | 0,0 % | +5,4 pts | macro 44 %, trend 42 % | valeur |
-| BNO | 4,2 % | 0,0 % | +4,2 pts | trend 57 %, macro 29 % | — |
-| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 67 %, value 33 % | — |
+| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 69 %, value 30 % | — |
+| XLE | 5,4 % | 0,0 % | +5,4 pts | macro 43 %, trend 43 % | valeur |
+| BNO | 4,2 % | 0,0 % | +4,2 pts | trend 57 %, macro 28 % | — |
+| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 68 %, value 32 % | — |
 | MU | 2,1 % | 0,0 % | +2,1 pts | trend 44 %, micro 31 % | — |
 | NVDA | -1,8 % | 0,0 % | -1,8 pts | trend 71 %, micro 24 % | — |
 | SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 47 %, macro 22 % | — |
@@ -39,40 +39,40 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 - -0,89 · Reuters (via Google News) · Shares climb in Asia, traders wary on Nvidia, inflation - Reuters (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
 - -0,93 · Bloomberg (via Google News) · Lutnick Faces Fresh Republican Criticism Over Nvidia Chips - Bloomberg.com (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzBoOEhwU1U1anVYS2lGeEVYQU9fSzRzN2VyemlNUFhfbXZxa0M5STBzOFdISVBzTFV4RjliOTdDVlFPdWFnWHBRanRzM3MwT0pFWU1uZmVTM3NkRHNhZmJBdy0wSUJjeVJjQnBWdTRUa3pEMnI5cFB4ZDlVUnR1QnpOaWtRSlVGVVJUNF82RXBUVjZCRThqSjBVSmdNSkdtYW8yQm5NZFhHOHFRYmc?oc=5
+- -0,84 · Reuters (via Google News) · More than 30 gold miners killed by collapse in eastern Sudan - Reuters (Gold and silver) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNMENjUGlQdWo3RVpqLUF4Z0JLRDJMS0FsMFZ3TFlXRndnREF3YkZvVHFsYjBEelI3WEM0SUdoSklZSXJ2eTFPb2ZXdWRSMWtZSGx1ampHcUo1b3BuS0RCMXZ5LTIzOVl1NmJqMXFXLTQyT0M2X0RZbDVZZjRhYnJCTzFtRVhBaWhyNjFyQ0Y5RDFpWl9PMG9CWDRZTjQwTkd0dG1lU295THFpX2MyZFVGT1dqSllTeldCemFWUjA5NA?oc=5
 - -0,91 · CNBC · Nvidia customer Megaspeed could face further action in Singapore (NVIDIA) — https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html
+- -0,95 · Memory chips (Google News) · SanDisk Stock Slides 4% as Wells Fargo Slashes Target and Micron's Weak NAND Outlook Weighs on Memory Makers - International Business Times Australia (Micron, Memory chips) — https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlM2T3l6OU9mekY4UlllUnRfT3NaT0hJWDRoZjJZOUZqQzlUeE9ueWdQMmx2SF9JUF9DSjBNeGdadTZuQ19zX0pjUk1Na010QjlXcFhyRHFxUDR0ZlNYbFRMTi1SSG5zM0NySUZGMlkxNVZmWHpJVFpsTnU4SDFoMkt2MmlCUlZndmdabjlqVQ?oc=5
 - -0,90 · Bloomberg (via Google News) · Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low - Bloomberg.com (Oil and energy) — https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3NWZ2lmZEdUemNWNWNXZzFZOHVVUzJaTVpFWTlpZnJmZndBMGp2cmptbjZHTWgzd3J4eTZ1bHJ4TVZYLWhsa21KdzZiNnZmdmZNd2VkbjJjeV9Rd0VqcDFYdmFSbGllX1lwdzR4VXRwVU8zbzNTLTlEdmdZbi0ycE41WVg5cHZTQzVwb1pMNkEyNG5ZR200T2cyNmJmSkRBVXh1cTdWQ3QybmhxQ1RQOEx5NA?oc=5
 - -0,94 · Financial Times markets · Anglo American shuts Chilean copper mine as pollution crisis deepens (Copper and metals) — https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1
-- -0,51 · Reuters (via Google News) · Nvidia's troubles spur shareholder push for boardroom changes - Reuters (NVIDIA) — https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1h0ZnhZZE9jOEFOZ0duR3FmNWY1UW1wVlB0WGJ1cGw1TVRMSk1JcERrcXNqdjAzTVVLMC1idFhBVWllNml6VmZlZXRyZFRDWlg1T2NCeFVfaXlLdDFwTUV1MHRoSURDRE9wTlVIdTR3V2JTNFIyRW1HU2pPbFVtOXU3VjNvV0xVRUdXeUJFODVZaGROSy1kcWY2a1JoVFFmSjZ0WHZrRUdETDM2clE?oc=5
-- -0,90 · Reuters (via Google News) · Gold slips on hawkish Fed rate outlook ahead of US inflation data - Reuters (Fed, Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
-- -0,90 · Reuters (via Google News) · Rupee ends subdued trading session a tad lower as traders gauge oil, flows - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTBWcmVxTjVyTHNYRVhhdFppTm9GZ2lPc0N1UTJiTXF2TTc3UUxUMUEyRTN4S1k5THdDeUFleEM5OWlnUnJEQllIZy1aaHFoRWU4MjNmMzQwVy0xZkpSR2YybE9LX1JOZUNzM1ZsQVhaTzBlMjZ0N2kyQjBLaWRlZEdkWFltREJmVGhfN3RCTzBsdFRyVkN6OWhkREgyaUUtalNNaGM0NFUtMXphcVpv?oc=5
+- -0,94 · Memory chips (Google News) · SK Hynix ADR falls nearly on China demand concerns - StreetInsider (SK Hynix, China) — https://news.google.com/rss/articles/CBMipwFBVV95cUxOVzZKWWJMU3Y5OFd0R1FEXzNrN0tIc0ZObHJYemtRLVlvRk54SHVIY3E5cFlQLXJIR2tNZnEzWGFveXRUVWc2cjIzM0l0dEdQcjd3c2o2dnA0OVBPRUNjUVpvVGJLbDFsUUZaWHlONTdhc0xuaUd6QjlVS2JFX1lPMXRGYlJ2YkhPeWVucWVxbU0yT2V1VnVFUVJWM1dfMWFodTNlVEwxcw?oc=5
 
 ## Paris en cours du desk
 
 - `semis-tech-analyst` · échéance 2026-12-31 · p=0.55 · contre · naïve 0.65 · Nvidia finit l'année au-dessus de son cours du 17/11 après des résultats battus.
-- `metals-analyst` · échéance 2027-01-15 · p=0.55 · du bon côté · naïve 0.77 · GLD ne perd pas plus de 2 % d'ici le 15/01 (stabilisation). Invalidation : GLD sous 310 $ ou taux réel 10 ans au-dessus de 3,00 %.
+- `metals-analyst` · échéance 2027-01-15 · p=0.55 · contre · naïve 0.77 · GLD ne perd pas plus de 2 % d'ici le 15/01 (stabilisation). Invalidation : GLD sous 310 $ ou taux réel 10 ans au-dessus de 3,00 %.
 - `metals-analyst` · échéance 2027-01-15 · p=0.55 · du bon côté · naïve 0.57 · CPER finit positif au 15/01 (rebond après z −2,3). Invalidation : CPER sous 29,5 $ ou SPY sous 660 $.
 - `financials-analyst` · échéance 2027-01-22 · p=0.42 · du bon côté · naïve 0.49 · XLF gagne plus de 2 % d'ici le 22/01 (rebond après z −2,3, allègement du capital bancaire). Invalidation : XLF sous 50,50 $ ou OAS HY au-dessus de 4,50 %.
 - `financials-analyst` · échéance 2027-01-22 · p=0.45 · du bon côté · naïve 0.40 · LQD finit négatif (rendement total) au 22/01. Invalidation : OAS IG sous 0,90 % avec un 10 ans sous 4,60 %, ou LQD au-dessus de 106,50 $.
 - `financials-analyst` · échéance 2027-01-22 · p=0.27 · contre · naïve 0.20 · XLF perd plus de 3 % d'ici le 22/01 (pente 3 mois-10 ans comprimée, prime obligataire excédentaire). Invalidation : XLF au-dessus de 55,50 $ en clôture, ou OAS HY sous 3,50 %, ou pente 3 mois-10 ans au-dessus de 0,80.
-- `semis-tech-analyst` · échéance 2027-01-22 · p=0.55 · contre · naïve 0.42 · MU finit négatif au 22/01 (guidance du 17/12 décevante). Invalidation : MU qui reclôture au-dessus de sa clôture du 17/12, ou HYNIX et SAMSUNG tous deux à plus de +5 % depuis le 18/12.
+- `semis-tech-analyst` · échéance 2027-01-22 · p=0.55 · du bon côté · naïve 0.42 · MU finit négatif au 22/01 (guidance du 17/12 décevante). Invalidation : MU qui reclôture au-dessus de sa clôture du 17/12, ou HYNIX et SAMSUNG tous deux à plus de +5 % depuis le 18/12.
 - `oil-gas-analyst` · échéance 2027-01-29 · p=0.40 · contre · naïve 0.26 · BNO perd plus de 5 % d'ici fin janvier : la prime physique a disparu, l'excédent AIE arrive.
 
 ## Scanner : instruments du desk (classés par 1 mois)
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| PDBC | Matières premières | hors univers | -17,3 % | -18,4 % | +8,7 % | -1,75 |
-| KRE | Secteurs US | hors univers | -1,0 % | -12,5 % | -4,9 % | -1,03 |
-| DBB | Matières premières | hors univers | -3,5 % | -6,4 % | -7,1 % | -1,13 |
-| XOP | Secteurs US | hors univers | -0,3 % | -6,1 % | +28,0 % | -0,18 |
-| WEAT | Matières premières | hors univers | +1,2 % | -5,2 % | +1,9 % | -0,88 |
-| DBC | Matières premières | univers | -2,7 % | -4,2 % | +27,0 % | -0,19 |
-| URNM | Matières premières | hors univers | +1,3 % | +8,1 % | -29,2 % | -0,37 |
-| GDXJ | Thématiques | hors univers | -0,3 % | +8,3 % | -18,3 % | -0,31 |
-| ITA | Secteurs US | univers | +1,2 % | +8,8 % | +4,0 % | +0,73 |
-| IBB | Secteurs US | hors univers | +0,4 % | +8,9 % | +31,5 % | +1,14 |
-| URA | Thématiques | hors univers | +3,2 % | +9,0 % | -26,8 % | -0,38 |
-| XLC | Secteurs US | hors univers | +1,5 % | +12,6 % | -0,8 % | +0,91 |
+| PDBC | Matières premières | hors univers | -17,5 % | -18,6 % | +8,4 % | -1,76 |
+| KRE | Secteurs US | hors univers | -0,7 % | -12,3 % | -4,6 % | -1,01 |
+| DBB | Matières premières | hors univers | -3,7 % | -6,6 % | -7,3 % | -1,15 |
+| XOP | Secteurs US | hors univers | +0,4 % | -5,5 % | +28,8 % | -0,13 |
+| WEAT | Matières premières | hors univers | +1,4 % | -5,0 % | +2,2 % | -0,86 |
+| DBC | Matières premières | univers | -2,8 % | -4,3 % | +26,8 % | -0,21 |
+| GDX | Thématiques | hors univers | -0,8 % | +6,2 % | -10,9 % | -0,26 |
+| SOYB | Matières premières | hors univers | +1,8 % | +6,7 % | +24,2 % | +0,90 |
+| GDXJ | Thématiques | hors univers | +0,2 % | +8,8 % | -17,9 % | -0,29 |
+| IBB | Secteurs US | hors univers | +0,4 % | +8,8 % | +31,5 % | +1,13 |
+| ITA | Secteurs US | univers | +1,6 % | +9,3 % | +4,4 % | +0,78 |
+| XLC | Secteurs US | hors univers | +1,3 % | +12,4 % | -1,0 % | +0,89 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -173,11 +173,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,12 | 21/12 | -0,2 % | +0,2 % | +2,1 % |
-| EUR/USD | 1,07 | 21/12 | -0,2 % | -0,7 % | -2,4 % |
-| USD/JPY | 161,72 | 21/12 | +0,1 % | +0,2 % | +1,3 % |
-| Brent | 88,77 | 21/12 | -1,4 % | +4,7 % | -3,5 % |
-| Or | 3639,40 | 21/12 | -1,0 % | -1,4 % | -1,3 % |
+| Dollar (DXY) | 106,21 | 21/12 | -0,1 % | +0,3 % | +2,2 % |
+| EUR/USD | 1,07 | 21/12 | -0,3 % | -0,8 % | -2,5 % |
+| USD/JPY | 161,66 | 21/12 | +0,1 % | +0,2 % | +1,2 % |
+| Brent | 88,23 | 21/12 | -2,0 % | +4,1 % | -4,1 % |
+| Or | 3643,60 | 21/12 | -0,9 % | -1,2 % | -1,1 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

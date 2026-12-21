@@ -5,8 +5,8 @@
   "rates-credit-analyst",
   "high-yield-credit-analyst",
   "financials-analyst",
-  "energy-commodities-analyst",
-  "volatility-tail-strategist"
+  "volatility-tail-strategist",
+  "energy-commodities-analyst"
  ],
  "always": [
   "chief-investment-officer",

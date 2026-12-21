@@ -1,4 +1,4 @@
 label,value,fmt,note
 Régime de marché,Rates shock,text,depuis le 2026-12-17
-Indice de stress financier,-0.56932,num,"0 = calme, 1 = crise"
+Indice de stress financier,-0.563513,num,"0 = calme, 1 = crise"
 Probabilité de récession par la courbe,0.098139,pct,

@@ -5,20 +5,20 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- UUP : -2,7 % le 2026-12-21 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- UUP : -2,6 % le 2026-12-21 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,8 % | 38,4 % | -17,6 pts | value 58 %, committee 15 % | — |
+| SPY | 20,8 % | 38,4 % | -17,6 pts | value 59 %, committee 15 % | — |
 | AGG | 28,4 % | 40,0 % | -11,6 pts | macro 84 %, value 11 % | tendance |
-| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 65 %, carry 25 % | valeur |
-| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 29 % | — |
-| XLE | 5,4 % | 0,0 % | +5,4 pts | macro 44 %, trend 42 % | valeur |
-| SHY | 5,1 % | 0,0 % | +5,1 pts | trend 81 % | — |
-| BNO | 4,2 % | 0,0 % | +4,2 pts | trend 57 %, macro 29 % | — |
-| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 67 %, value 33 % | — |
+| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 61 %, carry 28 % | valeur |
+| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 69 %, value 30 % | — |
+| XLE | 5,4 % | 0,0 % | +5,4 pts | macro 43 %, trend 43 % | valeur |
+| SHY | 5,4 % | 0,0 % | +5,4 pts | trend 81 % | — |
+| BNO | 4,2 % | 0,0 % | +4,2 pts | trend 57 %, macro 28 % | — |
+| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 68 %, value 32 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -52,11 +52,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,89 · Reuters (via Google News) · Shares climb in Asia, traders wary on Nvidia, inflation - Reuters (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
 - -0,90 · Reuters (via Google News) · Gold slips on hawkish Fed rate outlook ahead of US inflation data - Reuters (Fed, Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
 - -0,62 · Reuters (via Google News) · Dollar nudges down as market awaits inflation data, minutes later this week - Reuters (Inflation, Dollar) — https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5
+- -0,52 · Reuters (via Google News) · Gold falls as yields climb on rate-hike bets; US inflation data awaited - Reuters (Inflation, Rates, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
 - -0,82 · US stocks (Google News) · Shares rise in Asia, inflation and Nvidia remain a risk - 朝日新聞 (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSY1ZCdDJFU0lrVzBiZFFBLXJnTkFkUjJ2N3ZzUzdpM2dWa3RHVjduQUNvMEl6M2R5eHo2ZEpwb2pKRVhmVW8wM0pQd1BlYm9ZTmc0Mnh3?oc=5
-- -0,96 · Gold and metals (Google News) · Gold prices today, Monday, December 21, 2026: Gold prices down nearly 16% year over year this morning - Yahoo Finance (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiggJBVV95cUxNeTBUQ2Q2a1ZjT3B0RzVJSDRieTV0TXg3M3ZvUDlIdTZnRlNPREhtVXFKSUpocHpuV2FhZVJNNldzNEVndUNpVlVWVVFoS0lReU4xZUc0bmlCMmJSSUp6aG9qSFFQRU5WMjAyRnNQSEc4akRyVW5WV3FVb1YxbmROUUVFeE9EQnNzSFFCLWRvV0JJQ0RqWHFleHN4WWw1TTFzS3NGOHI4Y2hSdFN0Vk80d21MbmRubmJreWx1ZkJLcTZCQmw1bkNKdmhtQVRZSzkwalczV1BWLXpCYXRuSlAxemYxZHNENXdROE5GNG5xMlUyRFdkY09ZdTVkMFBZaXBHaXc?oc=5
-- -0,95 · Gold and metals (Google News) · Silver prices today, Monday, December 21, 2026: Silver price sliding ahead of holiday shortened week - Yahoo Finance (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiggJBVV95cUxPM29QY0huOVRnQnF1OG1FV2pVUV83cmp2Q0I0anVUX1hOTHVGVF9nbjFIejJSNmNwS0VVcERWdExPOG56eG1pZThoMm1POElSUFdWMlRKa1lBRDR3LTlyZHR1Vmx3aFBka3U3eV91d1VCMFl1T2VLUlpkbWxEV3FHUnZhQl9OQ2ROa2Z3MldxY0dDcWJWbm5nUGxMVXl3aHMwX2JGSDZYMDVRbTVuZUxkbDdYcWY0UXNDb0NQOW9zMTRHVVJRWllVZVo1NkVzbnlJc1pad2MxamlnYXljS0NwcF9kV0Nid0NuZGVYR28xMFZGU2ZVaDNzbkxCdkNSSElWbnc?oc=5
-- -0,91 · Rates and bonds (Google News) · Gold Prices Slip ₹500 To ₹1,28,800 Per 10 Grams In Delhi As Firm US Dollar Weighs On Bullion - Free Press Journal (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMWF3QXA0NlNucUZ3aWlmMkp4R0Utel84dmJSLVFxMUNveDQ3anhqUXFVeko2dW1WdUR4aUh2Vm1Mcm1fX29RbmtpckdqUDh3MlQ4Sy10OElKQW14VUphQ21ETzhtRElmQlZ5U2VtblJHT3I5akhIX1o1NEpVRVJLSFNKRmN6WkxQd3ZnUTdLSmU1SExUb0ZzNkRQSjI0QzdNRXNtMldnRmRtVk5Dc1gxOUV3cE81TUV1ZXRYWTd5N2M2b05ScUN4btIBzgFBVV95cUxNNU1uU2VwTDlUWmYzTmloUGh5b0hhVDV2ajJiMWRVa3ZPUzBmcG0zb1BteENLd2JMWTd1dVc1MmpRSlhoQTIyOUJMM3J5dGRjb2d3RDZuNUo5T1V0Q2w4akN6clRFRV93a0RTSTBYb2tUMEZzRWtYOTNzWXpUS19tT1QtdGxscmF4OHJiYW83bWhnY1JiUDBNMkhaeTVmSFVUcWNtOWVqVlJaZ1dCRzl6cHd3WWsxcGhoS0FRYVlKRkJtaFlxRXNDWFJnOTJtQQ?oc=5
-- -0,95 · Oil and commodities (Google News) · Sensex falls 377 points, Nifty declines 166 points amid crude oil prices, PSU bank sell-off - The Hindu (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaTA5UmJtVURYNzJ5US1BbV9pQWs0LXdVUXF6UkFFaGtnWUFuVEVUaFgxamVHaWU5d2FlM0JqRTFTVnBxLVJZVjRwQ1hqZlRuT0VPRE9pdW52YmNLcmZWdDg0WmJWYjQxdWwxY0I5d1BXUDhGN2F6OHB6dzB6TjIwdXlqUkJGUnFza0FJR2VFakROaVhTdkY2R1R5QXU2aUJKdFo2N3NsT0tQT2RWT0JtcUU0bWp6eHRrdGd1encwRW1UTk1EMERScHFsbzM4M21OQVhrbU1zNmtZa1XSAeIBQVVfeXFMUG5mNmtKbk1uXzFFTXRnNUV4dkh5ck1OSEdvVTZQR19Xbk1DMVV0U2IwR3RQMFRfUDRmY1Q1bzB6ekFXbHI0VHZyR3dBbmtibGhFdnFnV19Za1EtVHZhTmFYV2Q3dldUV3IydDVaNEY5MXpHTjVwTnRuQjBGal9JTmI5cF9pNVQ4amNGZkxSZklwU09fWUl3Y2drQy1XMzNhTG9kWVdxVVU1dTZXejl1YlBYbVJ4WGRwcmZNbmFKOTYyMDgweVplcXYwQURqNGN1SXZPdUM1Y2VUZGdCUWNfUDJBQQ?oc=5
+- -0,94 · Oil and commodities (Google News) · Down over $1 since early November, Natrona County gas prices continue to tumble - Oil City News (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTy0xTGliSDRPWmlLaFFtbFcxbmJGY0xjcDhNTDNvdHNaTWUzdFVBX0VhOE00eEVWSU9wcl82dEJ1c01ZdVFRUEdEZllhekJyajlXZU1fQ1BTZ2VCTGt0MUt0OVJKOGVJOHc4NmVhNkM1aW9ENFBBcGlQWWQtek5XWi1HUzZTZFJqQU5ldEpLUG44bTAwR05maVNQY3Vpd3BJRmNsQW13MGRDVDZnUkdHbG9fNXhBWTJnOThxSTdZNWdrSFV2NFlzVU5tQVkxT3k2SlBF?oc=5
+- -0,94 · Oil and commodities (Google News) · Stock markets decline amid elevated crude oil prices; SBI among top losers - Rediff.com (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeTRZVklMRXF1dlVIRWsyS2dzYWNVenNFSmtjWFBHWjRMTTR6VVQ2MU1veFg4YjFRdmRlRFduMTk5dUhPQmFjenBJcmZhVTd5eDNwM1EtSEhkcHZYSVJzZTJKbTJjZENZamhFVGl5WGh1YnIwa1Rxak0zNDNUaTNyMllZSjNnUWhyWlpwZ3p4NWpiMkk1S1FXeGVaN3RPSS1HcGtFcFVTd3hCNXZGTmhCbHdLSzJvRUF5U20xX2pDblB4OG9odDNZSHU0M3pCc0RrUmhGOHZBOHdVdlBFR3Nqdms2ZTMxY043czJpcmVn0gHwAUFVX3lxTE1naG45bkhhTXRNb2EwdFRnVmNLcko0SDRrUzc4Qmd2Tm1pWDFZYy1QZXJPcDZtM0Y0QUZpczBPMlNXeTl2T3V0czhSNUp0M0pldnVIMnRMMm9lVVVtWWJqX3RwMjdZVHJObVhhZ1h4OTNFX01TMm1pSVFmXzR6b1dGRTNmaUVVVTRsMWdkdDhxZnJ1cUczNFdEX3dpQ2x3QmhIaExwd3ZlRjVxSUIzN0ZIYkc0bm92SEVtdzU1UUkxMEtLYlRxc3RpV1lLbWl3NnVYRDU4cFRKMm5BeXQ2REIwZGkxeU1ielJXSExkMXMzdw?oc=5
+- -0,88 · Oil and commodities (Google News) · Russia's LNG Output Remains Flat at 32.9 Million Tons as EU Ban Looms - Crude Oil Prices Today | OilPrice.com (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUJuSTRhN1AzZE1QZ0VXbE1ocnRPbW9nR2c1LXdmRUhqeTJjZXFDTTJxX0NoSG9SUnB4aTBKOHZEdV81bFZjeG5WZm4tVm9QajVEZkNBLUZUMENGZXRwLWxsaExKU2p6MG9mOWMwNDZaMFlHbWV4XzZLc3dqdnFQZy1oeFRfOFZvcFhDZXFDeU8tdXJmSzB5X1c5RWo0dnpyOUlJZGRNekpFTS1zZ29BNTlCakx5NTR2QzZLOGowOG_SAcYBQVVfeXFMTTVkcWhHVGF4c3lkZ1NDQ0xOT2hIYk5mdVJfdzJfa01ucmlRWjVlSVFwODZPbkZuT2tnSTlSbjFwSloxOVc3YWFvQ3RpMmUxTnlUSUhOSVpfaU1VczVscl80S2Ftcng4QTV2cUZfbUJQTzZ4dHpzLTNBdkFHTkhxdU04YU8wV3lVd0FFNTFnWVkxVElzVXRiQnFyRkJ2ejhUWnBXYURiZmVnczJnOXR0bEZ5UFBuUnQweXgzWk53alJsZ0pjVmZR?oc=5
 
 ## Paris en cours du desk
 
@@ -135,7 +135,9 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
+| Série | Période | Lecture | Dernier | Précédent | Région |
+|---|---|---|---|---|---|
+| Fed Board FCI-G one-year lookback (`FCIG_1Y`) | 11/2026 | niveau | **0,16** | -0,05 | US |
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -165,27 +167,27 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 |---|---|---|---|---|---|---|
 | Conditions financières (Chicago Fed, NFCI) | -0,43 | 11/12/2026 | 57 | -0,2 | -0,79 / 3,09 | 2006 |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12/2026 | 54 | -0,2 | -1,13 / 9,69 | 2006 |
-| Impulsion des conditions financières sur la croissance (Fed, FCI-G 1 an) | -0,05 | 01/10/2026 | 72 | +0,3 | -1,61 / 2,08 | 2006 |
+| Impulsion des conditions financières sur la croissance (Fed, FCI-G 1 an) | 0,16 | 01/11/2026 | 81 | +0,6 | -1,61 / 2,08 | 2006 |
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
 | Baa moins Treasury 10 ans | 1,59 | 17/12/2026 | 8 | -1,1 | 1,36 / 6,16 | 2006 |
-| Spread IG (OAS ICE BofA) | 0,99 | 17/12/2026 | 90 | +1,3 | 0,73 / 1,21 | 2023 |
-| Spread haut rendement (OAS ICE BofA) | 3,71 | 17/12/2026 | 96 | +2,0 | 2,59 / 4,61 | 2023 |
+| Spread IG (OAS ICE BofA) | 0,97 | 18/12/2026 | 86 | +1,1 | 0,73 / 1,21 | 2023 |
+| Spread haut rendement (OAS ICE BofA) | 3,65 | 18/12/2026 | 95 | +1,8 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,56 | 18/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,17 | 18/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,65 | 17/12/2026 | 65 | +0,2 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,15 | 18/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 17/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,37 | 21/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2006 |
-| MOVE | 87,76 | 21/12/2026 | 60 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,67 | 21/12/2026 | 52 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,87 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
 | États-Unis - Japon 10 ans | 2,26 | 01/12/2026 | 61 | +0,2 | 0,53 / 3,93 | 2006 |
-| Haut rendement - IG (OAS) | 2,72 | 01/12/2026 | 97 | +2,1 | 1,83 / 2,85 | 2023 |
+| Haut rendement - IG (OAS) | 2,68 | 01/12/2026 | 97 | +2,0 | 1,83 / 2,85 | 2023 |
 
 ## 5. Croissance et inflation en un coup d'œil
 
@@ -302,7 +304,6 @@ Estimation à partir de la dernière période publiée et du délai habituel de 
 | Core PCE price index (`PCEPILFE`) | 11/2026 | 30/12 |
 | Real personal consumption expenditures (`PCEC96`) | 11/2026 | 30/12 |
 | Japan CPI all items (BIS long CPI series; replaces the discontinued OECD MEI series on FRED; BIS republishes national CPI with a ~2-month delay) (`JP_CPI`) | 10/2026 | 30/12 |
-| Fed Board FCI-G one-year lookback (`FCIG_1Y`) | 11/2026 | 30/12 |
 | University of Michigan 1-year inflation expectations (`MICH`) | 12/2026 | 31/12 |
 | University of Michigan consumer sentiment (`UMCSENT`) | 12/2026 | 31/12 |
 | Dallas Fed Texas manufacturing outlook, current general business activity (replaces the Empire State survey, no longer on FRED) (`BACTSAMFRBDAL`) | 12/2026 | 31/12 |

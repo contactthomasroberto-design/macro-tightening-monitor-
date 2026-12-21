@@ -2,22 +2,6 @@
  "date": "2026-12-21",
  "alerts": [
   {
-   "id": "BAMLC0A0CM",
-   "label": "ICE BofA US corporate IG OAS",
-   "date": "2026-12-17",
-   "change": -0.040000000000000036,
-   "pct": false,
-   "z": -3.449766631532753
-  },
-  {
-   "id": "BAMLH0A0HYM2",
-   "label": "ICE BofA US high yield OAS",
-   "date": "2026-12-17",
-   "change": -0.18000000000000016,
-   "pct": false,
-   "z": -3.103586872247361
-  },
-  {
    "id": "BAA10Y",
    "label": "Moody's Baa yield minus 10-year Treasury",
    "date": "2026-12-17",
@@ -29,57 +13,57 @@
    "id": "PDBC",
    "label": "PDBC (Matières premières)",
    "date": "2026-12-21",
-   "change": -0.17305,
+   "change": -0.17496,
    "pct": true,
-   "z": -7.091444024674389
+   "z": -7.107515664721357
   },
   {
    "id": "UDN",
    "label": "UDN (Devises)",
    "date": "2026-12-21",
-   "change": -0.03548,
+   "change": -0.03607,
    "pct": true,
-   "z": -6.138719772200872
+   "z": -6.180845193659312
   },
   {
    "id": "UUP",
    "label": "UUP (Devises)",
    "date": "2026-12-21",
-   "change": -0.02706,
+   "change": -0.02591,
    "pct": true,
-   "z": -5.355494113756975
+   "z": -5.231601358663207
   },
   {
    "id": "DBA",
    "label": "DBA (Matières premières)",
    "date": "2026-12-21",
-   "change": -0.0202,
+   "change": -0.01925,
    "pct": true,
-   "z": -3.01660450518371
-  },
-  {
-   "id": "DBB",
-   "label": "DBB (Matières premières)",
-   "date": "2026-12-21",
-   "change": -0.03531,
-   "pct": true,
-   "z": -2.7248498991888783
-  },
-  {
-   "id": "BKLN",
-   "label": "BKLN (Crédit)",
-   "date": "2026-12-21",
-   "change": -0.00559,
-   "pct": true,
-   "z": -2.5977312345757135
+   "z": -2.8926947787576696
   },
   {
    "id": "VNM",
    "label": "VNM (Actions émergentes)",
    "date": "2026-12-21",
-   "change": -0.03235,
+   "change": -0.03737,
    "pct": true,
-   "z": -2.5252769938908193
+   "z": -2.870839909828216
+  },
+  {
+   "id": "DBB",
+   "label": "DBB (Matières premières)",
+   "date": "2026-12-21",
+   "change": -0.03735,
+   "pct": true,
+   "z": -2.8637599923182706
+  },
+  {
+   "id": "BKLN",
+   "label": "BKLN (Crédit)",
+   "date": "2026-12-21",
+   "change": -0.00584,
+   "pct": true,
+   "z": -2.7004697331693346
   }
  ],
  "analogs": [
