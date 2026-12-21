@@ -52,11 +52,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,89 · Reuters (via Google News) · Shares climb in Asia, traders wary on Nvidia, inflation - Reuters (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
 - -0,83 · Reuters (via Google News) · Gold slips to near three-week low as rate-hike bets lift yields - Reuters (Rates, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
 - -0,90 · Reuters (via Google News) · Gold slips on hawkish Fed rate outlook ahead of US inflation data - Reuters (Fed, Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
+- -0,96 · Gold and metals (Google News) · Gold Prices Down 30% From Their Peak... Should I Try Buying Gold With My Year-End Bonus? [Financial Odyssey] - 파이낸셜뉴스 (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yZzZFSHNBVmxIZUpoLUNFYnBUVGZzOWRDMU1qcVhkTTJwR0FfUXpUa01jSWpkN19rOGtGZGZRMzlCS3ZUNk5PTURJYVZNTlR6Rkp5emVaMFI?oc=5
 - -0,94 · US stocks (Google News) · Treasuries Notably Lower Ahead Of Key Inflation Data - Nasdaq (Inflation, Rates, US stocks) — https://news.google.com/rss/articles/CBMiiAFBVV95cUxOellpc25hRXR3V1FEUEFwdDkxWTg1Vy12LV9hYm4tVGxBR0tEYWlaUGFwZDlCSnRGWk4wYklRQzhkLWg0NXlUNTV3TnVPR2lQRFFlUmJsMG94RUExUEhxNWhlNHZJNHY2NWdzamZ5SmQ5T1VrLTJHZGl6bnk1eXRNVnFQOW1TcHZl?oc=5
 - -0,95 · Gold and metals (Google News) · Gold prices drop to 3,618 dollars despite the weakness of the US dollar - المتداول العربي (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMixAFBVV95cUxNbFRXalRyNG9oYlhfQ0tlTGdhQ1pDOVgwUmEtbzdHMnJvSENteGdCZ2l2MlhfWlUtZmtKZHNqMGFjQU9sczR2YXZlRlYzQ2RiMG4xbnlXeHdudTA3c2FKSC16Qy1BZ3I4SzVwazRWaUdqSXh6ZjRHUXlDVVF6d2VwM1lBbGZLelZ5LVBvdGlXdVV5bmx6UHhsdTVLWWtWc0hmd2pJMzRwZlF2N0NnbUhsdHFGSi1rLXNBNWxFRHgyNWcyUmpF?oc=5
 - -0,62 · Reuters (via Google News) · Dollar nudges down as market awaits inflation data, minutes later this week - Reuters (Inflation, Dollar) — https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5
 - -0,94 · Gold and metals (Google News) · Gold prices head for worst year since 2013 ahead of Wednesday's PCE data - Mugglehead Investment Magazine (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWs0UGVpVXZ6NHlod2xPWEZlSExJVUtGUGRtTkdfQXpWM1E5a3dXaTk1dEZlSi1iazFGT0MxZDVUUkZrU09UVVRnVTVjX2xvVTNJLUdqYlh1Z3JySlUyWWZmNV9hU2Z3ZWt3Q3M3TmF2TmJKTnJaWVluMUlQTlVwamFTQQ?oc=5
-- -0,92 · Oil and commodities (Google News) · US Dollar Weakens Against Canada's Loonie as Bond Yields, Oil Prices Edge Higher - marketscreener.com (Inflation, Oil and energy, Rates, Dollar) — https://news.google.com/rss/articles/CBMizAFBVV95cUxQSzFUOHFuTUhKZFY5T05KZW8zcnVUSmJKZnFsM2F4d1o3elpQVGVzYnIwWkVhT3NpMVcwMEJjNy1CRklWWlF0VGpNRGo5bUdtY1JvdTVRbmJsOHRZODJ3aXpWUTdEU2JuaXFjT2pTNmg4UGpfUkpjV1pOMS1ndHp4elU1NEZqWVdISXBQM2NxRHVTREFLeTVacWV0QTJxUVpxdzF3dG5rMlNLWWtsWVEyN1RxeUlRajFEQnQ3dUdPUW0zM0lrcE5OQ0ZVbjg?oc=5
 
 ## Paris en cours du desk
 
@@ -146,9 +146,9 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Treasury 2 ans | 4,81 | 18/12 | +0 pb | +7 pb | +1 pb |
 | Treasury 10 ans | 4,98 | 18/12 | -1 pb | +10 pb | -9 pb |
 | Treasury 30 ans | 5,37 | 18/12 | -1 pb | +11 pb | -4 pb |
-| Pente 10 ans - 2 ans | 0,17 | 18/12 | -1 pb | +3 pb | -10 pb |
+| Pente 10 ans - 2 ans | 0,16 | 21/12 | -1 pb | +2 pb | -12 pb |
 | Taux réel 10 ans (TIPS) | 2,84 | 18/12 | -2 pb | +5 pb | -4 pb |
-| Point mort d'inflation 10 ans | 2,14 | 18/12 | +1 pb | +5 pb | -5 pb |
+| Point mort d'inflation 10 ans | 2,15 | 21/12 | +1 pb | +7 pb | -1 pb |
 | Prime de terme 10 ans (ACM) | 0,64 | 18/12 | -2 pb | +8 pb | -5 pb |
 | BCE, taux de dépôt | 2,50 | 21/12 | +0 pb | +0 pb | +0 pb |
 | Zone euro AAA 2 ans | 2,97 | 18/12 | -0 pb | +5 pb | -16 pb |
@@ -169,13 +169,13 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
-| Baa moins Treasury 10 ans | 1,59 | 17/12/2026 | 8 | -1,1 | 1,36 / 6,16 | 2006 |
+| Baa moins Treasury 10 ans | 1,57 | 18/12/2026 | 7 | -1,1 | 1,36 / 6,16 | 2006 |
 | Spread IG (OAS ICE BofA) | 0,97 | 18/12/2026 | 86 | +1,1 | 0,73 / 1,21 | 2023 |
 | Spread haut rendement (OAS ICE BofA) | 3,65 | 18/12/2026 | 95 | +1,8 | 2,59 / 4,61 | 2023 |
-| Pente 10 ans - 3 mois | 0,56 | 18/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
-| Pente 10 ans - 2 ans | 0,17 | 18/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
+| Pente 10 ans - 3 mois | 0,57 | 21/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
+| Pente 10 ans - 2 ans | 0,16 | 21/12/2026 | 18 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,64 | 18/12/2026 | 63 | +0,2 | -1,67 / 3,56 | 2006 |
-| Inflation anticipée 5 ans dans 5 ans | 2,15 | 18/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
+| Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,84 | 18/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
 | VIX | 17,00 | 21/12/2026 | 47 | -0,3 | 9,14 / 82,69 | 2006 |

@@ -15,10 +15,10 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | XLE | 5,4 % | 0,0 % | +5,4 pts | macro 43 %, trend 42 % | valeur |
 | BNO | 4,2 % | 0,0 % | +4,2 pts | trend 57 %, macro 28 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 68 %, value 32 % | — |
-| MU | 2,1 % | 0,0 % | +2,1 pts | trend 44 %, micro 31 % | — |
+| MU | 2,1 % | 0,0 % | +2,1 pts | trend 43 %, micro 31 % | — |
 | NVDA | -1,8 % | 0,0 % | -1,8 pts | trend 71 %, micro 24 % | — |
-| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 48 %, macro 21 % | — |
-| HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 75 %, macro 13 % | — |
+| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 48 %, macro 22 % | — |
+| HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 75 %, macro 14 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -37,6 +37,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,84 · CNBC · House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout (NVIDIA) — https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
 - -0,89 · Reuters (via Google News) · Shares climb in Asia, traders wary on Nvidia, inflation - Reuters (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
 - +0,93 · Memory chips (Google News) · 'I Think There's Another Leg Higher Here,' Says CNBC Halftime Report's Jim Lebenthal as He Buys More Micron. The Stock Is Up 178% This Year - 24/7 Wall St. (Micron) — https://news.google.com/rss/articles/CBMihwJBVV95cUxNaWpnWnltMnB5VklrTTJNRWhsVFI2MHhpUzlCZ3U3QWRySS1MazRzME1XbDdUSThuV3F5VzIxeFY2ajdDOU1PdVFTVDhtcHZuYk5PSUExVlNUREVHUTU5VnFhckswMUFSWkJzX3BaMHFQSXROWmVQeVJWbTZrTjYtanhPOGVkQXlPcm5ZU3lnWHItTGQ3dDdCMXJwNUVDYTBHSV9DUkpWVHBFQTBOcmJWR3FPbDVKWUlLWHY3TFV2ckdxVEZJX1daYktBbmQ2dnlNcFhQcmdOZ0xsdU1BV2R3VGxySGt1YUo0OExJSGV1SDBUV2lDY1Exdkk0S0E0bTc1aEhEWEJkWQ?oc=5
 - -0,83 · Reuters (via Google News) · Gold slips to near three-week low as rate-hike bets lift yields - Reuters (Rates, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
@@ -44,7 +45,6 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,93 · Bloomberg (via Google News) · Lutnick Faces Fresh Republican Criticism Over Nvidia Chips - Bloomberg.com (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzBoOEhwU1U1anVYS2lGeEVYQU9fSzRzN2VyemlNUFhfbXZxa0M5STBzOFdISVBzTFV4RjliOTdDVlFPdWFnWHBRanRzM3MwT0pFWU1uZmVTM3NkRHNhZmJBdy0wSUJjeVJjQnBWdTRUa3pEMnI5cFB4ZDlVUnR1QnpOaWtRSlVGVVJUNF82RXBUVjZCRThqSjBVSmdNSkdtYW8yQm5NZFhHOHFRYmc?oc=5
 - +0,56 · CNBC · AI chip export control bills up for House vote in Nvidia scandal's wake (NVIDIA, Semiconductors) — https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
 - -0,94 · Memory chips (Google News) · Micron Stock Fell 34% As Sales Doubled. Peak In? - Trefis (Micron) — https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmtHWk9XR0lWNW5YQ0JScEdzakFkNXhuclp4MGtBVGJ3ZzN4MkU2M1RfTjlQS21CZWhqeHczZFc4QW52NVNpNlhjQy0tUkpaM2xHdGRuV0hleEJMdkVQa2Z3eHVGODBfaXFPZXVVU0N3NGozZGdsWU9iSjJfU2hsQVFXaUc5RFpMTTZtNlhRZ3FGMEJpa0Mzd2dzN1RhUm9BdndnM2Jtbw?oc=5
-- -0,84 · Reuters (via Google News) · More than 30 gold miners killed by collapse in eastern Sudan - Reuters (Gold and silver) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNMENjUGlQdWo3RVpqLUF4Z0JLRDJMS0FsMFZ3TFlXRndnREF3YkZvVHFsYjBEelI3WEM0SUdoSklZSXJ2eTFPb2ZXdWRSMWtZSGx1ampHcUo1b3BuS0RCMXZ5LTIzOVl1NmJqMXFXLTQyT0M2X0RZbDVZZjRhYnJCTzFtRVhBaWhyNjFyQ0Y5RDFpWl9PMG9CWDRZTjQwTkd0dG1lU295THFpX2MyZFVGT1dqSllTeldCemFWUjA5NA?oc=5
 
 ## Paris en cours du desk
 
@@ -173,11 +173,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,19 | 21/12 | -0,1 % | +0,3 % | +2,2 % |
-| EUR/USD | 1,07 | 21/12 | -0,3 % | -0,8 % | -2,4 % |
-| USD/JPY | 161,69 | 21/12 | +0,1 % | +0,2 % | +1,2 % |
+| Dollar (DXY) | 106,16 | 21/12 | -0,1 % | +0,2 % | +2,2 % |
+| EUR/USD | 1,07 | 21/12 | -0,2 % | -0,7 % | -2,4 % |
+| USD/JPY | 161,59 | 21/12 | +0,1 % | +0,1 % | +1,2 % |
 | Brent | 88,73 | 21/12 | -1,4 % | +4,7 % | -3,5 % |
-| Or | 3633,80 | 21/12 | -1,2 % | -1,5 % | -1,4 % |
+| Or | 3634,60 | 21/12 | -1,2 % | -1,5 % | -1,4 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

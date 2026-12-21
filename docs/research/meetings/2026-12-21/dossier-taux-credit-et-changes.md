@@ -162,9 +162,9 @@ _(date, erreur, leçon)_
 | Treasury 2 ans | 4,81 | 18/12 | +0 pb | +7 pb | +1 pb |
 | Treasury 10 ans | 4,98 | 18/12 | -1 pb | +10 pb | -9 pb |
 | Treasury 30 ans | 5,37 | 18/12 | -1 pb | +11 pb | -4 pb |
-| Pente 10 ans - 2 ans | 0,17 | 18/12 | -1 pb | +3 pb | -10 pb |
+| Pente 10 ans - 2 ans | 0,16 | 21/12 | -1 pb | +2 pb | -12 pb |
 | Taux réel 10 ans (TIPS) | 2,84 | 18/12 | -2 pb | +5 pb | -4 pb |
-| Point mort d'inflation 10 ans | 2,14 | 18/12 | +1 pb | +5 pb | -5 pb |
+| Point mort d'inflation 10 ans | 2,15 | 21/12 | +1 pb | +7 pb | -1 pb |
 | Prime de terme 10 ans (ACM) | 0,64 | 18/12 | -2 pb | +8 pb | -5 pb |
 | BCE, taux de dépôt | 2,50 | 21/12 | +0 pb | +0 pb | +0 pb |
 | Zone euro AAA 2 ans | 2,97 | 18/12 | -0 pb | +5 pb | -16 pb |
@@ -189,11 +189,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,19 | 21/12 | -0,1 % | +0,3 % | +2,2 % |
-| EUR/USD | 1,07 | 21/12 | -0,3 % | -0,8 % | -2,4 % |
-| USD/JPY | 161,69 | 21/12 | +0,1 % | +0,2 % | +1,2 % |
+| Dollar (DXY) | 106,16 | 21/12 | -0,1 % | +0,2 % | +2,2 % |
+| EUR/USD | 1,07 | 21/12 | -0,2 % | -0,7 % | -2,4 % |
+| USD/JPY | 161,59 | 21/12 | +0,1 % | +0,1 % | +1,2 % |
 | Brent | 88,73 | 21/12 | -1,4 % | +4,7 % | -3,5 % |
-| Or | 3633,80 | 21/12 | -1,2 % | -1,5 % | -1,4 % |
+| Or | 3634,60 | 21/12 | -1,2 % | -1,5 % | -1,4 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -207,13 +207,13 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
-| Baa moins Treasury 10 ans | 1,59 | 17/12/2026 | 8 | -1,1 | 1,36 / 6,16 | 2006 |
+| Baa moins Treasury 10 ans | 1,57 | 18/12/2026 | 7 | -1,1 | 1,36 / 6,16 | 2006 |
 | Spread IG (OAS ICE BofA) | 0,97 | 18/12/2026 | 86 | +1,1 | 0,73 / 1,21 | 2023 |
 | Spread haut rendement (OAS ICE BofA) | 3,65 | 18/12/2026 | 95 | +1,8 | 2,59 / 4,61 | 2023 |
-| Pente 10 ans - 3 mois | 0,56 | 18/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
-| Pente 10 ans - 2 ans | 0,17 | 18/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
+| Pente 10 ans - 3 mois | 0,57 | 21/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
+| Pente 10 ans - 2 ans | 0,16 | 21/12/2026 | 18 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,64 | 18/12/2026 | 63 | +0,2 | -1,67 / 3,56 | 2006 |
-| Inflation anticipée 5 ans dans 5 ans | 2,15 | 18/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
+| Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,84 | 18/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
 | VIX | 17,00 | 21/12/2026 | 47 | -0,3 | 9,14 / 82,69 | 2006 |

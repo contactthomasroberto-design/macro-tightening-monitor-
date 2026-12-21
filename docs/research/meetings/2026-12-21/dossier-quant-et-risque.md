@@ -49,6 +49,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,84 · CNBC · House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout (NVIDIA) — https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
 - -0,89 · Reuters (via Google News) · Shares climb in Asia, traders wary on Nvidia, inflation - Reuters (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
 - +0,88 · Financial Times markets · Argentina taps China facility to ease debt repayment concerns (China) — https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b?syn-25a6b1a6=1
 - +0,93 · Memory chips (Google News) · 'I Think There's Another Leg Higher Here,' Says CNBC Halftime Report's Jim Lebenthal as He Buys More Micron. The Stock Is Up 178% This Year - 24/7 Wall St. (Micron) — https://news.google.com/rss/articles/CBMihwJBVV95cUxNaWpnWnltMnB5VklrTTJNRWhsVFI2MHhpUzlCZ3U3QWRySS1MazRzME1XbDdUSThuV3F5VzIxeFY2ajdDOU1PdVFTVDhtcHZuYk5PSUExVlNUREVHUTU5VnFhckswMUFSWkJzX3BaMHFQSXROWmVQeVJWbTZrTjYtanhPOGVkQXlPcm5ZU3lnWHItTGQ3dDdCMXJwNUVDYTBHSV9DUkpWVHBFQTBOcmJWR3FPbDVKWUlLWHY3TFV2ckdxVEZJX1daYktBbmQ2dnlNcFhQcmdOZ0xsdU1BV2R3VGxySGt1YUo0OExJSGV1SDBUV2lDY1Exdkk0S0E0bTc1aEhEWEJkWQ?oc=5
@@ -56,7 +57,6 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - +0,91 · Memory chips (Google News) · SK hynix Stock Rises 1.8% With DRAM and HBM Booked Through 2029 - TradingView (SK Hynix, Memory chips) — https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDRyRkM0MkVkVmQySzFnRm1aSWdYdjRhVUNLbzhyczJMa09jVmhpdmlOeXBhTDhoYUJWOE8zYlp6TGNlbEtfY2tWQThtWTdWTjU3Y3h4MlN5d3kzWFY1Q3FDemZiVFpOYU85eXNuSndPVVBhenl3U2lPZTFYekJFN3Bvc0lPeXZxaV9fblVIRUFwUHJSOHZaZ2RmdlVkellINUY1WGxxeU5nZlZaTXowU2hnT215UVdHNEowZlBVcw?oc=5
 - -0,93 · Bloomberg (via Google News) · Lutnick Faces Fresh Republican Criticism Over Nvidia Chips - Bloomberg.com (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNQzBoOEhwU1U1anVYS2lGeEVYQU9fSzRzN2VyemlNUFhfbXZxa0M5STBzOFdISVBzTFV4RjliOTdDVlFPdWFnWHBRanRzM3MwT0pFWU1uZmVTM3NkRHNhZmJBdy0wSUJjeVJjQnBWdTRUa3pEMnI5cFB4ZDlVUnR1QnpOaWtRSlVGVVJUNF82RXBUVjZCRThqSjBVSmdNSkdtYW8yQm5NZFhHOHFRYmc?oc=5
 - +0,56 · CNBC · AI chip export control bills up for House vote in Nvidia scandal's wake (NVIDIA, Semiconductors) — https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
-- +0,88 · Reuters (via Google News) · AbbVie signs up to $2.2 billion deal with China's Raynovent for obesity drug - Reuters (China) — https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEpSNnhucGgzZHlSTGZkM1RfdjVzWWMycXZ3TjFGSkhTdHBwRm1id1VzVTVvVjlkLWNTM0N0UVZPRV9fTno1TGc0aTV3WGRSQUtmRkZiUFJuWlhVV2xmcTgzck0zNC0yLV9LQ1dmc3JKRHRXT1BOdHJuZHJZSmRqc05OWUVHbXB2UmdQM21MT3NPakh3cG55UWxRZnN2ZFJxTUVqbzZvMUVGSFJGVG9XZkRuWWFYLWdxaEVNelFYYw?oc=5
 
 ## Paris en cours du desk
 
@@ -205,13 +205,13 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
-| Baa moins Treasury 10 ans | 1,59 | 17/12/2026 | 8 | -1,1 | 1,36 / 6,16 | 2006 |
+| Baa moins Treasury 10 ans | 1,57 | 18/12/2026 | 7 | -1,1 | 1,36 / 6,16 | 2006 |
 | Spread IG (OAS ICE BofA) | 0,97 | 18/12/2026 | 86 | +1,1 | 0,73 / 1,21 | 2023 |
 | Spread haut rendement (OAS ICE BofA) | 3,65 | 18/12/2026 | 95 | +1,8 | 2,59 / 4,61 | 2023 |
-| Pente 10 ans - 3 mois | 0,56 | 18/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
-| Pente 10 ans - 2 ans | 0,17 | 18/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
+| Pente 10 ans - 3 mois | 0,57 | 21/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
+| Pente 10 ans - 2 ans | 0,16 | 21/12/2026 | 18 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,64 | 18/12/2026 | 63 | +0,2 | -1,67 / 3,56 | 2006 |
-| Inflation anticipée 5 ans dans 5 ans | 2,15 | 18/12/2026 | 35 | -0,2 | 0,43 / 3,05 | 2006 |
+| Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,84 | 18/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
 | VIX | 17,00 | 21/12/2026 | 47 | -0,3 | 9,14 / 82,69 | 2006 |

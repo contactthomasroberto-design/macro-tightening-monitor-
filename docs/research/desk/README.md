@@ -1,26 +1,26 @@
-# Desk GitHub — 21/12/2026 21:55 UTC
+# Desk GitHub — 21/12/2026 22:25 UTC
 
 Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des familles de signaux sur tout l'univers, scans de tous les marchés suivis. Le comité du soir les débat.
 
 | Membre | Note | En bref |
 |---|---|---|
-| `macro-strategist` | [Régime macro mondial et facteurs (calcul GitHub)](macro-strategist.md) | Régime growth up, inflation up ; recession -0.55, inflation +0.68, stress -0.37 |
+| `macro-strategist` | [Régime macro mondial et facteurs (calcul GitHub)](macro-strategist.md) | Régime growth up, inflation up ; recession -0.55, inflation +0.68, stress -0.38 |
 | `us-economist` | [Activité, emploi et inflation US (calcul GitHub)](us-economist.md) | Nowcast du PIB (2026Q4) : 2.6 % annualisé (68 % : 0.7 à 4.6). |
 | `central-bank-watcher` | [Banques centrales : prix de marché vs taux (calcul GitHub)](central-bank-watcher.md) | Fed funds effectif : 4.14 %. |
 | `quant-researcher` | [Robustesse du modèle et tests pré-enregistrés (calcul GitHub)](quant-researcher.md) | Deflated Sharpe 0.03 sur 10 configurations (< 0,95 : pas de preuve d'alpha au-delà de la chance). |
-| `signals-researcher` | [Contribution et cohérence des familles de signaux (calcul GitHub)](signals-researcher.md) | Poids de chaque famille dans les rendements attendus (somme des /contributions/, pt/an) : trend 37.2, macro 10.3, value 7.0, regime 6.9, carry 2.3, micro 1.6, committee 0.4, house 0.0, news 0.0. |
-| `portfolio-construction-quant` | [Construction : contraintes, brut, rotation (calcul GitHub)](portfolio-construction-quant.md) | Statut de l'optimiseur : optimal. Brut +111 % (plafond +160 %), actions nettes +55 %, 25 lignes, 3 shorts. |
+| `signals-researcher` | [Contribution et cohérence des familles de signaux (calcul GitHub)](signals-researcher.md) | Poids de chaque famille dans les rendements attendus (somme des /contributions/, pt/an) : trend 37.1, macro 10.5, value 7.0, regime 7.0, carry 2.3, micro 1.6, committee 0.4, house 0.0, news 0.0. |
+| `portfolio-construction-quant` | [Construction : contraintes, brut, rotation (calcul GitHub)](portfolio-construction-quant.md) | Statut de l'optimiseur : optimal. Brut +112 % (plafond +160 %), actions nettes +55 %, 25 lignes, 3 shorts. |
 | `risk-manager` | [Risque du livre (calcul GitHub)](risk-manager.md) | Volatilité ex ante +8,1 % (60/40 +9,0 %), tracking error +4,5 %. |
 | `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-14,3 %) ; 0 hors limite. |
-| `execution-trading-analyst` | [Ordres et coûts (calcul GitHub)](execution-trading-analyst.md) | 60 ordres papier, rotation +0,5 % ; coût estimé 0.00 % de la VL (0 pb). |
+| `execution-trading-analyst` | [Ordres et coûts (calcul GitHub)](execution-trading-analyst.md) | 60 ordres papier, rotation +0,6 % ; coût estimé 0.00 % de la VL (0 pb). |
 | `data-quality-engineer` | [Fraîcheur et anomalies des données (calcul GitHub)](data-quality-engineer.md) | Dernière date de prix : 21/12/2026 ; instruments en retard de plus de 3 jours : aucun. |
-| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 3713 titres notés (FinBERT) sur 3 jours. |
-| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 1987 publications relevées sur 3 jours, 44 institutions. |
+| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 3709 titres notés (FinBERT) sur 3 jours. |
+| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 1980 publications relevées sur 3 jours, 44 institutions. |
 | `us-equity-analyst` | [Actions US : indices, styles, secteurs (calcul GitHub)](us-equity-analyst.md) | Préféré : US energy sector (+2.7 pt/an) ; le moins attractif : US aerospace and defence (+0.6 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `europe-analyst` | [Europe : actions, euro, franc, obligations (calcul GitHub)](europe-analyst.md) | Préféré : European equities (+0.6 pt/an) ; le moins attractif : Swiss franc (-0.6 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `japan-asia-analyst` | [Japon et Asie développée (calcul GitHub)](japan-asia-analyst.md) | Préféré : Korean equities (+2.7 pt/an) ; le moins attractif : Japanese yen (-0.4 pt/an). |
 | `emerging-markets-analyst` | [Émergents : actions et dette (calcul GitHub)](emerging-markets-analyst.md) | Préféré : Emerging-market equities (broad) (+1.3 pt/an) ; le moins attractif : EM local-currency debt (-0.1 pt/an). |
-| `semis-tech-analyst` | [Semi-conducteurs : noms et cycle (calcul GitHub)](semis-tech-analyst.md) | Préféré : Micron Technology (+7.1 pt/an) ; le moins attractif : NVIDIA (+0.9 pt/an). |
+| `semis-tech-analyst` | [Semi-conducteurs : noms et cycle (calcul GitHub)](semis-tech-analyst.md) | Préféré : Micron Technology (+7.2 pt/an) ; le moins attractif : NVIDIA (+0.9 pt/an). |
 | `energy-commodities-analyst` | [Énergie et matières premières (calcul GitHub)](energy-commodities-analyst.md) | Préféré : Brent crude oil (+3.6 pt/an) ; le moins attractif : Gold (-1.0 pt/an). 2 désaccord(s) avec les vues publiées. |
 | `oil-gas-analyst` | [Pétrole et gaz (calcul GitHub)](oil-gas-analyst.md) | Préféré : Brent crude oil (+3.6 pt/an) ; le moins attractif : US energy sector (+2.7 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `metals-analyst` | [Métaux précieux et industriels (calcul GitHub)](metals-analyst.md) | Préféré : Copper (+0.3 pt/an) ; le moins attractif : Silver (-1.8 pt/an). 1 désaccord(s) avec les vues publiées. |

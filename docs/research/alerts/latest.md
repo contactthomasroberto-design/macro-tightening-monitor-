@@ -4,9 +4,7 @@
 
 ## Séries macro et marchés
 
-| Série | Date | Dernier | Variation | z |
-|---|---|---|---|---|
-| Moody's Baa yield minus 10-year Treasury (`BAA10Y`) | 17/12 | 1.59 | -6 pb | **-2,7** |
+Aucun mouvement inhabituel.
 
 ## Instruments du scanner (|z| ≥ 2,5 sur le jour, volatilité 3 mois)
 

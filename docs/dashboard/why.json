@@ -9,11 +9,11 @@
  "family_shares": {
   "trend": 0.404,
   "value": 0.2164,
-  "macro": 0.19,
+  "macro": 0.1903,
   "regime": 0.0693,
   "committee": 0.0457,
   "carry": 0.0394,
-  "micro": 0.0352
+  "micro": 0.0351
  },
  "confidence": {
   "trend": 0.3,

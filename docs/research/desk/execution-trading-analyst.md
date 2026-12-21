@@ -1,11 +1,11 @@
 # Ordres et coûts (calcul GitHub)
 
-*`execution-trading-analyst` — 21/12/2026 21:55 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`execution-trading-analyst` — 21/12/2026 22:25 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
-**En bref** : 60 ordres papier, rotation +0,5 % ; coût estimé 0.00 % de la VL (0 pb).
+**En bref** : 60 ordres papier, rotation +0,6 % ; coût estimé 0.00 % de la VL (0 pb).
 
-- 60 ordres papier, rotation +0,5 % ; coût estimé 0.00 % de la VL (0 pb).
-- Gold : -0,5 % (sell, 4 pb).
+- 60 ordres papier, rotation +0,6 % ; coût estimé 0.00 % de la VL (0 pb).
+- Gold : -0,6 % (sell, 4 pb).
 - Indian equities : +0,4 % (buy, 10 pb).
 - Cash (US T-bills) : +0,2 % (hold, 1 pb).
 - US aggregate bonds : +0,0 % (hold, 3 pb).
