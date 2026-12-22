@@ -15,7 +15,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | XLE | 5,5 % | 0,0 % | +5,5 pts | trend 44 %, macro 42 % | valeur |
 | BNO | 4,0 % | 0,0 % | +4,0 pts | trend 57 %, macro 28 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 68 %, value 32 % | — |
-| MU | 2,0 % | 0,0 % | +2,0 pts | trend 42 %, micro 32 % | — |
+| MU | 2,0 % | 0,0 % | +2,0 pts | trend 42 %, micro 31 % | — |
 | SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 48 %, macro 22 % | — |
 | NVDA | -1,7 % | 0,0 % | -1,7 pts | trend 70 %, micro 25 % | — |
 | HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 75 %, macro 13 % | — |
@@ -42,9 +42,9 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,95 · CNBC · ASML shares fall around 3% after House passes bill tightening AI export controls (ASML, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
 - -0,89 · Reuters (via Google News) · Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase - Reuters (NVIDIA, Semiconductors, China) — https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5
 - -0,92 · MarketWatch · Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire. (NVIDIA, ASML, China) — https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories
+- -0,92 · Reuters (via Google News) · Wall St falls as chip export curbs jolt AI trade - Reuters (Semiconductors) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5
+- -0,94 · Reuters (via Google News) · S&P 500, Nasdaq open lower as chip export-control bill hits AI trade - Reuters (Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5
 - +0,79 · CNBC · U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns (ASML, Semiconductors, China) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
-- -0,81 · MarketWatch · Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire. (NVIDIA, ASML, China) — https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories
-- -0,92 · Reuters (via Google News) · European shares rise and Wall Street looks weaker on US chip curbs - Reuters (Semiconductors, Europe, US stocks) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5
 
 ## Paris en cours du desk
 
@@ -61,18 +61,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | -0,4 % | -10,8 % | -4,3 % | -0,91 |
-| WEAT | Matières premières | hors univers | -0,9 % | -6,0 % | +1,0 % | -0,93 |
-| DBB | Matières premières | hors univers | -0,3 % | -4,9 % | -7,3 % | -1,03 |
-| DBC | Matières premières | univers | +0,8 % | -2,1 % | +28,4 % | -0,06 |
-| XLP | Secteurs US | hors univers | +0,5 % | -2,0 % | +16,3 % | +0,58 |
-| XHB | Secteurs US | hors univers | -0,4 % | -1,9 % | -7,1 % | -0,24 |
-| TAN | Thématiques | hors univers | -0,8 % | +13,0 % | -21,8 % | -0,05 |
-| URNM | Matières premières | hors univers | +2,1 % | +13,9 % | -30,3 % | -0,23 |
-| GDX | Thématiques | hors univers | +0,8 % | +13,9 % | -9,2 % | +0,03 |
-| URA | Thématiques | hors univers | +1,1 % | +14,2 % | -28,4 % | -0,26 |
-| GDXJ | Thématiques | hors univers | +0,8 % | +15,8 % | -17,3 % | -0,06 |
-| XLC | Secteurs US | hors univers | +0,8 % | +16,5 % | -0,1 % | +1,24 |
+| KRE | Secteurs US | hors univers | -0,4 % | -10,8 % | -4,4 % | -0,91 |
+| WEAT | Matières premières | hors univers | -1,5 % | -6,6 % | +0,3 % | -0,99 |
+| DBB | Matières premières | hors univers | -0,9 % | -5,4 % | -7,8 % | -1,09 |
+| DBC | Matières premières | univers | +0,5 % | -2,5 % | +27,9 % | -0,10 |
+| XOP | Secteurs US | hors univers | +1,6 % | -2,4 % | +31,6 % | +0,05 |
+| DBA | Matières premières | hors univers | -0,8 % | -2,2 % | +0,2 % | -0,65 |
+| URA | Thématiques | hors univers | -1,8 % | +10,9 % | -30,4 % | -0,39 |
+| TAN | Thématiques | hors univers | -1,7 % | +11,9 % | -22,6 % | -0,10 |
+| ITA | Secteurs US | univers | -0,9 % | +12,0 % | +3,8 % | +0,85 |
+| GDX | Thématiques | hors univers | -0,8 % | +12,1 % | -10,6 % | -0,05 |
+| GDXJ | Thématiques | hors univers | -1,1 % | +13,6 % | -18,9 % | -0,15 |
+| XLC | Secteurs US | hors univers | +0,2 % | +15,8 % | -0,7 % | +1,16 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -173,11 +173,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,05 | 22/12 | -0,1 % | +0,3 % | +2,2 % |
-| EUR/USD | 1,07 | 22/12 | +0,3 % | -0,3 % | -2,4 % |
-| USD/JPY | 161,56 | 22/12 | -0,1 % | -0,1 % | +1,7 % |
-| Brent | 90,89 | 22/12 | +0,3 % | +9,3 % | -1,8 % |
-| Or | 3622,70 | 22/12 | -0,4 % | -3,1 % | +3,1 % |
+| Dollar (DXY) | 106,15 | 22/12 | -0,0 % | +0,4 % | +2,3 % |
+| EUR/USD | 1,07 | 22/12 | +0,2 % | -0,4 % | -2,4 % |
+| USD/JPY | 161,62 | 22/12 | -0,0 % | -0,1 % | +1,7 % |
+| Brent | 90,94 | 22/12 | +0,4 % | +9,3 % | -1,8 % |
+| Or | 3611,10 | 22/12 | -0,7 % | -3,4 % | +2,7 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

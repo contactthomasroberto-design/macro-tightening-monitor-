@@ -46,7 +46,7 @@ Note du desk : [docs/research/desk/high-yield-credit-analyst.md](desk/high-yield
 Note du desk : [docs/research/desk/us-equity-analyst.md](desk/us-equity-analyst.md)
 
 - desk : US equities (S&P 500) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- desk : Mouvement anormal : Meta : 726 (+166 sur un mois, z +2.5 ; percentile 5 ans 94 %) ⚠.
+- desk : Mouvement anormal : Meta : 732 (+171 sur un mois, z +2.6 ; percentile 5 ans 95 %) ⚠.
 
 ## Classement complet
 

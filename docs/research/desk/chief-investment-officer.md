@@ -1,6 +1,6 @@
 # Synthèse du desk GitHub (calcul GitHub)
 
-*`chief-investment-officer` — 22/12/2026 15:26 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`chief-investment-officer` — 22/12/2026 17:06 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : 32 point(s) à arbitrer au comité de ce soir.
 
@@ -13,7 +13,7 @@
 - quant-researcher : Deflated Sharpe sous 0,5 : rester prudent sur les tailles.
 - data-quality-engineer : Vérifier les prix : BIL.
 - us-equity-analyst : US equities (S&P 500) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- us-equity-analyst : Mouvement anormal : Meta : 726 (+166 sur un mois, z +2.5 ; percentile 5 ans 94 %) ⚠.
+- us-equity-analyst : Mouvement anormal : Meta : 732 (+171 sur un mois, z +2.6 ; percentile 5 ans 95 %) ⚠.
 - europe-analyst : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - emerging-markets-analyst : Indian equities : corrélation au S&P 500 en rupture (-0.46 sur 3 mois).
 - energy-commodities-analyst : Brent crude oil : nos signaux (positive) contredisent les vues publiées (-0.5) — à débattre.
