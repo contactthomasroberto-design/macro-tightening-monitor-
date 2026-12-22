@@ -2,36 +2,36 @@
  "date": "2026-12-22",
  "alerts": [
   {
-   "id": "UDN",
-   "label": "UDN (Devises)",
-   "date": "2026-12-21",
-   "change": -0.03636,
+   "id": "BIL",
+   "label": "BIL (Obligations d'État)",
+   "date": "2026-12-22",
+   "change": -0.00328,
    "pct": true,
-   "z": -6.201086227136347
+   "z": -7.272120922032283
   },
   {
-   "id": "UUP",
-   "label": "UUP (Devises)",
-   "date": "2026-12-21",
-   "change": -0.02624,
+   "id": "KMLM",
+   "label": "KMLM (Stratégies alternatives)",
+   "date": "2026-12-22",
+   "change": -0.04685,
    "pct": true,
-   "z": -5.268080010294791
+   "z": -4.282378611966699
   },
   {
-   "id": "DBA",
-   "label": "DBA (Matières premières)",
-   "date": "2026-12-21",
-   "change": -0.01753,
+   "id": "SRLN",
+   "label": "SRLN (Crédit)",
+   "date": "2026-12-22",
+   "change": -0.00612,
    "pct": true,
-   "z": -2.6624581218692467
+   "z": -3.0143341030807247
   },
   {
-   "id": "DBB",
-   "label": "DBB (Matières premières)",
-   "date": "2026-12-21",
-   "change": -0.0344,
+   "id": "JNK",
+   "label": "JNK (Crédit)",
+   "date": "2026-12-22",
+   "change": -0.00697,
    "pct": true,
-   "z": -2.6620019040837066
+   "z": -2.581552025868436
   }
  ],
  "analogs": [

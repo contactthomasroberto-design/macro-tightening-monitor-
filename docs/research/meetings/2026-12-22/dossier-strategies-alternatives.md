@@ -5,7 +5,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-Rien à signaler : toutes les clôtures du desk sont à jour.
+- KMLM : -4,7 % le 2026-12-22 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -24,13 +24,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,92 · Reuters (via Google News) · European shares rise and Wall Street looks weaker on US chip curbs - Reuters (Semiconductors, Europe, US stocks) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5
+- -0,84 · Reuters (via Google News) · Gold extends losses as dollar firms ahead of US inflation data - Reuters (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5
+- -0,94 · Memory chips (Google News) · Why Is Micron Technology Stock Falling Tuesday? - Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGNlOHdEN0lrd1lJdDE1azNiamQwQnZBNXVreWN1Wi1MWkZONTUwbFFhQXlGS2J5dTVBS2xxdWpNZFhmZ19BZHJFMkEwUzk4bGhYbU9ZQkhXTkRHck9SZmVHb3NjcEZlazFSUkVmN3JvSTZFNTZ2RUt5R0JqQmxfNkQ5dXBwVWVGSDJuYnBPckw4WW9IQkwwZzhpX0owUXgwM0NUSTJVbEtKR1BrWGc?oc=5
+- +0,89 · Memory chips (Google News) · ASML vs SK Hynix: which holds up better amid sector volatility - Investing.com (SK Hynix, ASML, Volatility) — https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTlR4RXV1aDV1OFJzamRBa1o5azNTcG1uamJHYS1JbnpGU2Y2ZTAycEdfR2lMYmhSNlM1TkNTXzhlX2wtbHFhMmk2cHdmdUVfWmdEeXVFRXN3RUFxUE5HODZFb25obVpyeDRuMC13czFGZkc5QjdaR3NqWmFlV0hwUlRMVXJtdGM3aFExQlgtNm9rb3dOVFdUN0JmU20wREF5dXppMUkwLUNoRGZGV1dOX2MySjlDWVNQQkxsY0VGNko?oc=5
 - -0,94 · Japan and Asia markets (Google News) · SK Hynix and the Kospi slide as Asia sells AI chip stocks while Wall Street rises - Startup Fortune (SK Hynix, Semiconductors, Korea and Taiwan, US stocks) — https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1hFX2Y4djgxQnpZdWY2MUtaeERFVnJsTVljUWxPR2pDczU5WUFScnZIUzZ0cmV4WFBjZ2NCZ2dMcGhIc0RDYWJpMnBxQ0lxeUxNR2x5aUpmcGxqRnVQMm1RVUMxa0RzNzIydl9jemJscUtSZjBkandkMVZRRTU1R2g4bjlTbnlFaVdDbTJTaFlIZTBEd3Q3bU16NEhuZnNRbnFLT0JZVE90REJET1E?oc=5
 - +0,92 · Memory chips (Google News) · Samsung Reportedly Plans to Expand HBM4E DRAM Capacity to Up to 160,000 Wafers a Month - Shanghai Metals Market (Samsung, Memory chips, Copper and metals) — https://news.google.com/rss/articles/CBMi8gFBVV95cUxONGZtcVVPRkpoVjJJU2ZnVGV0N2VUd1djOERDcTdWa0JMcFdwQm9SV0dHUy1uRUZuT2NuMFhiajdIUmN0NDJzQVk2bkhOSXZZYWZXU3JUa2NIUE5NbWJ0Wk02N2gwY0hsb1prYnR5SXVCaWp6R0I2eUhYdTdJVmpVS0VfRVlLYzh2ZUJZWUppLW9pT2hNUF9FMndMSWJxNEFYdi1GX1M2UjZoRkJYc3JRODdxTXAzNzY4N1liX3FGMm8wcktUNkxxSG85OHhQSXB0VUJIalpmTk9CcjI5V19VX3VPU0pmYW82WFRlV0RNSXE3Zw?oc=5
-- -0,83 · Reuters (via Google News) · Gold slips to near three-week low as rate-hike bets lift yields - Reuters (Rates, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
-- -0,84 · Reuters (via Google News) · More than 30 gold miners killed by collapse in eastern Sudan - Reuters (Gold and silver) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNMENjUGlQdWo3RVpqLUF4Z0JLRDJMS0FsMFZ3TFlXRndnREF3YkZvVHFsYjBEelI3WEM0SUdoSklZSXJ2eTFPb2ZXdWRSMWtZSGx1ampHcUo1b3BuS0RCMXZ5LTIzOVl1NmJqMXFXLTQyT0M2X0RZbDVZZjRhYnJCTzFtRVhBaWhyNjFyQ0Y5RDFpWl9PMG9CWDRZTjQwTkd0dG1lU295THFpX2MyZFVGT1dqSllTeldCemFWUjA5NA?oc=5
-- -0,95 · US stocks (Google News) · Nasdaq Futures Fall as Congress Moves to Restrict Chip Exports - WSJ (Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW1McVhOQTR4ZFJBWmVMeXJTNWxyanZlLUtYSEZpZm1oc1g4WF9ESFZ3SmpPMWEwMk9lUXo1QTVpZXEzNmFnY2FNU0ZfdUhYTFpJY096NlplU21xWDh0ODhrR3p4Wm9VZWczaXhCbG1haU1YdTdXRWdmRXhwdERiRGpweXFEejg1U3B2X0U2T3ptbEFodGhyeVdRbkF2SzlybFVqY0taZXVLdw?oc=5
-- -0,95 · Oil and commodities (Google News) · Oil Prices Slip On Saudi Export Boost, Excess Supply Expectation - MarketForces Africa (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMilAFBVV95cUxNVm9zZjV3eWFWQlk0TG9WQUEwU3BjYjlxdmE3UGFMbjBLdnBGN05PWDZ4VFM5dU1leDJnZWdrcnM3bEJBb2xIbmVqWGs2TkltMnY4cU9zUFVTZ3RCVFBtb1g1Q28yUEN6WXZGODBIbFVwdjB1NVF1OVJwdWRNS2p2LXdSbG4zV01EbUhCTWpZRS12LUZ5?oc=5
-- -0,90 · Bloomberg (via Google News) · Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low - Bloomberg.com (Oil and energy) — https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3NWZ2lmZEdUemNWNWNXZzFZOHVVUzJaTVpFWTlpZnJmZndBMGp2cmptbjZHTWgzd3J4eTZ1bHJ4TVZYLWhsa21KdzZiNnZmdmZNd2VkbjJjeV9Rd0VqcDFYdmFSbGllX1lwdzR4VXRwVU8zbzNTLTlEdmdZbi0ycE41WVg5cHZTQzVwb1pMNkEyNG5ZR200T2cyNmJmSkRBVXh1cTdWQ3QybmhxQ1RQOEx5NA?oc=5
+- -0,96 · Oil and commodities (Google News) · Spanish Extra Virgin Olive Oil Prices Fall 17.4 Percent Since Late October - Olive Oil Times (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMivAFBVV95cUxQZUFuSDhRd25ieXJ6WmJRNFVJUHFQWll4MnRZVFhwTEcxbHpBRGg2MWh2dDBxS1o3eE5fMDhUeThBQ0dndVJTalZScGRLMDdTX3hVNnN4TWJ0eUtHS1kwS0p2NkJxdVpHUXk0MXV2M0hLOXhnNGVCd1dnN2pkZ2VLMmJabjdVWWJ4NEc5bmdwc19JQktmZE9LSWpTUF9qdnJ3WGNZdnVGbUJKT0ZFN214cVA0dFNtcHlDUk83Sg?oc=5
+- -0,96 · Gold and metals (Google News) · Silver prices today, Tuesday, December 22, 2026: Silver prices down nearly 37% compared to last year - Yahoo Finance (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMigAJBVV95cUxPVkpROWhIeDJiX2xJMG1QYmFER1RoOEVyWHVVUG5MQWZlb3F1NTN6WFhxTVlkUDBPRmtaX1BRSWk3bE12bnJxczVXT09qa0ZQRGVRTHF6UnZ4cFZsNHQ2ZmMtWTBGSlhranc4RE1XbWItRHRJbkpDNm1KZWFKMlUzTWNSSjkyajBRcDRxTFVlcjNkd3pGZjVBT0FPdXNQZm5pRnB0LUQxN05uQW1PSXNVRHU2aVVPS3FiQWh1U0F2cHVKQjRla2FmM3N3TUdxdXhHcnJtVV9DdnB4cUlETDZIN1Q5ZDEtZFlqZHJWOHcxZDhYN19pODBVRXl0TTlnamls?oc=5
 
 ## Paris en cours du desk
 
@@ -44,18 +44,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| BITO | Crypto | hors univers | -2,2 % | -28,1 % | -50,6 % | -1,64 |
-| IBIT | Crypto | hors univers | -2,1 % | -28,0 % | -49,1 % | -1,63 |
-| VIXY | Stratégies alternatives | hors univers | -1,5 % | -20,6 % | -29,1 % | -0,38 |
-| ETHA | Crypto | hors univers | -1,8 % | -16,4 % | -50,6 % | -0,95 |
-| VIXM | Stratégies alternatives | univers | -0,7 % | -8,8 % | -10,6 % | -0,31 |
-| BTAL | Stratégies alternatives | univers | -0,2 % | -5,0 % | -10,4 % | -0,18 |
-| QAI | Stratégies alternatives | univers | +0,2 % | +1,4 % | +5,6 % | +0,25 |
-| PSP | Stratégies alternatives | hors univers | +1,5 % | +1,8 % | -10,6 % | -0,09 |
-| AMLP | Stratégies alternatives | hors univers | +1,2 % | +2,5 % | +16,1 % | +0,38 |
-| VNQ | Immobilier | détenu | +0,3 % | +3,0 % | +11,8 % | +0,63 |
-| REM | Immobilier | hors univers | +2,8 % | +5,4 % | -21,2 % | -0,60 |
-| MLPX | Stratégies alternatives | hors univers | +1,4 % | +5,5 % | +27,2 % | +1,01 |
+| VIXY | Stratégies alternatives | hors univers | +1,3 % | -29,1 % | -28,2 % | -0,50 |
+| BITO | Crypto | hors univers | +1,4 % | -22,5 % | -50,0 % | -1,49 |
+| IBIT | Crypto | hors univers | +1,4 % | -22,4 % | -48,4 % | -1,48 |
+| VIXM | Stratégies alternatives | univers | +0,4 % | -10,9 % | -10,2 % | -0,37 |
+| ETHA | Crypto | hors univers | +0,1 % | -7,9 % | -50,6 % | -0,82 |
+| TAIL | Stratégies alternatives | univers | +0,4 % | -7,4 % | -10,0 % | -0,68 |
+| QAI | Stratégies alternatives | univers | -0,3 % | +2,5 % | +5,2 % | +0,39 |
+| VNQI | Immobilier | hors univers | +0,7 % | +2,9 % | -5,9 % | +0,11 |
+| VNQ | Immobilier | détenu | +0,3 % | +4,3 % | +12,2 % | +0,82 |
+| AMLP | Stratégies alternatives | hors univers | +0,9 % | +4,9 % | +17,1 % | +0,64 |
+| REM | Immobilier | hors univers | +0,5 % | +7,3 % | -20,8 % | -0,39 |
+| MLPX | Stratégies alternatives | hors univers | +1,1 % | +8,6 % | +28,6 % | +1,27 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -139,9 +139,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,97 | 18/12 | -2 pb | -2 pb | +3 pb |
 | Spread haut rendement (OAS) | 3,65 | 18/12 | -6 pb | -15 pb | +13 pb |
-| VIX | 17,64 | 22/12 | +0,64 pt | -7,76 pt | -8,98 pt |
+| VIX | 17,63 | 22/12 | +0,63 pt | -7,77 pt | -8,99 pt |
 | VIX 3 mois | 20,29 | 18/12 | -1,72 pt | -3,93 pt | -4,00 pt |
-| MOVE (volatilité des taux) | 86,93 | 21/12 | -0,11 pt | -5,43 pt | -9,11 pt |
+| MOVE (volatilité des taux) | 86,85 | 22/12 | -0,08 pt | -5,75 pt | -19,46 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -166,8 +166,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,84 | 18/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,64 | 22/12/2026 | 51 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,93 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,63 | 22/12/2026 | 51 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,85 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

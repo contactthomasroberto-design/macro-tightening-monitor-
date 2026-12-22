@@ -5,7 +5,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- UUP : -2,6 % le 2026-12-21 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- BIL : -0,3 % le 2026-12-22 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -34,13 +34,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,94 · Reuters (via Google News) · Rupee logs worst drop in nearly three weeks troubled by outflows, dollar - Reuters (Dollar) — https://news.google.com/rss/articles/CBMitAFBVV95cUxPYW1WM2hTX2t6QklCc2pxQVN6TzNIdGdzcTUtRk9rcWJvZkR5UDdFanRuYUFyM3pRSC0zUEFCV2QzODdBcWRZV011WmZ6XzRkMzczR2U0clBxOUZ1aE9SWWJoa0E0MHdGb1RJdzFBeFp0WURkUDRVWlNaMmc0V0kxb1IxMVBkT2E2dlY2NEZRT0JLaHBIdGhGQlVKX0tFVzlnY1pqSXdIcDFNUm1fRGJIbW8yWWQ?oc=5
+- -0,84 · Reuters (via Google News) · Gold extends losses as dollar firms ahead of US inflation data - Reuters (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5
 - -0,93 · Financial Times markets · Euro set for biggest yearly drop in more than a decade (Euro) — https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1
 - +0,76 · MarketWatch · ‘Million Dollar Listing’ star Josh Flagg’s real estate empire grows with a $17.2 million NYC purchase (Dollar) — https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories
+- -0,95 · Currencies (Google News) · Rupee falls to near three-week low on dollar demand, foreign fund outflows - Business Standard (Dollar) — https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZHJJLV9nNUtUWElZaEtGV2FuM1NpT0VxUGdzbU05ZldOS0pNWTUtU3NFX2k2cDRlbi1EUEtpa1lYeG1Hdnl5c0IwYkZZN1JFTTU2VjNYSWxWZk9zLVdBaHRzZ2d4RGoySnR3SDJleTlUdDBQQlZ3eG82QUEwQnVya1BONFpReE9EcW82TEhoYmlnZ0s1LVhmVUFNbTJzSlVZaVJFX2hLZ2JCU0FZZ1FramFzSmxsT0Q1U09fRVhoRkVaSFVfRV9MNmZBalBKbmxiZGtVTkZINNIB3AFBVV95cUxNU2lYOF9XMUZ1bHZPejM4UGZvSUlPNm9DVXJwOFptaFBIME4tbEttWXNCUlFtaFk5aGRDelZuT2NPSzhWU3d0LUtBSGR1TTI1RTJCc1BlUDl1QjBEc3ZWc2RuVUVQb1FHQlZTREpBWThqczNCRGtZY05taFA0SWJjdlRNZHcyckZJRW1OZDRCS21jU3BFX1ZwVDRoSHk0TFBtd25hU3lmVDg3Mi1XUWtITFNIZFd4a3pqc3AwN3ZvSUprQ2JuTS1kWXF6aFJKX1ZmQWZ4MFRsQmw2RV9D?oc=5
 - -0,83 · Reuters (via Google News) · Gold slips to near three-week low as rate-hike bets lift yields - Reuters (Rates, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
-- -0,90 · Reuters (via Google News) · Gold slips on hawkish Fed rate outlook ahead of US inflation data - Reuters (Fed, Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
-- -0,94 · Gold and metals (Google News) · Gold, silver prices today stay weak as strong dollar, Fed rate fears weigh on bullion - The Financial Express (Fed, Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZjhNRkI5LXpSREV4empOano0NmkwUGFYOWtyY3pXZDVtNFFjNEFKaVFLNnM4ZEY3R2tkNmtXSVhuNjVRdmxES3RVVFhUcENyNEFmTDJvdEFybFpTVnR4SmxBU3BLNlAyX0JvX25KX1A1SnExS1dyZGFONjQ5SEZLYmpBZW50aDdKNEJqVWEzUGd2Z2tSUUpYVmtDUFROOV9QbXJwa1gtWXdadjZRN0hrdF9hRThyTVpxLTZTWnoyOVVkclFpaXp1dnlIVHlZXzIwLV9YbXVtVUNTWEHSAeIBQVVfeXFMT0xGdmQwaUZPcVNRbWJub1Zxek9JLUVYRFRPYUR5Ym1TSnRkM09jQmZQVkQxWkVYTHpkb09zeG1MTlpFcEVTRjJBa1Z1R19yeVpfM0pPSFFWTVhfRUR0a3g4VzZXQUxNeFZWUG1ETG52QTl3b1NhR2VTZ2tBRC1fSXhYRS1xNnVKSERfSUtNZ2FYbWNPT1VQb1dqeHhwWmxLXzY4MEFxbkJJV3RRWEZLNWozdzcxNHNXcEd6VGQ1WjRrbmhLb1g4WW9USmR0TnRTcDV2bUpzZFNKLXk5aEFNU29Vdw?oc=5
-- -0,96 · Japan and Asia markets (Google News) · Won/Dollar Closes at 1,339.3 Won as KOSPI Plunges 2.21% on U.S. Semiconductor Export Controls - BigGo Finance (Semiconductors, Tariffs and trade, Dollar, Korea and Taiwan) — https://news.google.com/rss/articles/CBMidkFVX3lxTE55aUgzY2pOZkVTNVo4REVfWE1nVnVabzJiN0tTcHFLU1o2VEpTS2Y3QW44Y01Sc0hrTEJmaW43azlDT3hxNXlwbHNnbDVmWjZnLW9IaTRyWUlYZDhqRHBCdjgtdjFibVRSeHVLdFExRDV4b3Btd1E?oc=5
-- -0,95 · Currencies (Google News) · Pound to Dollar Forecast: GBP/USD Slips as UK Consumer Spending Weakens - CurrencyNews.co.uk (Dollar) — https://news.google.com/rss/articles/CBMiygFBVV95cUxQaVhTOTMxeUhuLUF3bjh3QkFhZjJuelhhYXNOc3dQdEh1SnRSRVNaNWprV1BXZldraXNhSHRRSmJHYkRFVWpkREk0ajJ2TFl5ak5aUUo4blVKbGt0UElBaW90ZUJqWkN0S2pTVy1LeE53Zm0wa1hkZm9aVDRjbF9KR1lMcjY5UUt3WEZkZE9FT0FCZ25kRFY1bm9GVVBidC1helpYY0ZoX2lZQXpVYm1XS2FtWEpTSU10NHRxYmV6VEhKdGZXT1p5N2Jn?oc=5
+- -0,96 · Currencies (Google News) · Rupee vs dollar, Dec 22: Domestic currency logs 5th straight session of loss, slips 39 paise to 92.79 - Dailyhunt (Dollar) — https://news.google.com/rss/articles/CBMiigJBVV95cUxPbEp5UkEtVG80UHYyMGdpTnZDejNZUUx3SGFLd29fSU1aRUhWaGp0eTJVdUIyR0lGQVJKZnRDUXFzUnhBb1NXeGgySEFHVUNqaE9BOVpNRDZONDJzdklnUGVCZ2VfWHJkNjgyQ3llRllIbnJwYkRXZUJlX0NpbGdyMEZ0OFExdWVCNWFyNnNfS1c0WEM4eWt2MXNCZllJTlVSSjI3cUdIUzZPTHFuM3ZDbFVMY0d4NlFqZmEyTHctLTlnX1J5eXJ6QlNDYU1NMGE2TDNGcjlJZW9IRWV3clA3ZVVXV2psSkM1RHNuNmhfWlk3dTVNZkYyR1VBZFVNVTJkNDQ3alM4SkJfdw?oc=5
+- -0,87 · Gold and metals (Google News) · Silver Price Today $40.90: Below $41 as Yields Top 5% - FinanceFeeds (Rates, Gold and silver) — https://news.google.com/rss/articles/CBMiwgFBVV95cUxONDIwRG5DYnRsZTlvU0ljMWpkQzBNYkR3UC1UekRldm9fREdYU3NuR0pQTWhXZnlUWVlHSGN2WGNadUxFMW9NNy1MT1ZQZTVBYUc2SDFzX0JXOWVDdGVodUxDRDBXYWs1SUJnZXRWMXdHdTBFREZvWnlWakY3aDlicGRYSDlYMnhrNF9fQldzZFpSYVlveTNqVmxfRGc0ZHlMYl9nZTF3ZG1KUVFPem90SEEzYTlOcmpSS0Rtbi03bk5JZw?oc=5
 
 ## Paris en cours du desk
 
@@ -54,18 +54,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| UDN | Devises | hors univers | -3,6 % | -6,0 % | -9,9 % | -2,34 |
-| FXF | Devises | univers | +0,4 % | -2,6 % | -9,0 % | -1,17 |
-| FXE | Devises | univers | +0,3 % | -2,5 % | -8,2 % | -1,45 |
+| UDN | Devises | hors univers | +0,2 % | -5,9 % | -9,8 % | -2,23 |
+| FXF | Devises | univers | +0,4 % | -2,7 % | -8,7 % | -1,09 |
+| EDV | Obligations d'État | hors univers | +0,1 % | -2,5 % | -8,1 % | -0,36 |
 | FXA | Devises | hors univers | +0,4 % | -2,4 % | -1,5 % | -0,97 |
-| FXB | Devises | hors univers | +0,1 % | -2,3 % | -3,3 % | -0,90 |
-| VTIP | Obligations d'État | hors univers | -0,0 % | -1,3 % | +0,3 % | -0,95 |
-| HYG | Crédit | univers | +0,2 % | +0,6 % | +0,3 % | +0,02 |
-| IEF | Obligations d'État | univers | -0,3 % | +0,6 % | -1,8 % | +0,10 |
-| LQD | Crédit | univers | -0,2 % | +0,8 % | -2,0 % | -0,01 |
-| BKLN | Crédit | hors univers | +0,0 % | +0,9 % | +3,9 % | +1,07 |
-| PFF | Crédit | hors univers | +0,4 % | +2,1 % | -5,9 % | -0,46 |
-| CWB | Crédit | hors univers | +0,5 % | +4,1 % | +5,3 % | -0,01 |
+| FXE | Devises | univers | +0,1 % | -2,2 % | -8,1 % | -1,34 |
+| FXB | Devises | hors univers | +0,2 % | -2,0 % | -3,1 % | -0,76 |
+| PCY | Crédit | hors univers | +0,0 % | +0,6 % | -3,1 % | -0,19 |
+| HYG | Crédit | univers | -0,1 % | +0,8 % | +0,2 % | +0,15 |
+| EMB | Crédit | univers | +0,2 % | +0,9 % | -1,5 % | -0,04 |
+| BKLN | Crédit | hors univers | -0,1 % | +1,0 % | +3,8 % | +1,11 |
+| PFF | Crédit | hors univers | -0,1 % | +3,4 % | -6,0 % | -0,24 |
+| CWB | Crédit | hors univers | -0,7 % | +6,1 % | +4,5 % | +0,11 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -157,8 +157,8 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Fed, borne haute | 4,25 | 21/12 | +0 pb | +0 pb | +25 pb |
-| SOFR | 4,18 | 18/12 | +1 pb | +5 pb | +28 pb |
+| Fed, borne haute | 4,25 | 22/12 | +0 pb | +0 pb | +25 pb |
+| SOFR | 4,17 | 21/12 | -1 pb | +3 pb | +26 pb |
 | Treasury 2 ans | 4,81 | 18/12 | +0 pb | +7 pb | +1 pb |
 | Treasury 10 ans | 4,98 | 18/12 | -1 pb | +10 pb | -9 pb |
 | Treasury 30 ans | 5,37 | 18/12 | -1 pb | +11 pb | -4 pb |
@@ -167,8 +167,8 @@ _(date, erreur, leçon)_
 | Point mort d'inflation 10 ans | 2,15 | 21/12 | +1 pb | +7 pb | -1 pb |
 | Prime de terme 10 ans (ACM) | 0,64 | 18/12 | -2 pb | +8 pb | -5 pb |
 | BCE, taux de dépôt | 2,50 | 22/12 | +0 pb | +0 pb | +0 pb |
-| Zone euro AAA 2 ans | 2,97 | 18/12 | -0 pb | +5 pb | -16 pb |
-| Zone euro AAA 10 ans | 3,24 | 18/12 | +2 pb | +7 pb | -21 pb |
+| Zone euro AAA 2 ans | 2,98 | 21/12 | +1 pb | +4 pb | -5 pb |
+| Zone euro AAA 10 ans | 3,26 | 21/12 | +2 pb | +10 pb | -10 pb |
 | BoJ, taux au jour le jour | 1,23 | 18/12 | -0 pb | +0 pb | +0 pb |
 | JGB 2 ans | 1,87 | 21/12 | +0 pb | +8 pb | +2 pb |
 | JGB 10 ans | 2,74 | 21/12 | +1 pb | +15 pb | -13 pb |
@@ -179,9 +179,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,97 | 18/12 | -2 pb | -2 pb | +3 pb |
 | Spread haut rendement (OAS) | 3,65 | 18/12 | -6 pb | -15 pb | +13 pb |
-| VIX | 17,64 | 22/12 | +0,64 pt | -7,76 pt | -8,98 pt |
+| VIX | 17,63 | 22/12 | +0,63 pt | -7,77 pt | -8,99 pt |
 | VIX 3 mois | 20,29 | 18/12 | -1,72 pt | -3,93 pt | -4,00 pt |
-| MOVE (volatilité des taux) | 86,93 | 21/12 | -0,11 pt | -5,43 pt | -9,11 pt |
+| MOVE (volatilité des taux) | 86,85 | 22/12 | -0,08 pt | -5,75 pt | -19,46 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -189,11 +189,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,13 | 22/12 | -0,0 % | +0,4 % | +2,2 % |
-| EUR/USD | 1,07 | 22/12 | +0,2 % | -0,4 % | -2,5 % |
-| USD/JPY | 161,57 | 22/12 | -0,1 % | -0,1 % | +1,7 % |
-| Brent | 89,65 | 22/12 | -1,1 % | +7,8 % | -3,2 % |
-| Or | 3604,50 | 22/12 | -0,9 % | -3,6 % | +2,5 % |
+| Dollar (DXY) | 106,12 | 22/12 | -0,0 % | +0,4 % | +2,2 % |
+| EUR/USD | 1,07 | 22/12 | +0,2 % | -0,4 % | -2,4 % |
+| USD/JPY | 161,66 | 22/12 | -0,0 % | -0,1 % | +1,7 % |
+| Brent | 91,36 | 22/12 | +0,8 % | +9,8 % | -1,3 % |
+| Or | 3611,50 | 22/12 | -0,7 % | -3,4 % | +2,7 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -216,8 +216,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,84 | 18/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,64 | 22/12/2026 | 51 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,93 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,63 | 22/12/2026 | 51 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,85 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

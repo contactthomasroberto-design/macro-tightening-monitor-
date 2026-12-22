@@ -1,6 +1,6 @@
 # Haut rendement (calcul GitHub)
 
-*`high-yield-credit-analyst` — 22/12/2026 11:13 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`high-yield-credit-analyst` — 22/12/2026 14:41 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US high yield (+0.2 pt/an) ; le moins attractif : US investment-grade credit (-0.0 pt/an). 2 désaccord(s) avec les vues publiées.
 

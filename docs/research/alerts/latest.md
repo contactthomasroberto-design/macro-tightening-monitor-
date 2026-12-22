@@ -10,7 +10,7 @@ Aucun mouvement inhabituel.
 
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
-| UDN | Devises | hors univers | -3,6 % | **-6,2** |
-| UUP | Devises | détenu | -2,6 % | **-5,3** |
-| DBA | Matières premières | hors univers | -1,8 % | **-2,7** |
-| DBB | Matières premières | hors univers | -3,4 % | **-2,7** |
+| BIL | Obligations d'État | détenu | -0,3 % | **-7,3** |
+| KMLM | Stratégies alternatives | détenu | -4,7 % | **-4,3** |
+| SRLN | Crédit | hors univers | -0,6 % | **-3,0** |
+| JNK | Crédit | hors univers | -0,7 % | **-2,6** |

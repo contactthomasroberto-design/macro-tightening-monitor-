@@ -5,7 +5,8 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- UUP : -2,6 % le 2026-12-21 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- BIL : -0,3 % le 2026-12-22 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- KMLM : -4,7 % le 2026-12-22 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -51,12 +52,12 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 - -0,95 · CNBC · ASML shares fall 3% after House passes bill tightening AI export controls (ASML, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
 - -0,95 · CNBC · ASML shares fall around 3% after House passes bill tightening AI export controls (ASML, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
+- -0,84 · Reuters (via Google News) · Gold extends losses as dollar firms ahead of US inflation data - Reuters (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5
+- -0,93 · Memory chips (Google News) · Samsung Electronics and SK Hynix shares plunge on tightened US semiconductor export controls - 재경일보 (SK Hynix, Samsung, Semiconductors, Tariffs and trade) — https://news.google.com/rss/articles/CBMiYkFVX3lxTE92RG54ZnNZU0RRS1VYNkRGSWU0d25qS0hzR3FjT2lYT0UxTldVUkZFVllsems4TXBSMl9lMGRVNjJwRnJLSjVBVWFpc0pYZjUwVF9LRTlmd0JSdlJ5bjhfT1dR?oc=5
+- -0,96 · Japan and Asia markets (Google News) · Samsung Electronics and SK Hynix tumble as US semiconductor export controls bill passes; KOSPI falls below 5,200 - www.theconnectmoney.com (SK Hynix, Samsung, Semiconductors, Tariffs and trade, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiYEFVX3lxTE43V2JXZzBzeXJieUROdGpORlJ4QUl6YUc4N0tvRUpiMjl6Qi1PcjZNeS1yQmpvSEFHc2czVE51N0FJZjBQUkVZbVpjbkpVal9QQXR0aDZZV3Ayc3dRMEZtVw?oc=5
 - -0,93 · Memory chips (Google News) · Samsung, SK Hynix shares fall as US House passes China AI chip export controls - KED Global (SK Hynix, Samsung, Semiconductors, Tariffs and trade, China) — https://news.google.com/rss/articles/CBMid0FVX3lxTE9OZDh3VHNmOGRSZ25UNUQtSkZNT2RrRzV6QTBSQmc1ekV5UkVURFA5eUJEVjBBNzVheWxNbFlJdGV2Vkd0azd2WFEtVlNhcGNnaThYLUU0SXBtOVR5WFduTl95em5makJGT2lCMGlqdWtqbWR5NE1J?oc=5
 - -0,92 · CNBC · Chip stocks fall after House passes bill tightening AI export controls (Semiconductors, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
 - -0,80 · Reuters (via Google News) · China summons chipmakers over threat from new US export controls, FT reports - Reuters (Semiconductors, Tariffs and trade, China) — https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3U5ajc3YVhURFBoazU2dEpwblFWYjNnMWJpbFNRNzlhY0t4dGdUOVhRc244dVNYa1ZiUjR5NlBTaUtlOERtaFRwTjBWUnctUG51dFhCNHY1dERQWXlEMmRucnVVVlVwX3hPaFBydW1VUmd2VTRQa3JqT0tKUHN4UC1aNTBHckdlbm13aHdLUG5wY3I5YU54V1NGTThlYjlNNWZuUDdIcEpVZDZjdVdHRndTeVRHNWlYemc?oc=5
-- -0,94 · Memory chips (Google News) · Concerns Over U.S. Export Controls on China; Samsung Electronics, SK hynix Fall 2% - 뉴스1 (SK Hynix, Samsung, Tariffs and trade, China) — https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pNWdSVjZXMDBFazhJcmN4Y0VGUjdRYmRHaTVoS3VQVThtaUJvaWtlSmkzekpRYlh4SE1hV1dBN3FlRTMwbndaYjNYOVYzUXhsMWtqNg?oc=5
-- -0,89 · Memory chips (Google News) · South Korea's Samsung Electronics, SK Hynix Fall Together in Premarket on Fears of Expanded US Semiconductor Export Controls - finance.biggo.com (SK Hynix, Samsung, Semiconductors, Tariffs and trade, Korea and Taiwan) — https://news.google.com/rss/articles/CBMidkFVX3lxTE5vdnBYeHhQa3pGTl9ad2NiMzlVNUFDNkZoR21CWkJmTS1YYWF0aXI4aXBXdnpNbDEwcDB6cEI5WnFVQnJnU0ZxLUlzZlhqWUV5VHdGWnJXamQ5Qkg4S2hDT0VabGJfYUlHMUtmdVlldERUczUtV1E?oc=5
-- -0,83 · Reuters (via Google News) · Gold slips to near three-week low as rate-hike bets lift yields - Reuters (Rates, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
 
 ## Paris en cours du desk
 
@@ -141,8 +142,8 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Fed, borne haute | 4,25 | 21/12 | +0 pb | +0 pb | +25 pb |
-| SOFR | 4,18 | 18/12 | +1 pb | +5 pb | +28 pb |
+| Fed, borne haute | 4,25 | 22/12 | +0 pb | +0 pb | +25 pb |
+| SOFR | 4,17 | 21/12 | -1 pb | +3 pb | +26 pb |
 | Treasury 2 ans | 4,81 | 18/12 | +0 pb | +7 pb | +1 pb |
 | Treasury 10 ans | 4,98 | 18/12 | -1 pb | +10 pb | -9 pb |
 | Treasury 30 ans | 5,37 | 18/12 | -1 pb | +11 pb | -4 pb |
@@ -151,8 +152,8 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Point mort d'inflation 10 ans | 2,15 | 21/12 | +1 pb | +7 pb | -1 pb |
 | Prime de terme 10 ans (ACM) | 0,64 | 18/12 | -2 pb | +8 pb | -5 pb |
 | BCE, taux de dépôt | 2,50 | 22/12 | +0 pb | +0 pb | +0 pb |
-| Zone euro AAA 2 ans | 2,97 | 18/12 | -0 pb | +5 pb | -16 pb |
-| Zone euro AAA 10 ans | 3,24 | 18/12 | +2 pb | +7 pb | -21 pb |
+| Zone euro AAA 2 ans | 2,98 | 21/12 | +1 pb | +4 pb | -5 pb |
+| Zone euro AAA 10 ans | 3,26 | 21/12 | +2 pb | +10 pb | -10 pb |
 | BoJ, taux au jour le jour | 1,23 | 18/12 | -0 pb | +0 pb | +0 pb |
 | JGB 2 ans | 1,87 | 21/12 | +0 pb | +8 pb | +2 pb |
 | JGB 10 ans | 2,74 | 21/12 | +1 pb | +15 pb | -13 pb |
@@ -178,8 +179,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,84 | 18/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,64 | 22/12/2026 | 51 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,93 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,63 | 22/12/2026 | 51 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,85 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
