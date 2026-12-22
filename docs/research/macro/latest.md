@@ -1,4 +1,4 @@
-# Bulletin macro — 21/12/2026
+# Bulletin macro — 22/12/2026
 
 Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/series.yaml : FRED, BCE, BoJ, NY Fed, Yahoo…). Des faits et leurs sources : aucune prévision, aucune opinion. Portefeuille modèle sur papier.
 
@@ -19,12 +19,12 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Taux réel 10 ans (TIPS) | 2,84 | 18/12 | -2 pb | +5 pb | -4 pb |
 | Point mort d'inflation 10 ans | 2,15 | 21/12 | +1 pb | +7 pb | -1 pb |
 | Prime de terme 10 ans (ACM) | 0,64 | 18/12 | -2 pb | +8 pb | -5 pb |
-| BCE, taux de dépôt | 2,50 | 21/12 | +0 pb | +0 pb | +0 pb |
+| BCE, taux de dépôt | 2,50 | 22/12 | +0 pb | +0 pb | +0 pb |
 | Zone euro AAA 2 ans | 2,97 | 18/12 | -0 pb | +5 pb | -16 pb |
 | Zone euro AAA 10 ans | 3,24 | 18/12 | +2 pb | +7 pb | -21 pb |
-| BoJ, taux au jour le jour | 1,23 | 17/12 | +0 pb | +0 pb | +0 pb |
-| JGB 2 ans | 1,87 | 18/12 | +1 pb | +7 pb | -0 pb |
-| JGB 10 ans | 2,73 | 18/12 | +3 pb | +15 pb | -18 pb |
+| BoJ, taux au jour le jour | 1,23 | 18/12 | -0 pb | +0 pb | +0 pb |
+| JGB 2 ans | 1,87 | 21/12 | +0 pb | +8 pb | +2 pb |
+| JGB 10 ans | 2,74 | 21/12 | +1 pb | +15 pb | -13 pb |
 
 ## 3. Crédit (points de base), volatilité et stress (points)
 
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,14 | 21/12 | -0,1 % | +0,2 % | +2,2 % |
-| EUR/USD | 1,07 | 21/12 | -0,2 % | -0,7 % | -2,4 % |
-| USD/JPY | 161,67 | 21/12 | +0,1 % | +0,2 % | +1,2 % |
-| Brent | 88,71 | 21/12 | -1,5 % | +4,6 % | -3,6 % |
-| Or | 3640,00 | 21/12 | -1,0 % | -1,3 % | -1,2 % |
+| Dollar (DXY) | 106,26 | 22/12 | +0,1 % | +0,5 % | +2,4 % |
+| EUR/USD | 1,07 | 22/12 | +0,1 % | -0,5 % | -2,6 % |
+| USD/JPY | 161,78 | 22/12 | +0,1 % | +0,0 % | +1,8 % |
+| Brent | 88,53 | 22/12 | -1,7 % | +4,4 % | -3,8 % |
+| Or | 3633,50 | 22/12 | -1,2 % | -1,5 % | -1,4 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -75,7 +75,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
-| États-Unis - Japon 10 ans | 2,25 | 01/12/2026 | 61 | +0,2 | 0,53 / 3,93 | 2006 |
+| États-Unis - Japon 10 ans | 2,24 | 01/12/2026 | 61 | +0,2 | 0,53 / 3,93 | 2006 |
 | Haut rendement - IG (OAS) | 2,68 | 01/12/2026 | 97 | +2,0 | 1,83 / 2,85 | 2023 |
 
 ## 5. Croissance et inflation en un coup d'œil
@@ -210,15 +210,15 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
 | Thématiques | 9 | +3,9 % | +3,6 % | -12,9 % |
-| Immobilier | 3 | +0,7 % | +2,1 % | -6,6 % |
-| Actions US | 13 | +3,0 % | +1,7 % | +9,5 % |
+| Immobilier | 3 | +1,5 % | +3,0 % | -6,6 % |
+| Actions US | 13 | +3,0 % | +1,9 % | +9,5 % |
 | Actions émergentes | 22 | +1,4 % | +1,0 % | -3,2 % |
-| Crédit | 16 | -0,1 % | +0,4 % | -0,7 % |
+| Secteurs US | 17 | +2,5 % | +0,7 % | +10,0 % |
+| Crédit | 16 | +0,1 % | +0,5 % | -0,7 % |
 | Actions monde | 18 | +1,9 % | +0,3 % | +4,7 % |
-| Secteurs US | 17 | +1,8 % | +0,3 % | +9,1 % |
 | Stratégies alternatives | 15 | +1,0 % | +0,2 % | -1,8 % |
 | Obligations d'État | 12 | -1,0 % | +0,1 % | -1,0 % |
-| Matières premières | 18 | +0,9 % | -1,3 % | -5,1 % |
+| Matières premières | 18 | +1,6 % | -1,1 % | -5,1 % |
 | Devises | 9 | +0,0 % | -2,3 % | -3,4 % |
 | Crypto | 3 | -3,8 % | -28,0 % | -50,6 % |
 
@@ -228,7 +228,6 @@ Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest
 
 | Date | Publication |
 |---|---|
-| Mon 21/12 | Fed (communiqué du FOMC) |
 | Tue 22/12 | Fed (communiqué du FOMC) |
 | Wed 23/12 | Commandes de biens durables |
 | Wed 23/12 | Fed (communiqué du FOMC) |
@@ -261,3 +260,5 @@ Estimation à partir de la dernière période publiée et du délai habituel de 
 | University of Michigan consumer sentiment (`UMCSENT`) | 12/2026 | 31/12 |
 | Dallas Fed Texas manufacturing outlook, current general business activity (replaces the Empire State survey, no longer on FRED) (`BACTSAMFRBDAL`) | 12/2026 | 31/12 |
 | NBER recession indicator (dated with long lags by NBER) (`USREC`) | 12/2026 | 31/12 |
+| Euro area unemployment rate (country group code may change with enlargement) (`EA_UNRATE`) | 11/2026 | 01/01 |
+| Japan uncollateralised overnight call rate, monthly average (Bank of Japan API; replaces the OECD MEI copy on FRED) (`JP_POLICY`) | 12/2026 | 01/01 |

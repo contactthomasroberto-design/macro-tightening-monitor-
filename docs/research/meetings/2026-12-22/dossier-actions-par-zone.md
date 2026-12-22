@@ -1,0 +1,238 @@
+# Dossier de réunion — Actions par zone — 22/12/2026
+
+*Préparé par GitHub sans IA. Membres : `us-equity-analyst`, `europe-analyst`, `japan-asia-analyst`, `emerging-markets-analyst`. 
+Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, mémoire des membres, qualité des données et extraits du bulletin y sont. N'ouvrir un autre fichier que pour trancher un point précis (notes calculées : docs/research/desk/<agent>.md ; alertes : docs/research/alerts/latest.md ; dates comparables : docs/research/analogs/latest.md). Ne pas recopier les tableaux dans le PV ni la synthèse : y renvoyer.*
+
+## Qualité des données (à lire d'abord)
+
+Rien à signaler : toutes les clôtures du desk sont à jour.
+
+## Ce que pense le modèle (why.csv)
+
+| Ligne | Poids | 60/40 | Actif | Porté par | Contre |
+|---|---|---|---|---|---|
+| SPY | 20,8 % | 38,4 % | -17,6 pts | value 59 %, committee 15 % | — |
+| VGK | 6,7 % | 9,0 % | -2,3 pts | value 84 %, regime 11 % | tendance, macro |
+| MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
+| EWY | 0,1 % | 0,8 % | -0,7 pts | micro 100 % | tendance, macro, régime, valeur |
+
+## Maisons publiées (6 derniers mois)
+
+- Goldman Sachs Research (16/11/2026) : SPY +1, EWJ +1, VGK -1, EEM +0, MCHI +0, EWT +0, EWY +0 — https://www.goldmansachs.com/insights/articles/global-stocks-expected-to-rally-in-2027-as-earnings-growth-slows
+- Morgan Stanley Research (16/11/2026) : SPY +1, VGK +1, EWJ +1, EEM +0, EWY +1, EWT +0, MCHI +0, INDA +0 — https://www.cnbc.com/2026/11/16/goldman-sachs-morgan-stanley-2027-outlook-markets.html
+- Goldman Sachs Research (Asia equity strategy) (15/11/2026) : EWY +1, EWJ +1, EWT +0, INDA +1, MCHI +0,5 — https://www.businesstoday.in/markets/story/earnings-growth-to-drive-19-asian-equity-rally-in-2027-despite-ai-volatility-risks-goldman-sachs-567505-2026-11-15
+- UBS Research (US equity strategy) (13/11/2026) : SPY +0,5 — https://stocktwits.com/news-articles/markets/equity/can-the-s-and-p-500-keep-rising-in-2027-ubs-bets-on-8-900-but-bof-a-warns-of-crowded-trades/cNGDJNcR9Jn
+- BofA Global Research (US equity strategy) (13/11/2026) : SPY +0 — https://stocktwits.com/news-articles/markets/equity/can-the-s-and-p-500-keep-rising-in-2027-ubs-bets-on-8-900-but-bof-a-warns-of-crowded-trades/cNGDJNcR9Jn
+- UBS Investment Bank (European equity strategy) (10/11/2026) : VGK +0,5 — https://capital.com/en-eu/news/live-markets-europe-s-earnings-engine-has-room-to-run
+- BlackRock Investment Institute (09/11/2026) : SPY +0, EEM +1 — https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary
+- Merrill (Bank of America) CIO (09/11/2026) : SPY +0,5, QUAL +1 — https://olui2.fs.ml.com/publish/content/application/pdf/gwmol/me-cio-weekly-letter.pdf
+- Citi Research (global equity strategy) (09/11/2026) : SPY +0 — https://www.thestandard.com.hk/finance/article/347976/Citigroup-downgrades-US-equities-to-neutral-on-AI-concerns
+- Amundi Investment Institute (05/11/2026) : SPY +1, EWJ +1, VGK +0, EEM +0,5 — https://research-center.amundi.com/article/global-investment-views-november-2026
+- HSBC Global Research (20/10/2026) : EWT +1, MCHI +1, EWZ +1, INDA -1 — https://uk.investing.com/news/stock-market-news/8-emerging-markets-to-consider-in-2027-hsbc-4904131
+- J.P. Morgan Asset Management (19/10/2026) : EEM -0,5 — https://am.jpmorgan.com/us/en/asset-management/institutional/about-us/media/press-releases/jp-morgan-releases-2027-long-term-capital-market-assumptions/
+
+## Contrôle de consensus
+
+Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alerte.
+
+## News du desk (24 h, classées par impact)
+
+- +0,90 · Financial Times markets · China is strengthening the plumbing for global use of the renminbi (China) — https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d
+- -0,94 · Memory chips (Google News) · Concerns Over U.S. Export Controls on China; Samsung Electronics, SK hynix Fall 2% - 뉴스1 (SK Hynix, Samsung, Tariffs and trade, China) — https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pNWdSVjZXMDBFazhJcmN4Y0VGUjdRYmRHaTVoS3VQVThtaUJvaWtlSmkzekpRYlh4SE1hV1dBN3FlRTMwbndaYjNYOVYzUXhsMWtqNg?oc=5
+- -0,89 · Memory chips (Google News) · Samsung, SK Hynix shares fall as US House passes China AI chip controls - KED Global (SK Hynix, Samsung, Semiconductors, China) — https://news.google.com/rss/articles/CBMid0FVX3lxTE9OZDh3VHNmOGRSZ25UNUQtSkZNT2RrRzV6QTBSQmc1ekV5UkVURFA5eUJEVjBBNzVheWxNbFlJdGV2Vkd0azd2WFEtVlNhcGNnaThYLUU0SXBtOVR5WFduTl95em5makJGT2lCMGlqdWtqbWR5NE1J?oc=5
+- -0,89 · Memory chips (Google News) · South Korea's Samsung Electronics, SK Hynix Fall Together in Premarket on Fears of Expanded US Semiconductor Export Controls - finance.biggo.com (SK Hynix, Samsung, Semiconductors, Tariffs and trade, Korea and Taiwan) — https://news.google.com/rss/articles/CBMidkFVX3lxTE5vdnBYeHhQa3pGTl9ad2NiMzlVNUFDNkZoR21CWkJmTS1YYWF0aXI4aXBXdnpNbDEwcDB6cEI5WnFVQnJnU0ZxLUlzZlhqWUV5VHdGWnJXamQ5Qkg4S2hDT0VabGJfYUlHMUtmdVlldERUczUtV1E?oc=5
+- +0,88 · Financial Times markets · Argentina taps China facility to ease debt repayment concerns (China) — https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b?syn-25a6b1a6=1
+- +0,88 · Reuters (via Google News) · AbbVie signs up to $2.2 billion deal with China's Raynovent for obesity drug - Reuters (China) — https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEpSNnhucGgzZHlSTGZkM1RfdjVzWWMycXZ3TjFGSkhTdHBwRm1id1VzVTVvVjlkLWNTM0N0UVZPRV9fTno1TGc0aTV3WGRSQUtmRkZiUFJuWlhVV2xmcTgzck0zNC0yLV9LQ1dmc3JKRHRXT1BOdHJuZHJZSmRqc05OWUVHbXB2UmdQM21MT3NPakh3cG55UWxRZnN2ZFJxTUVqbzZvMUVGSFJGVG9XZkRuWWFYLWdxaEVNelFYYw?oc=5
+- -0,94 · Memory chips (Google News) · SK Hynix ADR falls nearly on China demand concerns - StreetInsider (SK Hynix, China) — https://news.google.com/rss/articles/CBMipwFBVV95cUxOVzZKWWJMU3Y5OFd0R1FEXzNrN0tIc0ZObHJYemtRLVlvRk54SHVIY3E5cFlQLXJIR2tNZnEzWGFveXRUVWc2cjIzM0l0dEdQcjd3c2o2dnA0OVBPRUNjUVpvVGJLbDFsUUZaWHlONTdhc0xuaUd6QjlVS2JFX1lPMXRGYlJ2YkhPeWVucWVxbU0yT2V1VnVFUVJWM1dfMWFodTNlVEwxcw?oc=5
+- -0,95 · Memory chips (Google News) · Micron Says Zero China Strategic Deals as 2027 Sales Share Slips Below 10% - BigGo Finance (Micron, China) — https://news.google.com/rss/articles/CBMidkFVX3lxTE1xWmNvV3pweWZNcHRuNXJvVXZET0dlN2NhSGdjRlJ2NWFMSDZQOUtXWUVFNGF1VlI3LWduOGg0Z2JwNWJLb0VOamJfRlVyOGVld2hpcEpCTFY1UDNDcXc4Tm5lRDN0WW9RT0NNajVKVmFoTkZadGc?oc=5
+
+## Paris en cours du desk
+
+- `us-equity-analyst` · échéance 2027-01-15 · p=0.72 · du bon côté · naïve 0.94 · Le S&P 500 tient au-dessus de 7 000 mi-janvier malgré le choc IA.
+- `us-equity-analyst` · échéance 2027-01-15 · p=0.60 · du bon côté · naïve 0.85 · SPY au-dessus de −3 % au 15/01 (probabilité finale après débat). Invalidation : S&P 500 sous 6 910 ou OAS HY au-dessus de 4,2.
+- `us-equity-analyst` · échéance 2027-01-15 · p=0.12 · contre · naïve 0.04 · Pari de queue : SPY perd plus de 8 % d'ici le 15/01. Invalidation : S&P 500 au-dessus de 7 400.
+- `europe-analyst` · échéance 2027-01-28 · p=0.20 · contre · naïve 0.08 · Pari de queue : VGK perd plus de 6 % d'ici le 28/01. Invalidation : Euro Stoxx 50 au-dessus de 6 154 en clôture, ou EUR/USD au-dessus de 1,10, ou BCE qui annonce la fin du cycle de hausses.
+- `emerging-markets-analyst` · échéance 2027-01-29 · p=0.25 · contre · naïve 0.31 · Avis minoritaire : EWZ tombe sous 28 $ fin janvier (choc post-électoral non digéré).
+- `japan-asia-analyst` · échéance 2027-01-29 · p=0.55 · contre · naïve 0.38 · EWJ finit négatif au 29/01 (BoJ qui resserre, indicateur avancé OCDE du Japon en baisse). Invalidation : EWJ en hausse de plus de 4 % depuis le 18/12, ou JGB 10 ans sous 2,60 %.
+- `europe-analyst` · échéance 2027-02-17 · p=0.55 · contre · naïve 0.69 · Les actions européennes (VGK) finissent positives d'ici mi-février malgré le risque France.
+
+## Scanner : instruments du desk (classés par 1 mois)
+
+| Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
+|---|---|---|---|---|---|---|
+| VNM | Actions émergentes | hors univers | -2,5 % | -5,2 % | -18,6 % | -0,72 |
+| EWS | Actions monde | hors univers | +1,1 % | -4,4 % | +1,0 % | -0,98 |
+| EWH | Actions monde | hors univers | +0,3 % | -4,0 % | +3,1 % | -0,38 |
+| EPOL | Actions émergentes | hors univers | +1,6 % | -3,6 % | +15,6 % | -0,22 |
+| TUR | Actions émergentes | hors univers | +0,3 % | -3,0 % | -12,8 % | -0,84 |
+| EWW | Actions émergentes | hors univers | +1,0 % | -2,4 % | +3,6 % | -0,20 |
+| QQQ | Actions US | hors univers | +0,2 % | +5,3 % | +10,9 % | +0,18 |
+| EWZ | Actions émergentes | détenu | +1,5 % | +5,5 % | -1,0 % | -0,20 |
+| MTUM | Actions US | univers | +0,1 % | +5,8 % | +8,4 % | +0,01 |
+| QAT | Actions émergentes | hors univers | -0,7 % | +6,1 % | +3,0 % | +1,18 |
+| EWY | Actions émergentes | détenu | +1,6 % | +7,0 % | +48,1 % | +0,27 |
+| ARGT | Actions émergentes | hors univers | +1,7 % | +10,1 % | -19,6 % | -0,27 |
+
+## Mémoire des membres (partie rédigée)
+
+### `us-equity-analyst`
+
+#### Thèses ouvertes
+
+_(thèse, date, ce qui la ferait abandonner)_
+
+- 16/12/2026 : sur un marché étroit (hausse menée par Nvidia et Micron), avec des surprises d'activité US négatives et le choc IA, la qualité (QUAL) devrait faire mieux que SPY d'ici le 15/01/2027 (proposé à p=0,56, pari relatif neutre sur le niveau du marché). Abandon si QUAL est en retard de plus de 2 points sur SPY en cumul depuis le 16/12, si le S&P 500 repasse au-dessus de 7 400, ou si les données du dépôt montrent que QUAL fait moins bien que SPY dans les replis récents.
+- 16/12/2026 : pas de quatrième pari directionnel sur SPY, puisque les trois paris au 15/01 portent déjà ce risque. Le S&P 500 à 6 984,58 le 14/12 (La Nacion/AP) est sous les 7 000 du pari du 18/11 et à environ 1,1 % de l'invalidation à 6 910 du pari du 15/12. À revoir si le S&P 500 clôture sous 6 910.
+- 18/12/2026 : la condition « sous 6 910 » est remplie pour la clôture du 15/12. Les deux sources l'impliquent à 6 893,46 : 6 974,08 − 80,62 selon La Nacion/AP, et 6 902,31 − 8,85 selon Devdiscourse. Le comité doit trancher l'invalidation du pari du 15/12. Toujours pas de quatrième pari sur SPY. QUAL contre SPY reste une thèse non pariable, puisque les paris relatifs sont exclus. Abandon si les trois paris au 15/01 sont clos ou invalidés par le comité.
+
+#### Erreurs passées et leçons
+
+_(date, erreur, leçon)_
+
+- 16/12/2026 : la recherche web a mélangé des articles de décembre 2025 et de décembre 2026, et a remonté une clôture du 10/12 (7 046,57, page Kalshi citant FRED) incompatible avec les autres sources. Leçon : vérifier l'année dans l'URL ou la date de l'article, et ne citer qu'une clôture recoupée par deux sources.
+- 16/12/2026 : la sous-pondération de SPY par le modèle repose à 45 % sur value, famille à IC négatif sur actions (docs/research/quant/models.md). Leçon : regarder l'IC de la famille qui porte un signal avant de s'aligner sur ce signal.
+- 18/12/2026 : j'ai vu tard que mon seuil d'invalidation avait été franchi le jour même de la création du pari. Leçon : en début de réunion, recalculer la clôture de la veille de chaque seuil d'invalidation ouvert, à partir de la variation publiée.
+
+#### Sources fiables et pièges
+
+- La Nacion/AP, « How major US stock indexes fared » : clôtures et variations en points, datées. Une clôture se déduit de la variation de la séance suivante.
+- Piège : Devdiscourse (reprise de Reuters) donne souvent des niveaux en séance (10 h 04, heure de New York), pas des clôtures.
+
+### `europe-analyst`
+
+#### Thèses ouvertes
+
+_(thèse, date, ce qui la ferait abandonner)_
+
+- 17/12/2026 : la queue gauche de VGK est plus épaisse que l'historique, pour trois raisons : une BCE qui monte ses taux face à une surprise d'inflation de −2,0 écarts-types (HICP de novembre), un écart OAT-Bund au percentile 100 sur 5 ans et un euro sans soutien. La thèse est proposée comme pari : VGK en baisse de plus de 6 % au 28/01/2027, à p = 0,20. Le pari du 18/11 (VGK positif au 17/02, p = 0,55) est maintenu tel quel. Abandon si l'Euro Stoxx 50 clôture au-dessus de 6 154, si l'EUR/USD repasse au-dessus de 1,10, ou si la BCE annonce explicitement la fin de son cycle de hausses.
+- 17/12/2026 : sur un mois, environ la moitié de la baisse de VGK (−4,4 %) vient de l'EUR/USD (−0,03, à 1,07), puisque l'Euro Stoxx 50 ne perd que 103 points. C'est une observation, non pariable sur une seule série. À revoir si l'euro se reprend.
+
+#### Erreurs passées et leçons
+
+_(date, erreur, leçon)_
+
+- 17/12/2026 : je n'ai trouvé ni la décision de la BCE du jour ni de tarification OIS, et la plupart des résultats de recherche dataient de plus de 72 h ou de décembre 2025. Leçon : vérifier la date de chaque article avant de le citer, et lancer la recherche sur la BCE après la conférence de presse (14 h 45, heure de Francfort).
+- 17/12/2026 : la sous-pondération de VGK par le modèle repose à 85 % sur value, famille dont l'IC est négatif sur actions (−0,022). Leçon : ne jamais citer cette sous-pondération comme un appui.
+
+#### Sources fiables et pièges
+
+- Devdiscourse (reprise de Reuters) : gratuit et daté à la minute en heure indienne (IST), à convertir en UTC.
+- Newsquawk : titres gratuits datés en UTC.
+- Piège : les recherches sur « ECB December » mélangent 2025 et 2026. Il faut vérifier l'année sur la page elle-même, pas dans le titre du résultat.
+- Piège : VGK est coté en dollars. Avant de lire un mouvement de VGK, le comparer à l'Euro Stoxx 50 et à l'EUR/USD (`docs/research/desk/europe-analyst.md`).
+- Preuve mince : le panier « Activité, zone euro » des surprises du bulletin ne compte que des publications de chômage (3 au 17/12/2026).
+
+### `japan-asia-analyst`
+
+#### Thèses ouvertes
+
+- 15/12/2026 (rôle baissier imposé) : faiblesse de l'Asie du Nord liée au pari IA (EWT −26,4 % et EWY −15,9 % sur un mois ; indicateur avancé OCDE de la Corée −0,89 sur 3 mois). Abandon si EWY revient à environ 133 $ ou plus en clôture et que USD/KRW repasse sous 1 320. Point du 18/12/2026 : USD/KRW à 1 349,10 le 16/12 (The Edge Malaysia/Reuters), donc la condition n'est pas remplie ; pas de pari EWY, puisque la tendance est à +0,19, le titre fait +3,8 % sur un mois et le −2,5 % du jour n'est pas vérifié.
+- 18/12/2026 (rôle baissier imposé) : la BoJ relève son taux à 1,5 % pendant que l'indicateur avancé OCDE du Japon baisse (−0,15 sur 3 mois). Proposé : EWJ en rendement négatif au 29/01/2027, à p = 0,55 (0,58 avant la critique), contre toutes les maisons publiées. Abandon si EWJ gagne plus de 4 % en clôture depuis le 18/12, ou si le JGB 10 ans passe sous 2,60 %.
+
+#### Erreurs passées et leçons
+
+- 15/12/2026 : risque de bâtir un argument baissier sur un −13,9 % d'EWY qui était un artefact (sous-jacents à environ −4 %, ADR TSMC à −0,4 %). Leçon : vérifier la cohérence ETF / sous-jacents et change avant de citer un mouvement du jour.
+- 18/12/2026 : j'avais annoncé un « mouvement inhabituel » du JGB 10 ans sans données de volatilité. La source donne +3,5 points de base sur le jour et −0,13 point sur un mois. Leçon : ne qualifier un mouvement d'inhabituel qu'avec un historique de volatilité. La thèse a dû s'appuyer sur le cycle et non sur le choc de taux. Autre point : la sous-pondération d'EWJ par le modèle repose à 85 % sur regime, dont l'IC sur actions est négatif (−0,026, t −2,07). Ce n'est donc pas un appui.
+
+#### Sources fiables et pièges
+
+- Trading Economics, page JGB 10 ans : rendement du jour, variations et brèves datées. C'est la seule source post-BoJ de moins de 72 h trouvée le 18/12/2026.
+- Piège : les recherches « BoJ December » remontent 2025 et les articles d'avant-réunion. Vérifier l'année et l'heure de chaque article par rapport à la décision.
+
+- Piège : z-scores des alertes calculés sur le cours, pas sur le rendement total, donc faussés par les détachements de dividende de décembre.
+- Recouper EWT avec l'ADR TSMC (TSM), et EWY avec SAMSUNG, HYNIX et USD/KRW (snapshot/live/data.parquet).
+
+### `emerging-markets-analyst`
+
+#### Thèses ouvertes
+
+- EWZ sous 28 $ au 29/01/2027 (p=0,25 ; probabilité naïve 0,20), maintenu le 15/12/2026. Abandon si EWZ clôture au-dessus de 31 $.
+- 15/12/2026 : complexe émergent hétérogène, pas en capitulation (INDA +3,6 % sur un mois, tendance +0,83). Abandon si INDA tombe sous sa moyenne mobile 50 jours en même temps qu'EEM.
+- 18/12/2026 (statu quo imposé) : rien de neuf à proposer. INDA fait +3,1 % sur un mois avec une tendance à +0,66. L'indicateur avancé de l'Inde gagne 0,56 sur 3 mois, celui de la Chine perd 1,22. MCHI est déjà à zéro dans le modèle. J'ai contesté le pari EWJ baissier : la hausse de la BoJ était attendue, et macro et carry (IC positif) soutiennent EWJ. Abandon du statu quo si EEM et INDA passent ensemble sous leur moyenne mobile 50 jours.
+
+#### Erreurs passées et leçons
+
+- 15/12/2026 : le scanner affichait EWY −13,9 % et EWT −11,0 % (cours Yahoo en séance), alors que les sous-jacents impliquaient environ −4 %. Leçon : avant toute alerte |z| > 3 sur un ETF pays, recouper avec les sous-jacents et le change, et vérifier les dates de détachement de dividende (EWY le 15/12).
+
+#### Sources fiables et pièges
+
+- Piège : cours Yahoo en séance sur les ETF pays, dont le chiffre varie au cours de la journée (−13,9 % puis −18,1 %). Utiliser une clôture.
+- Market Chameleon et Dividendmax donnent les dates de détachement des ETF iShares (vérifié le 15/12/2026). Aucune clôture du KOSPI datée trouvée en recherche web : chercher plutôt sur le site de la Bourse de Corée.
+- The Edge Malaysia (reprise de la dépêche « Emerging Markets » de Reuters) : won, roupie et indices asiatiques. Piège : la page affiche la date sans l'année (« Dec 16 »), et l'en-tête du site montre la date du jour, pas celle de l'article. Pour l'année, recouper avec le jour de la semaine indiqué dans l'index du site.
+
+
+## Extraits du bulletin macro
+
+## 5 bis. Indice de surprises économiques (par rapport à la tendance)
+
+Chaque publication mensuelle est comparée à la moyenne de ses 6 variations précédentes, en écarts-types robustes (médiane des écarts absolus) sur 10 ans (chômage et inscriptions inversés : une hausse est une mauvaise surprise). L'indice est la moyenne des 90 derniers jours, pondérée par l'ancienneté (demi-vie 30 jours). La référence est la tendance de la série, pas le consensus des économistes (payant) : positif = données plus fortes que leur tendance. Dates de publication estimées par le délai habituel ; données révisées.
+
+| Panier | Aujourd'hui | Il y a 1 mois | Il y a 3 mois | Publications |
+|---|---|---|---|---|
+| Activité, États-Unis | **-0,18** | -0,10 | -0,04 | 30 |
+| Inflation, États-Unis | **+0,16** | +0,62 | -0,55 | 36 |
+| Activité, zone euro | **-0,16** | -0,48 | -0,04 | 3 |
+| Inflation, zone euro | **-0,50** | +0,28 | -0,32 | 18 |
+
+Dernières publications qui font l'indice (variation publiée, tendance, surprise en écarts-types) :
+
+| Panier | Série | Période | Publié | Tendance | Surprise |
+|---|---|---|---|---|---|
+| Activité, États-Unis | Housing starts | 11/2026 | -7,10 | -0,90 | -0,7 |
+| Activité, États-Unis | Industrial production | 11/2026 | -0,12 | +0,13 | -0,4 |
+| Activité, États-Unis | Advance retail sales | 11/2026 | +0,01 | +0,56 | -0,5 |
+| Activité, États-Unis | Unemployment rate | 11/2026 | -0,10 | -0,03 | +0,4 |
+| Activité, États-Unis | Nonfarm payrolls | 11/2026 | -6,00 | +69,50 | -0,6 |
+| Activité, États-Unis | Exports of goods and services | 10/2026 | +2,81 | +0,08 | +1,4 |
+| Inflation, États-Unis | PPI final demand | 11/2026 | -0,13 | +0,41 | -1,7 |
+| Inflation, États-Unis | CPI energy SA | 11/2026 | -4,56 | +0,78 | -2,5 |
+| Inflation, États-Unis | Cleveland Fed 16% trimmed-mean CPI | 11/2026 | -1,50 | -0,12 | -1,2 |
+| Inflation, États-Unis | CPI commodities less food and energy (core goods) SA | 11/2026 | -0,11 | +0,09 | -0,9 |
+| Inflation, États-Unis | CPI services SA | 11/2026 | +0,33 | +0,25 | +0,8 |
+| Inflation, États-Unis | CPI food SA | 11/2026 | +0,52 | +0,18 | +1,9 |
+| Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 10/2026 | +0,00 | +0,02 | +0,2 |
+| Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 09/2026 | +0,10 | +0,00 | -1,0 |
+| Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 08/2026 | +0,00 | +0,02 | +0,2 |
+| Inflation, zone euro | HICP non-energy industrial goods | 11/2026 | -0,17 | +0,14 | -0,4 |
+| Inflation, zone euro | HICP overall index | 11/2026 | -0,65 | +0,28 | -2,0 |
+| Inflation, zone euro | HICP excl. energy | 11/2026 | -0,71 | +0,21 | -1,5 |
+| Inflation, zone euro | HICP energy | 11/2026 | -1,58 | +1,34 | -1,7 |
+| Inflation, zone euro | HICP food incl. alcohol and tobacco | 11/2026 | +0,14 | -0,01 | +0,4 |
+| Inflation, zone euro | HICP services | 11/2026 | -1,01 | +0,26 | -1,5 |
+
+## 5 quater. Indicateurs avancés de l'OCDE (CLI, amplitude ajustée)
+
+100 = tendance de long terme ; au-dessus et en hausse : croissance au-dessus de sa tendance qui accélère. Source : OCDE (sdmx.oecd.org).
+
+| Pays | Dernier | Mois | Variation 1 mois | Variation 3 mois |
+|---|---|---|---|---|
+| États-Unis | 100,94 | 11/2026 | +0,01 | +0,07 |
+| Allemagne | 101,05 | 11/2026 | +0,04 | +0,23 |
+| France | 100,80 | 11/2026 | +0,11 | +0,33 |
+| Italie | 99,59 | 11/2026 | -0,09 | -0,31 |
+| Royaume-Uni | 101,19 | 11/2026 | -0,06 | +0,03 |
+| Japon | 100,10 | 11/2026 | -0,06 | -0,15 |
+| Chine | 96,49 | 11/2026 | -0,42 | -1,22 |
+| Inde | 102,11 | 11/2026 | +0,19 | +0,56 |
+| Brésil | 102,10 | 11/2026 | -0,09 | -0,27 |
+| Corée | 101,28 | 11/2026 | -0,31 | -0,89 |
+
+## 6. Tout le marché, détenu ou non (scanner, médiane par classe)
+
+| Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
+|---|---|---|---|---|
+| Thématiques | 9 | +3,9 % | +3,6 % | -12,9 % |
+| Immobilier | 3 | +1,5 % | +3,0 % | -6,6 % |
+| Actions US | 13 | +3,0 % | +1,9 % | +9,5 % |
+| Actions émergentes | 22 | +1,4 % | +1,0 % | -3,2 % |
+| Secteurs US | 17 | +2,5 % | +0,7 % | +10,0 % |
+| Crédit | 16 | +0,1 % | +0,5 % | -0,7 % |
+| Actions monde | 18 | +1,9 % | +0,3 % | +4,7 % |
+| Stratégies alternatives | 15 | +1,0 % | +0,2 % | -1,8 % |
+| Obligations d'État | 12 | -1,0 % | +0,1 % | -1,0 % |
+| Matières premières | 18 | +1,6 % | -1,1 % | -5,1 % |
+| Devises | 9 | +0,0 % | -2,3 % | -3,4 % |
+| Crypto | 3 | -3,8 % | -28,0 % | -50,6 % |
+
+Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
+
