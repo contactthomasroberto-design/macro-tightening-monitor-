@@ -62,3 +62,4 @@ week,id,variable,p_up,level,horizon_end
 2026-12-25,T10Y2Y,US 2s10s slope,0.3686,0.16,2027-03-26
 2026-12-25,DGS2,US 2Y yield,0.6014,4.86,2027-03-26
 2026-12-25,DGS10,US 10Y yield,0.4389,5.02,2027-03-26
+2026-12-25,BAA10Y,Baa-Treasury spread,0.4794,1.56,2027-03-26

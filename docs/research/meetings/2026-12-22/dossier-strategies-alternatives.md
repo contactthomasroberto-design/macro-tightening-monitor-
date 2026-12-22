@@ -24,13 +24,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,94 · Reuters (via Google News) · S&P 500, Nasdaq open lower as chip export-control bill hits AI trade - Reuters (Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5
+- -0,93 · US stocks (Google News) · S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Yahoo Finance (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2hRWG1FWndSeHA1R0RFUVVOeTRmMF96YXgzSnFSZWJNTEt2ZE9KcGFsYjltcGRnSWhieXd1ajlib09xU1NhZGo4c1NBcFNSMnJ1ZXdOeWVUVFZxQWJuZEM5dFFGNXVHdEU2UWpqc1lZdmtsQ1Z1NktFY1RpVjRFT3NFNkVRMlJjeG1ibXhVTE81eFk?oc=5
 - -0,89 · Reuters (via Google News) · Wall Street slips, oil surges amid US chip limits and Mideast tensions - Reuters (Semiconductors, Oil and energy, US stocks) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5
 - -0,95 · US stocks (Google News) · Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - Nasdaq (NVIDIA, Semiconductors, China, US stocks) — https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejRpRFE2YktENXdPem9PeEZtUTBCRzZ5Njh5R0lBZ3FUUkxlcld1WHk1QW1sQ201T2lFSHdfOGNBS2piYnpQeE1TX2Q5UldXRlBCRHZWZ2M5LTBHWUI3ck1sX3lCbk1pV3JGZ1E5VGxvQ1JGZy1SLVBLMV9LT1BDQl95cDJjZU9PQ3FzRm5DMGFOWFFOOWs3Sy1fY20tUGJ5NHBWV0k1RWRia2NOQXBxLTA3OFpncHpHZWZR?oc=5
 - -0,95 · Memory chips (Google News) · Nasdaq 100 falls 2.12% at midday as Wall Street slides and Micron drops - UCapital (Micron, US stocks) — https://news.google.com/rss/articles/CBMinAFBVV95cUxQZGZjd1h1MXA5cThGUTBEaGUyaUx2d2Vfb3JiNkkxdnRVcUxCdXJORlBPcjV1RnB5RU1iSHg1V3lNaU4za05uZ0pEeVhCOFcyaklOcHBheTF6S002cmNSSkp4MUV5QUpmcmpNQzRYdGFkUFhGcmhPYlp0T3BiUllsazBLcVFGNEhTUDVrNE1ZcFdoV2ZmU2xFYzc1UGw?oc=5
+- +0,85 · BBC Business · Share Energy set to increase electricity prices by 21% (Inflation, Oil and energy) — https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss
 - -0,93 · Reuters (via Google News) · Financials lead losses as Indian shares dip to 1-month lows; oil rises above $91 - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0FCcVBtUGZZQzYtMWFuOVE5aExKRjhjeG1ZMmFuZXRyeG1PRElLTjhLZldRQUR5bVFPTkpObjB0VV9zUUFXOEtXbFowUHdoVHJNT0U2OU9BREx6UGo3Y3lRbnh1QnpOMUVDVkVoZTdMNGFfWUItNDFxV3VfTkxJZEYzYk9TX3ljYVVZWDlVSHFiLWxGQjVydXBLWVlOaWNmQzdZQUdHYk1oSmFWZk5FZw?oc=5
 - -0,92 · Reuters (via Google News) · European shares rise and Wall Street looks weaker on US chip curbs - Reuters (Semiconductors, Europe, US stocks) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5
-- -0,96 · China (Google News) · US Stock Market Today: Nasdaq Slides 1% As Chip Stocks Tumble On China Export Curbs, Nvidia Down 4% - NDTV Profit (NVIDIA, Semiconductors, China, US stocks) — https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY2paY1dMc2lOME5jQ0M1Nlp5ZXN2SmdLMVFvM3VqX21lRjFDeHk2QzNKZ0hkYzhwNkdPRmRQYkZrTlozM2hRQ3U2aGNSM3J3UVQzMU1WbGVBT2tKUGZTUTNrSWxkLUJzYndsWmhqQ3NvYkpWQ2FaOFBpRU5aa1lXMThfNnhRczBTRjVfVFkwQWhtTlkxeWFaMXRhOGhHZmw0NEh3RnIyci1fLU5VR2dhbEU1SnY0eFpxZjFDdFg1MlZTdWptMVJQdXJDbjJzVTBvS0dpUUJn0gHeAUFVX3lxTE81RHBIS2tvZW9ucFYwRWZsSFBwTEFHMkhEWnZVb3VsWWVmaVVlRjdUUXhDYTRhY21Vdl9yUEpkcDA0MXlVcE9LM2pGRkM3QmR3blk2Vkt4M2MtVVhqVXJuUmI1U3ZFb2RKMTdxdHo1UG4yX3FNYjF3WG9rdHQ5cmRTbktCcnRKSTlyZ21QUmprZXNqS3lneW9LZ3BJaTZnOUpZMUFBQng0ajIxT05JTk9PcnJFOV9JMFFTcnFoY01OSFFoaE5KMGJCNWZRN2g4VndxWGIxdTNSbWgzeVBVQQ?oc=5
-- -0,94 · US stocks (Google News) · Drops for Nvidia and other chip stocks threaten Wall Street's 4-day winning streak - Idaho State Journal (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUzlUaXlpWjdMUnEwcVFKZ0FmaXlGMjJUeGFXWFdMVVRvZDdJbHFNbVFFWGx1WktkLUktU1pUTzVpTWVQcXB5cXJyNzRvTV8wZ3ZUaWw2Z1FTU0RMRk5EcDJ2MHp5ZmJROUxDbHJvUnlpcldERTBHdjB6SG03ck1rUHNfU0loTUNGVVpSNjl1Wm81ZTNnaFliSHRRSGwwTURlMGVDNUotWWhTWms3c0lobUJjUEhWUmhHX2pHLV9JVUFoWDZ3RnJCQkZlcmNxWDRlaTVyT0RkeVRKdmJ2WElWMlpsWmJOamxoajUxNVVyTnF6M3FmVXNqRnhzOFlEZw?oc=5
 
 ## Paris en cours du desk
 
@@ -163,13 +163,13 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
-| Baa moins Treasury 10 ans | 1,57 | 18/12/2026 | 7 | -1,1 | 1,36 / 6,16 | 2006 |
+| Baa moins Treasury 10 ans | 1,56 | 21/12/2026 | 6 | -1,1 | 1,36 / 6,16 | 2006 |
 | Spread IG (OAS ICE BofA) | 0,96 | 21/12/2026 | 85 | +1,0 | 0,73 / 1,21 | 2023 |
 | Spread haut rendement (OAS ICE BofA) | 3,57 | 21/12/2026 | 93 | +1,6 | 2,59 / 4,61 | 2023 |
-| Pente 10 ans - 3 mois | 0,57 | 21/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
-| Pente 10 ans - 2 ans | 0,16 | 21/12/2026 | 18 | -0,9 | -1,08 / 2,91 | 2006 |
+| Pente 10 ans - 3 mois | 0,57 | 22/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
+| Pente 10 ans - 2 ans | 0,17 | 22/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,65 | 21/12/2026 | 65 | +0,2 | -1,67 / 3,56 | 2006 |
-| Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
+| Inflation anticipée 5 ans dans 5 ans | 2,16 | 22/12/2026 | 37 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,87 | 21/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
 | VIX | 17,35 | 22/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2006 |

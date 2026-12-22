@@ -1,6 +1,6 @@
 # Changes (calcul GitHub)
 
-*`fx-strategist` — 22/12/2026 21:59 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`fx-strategist` — 22/12/2026 22:27 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US dollar index (long) (+0.4 pt/an) ; le moins attractif : Swiss franc (-0.6 pt/an).
 
@@ -9,7 +9,7 @@
 - Euro : 1 mois -2,3 %, 12 mois -8,1 %, -10 % du plus haut, vol 6 % ; familles trend -0.8, macro +0.1, regime -0.4, value +0.3, carry -0.8, house -1.0 → **negative** (accord 67 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - Swiss franc : 1 mois -3,0 %, 12 mois -9,0 %, -12 % du plus haut, vol 7 % ; familles trend -0.7, macro -0.1, regime -0.2, value -0.3 → **negative** (accord 100 %) ; vues publiées +0.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
-- DXY : 106 (+2 sur un mois, z +1.3 ; percentile 5 ans 84 %).
+- DXY : 106 (+2 sur un mois, z +1.2 ; percentile 5 ans 84 %).
 - broad dollar : 126 (+3 sur un mois, z +1.6 ; percentile 5 ans 90 %).
 - EUR/USD : 1.07 (-0.03 sur un mois, z -1.3 ; percentile 5 ans 26 %).
 - USD/JPY : 162 (+3 sur un mois, z +0.6 ; percentile 5 ans 98 %).

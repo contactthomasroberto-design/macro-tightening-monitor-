@@ -1,6 +1,6 @@
 # Financières et immobilier (calcul GitHub)
 
-*`financials-analyst` — 22/12/2026 21:59 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`financials-analyst` — 22/12/2026 22:27 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US real estate (REITs) (+1.0 pt/an) ; le moins attractif : US investment-grade credit (-0.0 pt/an). 1 désaccord(s) avec les vues publiées.
 
@@ -12,7 +12,7 @@
 - St Louis financial stress : -0.22 (+0.64 sur un mois, z +2.4 ; percentile 5 ans 82 %) ⚠.
 - 30Y mortgage rate : 7.15 (-0.13 sur un mois, z -0.6 ; percentile 5 ans 90 %).
 - Case-Shiller house prices : +2,1 % sur un an (précédent +2,1 %, au 09/2026).
-- 3m-10Y slope (bank margins) : 0.57 (-0.13 sur un mois, z -0.8 ; percentile 5 ans 75 %).
+- 3m-10Y slope (bank margins) : 0.57 (-0.03 sur un mois, z -0.4 ; percentile 5 ans 75 %).
 - excess bond premium : -0.07 (+0.19 sur un mois, z +1.6 ; percentile 5 ans 62 %).
 - Valeur relative candidate : long US real estate (REITs) / short US investment-grade credit — écart de vues +1.0 pt/an, corrélation 1 an +0.42, ratio à z +1.3 sur un an .
 

@@ -55,9 +55,9 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,88 · Reuters (via Google News) · Dollar slips ahead of PCE inflation data - Reuters (Inflation, Dollar) — https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5
 - -0,90 · Reuters (via Google News) · Dollar slips ahead of inflation data - Reuters (Inflation, Dollar) — https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5
 - -0,94 · Memory chips (Google News) · Micron shares fall on export controls bill and analyst moves - StreetInsider (Micron, Tariffs and trade) — https://news.google.com/rss/articles/CBMitAFBVV95cUxOTmNLRUh1SHpwUTBON2p2cFd6QXpOMm1ERzZtUzlpTHpmbDh1RzJGcWJFVzJydmFiOUVGdVNuUkhObTZPN0ozb1ZMc0R3WEpza3BFZUdFYkYweXdlLUhXS3VkZU55NDU0bHVwclBITmMyV2Y0XzFLUXhxUG1nWW5HNV9xMVJrd25NWTBoWUJJa2VFbjJWLU5iaG92bl95YnVxalE2TlY4NnY0c0gwR0x4c0s4S1o?oc=5
+- +0,85 · BBC Business · Share Energy set to increase electricity prices by 21% (Inflation, Oil and energy) — https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss
 - -0,84 · Reuters (via Google News) · Gold extends losses as dollar firms ahead of US inflation data - Reuters (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5
 - -0,86 · Memory chips (Google News) · Micron stock slides after Congress passes chip export controls bill - Crypto Briefing (Micron, Semiconductors, Tariffs and trade) — https://news.google.com/rss/articles/CBMidEFVX3lxTE9nSVBRYzJUcFFEYjZSNG1IcHFXbUJwZUdTZ1FVZkM3TkVYRVN2Skh1ODVEc0E5NS1xSENjeWZoVGhacVZjSFV1RVkwaW4xc3Z1ZXNtbjhhRm5nejVfVFk1LXdnem1wUFZrV25yb2FySWNYZVBl?oc=5
-- -0,93 · Memory chips (Google News) · Samsung Electronics and SK Hynix shares plunge on tightened US semiconductor export controls - 재경일보 (SK Hynix, Samsung, Semiconductors, Tariffs and trade) — https://news.google.com/rss/articles/CBMiYkFVX3lxTE92RG54ZnNZU0RRS1VYNkRGSWU0d25qS0hzR3FjT2lYT0UxTldVUkZFVllsems4TXBSMl9lMGRVNjJwRnJLSjVBVWFpc0pYZjUwVF9LRTlmd0JSdlJ5bjhfT1dR?oc=5
 
 ## Paris en cours du desk
 
@@ -147,9 +147,9 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Treasury 2 ans | 4,86 | 21/12 | +5 pb | +14 pb | +10 pb |
 | Treasury 10 ans | 5,02 | 21/12 | +4 pb | +16 pb | -2 pb |
 | Treasury 30 ans | 5,41 | 21/12 | +4 pb | +17 pb | +1 pb |
-| Pente 10 ans - 2 ans | 0,16 | 21/12 | -1 pb | +2 pb | -12 pb |
+| Pente 10 ans - 2 ans | 0,17 | 22/12 | +1 pb | +0 pb | -12 pb |
 | Taux réel 10 ans (TIPS) | 2,87 | 21/12 | +3 pb | +9 pb | -1 pb |
-| Point mort d'inflation 10 ans | 2,15 | 21/12 | +1 pb | +7 pb | -1 pb |
+| Point mort d'inflation 10 ans | 2,16 | 22/12 | +1 pb | +9 pb | +1 pb |
 | Prime de terme 10 ans (ACM) | 0,65 | 21/12 | +2 pb | +12 pb | -4 pb |
 | BCE, taux de dépôt | 2,50 | 22/12 | +0 pb | +0 pb | +0 pb |
 | Zone euro AAA 2 ans | 2,98 | 21/12 | +1 pb | +4 pb | -5 pb |
@@ -170,13 +170,13 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
-| Baa moins Treasury 10 ans | 1,57 | 18/12/2026 | 7 | -1,1 | 1,36 / 6,16 | 2006 |
+| Baa moins Treasury 10 ans | 1,56 | 21/12/2026 | 6 | -1,1 | 1,36 / 6,16 | 2006 |
 | Spread IG (OAS ICE BofA) | 0,96 | 21/12/2026 | 85 | +1,0 | 0,73 / 1,21 | 2023 |
 | Spread haut rendement (OAS ICE BofA) | 3,57 | 21/12/2026 | 93 | +1,6 | 2,59 / 4,61 | 2023 |
-| Pente 10 ans - 3 mois | 0,57 | 21/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
-| Pente 10 ans - 2 ans | 0,16 | 21/12/2026 | 18 | -0,9 | -1,08 / 2,91 | 2006 |
+| Pente 10 ans - 3 mois | 0,57 | 22/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
+| Pente 10 ans - 2 ans | 0,17 | 22/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,65 | 21/12/2026 | 65 | +0,2 | -1,67 / 3,56 | 2006 |
-| Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
+| Inflation anticipée 5 ans dans 5 ans | 2,16 | 22/12/2026 | 37 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,87 | 21/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
 | VIX | 17,35 | 22/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2006 |
