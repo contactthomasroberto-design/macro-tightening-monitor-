@@ -1,4 +1,4 @@
-# Desk GitHub — 22/12/2026 18:07 UTC
+# Desk GitHub — 22/12/2026 20:51 UTC
 
 Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des familles de signaux sur tout l'univers, scans de tous les marchés suivis. Le comité du soir les débat.
 
@@ -14,8 +14,8 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-14,4 %) ; 0 hors limite. |
 | `execution-trading-analyst` | [Ordres et coûts (calcul GitHub)](execution-trading-analyst.md) | 60 ordres papier, rotation +1,0 % ; coût estimé 0.00 % de la VL (0 pb). |
 | `data-quality-engineer` | [Fraîcheur et anomalies des données (calcul GitHub)](data-quality-engineer.md) | Dernière date de prix : 22/12/2026 ; instruments en retard de plus de 3 jours : aucun. |
-| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 4522 titres notés (FinBERT) sur 3 jours. |
-| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 2198 publications relevées sur 3 jours, 44 institutions. |
+| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 4676 titres notés (FinBERT) sur 3 jours. |
+| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 2229 publications relevées sur 3 jours, 45 institutions. |
 | `us-equity-analyst` | [Actions US : indices, styles, secteurs (calcul GitHub)](us-equity-analyst.md) | Préféré : US energy sector (+2.7 pt/an) ; le moins attractif : US aerospace and defence (+0.6 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `europe-analyst` | [Europe : actions, euro, franc, obligations (calcul GitHub)](europe-analyst.md) | Préféré : European equities (+0.6 pt/an) ; le moins attractif : Swiss franc (-0.6 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `japan-asia-analyst` | [Japon et Asie développée (calcul GitHub)](japan-asia-analyst.md) | Préféré : Korean equities (+2.8 pt/an) ; le moins attractif : Japanese yen (-0.4 pt/an). |
@@ -42,7 +42,7 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 - `quant-researcher` : Deflated Sharpe sous 0,5 : rester prudent sur les tailles.
 - `data-quality-engineer` : Vérifier les prix : BIL.
 - `us-equity-analyst` : US equities (S&P 500) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- `us-equity-analyst` : Mouvement anormal : Meta : 735 (+174 sur un mois, z +2.6 ; percentile 5 ans 95 %) ⚠.
+- `us-equity-analyst` : Mouvement anormal : Meta : 731 (+171 sur un mois, z +2.6 ; percentile 5 ans 95 %) ⚠.
 - `europe-analyst` : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `emerging-markets-analyst` : Indian equities : corrélation au S&P 500 en rupture (-0.46 sur 3 mois).
 - `energy-commodities-analyst` : Brent crude oil : nos signaux (positive) contredisent les vues publiées (-0.5) — à débattre.
@@ -68,5 +68,5 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 - `volatility-tail-strategist` : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `volatility-tail-strategist` : Mouvement anormal : VIX : 17.00 (-18.89 sur un mois, z -3.8 ; percentile 5 ans 43 %) ⚠.
 - `volatility-tail-strategist` : Mouvement anormal : VIX 3 mois : 19.89 (-7.14 sur un mois, z -2.1 ; percentile 5 ans 48 %) ⚠.
-- `volatility-tail-strategist` : Tail-risk ETF (Treasuries + puts) : mouvement d'un mois à z -2.1.
+- `volatility-tail-strategist` : Tail-risk ETF (Treasuries + puts) : mouvement d'un mois à z -2.2.
 - `volatility-tail-strategist` : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.38 sur 3 mois).

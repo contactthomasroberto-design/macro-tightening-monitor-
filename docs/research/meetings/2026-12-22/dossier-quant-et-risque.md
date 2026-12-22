@@ -6,7 +6,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 ## Qualité des données (à lire d'abord)
 
 - BIL : -0,3 % le 2026-12-22 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
-- KMLM : -4,4 % le 2026-12-22 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- KMLM : -4,5 % le 2026-12-22 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -19,7 +19,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 | XLE | 5,5 % | 0,0 % | +5,5 pts | trend 44 %, macro 42 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 81 % | — |
 | BNO | 4,0 % | 0,0 % | +4,0 pts | trend 58 %, macro 28 % | — |
-| VNQ | 3,5 % | 0,0 % | +3,5 pts | trend 88 %, macro 11 % | régime |
+| VNQ | 3,4 % | 0,0 % | +3,4 pts | trend 88 %, macro 11 % | régime |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -50,14 +50,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,94 · Reuters (via Google News) · Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move - Reuters (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5
+- -0,94 · CNBC · Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight (NVIDIA) — https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html
+- -0,93 · CNBC · Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’ (NVIDIA) — https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html
+- -0,70 · Bloomberg (via Google News) · Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’ - Bloomberg.com (NVIDIA) — https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmQwS2djVjJiTjg5OS1fNllGT1BaQmtINnA3UU1mQ0oxaVYwZWlSV0pZcEJrRzZTSHhIMXp0eHNJM1dsVndHdDBxMlI2Tzc3amZ3TlBPRUNybklxdEh3X0JkQ3gxTnR2SzdEa3MwVXMwX1lsalh2MENodG55c1lpVXV0VHdJTjVEOGhTNDRfbmlVT1BFcWRYbml1SFNjSjktYTVyWlBFZzJmdy1DbE1NUUw5VQ?oc=5
 - -0,82 · Bloomberg (via Google News) · ASML Warns New US Export Curbs May Worsen Global Chip Shortages - Bloomberg.com (ASML, Semiconductors) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWVSV25hQXRLWURZdk5GUUZETGVxdFplbDRlZXV3dy0yd0JpTm5IcjAzcUFKYzBaQzJfYy1PaG9lOHFZaEhuVjNiOUp3YTVUMUkxYjQ5ekROTU1NSGpxMDdhMW5sUlF0U05fQnlDODdoQmpuNG5nYkNqdDE0aWRMdkRxaEoxampCbFBPN0VCX0JCMUxNZ2RvVGFHQnMydFktVm1EZHVtMVFId2U0aXlLZjJSc1M?oc=5
 - -0,95 · CNBC · ASML shares fall 3% after House passes bill tightening AI export controls (ASML, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
 - -0,95 · CNBC · ASML shares fall around 3% after House passes bill tightening AI export controls (ASML, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
 - -0,89 · Reuters (via Google News) · Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase - Reuters (NVIDIA, Semiconductors, China) — https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5
-- -0,92 · MarketWatch · Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire. (NVIDIA, ASML, China) — https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories
-- -0,92 · Reuters (via Google News) · Wall St falls as chip export curbs jolt AI trade - Reuters (Semiconductors) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5
-- -0,94 · Reuters (via Google News) · S&P 500, Nasdaq open lower as chip export-control bill hits AI trade - Reuters (Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5
-- -0,90 · Reuters (via Google News) · Dollar slips ahead of inflation data - Reuters (Inflation, Dollar) — https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5
 
 ## Paris en cours du desk
 
@@ -188,9 +188,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 21/12 | -1 pb | -5 pb | -2 pb |
 | Spread haut rendement (OAS) | 3,57 | 21/12 | -8 pb | -28 pb | -19 pb |
-| VIX | 17,89 | 22/12 | +0,89 pt | -7,51 pt | -8,73 pt |
+| VIX | 17,61 | 22/12 | +0,61 pt | -7,79 pt | -9,01 pt |
 | VIX 3 mois | 19,89 | 21/12 | -0,40 pt | -5,17 pt | -7,14 pt |
-| MOVE (volatilité des taux) | 86,86 | 22/12 | -0,07 pt | -5,74 pt | -19,45 pt |
+| MOVE (volatilité des taux) | 86,89 | 22/12 | -0,04 pt | -5,71 pt | -19,42 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -215,8 +215,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,84 | 18/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,89 | 22/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,86 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,61 | 22/12/2026 | 51 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,89 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

@@ -32,9 +32,9 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 21/12 | -1 pb | -5 pb | -2 pb |
 | Spread haut rendement (OAS) | 3,57 | 21/12 | -8 pb | -28 pb | -19 pb |
-| VIX | 17,89 | 22/12 | +0,89 pt | -7,51 pt | -8,73 pt |
+| VIX | 17,61 | 22/12 | +0,61 pt | -7,79 pt | -9,01 pt |
 | VIX 3 mois | 19,89 | 21/12 | -0,40 pt | -5,17 pt | -7,14 pt |
-| MOVE (volatilité des taux) | 86,86 | 22/12 | -0,07 pt | -5,74 pt | -19,45 pt |
+| MOVE (volatilité des taux) | 86,89 | 22/12 | -0,04 pt | -5,71 pt | -19,42 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,17 | 22/12 | +0,0 % | +0,4 % | +2,3 % |
+| Dollar (DXY) | 106,12 | 22/12 | -0,0 % | +0,4 % | +2,2 % |
 | EUR/USD | 1,07 | 22/12 | +0,2 % | -0,4 % | -2,4 % |
 | USD/JPY | 161,68 | 22/12 | -0,0 % | -0,1 % | +1,7 % |
-| Brent | 91,19 | 22/12 | +0,6 % | +9,6 % | -1,5 % |
-| Or | 3604,00 | 22/12 | -0,9 % | -3,6 % | +2,5 % |
+| Brent | 91,34 | 22/12 | +0,8 % | +9,8 % | -1,3 % |
+| Or | 3608,10 | 22/12 | -0,8 % | -3,5 % | +2,6 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -69,8 +69,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,84 | 18/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,89 | 22/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,86 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,61 | 22/12/2026 | 51 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,89 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
@@ -209,18 +209,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Thématiques | 9 | +2,8 % | +6,9 % | -14,3 % |
-| Immobilier | 3 | +2,2 % | +4,5 % | -5,9 % |
-| Actions US | 13 | +4,1 % | +3,8 % | +8,9 % |
-| Actions monde | 18 | +3,1 % | +3,3 % | +5,3 % |
-| Actions émergentes | 22 | +2,0 % | +2,8 % | -3,5 % |
-| Secteurs US | 17 | +3,7 % | +2,1 % | +10,1 % |
-| Stratégies alternatives | 15 | +0,5 % | +0,5 % | -2,0 % |
-| Matières premières | 18 | +0,4 % | +0,4 % | -6,2 % |
-| Crédit | 16 | -0,1 % | +0,2 % | -0,7 % |
-| Obligations d'État | 12 | -1,0 % | -0,7 % | -0,8 % |
+| Thématiques | 9 | +3,0 % | +7,4 % | -14,0 % |
+| Immobilier | 3 | +2,5 % | +4,8 % | -5,8 % |
+| Actions US | 13 | +4,5 % | +4,1 % | +9,1 % |
+| Actions monde | 18 | +3,3 % | +3,5 % | +5,4 % |
+| Actions émergentes | 22 | +2,1 % | +3,2 % | -3,5 % |
+| Secteurs US | 17 | +4,1 % | +2,4 % | +10,2 % |
+| Matières premières | 18 | +0,9 % | +0,9 % | -5,7 % |
+| Stratégies alternatives | 15 | +0,6 % | +0,5 % | -2,0 % |
+| Crédit | 16 | -0,0 % | +0,2 % | -0,7 % |
+| Obligations d'État | 12 | -1,1 % | -0,7 % | -0,9 % |
 | Devises | 9 | +0,1 % | -2,0 % | -3,4 % |
-| Crypto | 3 | -0,8 % | -22,9 % | -50,3 % |
+| Crypto | 3 | +3,5 % | -19,5 % | -48,1 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

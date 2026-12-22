@@ -5,33 +5,33 @@
    "id": "BIL",
    "label": "BIL (Obligations d'État)",
    "date": "2026-12-22",
-   "change": -0.00338,
+   "change": -0.00333,
    "pct": true,
-   "z": -7.290195188639932
+   "z": -7.28128253375627
   },
   {
    "id": "KMLM",
    "label": "KMLM (Stratégies alternatives)",
    "date": "2026-12-22",
-   "change": -0.04432,
+   "change": -0.04499,
    "pct": true,
-   "z": -4.113653678525966
-  },
-  {
-   "id": "JNK",
-   "label": "JNK (Crédit)",
-   "date": "2026-12-22",
-   "change": -0.00774,
-   "pct": true,
-   "z": -2.8330341453963475
+   "z": -4.159061896743394
   },
   {
    "id": "SRLN",
    "label": "SRLN (Crédit)",
    "date": "2026-12-22",
-   "change": -0.00562,
+   "change": -0.00587,
    "pct": true,
-   "z": -2.8002113687726933
+   "z": -2.907437166168327
+  },
+  {
+   "id": "JNK",
+   "label": "JNK (Crédit)",
+   "date": "2026-12-22",
+   "change": -0.00714,
+   "pct": true,
+   "z": -2.6377469435887146
   }
  ],
  "analogs": [

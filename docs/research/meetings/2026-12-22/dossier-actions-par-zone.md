@@ -40,11 +40,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,89 · Reuters (via Google News) · Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase - Reuters (NVIDIA, Semiconductors, China) — https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5
 - -0,92 · MarketWatch · Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire. (NVIDIA, ASML, China) — https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories
 - -0,94 · Reuters (via Google News) · S&P 500, Nasdaq open lower as chip export-control bill hits AI trade - Reuters (Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5
+- -0,89 · Reuters (via Google News) · Wall Street slips, oil surges amid US chip limits and Mideast tensions - Reuters (Semiconductors, Oil and energy, US stocks) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5
+- -0,95 · Japan and Asia markets (Google News) · S&P downgrades Nvidia one notch amid governance concerns, export scrutiny - Nikkei Asia (NVIDIA, Japan) — https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbFBNTmdoRndfa1NXUlhxVG1BUmVXdjNXRlBrTHZoMnRqQ2V0cmFvS1ZTcFFIMGZQZW1VY3BxUWNZcWVSUTJIY3hESDBiX3hTUEc1SWxlOTV3eXFYa3NXck1RTE5LUzhWN2dBWUpkT1hqTXRJb3Zja2J4Z2V2bDIzR1Z0Y20yZXE2azhQQ2ZvUGE4RTJ3SW5udFY0dzdFLS1ZV1ZvbzdTVVpHYTU2VlFaZHNVYXhES01TUFlV?oc=5
+- -0,95 · US stocks (Google News) · Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - Nasdaq (NVIDIA, Semiconductors, China, US stocks) — https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejRpRFE2YktENXdPem9PeEZtUTBCRzZ5Njh5R0lBZ3FUUkxlcld1WHk1QW1sQ201T2lFSHdfOGNBS2piYnpQeE1TX2Q5UldXRlBCRHZWZ2M5LTBHWUI3ck1sX3lCbk1pV3JGZ1E5VGxvQ1JGZy1SLVBLMV9LT1BDQl95cDJjZU9PQ3FzRm5DMGFOWFFOOWs3Sy1fY20tUGJ5NHBWV0k1RWRia2NOQXBxLTA3OFpncHpHZWZR?oc=5
+- -0,95 · Memory chips (Google News) · Nasdaq 100 falls 2.12% at midday as Wall Street slides and Micron drops - UCapital (Micron, US stocks) — https://news.google.com/rss/articles/CBMinAFBVV95cUxQZGZjd1h1MXA5cThGUTBEaGUyaUx2d2Vfb3JiNkkxdnRVcUxCdXJORlBPcjV1RnB5RU1iSHg1V3lNaU4za05uZ0pEeVhCOFcyaklOcHBheTF6S002cmNSSkp4MUV5QUpmcmpNQzRYdGFkUFhGcmhPYlp0T3BiUllsazBLcVFGNEhTUDVrNE1ZcFdoV2ZmU2xFYzc1UGw?oc=5
 - +0,79 · CNBC · U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns (ASML, Semiconductors, China) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
-- -0,81 · MarketWatch · Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire. (NVIDIA, ASML, China) — https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories
-- -0,96 · Bloomberg (via Google News) · Reckitt Trims Revenue Outlook on Falling Demand in China - Bloomberg.com (China) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb3BBb2Znc3JDTXM0c3dGX3FfSnlTQ3ZlS3pRdXZ1cEJDWjJUbVAtXzFVYmZadDdCWVhXTWw2R3pCeDlXem9LaGZ5LXRDV09ta2tLRTZ4YlM1VnhoY2tsMzhpZ2JjS2liZXBGVGU3NnozeWlGbldrZEpNRkR4WkVWZFJ6T1k0WHpyX1ZFZnljcXAxTjJ5ZmVsU0w0SDlQOUlTVGk5a2taemNQTW8?oc=5
-- -0,92 · Reuters (via Google News) · European shares rise and Wall Street looks weaker on US chip curbs - Reuters (Semiconductors, Europe, US stocks) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5
-- -0,96 · China (Google News) · US Stock Market Today: Nasdaq Slides 1% As Chip Stocks Tumble On China Export Curbs, Nvidia Down 4% - NDTV Profit (NVIDIA, Semiconductors, China, US stocks) — https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY2paY1dMc2lOME5jQ0M1Nlp5ZXN2SmdLMVFvM3VqX21lRjFDeHk2QzNKZ0hkYzhwNkdPRmRQYkZrTlozM2hRQ3U2aGNSM3J3UVQzMU1WbGVBT2tKUGZTUTNrSWxkLUJzYndsWmhqQ3NvYkpWQ2FaOFBpRU5aa1lXMThfNnhRczBTRjVfVFkwQWhtTlkxeWFaMXRhOGhHZmw0NEh3RnIyci1fLU5VR2dhbEU1SnY0eFpxZjFDdFg1MlZTdWptMVJQdXJDbjJzVTBvS0dpUUJn0gHeAUFVX3lxTE81RHBIS2tvZW9ucFYwRWZsSFBwTEFHMkhEWnZVb3VsWWVmaVVlRjdUUXhDYTRhY21Vdl9yUEpkcDA0MXlVcE9LM2pGRkM3QmR3blk2Vkt4M2MtVVhqVXJuUmI1U3ZFb2RKMTdxdHo1UG4yX3FNYjF3WG9rdHQ5cmRTbktCcnRKSTlyZ21QUmprZXNqS3lneW9LZ3BJaTZnOUpZMUFBQng0ajIxT05JTk9PcnJFOV9JMFFTcnFoY01OSFFoaE5KMGJCNWZRN2g4VndxWGIxdTNSbWgzeVBVQQ?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| VNM | Actions émergentes | hors univers | +0,4 % | -3,9 % | -18,3 % | -0,65 |
-| EWS | Actions monde | hors univers | -0,4 % | -2,3 % | +0,5 % | -0,84 |
+| VNM | Actions émergentes | hors univers | +0,2 % | -4,1 % | -18,5 % | -0,67 |
+| EWS | Actions monde | hors univers | -0,3 % | -2,1 % | +0,7 % | -0,82 |
 | TUR | Actions émergentes | hors univers | -1,7 % | -1,5 % | -14,3 % | -0,84 |
-| KSA | Actions émergentes | hors univers | +0,0 % | -1,3 % | -3,7 % | -0,50 |
 | INDA | Actions émergentes | détenu | -0,7 % | -1,2 % | -3,3 % | +0,22 |
-| EWW | Actions émergentes | hors univers | +1,3 % | -0,7 % | +4,9 % | -0,02 |
-| QQQ | Actions US | hors univers | -1,9 % | +9,5 % | +8,9 % | +0,32 |
-| IWF | Actions US | hors univers | -1,7 % | +10,0 % | -5,2 % | +0,12 |
-| MTUM | Actions US | univers | -1,5 % | +10,4 % | +6,8 % | +0,14 |
-| EWT | Actions émergentes | détenu | -4,9 % | +10,9 % | +30,5 % | +0,20 |
-| EWY | Actions émergentes | détenu | -3,0 % | +13,3 % | +43,7 % | +0,39 |
-| ARGT | Actions émergentes | hors univers | +0,7 % | +14,2 % | -19,0 % | -0,07 |
+| KSA | Actions émergentes | hors univers | +0,1 % | -1,1 % | -3,6 % | -0,48 |
+| EWW | Actions émergentes | hors univers | +1,5 % | -0,5 % | +5,1 % | -0,00 |
+| QQQ | Actions US | hors univers | -1,4 % | +10,1 % | +9,4 % | +0,37 |
+| IWF | Actions US | hors univers | -1,3 % | +10,4 % | -4,9 % | +0,16 |
+| MTUM | Actions US | univers | -1,1 % | +10,9 % | +7,2 % | +0,17 |
+| EWT | Actions émergentes | détenu | -4,3 % | +11,6 % | +31,4 % | +0,25 |
+| EWY | Actions émergentes | détenu | -2,3 % | +14,1 % | +44,7 % | +0,43 |
+| ARGT | Actions émergentes | hors univers | +1,1 % | +14,7 % | -18,7 % | -0,05 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -84,6 +84,7 @@ _(thèse, date, ce qui la ferait abandonner)_
 - 16/12/2026 : sur un marché étroit (hausse menée par Nvidia et Micron), avec des surprises d'activité US négatives et le choc IA, la qualité (QUAL) devrait faire mieux que SPY d'ici le 15/01/2027 (proposé à p=0,56, pari relatif neutre sur le niveau du marché). Abandon si QUAL est en retard de plus de 2 points sur SPY en cumul depuis le 16/12, si le S&P 500 repasse au-dessus de 7 400, ou si les données du dépôt montrent que QUAL fait moins bien que SPY dans les replis récents.
 - 16/12/2026 : pas de quatrième pari directionnel sur SPY, puisque les trois paris au 15/01 portent déjà ce risque. Le S&P 500 à 6 984,58 le 14/12 (La Nacion/AP) est sous les 7 000 du pari du 18/11 et à environ 1,1 % de l'invalidation à 6 910 du pari du 15/12. À revoir si le S&P 500 clôture sous 6 910.
 - 18/12/2026 : la condition « sous 6 910 » est remplie pour la clôture du 15/12. Les deux sources l'impliquent à 6 893,46 : 6 974,08 − 80,62 selon La Nacion/AP, et 6 902,31 − 8,85 selon Devdiscourse. Le comité doit trancher l'invalidation du pari du 15/12. Toujours pas de quatrième pari sur SPY. QUAL contre SPY reste une thèse non pariable, puisque les paris relatifs sont exclus. Abandon si les trois paris au 15/01 sont clos ou invalidés par le comité.
+- 22/12/2026 : aucune proposition, statu quo retenu. Le S&P 500 a clôturé à 7 301,33 le 18/12 (BBN Times et 24/7 Wall St), soit +5,9 % depuis le 15/12. Le pari du 18/11 garde environ 4 % de marge au-dessus de 7 000. L'invalidation du pari de queue (au-dessus de 7 400) est à environ 1,4 %. L'invalidation du pari du 15/12 est franchie et reste au comité. Choc du MATCH Act : adopté au Sénat le 20/12, passage à la Chambre non confirmé par une seconde source. Un pari QQQ, MTUM, IWF ou semis doublerait le bêta SPY. Abandon du statu quo si le comité clôt les paris SPY ou si la Chine annonce une riposte datée.
 
 #### Erreurs passées et leçons
 
@@ -92,11 +93,14 @@ _(date, erreur, leçon)_
 - 16/12/2026 : la recherche web a mélangé des articles de décembre 2025 et de décembre 2026, et a remonté une clôture du 10/12 (7 046,57, page Kalshi citant FRED) incompatible avec les autres sources. Leçon : vérifier l'année dans l'URL ou la date de l'article, et ne citer qu'une clôture recoupée par deux sources.
 - 16/12/2026 : la sous-pondération de SPY par le modèle repose à 45 % sur value, famille à IC négatif sur actions (docs/research/quant/models.md). Leçon : regarder l'IC de la famille qui porte un signal avant de s'aligner sur ce signal.
 - 18/12/2026 : j'ai vu tard que mon seuil d'invalidation avait été franchi le jour même de la création du pari. Leçon : en début de réunion, recalculer la clôture de la veille de chaque seuil d'invalidation ouvert, à partir de la variation publiée.
+- 22/12/2026 : j'ai failli bâtir la position sur les −1 % du Nasdaq et les −4 % de Nvidia, alors que ces chiffres sont pris en séance, et sur un passage au Congrès qui ne repose que sur un titre. Leçon : un vote législatif se confirme chambre par chambre, avec deux sources, et aucun seuil ne se fonde sur un mouvement en séance.
 
 #### Sources fiables et pièges
 
 - La Nacion/AP, « How major US stock indexes fared » : clôtures et variations en points, datées. Une clôture se déduit de la variation de la séance suivante.
 - Piège : Devdiscourse (reprise de Reuters) donne souvent des niveaux en séance (10 h 04, heure de New York), pas des clôtures.
+- BBN Times (« S&P 500 Today ») et 24/7 Wall St : clôtures datées du S&P 500, avec la variation en points et l'écart à la fin du mois précédent. Les deux concordaient pour la clôture du 18/12/2026.
+- Piège : la recherche « How major US stock indexes fared » n'a rien remonté pour le 21/12/2026 et a mélangé des pages de décembre 2025 (Bloomberg, Finviz). Vérifier l'année dans l'URL.
 
 ### `europe-analyst`
 
@@ -221,18 +225,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Thématiques | 9 | +2,8 % | +6,9 % | -14,3 % |
-| Immobilier | 3 | +2,2 % | +4,5 % | -5,9 % |
-| Actions US | 13 | +4,1 % | +3,8 % | +8,9 % |
-| Actions monde | 18 | +3,1 % | +3,3 % | +5,3 % |
-| Actions émergentes | 22 | +2,0 % | +2,8 % | -3,5 % |
-| Secteurs US | 17 | +3,7 % | +2,1 % | +10,1 % |
-| Stratégies alternatives | 15 | +0,5 % | +0,5 % | -2,0 % |
-| Matières premières | 18 | +0,4 % | +0,4 % | -6,2 % |
-| Crédit | 16 | -0,1 % | +0,2 % | -0,7 % |
-| Obligations d'État | 12 | -1,0 % | -0,7 % | -0,8 % |
+| Thématiques | 9 | +3,0 % | +7,4 % | -14,0 % |
+| Immobilier | 3 | +2,5 % | +4,8 % | -5,8 % |
+| Actions US | 13 | +4,5 % | +4,1 % | +9,1 % |
+| Actions monde | 18 | +3,3 % | +3,5 % | +5,4 % |
+| Actions émergentes | 22 | +2,1 % | +3,2 % | -3,5 % |
+| Secteurs US | 17 | +4,1 % | +2,4 % | +10,2 % |
+| Matières premières | 18 | +0,9 % | +0,9 % | -5,7 % |
+| Stratégies alternatives | 15 | +0,6 % | +0,5 % | -2,0 % |
+| Crédit | 16 | -0,0 % | +0,2 % | -0,7 % |
+| Obligations d'État | 12 | -1,1 % | -0,7 % | -0,9 % |
 | Devises | 9 | +0,1 % | -2,0 % | -3,4 % |
-| Crypto | 3 | -0,8 % | -22,9 % | -50,3 % |
+| Crypto | 3 | +3,5 % | -19,5 % | -48,1 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

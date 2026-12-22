@@ -14,8 +14,8 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 69 %, value 30 % | — |
 | XLE | 5,5 % | 0,0 % | +5,5 pts | trend 44 %, macro 42 % | valeur |
 | BNO | 4,0 % | 0,0 % | +4,0 pts | trend 58 %, macro 28 % | — |
-| SLV | -2,9 % | 0,0 % | -2,9 pts | trend 68 %, value 32 % | — |
-| MU | 2,0 % | 0,0 % | +2,0 pts | trend 42 %, micro 31 % | — |
+| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 68 %, value 32 % | — |
+| MU | 2,0 % | 0,0 % | +2,0 pts | trend 42 %, micro 32 % | — |
 | SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 48 %, macro 22 % | — |
 | NVDA | -1,7 % | 0,0 % | -1,7 pts | trend 70 %, micro 25 % | — |
 | HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 75 %, macro 13 % | — |
@@ -37,14 +37,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,94 · Reuters (via Google News) · Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move - Reuters (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5
+- -0,94 · CNBC · Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight (NVIDIA) — https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html
+- -0,93 · CNBC · Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’ (NVIDIA) — https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html
+- -0,70 · Bloomberg (via Google News) · Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’ - Bloomberg.com (NVIDIA) — https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmQwS2djVjJiTjg5OS1fNllGT1BaQmtINnA3UU1mQ0oxaVYwZWlSV0pZcEJrRzZTSHhIMXp0eHNJM1dsVndHdDBxMlI2Tzc3amZ3TlBPRUNybklxdEh3X0JkQ3gxTnR2SzdEa3MwVXMwX1lsalh2MENodG55c1lpVXV0VHdJTjVEOGhTNDRfbmlVT1BFcWRYbml1SFNjSjktYTVyWlBFZzJmdy1DbE1NUUw5VQ?oc=5
 - -0,82 · Bloomberg (via Google News) · ASML Warns New US Export Curbs May Worsen Global Chip Shortages - Bloomberg.com (ASML, Semiconductors) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWVSV25hQXRLWURZdk5GUUZETGVxdFplbDRlZXV3dy0yd0JpTm5IcjAzcUFKYzBaQzJfYy1PaG9lOHFZaEhuVjNiOUp3YTVUMUkxYjQ5ekROTU1NSGpxMDdhMW5sUlF0U05fQnlDODdoQmpuNG5nYkNqdDE0aWRMdkRxaEoxampCbFBPN0VCX0JCMUxNZ2RvVGFHQnMydFktVm1EZHVtMVFId2U0aXlLZjJSc1M?oc=5
 - -0,95 · CNBC · ASML shares fall 3% after House passes bill tightening AI export controls (ASML, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
 - -0,95 · CNBC · ASML shares fall around 3% after House passes bill tightening AI export controls (ASML, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
 - -0,89 · Reuters (via Google News) · Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase - Reuters (NVIDIA, Semiconductors, China) — https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5
-- -0,92 · MarketWatch · Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire. (NVIDIA, ASML, China) — https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories
-- -0,92 · Reuters (via Google News) · Wall St falls as chip export curbs jolt AI trade - Reuters (Semiconductors) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5
-- -0,94 · Reuters (via Google News) · S&P 500, Nasdaq open lower as chip export-control bill hits AI trade - Reuters (Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5
-- +0,79 · CNBC · U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns (ASML, Semiconductors, China) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
 
 ## Paris en cours du desk
 
@@ -61,18 +61,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | -0,5 % | -10,9 % | -4,5 % | -0,92 |
-| WEAT | Matières premières | hors univers | -1,7 % | -6,7 % | +0,2 % | -1,00 |
-| DBB | Matières premières | hors univers | -0,8 % | -5,4 % | -7,8 % | -1,09 |
-| DBC | Matières premières | univers | +0,4 % | -2,6 % | +27,8 % | -0,11 |
-| XOP | Secteurs US | hors univers | +1,6 % | -2,4 % | +31,7 % | +0,06 |
-| DBA | Matières premières | hors univers | -0,9 % | -2,3 % | +0,1 % | -0,66 |
-| URA | Thématiques | hors univers | -1,8 % | +10,9 % | -30,4 % | -0,39 |
-| GDX | Thématiques | hors univers | -1,3 % | +11,6 % | -11,0 % | -0,07 |
-| TAN | Thématiques | hors univers | -2,0 % | +11,6 % | -22,8 % | -0,12 |
-| ITA | Secteurs US | univers | -0,5 % | +12,5 % | +4,3 % | +0,90 |
-| GDXJ | Thématiques | hors univers | -1,8 % | +12,8 % | -19,4 % | -0,18 |
-| XLC | Secteurs US | hors univers | +0,4 % | +16,1 % | -0,5 % | +1,19 |
+| KRE | Secteurs US | hors univers | -0,2 % | -10,6 % | -4,1 % | -0,89 |
+| WEAT | Matières premières | hors univers | -1,3 % | -6,3 % | +0,6 % | -0,96 |
+| DBB | Matières premières | hors univers | -0,7 % | -5,2 % | -7,6 % | -1,07 |
+| DBC | Matières premières | univers | +0,6 % | -2,3 % | +28,1 % | -0,08 |
+| DBA | Matières premières | hors univers | -0,7 % | -2,1 % | +0,3 % | -0,64 |
+| UNG | Matières premières | hors univers | +1,6 % | -2,1 % | -15,7 % | -0,19 |
+| URA | Thématiques | hors univers | -1,2 % | +11,6 % | -30,0 % | -0,37 |
+| TAN | Thématiques | hors univers | -1,7 % | +12,0 % | -22,5 % | -0,10 |
+| GDX | Thématiques | hors univers | -0,6 % | +12,3 % | -10,4 % | -0,04 |
+| ITA | Secteurs US | univers | -0,4 % | +12,6 % | +4,4 % | +0,91 |
+| GDXJ | Thématiques | hors univers | -0,8 % | +13,9 % | -18,6 % | -0,13 |
+| XLC | Secteurs US | hors univers | +0,7 % | +16,4 % | -0,2 % | +1,23 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -141,18 +141,21 @@ _(date, erreur, leçon)_
 - 16/12/2026 : rattrapage relatif des régionales proposé (KRE bat XLF d'ici le 22/01, p 0,53, taille minimale) : KRE −16,2 % sur un mois contre XLF −8,8 %, sans stress de crédit mesuré (NFCI percentile 45 %, prime obligataire excédentaire −0,07). Abandon si OAS HY au-dessus de 4,50 %, stress de St Louis au-dessus de 0 ou KRE sous-performe XLF de plus de 4 points depuis le 16/12. **17/12 : pari rejeté (paire non notable, KRE sans série) ; thèse sans pari ouvert, suivie seulement via le scanner (KRE −13,3 % sur un mois, +1,5 % sur la journée le 17/12).**
 - 17/12/2026 (statu quo défendu) : aucun nouveau pari ; hausse Fed confirmée par la H.15 du 16/12 (taux effectif 4,14 % depuis le 10/12), non nouvelle. Abandon du statu quo si un dossier montre OAS HY au-dessus de 4,50 % ou stress de St Louis au-dessus de 0.
 - 18/12/2026 (statu quo défendu) : aucun nouveau pari ; KRE +1,0 % sur la journée, −12,2 % sur un mois (scanner). Sur la mémoire (rôle), opposé au pari MU baissier : trend et micro ont leurs meilleurs IC dans la poche semis (quant/models.md) ; désaccord consigné. Mêmes critères d'abandon.
+- 22/12/2026 (seul au desk, statu quo) : aucune proposition ; dossier sans série financière hors KRE (−0,5 % jour, −10,9 % sur un mois, tendance −0,92). Choc du jour : Match Act sur les semis, sans lien de crédit documenté. Le scénario baissier (contagion vers XLF) est déjà porté par le pari XLF sous −3 %. Mêmes critères d'abandon (OAS HY > 4,50 % ou stress de St Louis > 0).
 
 #### Erreurs passées et leçons
 
 - 15/12/2026 : mon pari XLF > +2 % (« rebond », allègement de capital) est à 0,42 contre 0,49 historique : un pari baissier mal étiqueté, et le règlement de capital n'entre en vigueur qu'en 2028. Leçon : comparer à la naïve et dater le catalyseur avant de nommer la thèse.
 - 16/12/2026 : quatre paris sur le même thème (XLF deux queues, LQD, KRE/XLF) : risque de suractivité. Le dossier ne donne ni niveau en dollars de XLF ni OAS du jour, donc mes invalidations en dollars ne sont pas vérifiables en séance. Leçon : écrire les seuils en rendement ou en séries présentes dans le dossier, et préférer un pari relatif à un pari de plus sur la même direction.
 - 17/12/2026 : le pari relatif KRE − XLF du 16/12 a été rejeté : le dépôt ne note ni paire ni série absente. Et mes deux paris XLF (> +2 % à 0,42 contre 0,49 ; < −3 % à 0,27 contre 0,20) expriment la même vue baissière deux fois. Leçon : un pari doit porter sur UNE série de l'univers (`target:`), `metric:` `level` ou `return` ; vérifier avant d'ouvrir un pari qu'il n'est pas déjà couvert par un autre pari ouvert.
+- 22/12/2026 : ne pas lire une variation sur un mois glissant (KRE −12,2 % le 18/12 → −10,9 % le 22/12) comme une stabilisation : c'est aussi un effet de fenêtre ; regarder la journée et la tendance.
 
 #### Sources fiables et pièges
 
 - Fiable : communiqués Fed/FDIC/OCC (federalreserve.gov), séries FRED du dépôt (OAS, pente, NFCI). Piège : signaux value et macro du modèle (IC complet value négatif, IC 13 sem. macro −0,115) ; recherches web sans article de moins de 72 h le 15/12. 16/12 : même constat ; sur les banques, la recherche web renvoie surtout des agrégateurs (ZeroHedge, FinanceFeeds, 11/12) aux chiffres divergents : à écarter sans source primaire.
 - 17/12/2026 : fiable, la H.15 quotidienne (federalreserve.gov/releases/h15) comme source de moins de 72 h. Piège : la recherche « regional bank stocks » ne renvoie que des articles de février et mars 2026 (troisième séance sans article bancaire récent) ; le domaine reuters.com est refusé par l'outil de recherche. Le dossier Secteurs ne contient ni XLF ni OAS du jour.
 - 18/12/2026 : quatrième séance sans article bancaire de moins de 72 h (le plus récent trouvé : 23/09/2026) ; ne plus consacrer de recherche web générique aux banques, viser les communiqués Fed/FDIC datés.
+- 22/12/2026 : cinquième séance sans source bancaire primaire de moins de 72 h. La recherche Fed/FDIC ne renvoie rien après le 10/12 (cadre de capital) ; la recherche « bank stocks » ne renvoie que des agrégateurs (The Stock Observer, 20/12, écran MarketBeat) aux cours incohérents : piège à écarter.
 
 ### `defense-industrials-analyst`
 
@@ -173,11 +176,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,17 | 22/12 | +0,0 % | +0,4 % | +2,3 % |
+| Dollar (DXY) | 106,12 | 22/12 | -0,0 % | +0,4 % | +2,2 % |
 | EUR/USD | 1,07 | 22/12 | +0,2 % | -0,4 % | -2,4 % |
 | USD/JPY | 161,68 | 22/12 | -0,0 % | -0,1 % | +1,7 % |
-| Brent | 91,19 | 22/12 | +0,6 % | +9,6 % | -1,5 % |
-| Or | 3604,00 | 22/12 | -0,9 % | -3,6 % | +2,5 % |
+| Brent | 91,34 | 22/12 | +0,8 % | +9,8 % | -1,3 % |
+| Or | 3608,10 | 22/12 | -0,8 % | -3,5 % | +2,6 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

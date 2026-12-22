@@ -5,13 +5,13 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- KMLM : -4,4 % le 2026-12-22 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- KMLM : -4,5 % le 2026-12-22 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| VNQ | 3,5 % | 0,0 % | +3,5 pts | trend 88 %, macro 11 % | régime |
+| VNQ | 3,4 % | 0,0 % | +3,4 pts | trend 88 %, macro 11 % | régime |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -24,13 +24,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,94 · Reuters (via Google News) · S&P 500, Nasdaq open lower as chip export-control bill hits AI trade - Reuters (Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5
+- -0,89 · Reuters (via Google News) · Wall Street slips, oil surges amid US chip limits and Mideast tensions - Reuters (Semiconductors, Oil and energy, US stocks) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5
+- -0,95 · US stocks (Google News) · Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - Nasdaq (NVIDIA, Semiconductors, China, US stocks) — https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejRpRFE2YktENXdPem9PeEZtUTBCRzZ5Njh5R0lBZ3FUUkxlcld1WHk1QW1sQ201T2lFSHdfOGNBS2piYnpQeE1TX2Q5UldXRlBCRHZWZ2M5LTBHWUI3ck1sX3lCbk1pV3JGZ1E5VGxvQ1JGZy1SLVBLMV9LT1BDQl95cDJjZU9PQ3FzRm5DMGFOWFFOOWs3Sy1fY20tUGJ5NHBWV0k1RWRia2NOQXBxLTA3OFpncHpHZWZR?oc=5
+- -0,95 · Memory chips (Google News) · Nasdaq 100 falls 2.12% at midday as Wall Street slides and Micron drops - UCapital (Micron, US stocks) — https://news.google.com/rss/articles/CBMinAFBVV95cUxQZGZjd1h1MXA5cThGUTBEaGUyaUx2d2Vfb3JiNkkxdnRVcUxCdXJORlBPcjV1RnB5RU1iSHg1V3lNaU4za05uZ0pEeVhCOFcyaklOcHBheTF6S002cmNSSkp4MUV5QUpmcmpNQzRYdGFkUFhGcmhPYlp0T3BiUllsazBLcVFGNEhTUDVrNE1ZcFdoV2ZmU2xFYzc1UGw?oc=5
 - -0,93 · Reuters (via Google News) · Financials lead losses as Indian shares dip to 1-month lows; oil rises above $91 - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0FCcVBtUGZZQzYtMWFuOVE5aExKRjhjeG1ZMmFuZXRyeG1PRElLTjhLZldRQUR5bVFPTkpObjB0VV9zUUFXOEtXbFowUHdoVHJNT0U2OU9BREx6UGo3Y3lRbnh1QnpOMUVDVkVoZTdMNGFfWUItNDFxV3VfTkxJZEYzYk9TX3ljYVVZWDlVSHFiLWxGQjVydXBLWVlOaWNmQzdZQUdHYk1oSmFWZk5FZw?oc=5
 - -0,92 · Reuters (via Google News) · European shares rise and Wall Street looks weaker on US chip curbs - Reuters (Semiconductors, Europe, US stocks) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5
 - -0,96 · China (Google News) · US Stock Market Today: Nasdaq Slides 1% As Chip Stocks Tumble On China Export Curbs, Nvidia Down 4% - NDTV Profit (NVIDIA, Semiconductors, China, US stocks) — https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY2paY1dMc2lOME5jQ0M1Nlp5ZXN2SmdLMVFvM3VqX21lRjFDeHk2QzNKZ0hkYzhwNkdPRmRQYkZrTlozM2hRQ3U2aGNSM3J3UVQzMU1WbGVBT2tKUGZTUTNrSWxkLUJzYndsWmhqQ3NvYkpWQ2FaOFBpRU5aa1lXMThfNnhRczBTRjVfVFkwQWhtTlkxeWFaMXRhOGhHZmw0NEh3RnIyci1fLU5VR2dhbEU1SnY0eFpxZjFDdFg1MlZTdWptMVJQdXJDbjJzVTBvS0dpUUJn0gHeAUFVX3lxTE81RHBIS2tvZW9ucFYwRWZsSFBwTEFHMkhEWnZVb3VsWWVmaVVlRjdUUXhDYTRhY21Vdl9yUEpkcDA0MXlVcE9LM2pGRkM3QmR3blk2Vkt4M2MtVVhqVXJuUmI1U3ZFb2RKMTdxdHo1UG4yX3FNYjF3WG9rdHQ5cmRTbktCcnRKSTlyZ21QUmprZXNqS3lneW9LZ3BJaTZnOUpZMUFBQng0ajIxT05JTk9PcnJFOV9JMFFTcnFoY01OSFFoaE5KMGJCNWZRN2g4VndxWGIxdTNSbWgzeVBVQQ?oc=5
 - -0,94 · US stocks (Google News) · Drops for Nvidia and other chip stocks threaten Wall Street's 4-day winning streak - Idaho State Journal (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUzlUaXlpWjdMUnEwcVFKZ0FmaXlGMjJUeGFXWFdMVVRvZDdJbHFNbVFFWGx1WktkLUktU1pUTzVpTWVQcXB5cXJyNzRvTV8wZ3ZUaWw2Z1FTU0RMRk5EcDJ2MHp5ZmJROUxDbHJvUnlpcldERTBHdjB6SG03ck1rUHNfU0loTUNGVVpSNjl1Wm81ZTNnaFliSHRRSGwwTURlMGVDNUotWWhTWms3c0lobUJjUEhWUmhHX2pHLV9JVUFoWDZ3RnJCQkZlcmNxWDRlaTVyT0RkeVRKdmJ2WElWMlpsWmJOamxoajUxNVVyTnF6M3FmVXNqRnhzOFlEZw?oc=5
-- -0,91 · US stocks (Google News) · Drops for Nvidia and other chip stocks threaten Wall Street’s 4-day winning streak - KOB 4 (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMitAFBVV95cUxNQzM3SXNubmNpQnBNSjFmMzd1azBXd1E5NXJLM25Ja21OZVFvaXI5bXV3azNMMFYtU0RjcFJHc05TUDBrd29qdmpZeHRFZDMxZlJuall4Zzl3WXc5YU9CVUFyTUJSRmNVTDhmSnFhMTdQUWhxdG56UjhFZC10b1VjU3diemRjYUQwWWpmOUdEQmV1QW5JZWtpdmVScVR6Wm40MkJ0SGxlM1phLU54LXN1cUc5UHU?oc=5
-- -0,84 · Reuters (via Google News) · Gold extends losses as dollar firms ahead of US inflation data - Reuters (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5
-- -0,94 · Memory chips (Google News) · Why Is Micron Technology Stock Falling Tuesday? - Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGNlOHdEN0lrd1lJdDE1azNiamQwQnZBNXVreWN1Wi1MWkZONTUwbFFhQXlGS2J5dTVBS2xxdWpNZFhmZ19BZHJFMkEwUzk4bGhYbU9ZQkhXTkRHck9SZmVHb3NjcEZlazFSUkVmN3JvSTZFNTZ2RUt5R0JqQmxfNkQ5dXBwVWVGSDJuYnBPckw4WW9IQkwwZzhpX0owUXgwM0NUSTJVbEtKR1BrWGc?oc=5
 
 ## Paris en cours du desk
 
@@ -44,18 +44,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | +1,5 % | -28,9 % | -28,1 % | -0,50 |
-| BITO | Crypto | hors univers | +0,7 % | -23,0 % | -50,3 % | -1,51 |
-| IBIT | Crypto | hors univers | +0,7 % | -22,9 % | -48,7 % | -1,50 |
-| VIXM | Stratégies alternatives | univers | +0,1 % | -11,2 % | -10,5 % | -0,39 |
-| ETHA | Crypto | hors univers | -0,6 % | -8,5 % | -50,9 % | -0,83 |
-| TAIL | Stratégies alternatives | univers | +0,5 % | -7,4 % | -10,0 % | -0,67 |
-| VNQI | Immobilier | hors univers | +0,8 % | +2,9 % | -5,9 % | +0,12 |
-| VNQ | Immobilier | détenu | +0,5 % | +4,5 % | +12,4 % | +0,84 |
-| PSP | Stratégies alternatives | hors univers | -0,6 % | +4,5 % | -11,2 % | +0,09 |
-| AMLP | Stratégies alternatives | hors univers | +0,5 % | +4,5 % | +16,7 % | +0,59 |
-| REM | Immobilier | hors univers | -0,2 % | +6,6 % | -21,3 % | -0,46 |
-| MLPX | Stratégies alternatives | hors univers | +0,5 % | +7,9 % | +27,8 % | +1,19 |
+| VIXY | Stratégies alternatives | hors univers | +0,8 % | -29,4 % | -28,6 % | -0,51 |
+| BITO | Crypto | hors univers | +5,1 % | -19,6 % | -48,1 % | -1,39 |
+| IBIT | Crypto | hors univers | +5,1 % | -19,5 % | -46,5 % | -1,37 |
+| VIXM | Stratégies alternatives | univers | -0,3 % | -11,5 % | -10,9 % | -0,41 |
+| TAIL | Stratégies alternatives | univers | +0,1 % | -7,7 % | -10,3 % | -0,72 |
+| BTAL | Stratégies alternatives | univers | +2,1 % | -5,5 % | -8,6 % | -0,12 |
+| VNQI | Immobilier | hors univers | +0,9 % | +3,0 % | -5,8 % | +0,13 |
+| PSP | Stratégies alternatives | hors univers | -0,6 % | +4,5 % | -11,1 % | +0,10 |
+| AMLP | Stratégies alternatives | hors univers | +0,6 % | +4,6 % | +16,8 % | +0,60 |
+| VNQ | Immobilier | détenu | +0,8 % | +4,8 % | +12,7 % | +0,88 |
+| REM | Immobilier | hors univers | -0,0 % | +6,8 % | -21,2 % | -0,44 |
+| MLPX | Stratégies alternatives | hors univers | +0,7 % | +8,1 % | +28,0 % | +1,21 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -67,6 +67,7 @@ _(thèse, date, ce qui la ferait abandonner)_
 
 - 15/12/2026 — TREND (+10,2 % sur 3 mois, au plus haut de 3 ans) court actions et long dollar : signal réel mais mûr, risque de marché haché (retournements sur 4 semaines sur les actions européennes et les Treasuries). Abandon si le S&P casse 6 910 et que les fonds (DBMF, KMLM) rattrapent TREND.
 - 18/12/2026 — Dispersion des fonds de tendance (dossier : CTA −5,3 % sur un mois, KMLM +0,8 %) : lecture « marché haché » de la thèse du 15/12, contestée par `multi-strategy-analyst` (problème de véhicule). Condition d'abandon non testable sans le S&P ni DBMF au dossier ; thèse maintenue sans renfort.
+- 22/12/2026 — KMLM −4,43 % sur la séance, seul (DBMF +0,06 %, CTA +0,73 %, WTMF −0,09 %, scan_universe.csv d1) : forte présomption de distribution de fin d'année (date ex 22/12/2025 l'an dernier ; estimation KraneShares de novembre : 1,08409 $, paiement 23/12/2026, non définitive). Les mesures de prix de KMLM sont faussées à partir du 22/12. Abandon du verdict si l'émetteur ne confirme aucune distribution au 22/12.
 
 #### Erreurs passées et leçons
 
@@ -74,11 +75,13 @@ _(date, erreur, leçon)_
 
 - 15/12/2026 — IC hebdomadaire de la tendance sur les obligations négatif (−0,030) : ne jamais fonder un pari TLT ou IEF sur les seuls signaux de tendance. Un pari fonds managed futures « positif » qui suit le modèle et J.P. Morgan n'est pas une idée.
 - 18/12/2026 — Desk sans proposition : chaque piste (KMLM positif, CTA négatif) suivait le modèle ou supposait une persistance non prouvée. Ne pas remplacer VIXM absent par VIXY (autre partie de la courbe).
+- 22/12/2026 — Un mouvement extrême d'un seul fonds en fin d'année se recoupe d'abord avec les fonds voisins le même jour, puis avec le calendrier de distributions de l'émetteur, avant toute lecture de tendance. Signalé au comité : le signal de tendance du modèle sur KMLM doit lire un prix ajusté des distributions.
 
 #### Sources fiables et pièges
 
 - 15/12/2026 — Les recherches web sur les CTA et le VIX ne remontent rien de moins de 72 h (le plus récent : 02-11/12) : partir des chiffres du dépôt.
 - 18/12/2026 — Recherche « managed futures December 2026 » : le plus récent est Resonanz Capital (14/12, tableau illisible), au-delà de 72 h. Toujours rien de frais sur les CTA.
+- 22/12/2026 — Distributions KraneShares : documents de l'émetteur sur kraneshares.com/resources (estimation « 2026_11 », rapport « 2025_12_30 ») ; ils sont fiables mais ont plus de 72 h. stockevents.app ne donne que des projections d'agrégateur : non retenu.
 
 ### `volatility-tail-strategist`
 
@@ -89,6 +92,7 @@ _(thèse, date, ce qui la ferait abandonner)_
 - 15/12/2026 — Volatilité en pic, pas en régime : VIXM < −5 % au 15/01 à 0,38 (naïve 0,29). Abandon si le VIX dépasse 30, si VIX/VIX3M dépasse 1,00 deux jours de suite ou si l'OAS haut rendement dépasse 4,20.
 - 17/12/2026 — Détente du VIX plafonnée par le crédit : VIX (VIXCLS) au-dessus de 20 au 15/01 à 0,55 (VIX revenu au 68e percentile sur 20 ans pendant que l'OAS HY reste au 98e). Couverture partielle de mes deux paris en cours, pas une thèse de crise. Abandon si l'OAS HY repasse sous 3,65 en clôture ou si le VIX clôture sous 17 deux jours de suite.
 - 18/12/2026 — État du pari VIX > 20 : VIX à 18,22 (daté 18/12), donc sous l'eau ; OAS HY à 3,71, à 6 pb de l'invalidation 3,65. Ne pas défendre la thèse au-delà de son invalidation. Écart de naïve signalé au comité : 0,522 au dossier et dans proposals_check.csv, 0,827 dans la consigne de séance.
+- 22/12/2026 — Pari VIX > 20 invalidé selon ses termes : OAS HY à 3,57 le 21/12, sous 3,65 (VIX 17,89 le 22/12, au-dessus de 17). Plus défendu ; signalé au comité, non modifié. La thèse du 17/12 perd son pilier crédit. Scénario baissier maintenu en veille sur le choc des puces (titres d'ouverture du 22/12, pas encore des clôtures). Abandon de la veille si le VIX reste sous 20 et l'OAS HY sous 3,65 à la mi-janvier.
 
 #### Erreurs passées et leçons
 
@@ -99,6 +103,7 @@ _(date, erreur, leçon)_
 
 - **Correction du comité (17/12/2026).** Le pari « VIXM perd plus de 5 % au 15/01 » est celui de `cta-trend-strategist` (`2026-12-15-cta-trend-strategist-1`, p 0,38) ; le mien est « VIXM finit négatif au 15/01 » (`2026-12-15-volatility-tail-strategist-2`, p 0,58). Leçon : vérifier ses paris dans archive/decisions.csv, pas dans une synthèse.
 - 18/12/2026 — Scénario baissier défendu sans pari : toute idée baissière (SPY, HYG, VIX, TAIL) doublait le facteur SPY −3 % / HYG −2 % / VIX > 20 du 17/12, et un pari VIXM haussier contredisait trois paris du livre. Vérifier les expositions du livre avant de chercher un pari.
+- 22/12/2026 — Une invalidation de ce type (OAS HY sous 3,65) se vérifie à chaque séance sur la ligne du bulletin : elle est tombée le 21/12. Ne pas comparer un percentile OAS sur 3 ans à un percentile VIX sur 20 ans (critique de `cta-trend-strategist`).
 
 #### Sources fiables et pièges
 
@@ -106,6 +111,7 @@ _(date, erreur, leçon)_
 - 17/12/2026 — Dans le bulletin (section 3), le VIX et le VIX 3 mois ne sont pas toujours de la même date (17/12 contre 16/12) : ne pas calculer VIX/VIX3M sur ces lignes, prendre le rapport de la note du desk. Percentile VIX : 20 ans dans le dossier, 5 ans dans la note ; ne pas les comparer.
 - 17/12/2026 — Cboe Insights publie une note hebdomadaire sur la volatilité (« Week of 12/14/2026 ») : seule source proche des 72 h, mais seul le titre est lisible dans la recherche.
 - 18/12/2026 — Le VIX du bulletin est daté du 18/12 et le VIX 3 mois du 17/12 : pas de rapport calculé. Note Cboe « Week of 12/14/2026 » (titre seul) : plus de 72 h le 18/12, donc non retenue.
+- 22/12/2026 — VIX du 22/12, VIX 3 mois du 21/12 : pas de rapport. Pas de note Cboe « Week of 12/21/2026 » ; la dernière reste celle du 14/12. Une recherche « VIX 22 décembre » ne remonte que 2025 : rien de moins de 72 h.
 
 ### `multi-strategy-analyst`
 
@@ -139,9 +145,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 21/12 | -1 pb | -5 pb | -2 pb |
 | Spread haut rendement (OAS) | 3,57 | 21/12 | -8 pb | -28 pb | -19 pb |
-| VIX | 17,89 | 22/12 | +0,89 pt | -7,51 pt | -8,73 pt |
+| VIX | 17,61 | 22/12 | +0,61 pt | -7,79 pt | -9,01 pt |
 | VIX 3 mois | 19,89 | 21/12 | -0,40 pt | -5,17 pt | -7,14 pt |
-| MOVE (volatilité des taux) | 86,86 | 22/12 | -0,07 pt | -5,74 pt | -19,45 pt |
+| MOVE (volatilité des taux) | 86,89 | 22/12 | -0,04 pt | -5,71 pt | -19,42 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -166,8 +172,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,84 | 18/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,89 | 22/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,86 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,61 | 22/12/2026 | 51 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,89 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

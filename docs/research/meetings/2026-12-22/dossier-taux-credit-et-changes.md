@@ -38,9 +38,9 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,84 · Reuters (via Google News) · Gold extends losses as dollar firms ahead of US inflation data - Reuters (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5
 - -0,93 · Financial Times markets · Euro set for biggest yearly drop in more than a decade (Euro) — https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1
 - -0,73 · CNBC · IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected (Rates) — https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html
-- -0,92 · Rates and bonds (Google News) · Russell 2000 Slips as Consumer Confidence Plunges and 5% Treasury Yields Weigh on Small Caps Before Christmas - International Business Times Australia (Rates) — https://news.google.com/rss/articles/CBMijAFBVV95cUxNM3AxSkFOc0lZLTU1SkVOYV9NVUUzVDNwV0ZOUFNtTU93SGkyYThaVklNeHBKdXAybjFYN21SVW1JSWVFckJtdkQ1YUVES0lkcWEtUUZTY05IRVRxeGVudXNiN3E2czFabmJ2MFl3bktFR043ZzhtUWhjSEpLbTdSMV9WY0RoZU8zRWhNdA?oc=5
-- +0,76 · MarketWatch · ‘Million Dollar Listing’ star Josh Flagg’s real estate empire grows with a $17.2 million NYC purchase (Dollar) — https://www.marketwatch.com/story/million-dollar-listing-star-josh-flaggs-real-estate-empire-grows-with-a-17-2-million-nyc-purchase-82f36c33?mod=mw_rss_topstories
-- -0,95 · Currencies (Google News) · Rupee falls to near three-week low on dollar demand, foreign fund outflows - Business Standard (Dollar) — https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZHJJLV9nNUtUWElZaEtGV2FuM1NpT0VxUGdzbU05ZldOS0pNWTUtU3NFX2k2cDRlbi1EUEtpa1lYeG1Hdnl5c0IwYkZZN1JFTTU2VjNYSWxWZk9zLVdBaHRzZ2d4RGoySnR3SDJleTlUdDBQQlZ3eG82QUEwQnVya1BONFpReE9EcW82TEhoYmlnZ0s1LVhmVUFNbTJzSlVZaVJFX2hLZ2JCU0FZZ1FramFzSmxsT0Q1U09fRVhoRkVaSFVfRV9MNmZBalBKbmxiZGtVTkZINNIB3AFBVV95cUxNU2lYOF9XMUZ1bHZPejM4UGZvSUlPNm9DVXJwOFptaFBIME4tbEttWXNCUlFtaFk5aGRDelZuT2NPSzhWU3d0LUtBSGR1TTI1RTJCc1BlUDl1QjBEc3ZWc2RuVUVQb1FHQlZTREpBWThqczNCRGtZY05taFA0SWJjdlRNZHcyckZJRW1OZDRCS21jU3BFX1ZwVDRoSHk0TFBtd25hU3lmVDg3Mi1XUWtITFNIZFd4a3pqc3AwN3ZvSUprQ2JuTS1kWXF6aFJKX1ZmQWZ4MFRsQmw2RV9D?oc=5
+- -0,95 · Rates and bonds (Google News) · Gold, Silver Prices Drop on High Yields and Fed Rate Expectations - News and Statistics - IndexBox (Fed, Inflation, Rates, Gold and silver) — https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkxNQS03dTY2WjVCdjMyVl82R1B4Uk4yY3B3ejJSRTdQd25zNUFQeXRrb3pKQXZvTndhZGRIQk1YVFNlTHRSaDZYQ2ZRV1plOHFDV2Y0enVtZi15SEVuRU12S1VHeDkxbWpGbmdDWENNZW13bGdacFJYYjFLMHEza0xNRnVGRUpBMXlRdXYwYVlCekZXdTJn?oc=5
+- -0,94 · Currencies (Google News) · The cash dollar accelerated its fall following the interbank market - Курс України (Dollar) — https://news.google.com/rss/articles/CBMimgFBVV95cUxOOUxSMkh5dDNvcklseExsNHNyYlhoVFVmQzFJc0NXOEo2TDZzMmpOSWNSTVFCdmxxQzdvcEpQXzZCY3lLNGdPTmtKQ3Bram1Oa1hjV29QZjFyMTJ4a0JKeTdrSFRYLWpkRFJ5a3d4aHppLXlCZjNMWFZLSlk0M0UwbmNXd28tNkZxam9PTkM4R1kyb2VvajJfZGtR?oc=5
+- -0,87 · Credit (Google News) · US 20-Year Auction High Yield Falls from Previous Month, Demand Higher - marketscreener.com (Credit) — https://news.google.com/rss/articles/CBMivwFBVV95cUxNZnJRWmpqc0xWNFV3TjBvemZCd3VxTjBoTk5Nd2JVVHNvQlYtckVYS1RvYVhYdWJaYXJCUG1ZRUE5V3B6MzliUi16YjlIc29xaVN5QTktbnVaUGdEVXFrRTBZX0poX3FxekpFV0VGbWhrR1RzVmk3dVc1ZV9UeXZrV1owcnJmWmo1ei16OHN2OTFadVBDMXVzRFdkOURCenVIbUZSVE95VGc4RUEzTThoYmpUbVdnZTVsOFBkaE9IWQ?oc=5
 
 ## Paris en cours du desk
 
@@ -54,18 +54,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| UDN | Devises | hors univers | +0,1 % | -5,9 % | -9,9 % | -2,26 |
-| FXF | Devises | univers | +0,2 % | -2,9 % | -8,9 % | -1,16 |
-| EDV | Obligations d'État | hors univers | -0,1 % | -2,7 % | -8,3 % | -0,38 |
-| FXE | Devises | univers | +0,0 % | -2,3 % | -8,2 % | -1,37 |
-| FXB | Devises | hors univers | +0,1 % | -2,1 % | -3,2 % | -0,77 |
+| UDN | Devises | hors univers | +0,1 % | -5,9 % | -9,8 % | -2,25 |
+| FXF | Devises | univers | +0,1 % | -3,0 % | -8,9 % | -1,16 |
+| EDV | Obligations d'État | hors univers | -0,3 % | -2,9 % | -8,4 % | -0,40 |
+| FXE | Devises | univers | +0,1 % | -2,3 % | -8,1 % | -1,36 |
 | FXY | Devises | univers | +0,0 % | -2,0 % | -3,4 % | -0,49 |
-| PCY | Crédit | hors univers | +0,0 % | +0,6 % | -3,0 % | -0,19 |
-| HYG | Crédit | univers | -0,2 % | +0,7 % | +0,2 % | +0,12 |
-| EMB | Crédit | univers | +0,2 % | +0,9 % | -1,5 % | -0,04 |
-| BKLN | Crédit | hors univers | -0,0 % | +1,1 % | +3,8 % | +1,16 |
-| PFF | Crédit | hors univers | -0,1 % | +3,4 % | -5,9 % | -0,24 |
-| CWB | Crédit | hors univers | -0,9 % | +5,9 % | +4,3 % | +0,08 |
+| FXB | Devises | hors univers | +0,2 % | -2,0 % | -3,1 % | -0,75 |
+| PCY | Crédit | hors univers | -0,0 % | +0,6 % | -3,1 % | -0,19 |
+| HYG | Crédit | univers | -0,1 % | +0,8 % | +0,2 % | +0,15 |
+| EMB | Crédit | univers | +0,1 % | +0,8 % | -1,6 % | -0,06 |
+| BKLN | Crédit | hors univers | -0,0 % | +1,1 % | +3,8 % | +1,14 |
+| PFF | Crédit | hors univers | +0,0 % | +3,5 % | -5,8 % | -0,21 |
+| CWB | Crédit | hors univers | -0,8 % | +6,0 % | +4,5 % | +0,10 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -87,6 +87,9 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - 17/12/2026 : trois paris ouverts sur un même facteur (crédit qui s'élargit + front court). Leçon : aucun nouveau pari sur ce facteur tant que l'un d'eux n'est pas noté ou invalidé ; HY − IG à 2,86 (16/12), à 14 pb de l'invalidation.
 - 18/12/2026 : OAS HY −18 pb (3,71) et IG −4 pb (0,99) au 17/12, réels ; HY − IG revenu à 2,72 (28 pb de l'invalidation). Alertes FLOT/IGOV/SHY/STIP/BIL réglées en une ligne par les jumeaux (IGOV −3,46 % contre BWX −0,17 %, STIP −0,37 % contre VTIP +0,14 %) : détachement iShares. Leçon : les jumeaux d'abord, puis seulement les séries macro ; et vérifier si mon pari SHY est noté sur le cours (détachement = perte mécanique). Aucun nouveau pari (règle du 17/12 tenue).
 - 18/12/2026 : le pari LQD négatif est le plus près de son invalidation (10 ans 4,90 % au 16/12 contre 4,70 %), options Bloomberg sur ce niveau. Leçon : surveiller l'invalidation par les taux, pas seulement par le crédit.
+- 22/12/2026 (rôle imposé : statu quo) : le risque d'invalidation du pari LQD s'est déplacé. Le 10 ans (4,98 au 18/12) s'est éloigné de 4,70, mais l'OAS IG (0,96 au 21/12) n'est plus qu'à 6 pb de 0,90. Leçon : suivre chaque jour les deux seuils d'une invalidation double. La paire LQD/HYG (non inscrite) est à 7 pb de son abandon (OAS HY 3,50).
+- 22/12/2026 : relevé par high-yield-credit-analyst. Mon pari « OAS HY < 4,20 » à 0,60 est baissier par rapport à la naïve, mais comme sa probabilité dépasse 0,5 dans le sens « reste sous », il entre dans les poids comme une vue favorable au crédit. Leçon : formuler un pari dans le sens de son intention, avec une probabilité supérieure à 0,5, sinon les poids le lisent à l'envers. Question posée au comité ; pari non modifié.
+- 22/12/2026 : alertes BIL z −7,3, JNK −2,8 et SRLN −2,8 réglées par les jumeaux (BIL −0,34 % contre FLOT −0,00 % et SHY +0,06 %, JNK −0,77 % contre HYG −0,15 %, SRLN −0,56 % contre BKLN −0,02 %) : détachement State Street. Aucune proposition ; règle du 17/12 tenue.
 
 #### Sources fiables et pièges
 
@@ -97,6 +100,8 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - 17/12/2026 : calendrier Vanguard DIVDAT_2026 (dates ex-dividende de décembre non rattachées aux fonds) et calendrier tiers dividendvision (BNDX ex-dividende au 01/12, page de novembre) : ni l'un ni l'autre ne suffit pour dater un détachement ; vérifier la page du fonds chez Vanguard.
 - 17/12/2026 : Journal Arta (15/12) utile pour le 10 ans en séance (4,852 % après 4,899 %), fiabilité moyenne (reprend Tradeweb).
 - 18/12/2026 : Bloomberg Government (16/12, https://news.bgov.com/banking-law/bond-traders-bet-big-on-december-rally-slashing-10-year-yields) : flux d'options visant un 10 ans sous 4,7 % ; seule source de moins de 72 h trouvée. Résultats Kalshi/Newsquawk utiles pour les niveaux mais de seconde main.
+- 22/12/2026 : en deux recherches, rien de moins de 72 h (10 ans AP au 18/12, résultats de 2025 mélangés). Le calendrier SPDR (https://www.ssga.com/library-content/products/fund-data/etfs/us/distribution/SPDR_Dividend_Distribution_Schedule.pdf, non daté) montre un ex-dividende au 22/12/2026 pour certains fonds SPDR, sans citer BIL, JNK ni SRLN dans l'extrait : compatible, pas une preuve. SHV et SGOV sont absents de scan_universe.csv ; jumeau de BIL : FLOT, puis SHY.
+- Piège (22/12/2026) : dans la section 4 bis du dossier, la ligne HY − IG est datée du 01/12 alors que sa valeur (2,61) correspond à l'OAS du 21/12.
 
 ### `high-yield-credit-analyst`
 
@@ -108,6 +113,8 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 - 15/12/2026 : base conditionnelle « après +50 pb en un mois » calculée sur 36 points depuis 2023 seulement. Leçon : une naïve conditionnelle sur une seule phase de marché ne vaut pas preuve ; « HYG > 0 » à 0,70 contre 0,665 n'est pas une idée.
 - 18/12/2026 (rôle imposé : baissier) : scénario d'élargissement défendu face à −18 pb d'OAS HY en une séance (fin d'année, liquidité mince, semaine −5 pb, mois +24 pb), mais aucun pari possible sans doubler les trois paris crédit/front court de rates-credit-analyst. J'ai aussi opposé l'EBP au 01/11 à un OAS du 17/12. Leçon : dater et qualifier mensuel contre quotidien ; vérifier le livre avant de chercher un véhicule baissier.
+- 22/12/2026 (rôle imposé : baissier) : défendu que les −28 pb d'OAS HY sur la semaine (3,57 au 21/12) sont un resserrement de fin d'année sur volumes minces, contre un stress St. Louis à +0,47 pt sur un mois (au 11/12). Je n'avais aucun déclencheur de moins de 72 h, donc aucun pari, car tout véhicule baissier doublait le livre. Point retenu : le pari « OAS HY < 4,20 » (0,60) entre dans les poids comme une vue favorable, faute d'être formulé dans le sens baissier avec une probabilité supérieure à 0,5. Leçon : contrôler le sens d'un pari dans les poids, pas seulement sa probabilité face à la naïve.
+- 22/12/2026 : alertes JNK z −2,8 et SRLN z −2,8 = détachement State Street (JNK −0,77 % contre HYG −0,15 %, SRLN −0,56 % contre BKLN −0,02 %). Leçon du 18/12 confirmée dans l'autre sens : l'émetteur qui détache change, la méthode des jumeaux reste la même.
 
 #### Sources fiables et pièges
 
@@ -115,6 +122,8 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - Piège : percentiles d'OAS HY sur 3 ans seulement.
 - Piège (18/12/2026) : articles sur la détresse des CCC (Zawya/Reuters, Bloomberg Government, cryptobriefing) datés de septembre-novembre ou non datés ; aucune source spreads de moins de 72 h en deux recherches. Ne pas s'en servir comme chiffre d'appui.
 - Piège (18/12/2026) : HYG −0,27 % contre JNK +0,36 % le même jour = détachement iShares, pas un signal de crédit.
+- Piège (22/12/2026) : en deux recherches (CCC/spreads, prêts), aucune source de moins de 72 h. Serrari (15/12, chiffres incohérents entre eux), Goodwin Debt Download (17/12), Advisor Perspectives (04/12) : à ne pas utiliser comme chiffre d'appui.
+- Fiable (22/12/2026) : `docs/research/quant/models.md`, IC macro crédit de 0,019 sur toute l'histoire (t 0,99) et de 0,136 sur 52 semaines (t 1,6). Le signal macro positif du modèle sur HY n'est pas significatif.
 
 ### `em-debt-analyst`
 
@@ -179,9 +188,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 21/12 | -1 pb | -5 pb | -2 pb |
 | Spread haut rendement (OAS) | 3,57 | 21/12 | -8 pb | -28 pb | -19 pb |
-| VIX | 17,89 | 22/12 | +0,89 pt | -7,51 pt | -8,73 pt |
+| VIX | 17,61 | 22/12 | +0,61 pt | -7,79 pt | -9,01 pt |
 | VIX 3 mois | 19,89 | 21/12 | -0,40 pt | -5,17 pt | -7,14 pt |
-| MOVE (volatilité des taux) | 86,86 | 22/12 | -0,07 pt | -5,74 pt | -19,45 pt |
+| MOVE (volatilité des taux) | 86,89 | 22/12 | -0,04 pt | -5,71 pt | -19,42 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -189,11 +198,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,17 | 22/12 | +0,0 % | +0,4 % | +2,3 % |
+| Dollar (DXY) | 106,12 | 22/12 | -0,0 % | +0,4 % | +2,2 % |
 | EUR/USD | 1,07 | 22/12 | +0,2 % | -0,4 % | -2,4 % |
 | USD/JPY | 161,68 | 22/12 | -0,0 % | -0,1 % | +1,7 % |
-| Brent | 91,19 | 22/12 | +0,6 % | +9,6 % | -1,5 % |
-| Or | 3604,00 | 22/12 | -0,9 % | -3,6 % | +2,5 % |
+| Brent | 91,34 | 22/12 | +0,8 % | +9,8 % | -1,3 % |
+| Or | 3608,10 | 22/12 | -0,8 % | -3,5 % | +2,6 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -216,8 +225,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,84 | 18/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,89 | 22/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,86 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,61 | 22/12/2026 | 51 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,89 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

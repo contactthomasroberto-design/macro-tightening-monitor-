@@ -23,7 +23,7 @@ Note du desk : [docs/research/desk/volatility-tail-strategist.md](desk/volatilit
 - desk : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - desk : Mouvement anormal : VIX : 17.00 (-18.89 sur un mois, z -3.8 ; percentile 5 ans 43 %) ⚠.
 - desk : Mouvement anormal : VIX 3 mois : 19.89 (-7.14 sur un mois, z -2.1 ; percentile 5 ans 48 %) ⚠.
-- desk : Tail-risk ETF (Treasuries + puts) : mouvement d'un mois à z -2.1.
+- desk : Tail-risk ETF (Treasuries + puts) : mouvement d'un mois à z -2.2.
 
 ### `financials-analyst` — score 3.1
 
@@ -46,7 +46,7 @@ Note du desk : [docs/research/desk/high-yield-credit-analyst.md](desk/high-yield
 Note du desk : [docs/research/desk/us-equity-analyst.md](desk/us-equity-analyst.md)
 
 - desk : US equities (S&P 500) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- desk : Mouvement anormal : Meta : 735 (+174 sur un mois, z +2.6 ; percentile 5 ans 95 %) ⚠.
+- desk : Mouvement anormal : Meta : 731 (+171 sur un mois, z +2.6 ; percentile 5 ans 95 %) ⚠.
 
 ## Classement complet
 

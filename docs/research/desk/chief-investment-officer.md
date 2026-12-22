@@ -1,6 +1,6 @@
 # Synthèse du desk GitHub (calcul GitHub)
 
-*`chief-investment-officer` — 22/12/2026 18:07 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`chief-investment-officer` — 22/12/2026 20:51 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : 32 point(s) à arbitrer au comité de ce soir.
 
@@ -13,7 +13,7 @@
 - quant-researcher : Deflated Sharpe sous 0,5 : rester prudent sur les tailles.
 - data-quality-engineer : Vérifier les prix : BIL.
 - us-equity-analyst : US equities (S&P 500) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- us-equity-analyst : Mouvement anormal : Meta : 735 (+174 sur un mois, z +2.6 ; percentile 5 ans 95 %) ⚠.
+- us-equity-analyst : Mouvement anormal : Meta : 731 (+171 sur un mois, z +2.6 ; percentile 5 ans 95 %) ⚠.
 - europe-analyst : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - emerging-markets-analyst : Indian equities : corrélation au S&P 500 en rupture (-0.46 sur 3 mois).
 - energy-commodities-analyst : Brent crude oil : nos signaux (positive) contredisent les vues publiées (-0.5) — à débattre.
@@ -39,5 +39,5 @@
 - volatility-tail-strategist : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - volatility-tail-strategist : Mouvement anormal : VIX : 17.00 (-18.89 sur un mois, z -3.8 ; percentile 5 ans 43 %) ⚠.
 - volatility-tail-strategist : Mouvement anormal : VIX 3 mois : 19.89 (-7.14 sur un mois, z -2.1 ; percentile 5 ans 48 %) ⚠.
-- volatility-tail-strategist : Tail-risk ETF (Treasuries + puts) : mouvement d'un mois à z -2.1.
+- volatility-tail-strategist : Tail-risk ETF (Treasuries + puts) : mouvement d'un mois à z -2.2.
 - volatility-tail-strategist : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.38 sur 3 mois).
