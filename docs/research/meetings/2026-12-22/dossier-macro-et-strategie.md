@@ -6,7 +6,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 ## Qualité des données (à lire d'abord)
 
 - BIL : -0,3 % le 2026-12-22 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
-- KMLM : -4,5 % le 2026-12-22 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- KMLM : -4,4 % le 2026-12-22 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -18,8 +18,8 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 69 %, value 30 % | — |
 | XLE | 5,5 % | 0,0 % | +5,5 pts | trend 44 %, macro 42 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 81 % | — |
-| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 57 %, macro 28 % | — |
-| VNQ | 3,4 % | 0,0 % | +3,4 pts | trend 88 %, macro 11 % | régime |
+| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 58 %, macro 28 % | — |
+| VNQ | 3,5 % | 0,0 % | +3,5 pts | trend 88 %, macro 11 % | régime |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -52,12 +52,12 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 - -0,95 · CNBC · ASML shares fall 3% after House passes bill tightening AI export controls (ASML, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
 - -0,95 · CNBC · ASML shares fall around 3% after House passes bill tightening AI export controls (ASML, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
+- -0,90 · Reuters (via Google News) · Dollar slips ahead of inflation data - Reuters (Inflation, Dollar) — https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5
 - -0,84 · Reuters (via Google News) · Gold extends losses as dollar firms ahead of US inflation data - Reuters (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5
 - -0,86 · Memory chips (Google News) · Micron stock slides after Congress passes chip export controls bill - Crypto Briefing (Micron, Semiconductors, Tariffs and trade) — https://news.google.com/rss/articles/CBMidEFVX3lxTE9nSVBRYzJUcFFEYjZSNG1IcHFXbUJwZUdTZ1FVZkM3TkVYRVN2Skh1ODVEc0E5NS1xSENjeWZoVGhacVZjSFV1RVkwaW4xc3Z1ZXNtbjhhRm5nejVfVFk1LXdnem1wUFZrV25yb2FySWNYZVBl?oc=5
 - -0,93 · Memory chips (Google News) · Samsung Electronics and SK Hynix shares plunge on tightened US semiconductor export controls - 재경일보 (SK Hynix, Samsung, Semiconductors, Tariffs and trade) — https://news.google.com/rss/articles/CBMiYkFVX3lxTE92RG54ZnNZU0RRS1VYNkRGSWU0d25qS0hzR3FjT2lYT0UxTldVUkZFVllsems4TXBSMl9lMGRVNjJwRnJLSjVBVWFpc0pYZjUwVF9LRTlmd0JSdlJ5bjhfT1dR?oc=5
 - -0,96 · Japan and Asia markets (Google News) · Samsung Electronics and SK Hynix tumble as US semiconductor export controls bill passes; KOSPI falls below 5,200 - www.theconnectmoney.com (SK Hynix, Samsung, Semiconductors, Tariffs and trade, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiYEFVX3lxTE43V2JXZzBzeXJieUROdGpORlJ4QUl6YUc4N0tvRUpiMjl6Qi1PcjZNeS1yQmpvSEFHc2czVE51N0FJZjBQUkVZbVpjbkpVal9QQXR0aDZZV3Ayc3dRMEZtVw?oc=5
 - -0,93 · Memory chips (Google News) · Samsung, SK Hynix shares fall as US House passes China AI chip export controls - KED Global (SK Hynix, Samsung, Semiconductors, Tariffs and trade, China) — https://news.google.com/rss/articles/CBMid0FVX3lxTE9OZDh3VHNmOGRSZ25UNUQtSkZNT2RrRzV6QTBSQmc1ekV5UkVURFA5eUJEVjBBNzVheWxNbFlJdGV2Vkd0azd2WFEtVlNhcGNnaThYLUU0SXBtOVR5WFduTl95em5makJGT2lCMGlqdWtqbWR5NE1J?oc=5
-- -0,92 · CNBC · Chip stocks fall after House passes bill tightening AI export controls (Semiconductors, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
 
 ## Paris en cours du desk
 
@@ -150,7 +150,7 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Pente 10 ans - 2 ans | 0,16 | 21/12 | -1 pb | +2 pb | -12 pb |
 | Taux réel 10 ans (TIPS) | 2,84 | 18/12 | -2 pb | +5 pb | -4 pb |
 | Point mort d'inflation 10 ans | 2,15 | 21/12 | +1 pb | +7 pb | -1 pb |
-| Prime de terme 10 ans (ACM) | 0,64 | 18/12 | -2 pb | +8 pb | -5 pb |
+| Prime de terme 10 ans (ACM) | 0,65 | 21/12 | +2 pb | +12 pb | -4 pb |
 | BCE, taux de dépôt | 2,50 | 22/12 | +0 pb | +0 pb | +0 pb |
 | Zone euro AAA 2 ans | 2,98 | 21/12 | +1 pb | +4 pb | -5 pb |
 | Zone euro AAA 10 ans | 3,26 | 21/12 | +2 pb | +10 pb | -10 pb |
@@ -175,12 +175,12 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,57 | 21/12/2026 | 93 | +1,6 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,57 | 21/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,16 | 21/12/2026 | 18 | -0,9 | -1,08 / 2,91 | 2006 |
-| Prime de terme 10 ans (ACM) | 0,64 | 18/12/2026 | 63 | +0,2 | -1,67 / 3,56 | 2006 |
+| Prime de terme 10 ans (ACM) | 0,65 | 21/12/2026 | 65 | +0,2 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,84 | 18/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,55 | 22/12/2026 | 51 | -0,3 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,88 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,89 | 22/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,86 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

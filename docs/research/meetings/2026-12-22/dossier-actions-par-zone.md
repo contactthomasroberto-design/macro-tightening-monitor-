@@ -12,7 +12,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | SPY | 20,6 % | 38,4 % | -17,8 pts | value 62 %, committee 16 % | — |
-| VGK | 6,7 % | 9,0 % | -2,3 pts | value 85 % | tendance, macro |
+| VGK | 6,7 % | 9,0 % | -2,3 pts | value 84 % | tendance, macro |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
 | EWY | 0,1 % | 0,8 % | -0,7 pts | micro 100 % | tendance, macro, régime, valeur |
 
@@ -61,17 +61,17 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
 | VNM | Actions émergentes | hors univers | +0,4 % | -3,9 % | -18,3 % | -0,65 |
-| EWS | Actions monde | hors univers | -0,5 % | -2,4 % | +0,5 % | -0,84 |
-| TUR | Actions émergentes | hors univers | -1,8 % | -1,6 % | -14,4 % | -0,84 |
-| KSA | Actions émergentes | hors univers | +0,0 % | -1,2 % | -3,7 % | -0,50 |
-| INDA | Actions émergentes | détenu | -0,8 % | -1,2 % | -3,3 % | +0,22 |
-| EWW | Actions émergentes | hors univers | +1,4 % | -0,6 % | +5,0 % | -0,01 |
-| QQQ | Actions US | hors univers | -2,0 % | +9,3 % | +8,7 % | +0,30 |
-| IWF | Actions US | hors univers | -1,9 % | +9,8 % | -5,4 % | +0,10 |
-| MTUM | Actions US | univers | -1,7 % | +10,3 % | +6,6 % | +0,13 |
-| EWT | Actions émergentes | détenu | -5,1 % | +10,7 % | +30,3 % | +0,19 |
+| EWS | Actions monde | hors univers | -0,4 % | -2,3 % | +0,5 % | -0,84 |
+| TUR | Actions émergentes | hors univers | -1,7 % | -1,5 % | -14,3 % | -0,84 |
+| KSA | Actions émergentes | hors univers | +0,0 % | -1,3 % | -3,7 % | -0,50 |
+| INDA | Actions émergentes | détenu | -0,7 % | -1,2 % | -3,3 % | +0,22 |
+| EWW | Actions émergentes | hors univers | +1,3 % | -0,7 % | +4,9 % | -0,02 |
+| QQQ | Actions US | hors univers | -1,9 % | +9,5 % | +8,9 % | +0,32 |
+| IWF | Actions US | hors univers | -1,7 % | +10,0 % | -5,2 % | +0,12 |
+| MTUM | Actions US | univers | -1,5 % | +10,4 % | +6,8 % | +0,14 |
+| EWT | Actions émergentes | détenu | -4,9 % | +10,9 % | +30,5 % | +0,20 |
 | EWY | Actions émergentes | détenu | -3,0 % | +13,3 % | +43,7 % | +0,39 |
-| ARGT | Actions émergentes | hors univers | +0,4 % | +14,0 % | -19,2 % | -0,09 |
+| ARGT | Actions émergentes | hors univers | +0,7 % | +14,2 % | -19,0 % | -0,07 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -221,18 +221,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Thématiques | 9 | +2,8 % | +7,0 % | -14,2 % |
-| Immobilier | 3 | +2,2 % | +4,4 % | -5,9 % |
-| Actions US | 13 | +4,0 % | +3,8 % | +8,8 % |
-| Actions monde | 18 | +3,0 % | +3,2 % | +5,2 % |
-| Actions émergentes | 22 | +1,9 % | +2,9 % | -3,5 % |
-| Secteurs US | 17 | +3,6 % | +2,1 % | +10,1 % |
-| Matières premières | 18 | +0,6 % | +0,7 % | -6,1 % |
-| Stratégies alternatives | 15 | +0,5 % | +0,4 % | -2,0 % |
+| Thématiques | 9 | +2,8 % | +6,9 % | -14,3 % |
+| Immobilier | 3 | +2,2 % | +4,5 % | -5,9 % |
+| Actions US | 13 | +4,1 % | +3,8 % | +8,9 % |
+| Actions monde | 18 | +3,1 % | +3,3 % | +5,3 % |
+| Actions émergentes | 22 | +2,0 % | +2,8 % | -3,5 % |
+| Secteurs US | 17 | +3,7 % | +2,1 % | +10,1 % |
+| Stratégies alternatives | 15 | +0,5 % | +0,5 % | -2,0 % |
+| Matières premières | 18 | +0,4 % | +0,4 % | -6,2 % |
 | Crédit | 16 | -0,1 % | +0,2 % | -0,7 % |
 | Obligations d'État | 12 | -1,0 % | -0,7 % | -0,8 % |
 | Devises | 9 | +0,1 % | -2,0 % | -3,4 % |
-| Crypto | 3 | -0,4 % | -22,5 % | -50,1 % |
+| Crypto | 3 | -0,8 % | -22,9 % | -50,3 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

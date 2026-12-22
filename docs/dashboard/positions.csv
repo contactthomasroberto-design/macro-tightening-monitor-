@@ -1,26 +1,26 @@
 asset,name,sleeve,target,current,trade,in_house,d1,ytd,price_date
-AGG,US aggregate bonds,bond,0.28405,0.28405,0.0,False,5.2e-05,-0.005389,2026-12-22
-SPY,US equities (S&P 500),equity,0.20636,0.20636,0.0,False,-0.006248,0.077804,2026-12-22
-UUP,US dollar index (long),fx,0.08003,0.08003,0.0,False,-0.000337,0.098039,2026-12-22
-VGK,European equities,equity,0.06714,0.06714,0.0,False,0.003531,0.023646,2026-12-22
-XLV,US health-care sector,sector,0.05907,0.05907,0.0,False,0.004268,0.1742,2026-12-22
-XLE,US energy sector,sector,0.05523,0.05523,0.0,False,0.015111,0.411348,2026-12-22
-SHY,US Treasuries 1-3y,bond,0.05098,0.05098,0.0,False,0.000275,0.014794,2026-12-22
-EEM,Emerging-market equities (broad),equity,0.04122,0.04122,0.0,False,-0.018683,0.052014,2026-12-22
-BNO,Brent crude oil,real,0.04,0.04295,-0.00295,False,0.026271,1.151836,2026-12-22
-VNQ,US real estate (REITs),real,0.03447,0.02867,0.0058,False,0.004672,0.123707,2026-12-22
-EWJ,Japanese equities,equity,0.03421,0.03421,0.0,False,-0.001901,0.116166,2026-12-22
-SLV,Silver,real,-0.0296,-0.0296,0.0,False,-0.015435,-0.420754,2026-12-22
-MU,Micron Technology,semis,0.0203,0.0203,0.0,False,-0.0364,1.702932,2026-12-22
+AGG,US aggregate bonds,bond,0.28412,0.28412,0.0,False,0.000315,-0.005128,2026-12-22
+SPY,US equities (S&P 500),equity,0.20612,0.20612,0.0,False,-0.007369,0.076588,2026-12-22
+UUP,US dollar index (long),fx,0.08007,0.08007,0.0,False,0.000168,0.098594,2026-12-22
+VGK,European equities,equity,0.06713,0.06713,0.0,False,0.003411,0.023524,2026-12-22
+XLV,US health-care sector,sector,0.05903,0.05903,0.0,False,0.003594,0.173412,2026-12-22
+XLE,US energy sector,sector,0.05518,0.05518,0.0,False,0.014149,0.41001,2026-12-22
+SHY,US Treasuries 1-3y,bond,0.05099,0.05099,0.0,False,0.000555,0.015078,2026-12-22
+EEM,Emerging-market equities (broad),equity,0.04116,0.04116,0.0,False,-0.020073,0.050523,2026-12-22
+BNO,Brent crude oil,real,0.04,0.04306,-0.00306,False,0.028966,1.157486,2026-12-22
+VNQ,US real estate (REITs),real,0.03476,0.02865,0.00611,False,0.004243,0.123228,2026-12-22
+EWJ,Japanese equities,equity,0.03417,0.03417,0.0,False,-0.003131,0.11479,2026-12-22
+SLV,Silver,real,-0.02941,-0.02941,0.0,False,-0.021768,-0.42448,2026-12-22
+MU,Micron Technology,semis,0.02026,0.02026,0.0,False,-0.03835,1.697462,2026-12-22
 SAMSUNG,Samsung Electronics,semis,0.01741,0.01741,0.0,False,0.039316,0.688426,2026-12-21
-NVDA,NVIDIA,semis,-0.01685,-0.01685,0.0,False,-0.042067,-0.270648,2026-12-22
+NVDA,NVIDIA,semis,-0.01675,-0.01675,0.0,False,-0.048078,-0.275224,2026-12-22
 HYNIX,SK Hynix,semis,0.01611,0.01611,0.0,False,0.015229,1.091525,2026-12-21
-EWT,Taiwanese equities,equity,0.01311,0.01311,0.0,False,-0.047005,0.308148,2026-12-22
-INDA,Indian equities,equity,0.01147,0.01147,0.0,False,-0.007504,-0.033395,2026-12-22
-GLD,Gold,real,-0.01123,-0.00431,-0.00692,False,-0.005334,-0.168523,2026-12-22
-TSM,TSMC (ADR),semis,0.00746,0.00746,0.0,False,-0.041602,0.141598,2026-12-22
-EWZ,Brazilian equities,equity,0.00638,0.00638,0.0,False,-0.013608,-0.023913,2026-12-22
-ASML,ASML,semis,0.00454,0.00454,0.0,False,-0.046707,0.262782,2026-12-22
-BIL,Cash (US T-bills),cash,0.00439,0.00032,0.00407,False,-0.00333,0.032238,2026-12-22
-KMLM,Managed futures (KFA Mount Lucas),alt,0.00289,0.00289,0.0,False,-0.044993,0.087861,2026-12-22
-EWY,Korean equities,equity,0.00087,0.00087,0.0,False,-0.02539,0.443731,2026-12-22
+EWT,Taiwanese equities,equity,0.01308,0.01308,0.0,False,-0.049027,0.305372,2026-12-22
+INDA,Indian equities,equity,0.01147,0.01147,0.0,False,-0.007314,-0.03321,2026-12-22
+GLD,Gold,real,-0.01107,-0.0043,-0.00677,False,-0.00812,-0.170851,2026-12-22
+TSM,TSMC (ADR),semis,0.00745,0.00745,0.0,False,-0.042495,0.140533,2026-12-22
+EWZ,Brazilian equities,equity,0.00638,0.00638,0.0,False,-0.0146,-0.024895,2026-12-22
+ASML,ASML,semis,0.00453,0.00453,0.0,False,-0.048404,0.260535,2026-12-22
+BIL,Cash (US T-bills),cash,0.00404,0.00032,0.00372,False,-0.003385,0.032181,2026-12-22
+KMLM,Managed futures (KFA Mount Lucas),alt,0.00289,0.00289,0.0,False,-0.043978,0.089017,2026-12-22
+EWY,Korean equities,equity,0.00087,0.00087,0.0,False,-0.029668,0.437395,2026-12-22

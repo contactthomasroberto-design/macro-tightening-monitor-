@@ -18,7 +18,7 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Pente 10 ans - 2 ans | 0,16 | 21/12 | -1 pb | +2 pb | -12 pb |
 | Taux réel 10 ans (TIPS) | 2,84 | 18/12 | -2 pb | +5 pb | -4 pb |
 | Point mort d'inflation 10 ans | 2,15 | 21/12 | +1 pb | +7 pb | -1 pb |
-| Prime de terme 10 ans (ACM) | 0,64 | 18/12 | -2 pb | +8 pb | -5 pb |
+| Prime de terme 10 ans (ACM) | 0,65 | 21/12 | +2 pb | +12 pb | -4 pb |
 | BCE, taux de dépôt | 2,50 | 22/12 | +0 pb | +0 pb | +0 pb |
 | Zone euro AAA 2 ans | 2,98 | 21/12 | +1 pb | +4 pb | -5 pb |
 | Zone euro AAA 10 ans | 3,26 | 21/12 | +2 pb | +10 pb | -10 pb |
@@ -32,9 +32,9 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 21/12 | -1 pb | -5 pb | -2 pb |
 | Spread haut rendement (OAS) | 3,57 | 21/12 | -8 pb | -28 pb | -19 pb |
-| VIX | 17,55 | 22/12 | +0,55 pt | -7,85 pt | -9,07 pt |
+| VIX | 17,89 | 22/12 | +0,89 pt | -7,51 pt | -8,73 pt |
 | VIX 3 mois | 19,89 | 21/12 | -0,40 pt | -5,17 pt | -7,14 pt |
-| MOVE (volatilité des taux) | 86,88 | 22/12 | -0,05 pt | -5,72 pt | -19,43 pt |
+| MOVE (volatilité des taux) | 86,86 | 22/12 | -0,07 pt | -5,74 pt | -19,45 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,15 | 22/12 | -0,0 % | +0,4 % | +2,3 % |
+| Dollar (DXY) | 106,17 | 22/12 | +0,0 % | +0,4 % | +2,3 % |
 | EUR/USD | 1,07 | 22/12 | +0,2 % | -0,4 % | -2,4 % |
-| USD/JPY | 161,62 | 22/12 | -0,0 % | -0,1 % | +1,7 % |
-| Brent | 90,94 | 22/12 | +0,4 % | +9,3 % | -1,8 % |
-| Or | 3611,10 | 22/12 | -0,7 % | -3,4 % | +2,7 % |
+| USD/JPY | 161,68 | 22/12 | -0,0 % | -0,1 % | +1,7 % |
+| Brent | 91,19 | 22/12 | +0,6 % | +9,6 % | -1,5 % |
+| Or | 3604,00 | 22/12 | -0,9 % | -3,6 % | +2,5 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -65,12 +65,12 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,57 | 21/12/2026 | 93 | +1,6 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,57 | 21/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,16 | 21/12/2026 | 18 | -0,9 | -1,08 / 2,91 | 2006 |
-| Prime de terme 10 ans (ACM) | 0,64 | 18/12/2026 | 63 | +0,2 | -1,67 / 3,56 | 2006 |
+| Prime de terme 10 ans (ACM) | 0,65 | 21/12/2026 | 65 | +0,2 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,84 | 18/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,55 | 22/12/2026 | 51 | -0,3 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,88 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,89 | 22/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,86 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
@@ -209,18 +209,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Thématiques | 9 | +2,8 % | +7,0 % | -14,2 % |
-| Immobilier | 3 | +2,2 % | +4,4 % | -5,9 % |
-| Actions US | 13 | +4,0 % | +3,8 % | +8,8 % |
-| Actions monde | 18 | +3,0 % | +3,2 % | +5,2 % |
-| Actions émergentes | 22 | +1,9 % | +2,9 % | -3,5 % |
-| Secteurs US | 17 | +3,6 % | +2,1 % | +10,1 % |
-| Matières premières | 18 | +0,6 % | +0,7 % | -6,1 % |
-| Stratégies alternatives | 15 | +0,5 % | +0,4 % | -2,0 % |
+| Thématiques | 9 | +2,8 % | +6,9 % | -14,3 % |
+| Immobilier | 3 | +2,2 % | +4,5 % | -5,9 % |
+| Actions US | 13 | +4,1 % | +3,8 % | +8,9 % |
+| Actions monde | 18 | +3,1 % | +3,3 % | +5,3 % |
+| Actions émergentes | 22 | +2,0 % | +2,8 % | -3,5 % |
+| Secteurs US | 17 | +3,7 % | +2,1 % | +10,1 % |
+| Stratégies alternatives | 15 | +0,5 % | +0,5 % | -2,0 % |
+| Matières premières | 18 | +0,4 % | +0,4 % | -6,2 % |
 | Crédit | 16 | -0,1 % | +0,2 % | -0,7 % |
 | Obligations d'État | 12 | -1,0 % | -0,7 % | -0,8 % |
 | Devises | 9 | +0,1 % | -2,0 % | -3,4 % |
-| Crypto | 3 | -0,4 % | -22,5 % | -50,1 % |
+| Crypto | 3 | -0,8 % | -22,9 % | -50,3 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

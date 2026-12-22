@@ -5,13 +5,13 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- KMLM : -4,5 % le 2026-12-22 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- KMLM : -4,4 % le 2026-12-22 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| VNQ | 3,4 % | 0,0 % | +3,4 pts | trend 88 %, macro 11 % | régime |
+| VNQ | 3,5 % | 0,0 % | +3,5 pts | trend 88 %, macro 11 % | régime |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -44,18 +44,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | +2,1 % | -28,5 % | -27,7 % | -0,48 |
-| BITO | Crypto | hors univers | +1,1 % | -22,6 % | -50,1 % | -1,50 |
-| IBIT | Crypto | hors univers | +1,2 % | -22,5 % | -48,5 % | -1,49 |
-| VIXM | Stratégies alternatives | univers | +0,0 % | -11,3 % | -10,6 % | -0,39 |
-| ETHA | Crypto | hors univers | -0,2 % | -8,2 % | -50,7 % | -0,82 |
-| TAIL | Stratégies alternatives | univers | +0,5 % | -7,3 % | -9,9 % | -0,66 |
-| VNQI | Immobilier | hors univers | +0,7 % | +2,9 % | -5,9 % | +0,11 |
-| VNQ | Immobilier | détenu | +0,4 % | +4,4 % | +12,3 % | +0,84 |
-| AMLP | Stratégies alternatives | hors univers | +0,6 % | +4,6 % | +16,7 % | +0,59 |
-| PSP | Stratégies alternatives | hors univers | -0,0 % | +5,1 % | -10,7 % | +0,15 |
-| REM | Immobilier | hors univers | -0,4 % | +6,3 % | -21,5 % | -0,48 |
-| MLPX | Stratégies alternatives | hors univers | +0,6 % | +8,0 % | +27,9 % | +1,20 |
+| VIXY | Stratégies alternatives | hors univers | +1,5 % | -28,9 % | -28,1 % | -0,50 |
+| BITO | Crypto | hors univers | +0,7 % | -23,0 % | -50,3 % | -1,51 |
+| IBIT | Crypto | hors univers | +0,7 % | -22,9 % | -48,7 % | -1,50 |
+| VIXM | Stratégies alternatives | univers | +0,1 % | -11,2 % | -10,5 % | -0,39 |
+| ETHA | Crypto | hors univers | -0,6 % | -8,5 % | -50,9 % | -0,83 |
+| TAIL | Stratégies alternatives | univers | +0,5 % | -7,4 % | -10,0 % | -0,67 |
+| VNQI | Immobilier | hors univers | +0,8 % | +2,9 % | -5,9 % | +0,12 |
+| VNQ | Immobilier | détenu | +0,5 % | +4,5 % | +12,4 % | +0,84 |
+| PSP | Stratégies alternatives | hors univers | -0,6 % | +4,5 % | -11,2 % | +0,09 |
+| AMLP | Stratégies alternatives | hors univers | +0,5 % | +4,5 % | +16,7 % | +0,59 |
+| REM | Immobilier | hors univers | -0,2 % | +6,6 % | -21,3 % | -0,46 |
+| MLPX | Stratégies alternatives | hors univers | +0,5 % | +7,9 % | +27,8 % | +1,19 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -139,9 +139,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 21/12 | -1 pb | -5 pb | -2 pb |
 | Spread haut rendement (OAS) | 3,57 | 21/12 | -8 pb | -28 pb | -19 pb |
-| VIX | 17,55 | 22/12 | +0,55 pt | -7,85 pt | -9,07 pt |
+| VIX | 17,89 | 22/12 | +0,89 pt | -7,51 pt | -8,73 pt |
 | VIX 3 mois | 19,89 | 21/12 | -0,40 pt | -5,17 pt | -7,14 pt |
-| MOVE (volatilité des taux) | 86,88 | 22/12 | -0,05 pt | -5,72 pt | -19,43 pt |
+| MOVE (volatilité des taux) | 86,86 | 22/12 | -0,07 pt | -5,74 pt | -19,45 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -162,12 +162,12 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,57 | 21/12/2026 | 93 | +1,6 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,57 | 21/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,16 | 21/12/2026 | 18 | -0,9 | -1,08 / 2,91 | 2006 |
-| Prime de terme 10 ans (ACM) | 0,64 | 18/12/2026 | 63 | +0,2 | -1,67 / 3,56 | 2006 |
+| Prime de terme 10 ans (ACM) | 0,65 | 21/12/2026 | 65 | +0,2 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,84 | 18/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,55 | 22/12/2026 | 51 | -0,3 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,88 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,89 | 22/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,86 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

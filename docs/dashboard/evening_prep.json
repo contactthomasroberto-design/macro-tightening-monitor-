@@ -13,25 +13,25 @@
    "id": "KMLM",
    "label": "KMLM (Stratégies alternatives)",
    "date": "2026-12-22",
-   "change": -0.04499,
+   "change": -0.04432,
    "pct": true,
-   "z": -4.159061896743394
+   "z": -4.113653678525966
   },
   {
    "id": "JNK",
    "label": "JNK (Crédit)",
    "date": "2026-12-22",
-   "change": -0.00779,
+   "change": -0.00774,
    "pct": true,
-   "z": -2.84870804605296
+   "z": -2.8330341453963475
   },
   {
    "id": "SRLN",
    "label": "SRLN (Crédit)",
    "date": "2026-12-22",
-   "change": -0.0055,
+   "change": -0.00562,
    "pct": true,
-   "z": -2.7473188566749998
+   "z": -2.8002113687726933
   }
  ],
  "analogs": [
