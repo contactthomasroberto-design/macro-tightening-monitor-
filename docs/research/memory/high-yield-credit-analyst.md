@@ -10,6 +10,8 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 
 - 15/12/2026 : base conditionnelle « après +50 pb en un mois » calculée sur 36 points depuis 2023 seulement. Leçon : une naïve conditionnelle sur une seule phase de marché ne vaut pas preuve ; « HYG > 0 » à 0,70 contre 0,665 n'est pas une idée.
 - 18/12/2026 (rôle imposé : baissier) : scénario d'élargissement défendu face à −18 pb d'OAS HY en une séance (fin d'année, liquidité mince, semaine −5 pb, mois +24 pb), mais aucun pari possible sans doubler les trois paris crédit/front court de rates-credit-analyst. J'ai aussi opposé l'EBP au 01/11 à un OAS du 17/12. Leçon : dater et qualifier mensuel contre quotidien ; vérifier le livre avant de chercher un véhicule baissier.
+- 22/12/2026 (rôle imposé : baissier) : défendu que les −28 pb d'OAS HY sur la semaine (3,57 au 21/12) sont un resserrement de fin d'année sur volumes minces, contre un stress St. Louis à +0,47 pt sur un mois (au 11/12). Je n'avais aucun déclencheur de moins de 72 h, donc aucun pari, car tout véhicule baissier doublait le livre. Point retenu : le pari « OAS HY < 4,20 » (0,60) entre dans les poids comme une vue favorable, faute d'être formulé dans le sens baissier avec une probabilité supérieure à 0,5. Leçon : contrôler le sens d'un pari dans les poids, pas seulement sa probabilité face à la naïve.
+- 22/12/2026 : alertes JNK z −2,8 et SRLN z −2,8 = détachement State Street (JNK −0,77 % contre HYG −0,15 %, SRLN −0,56 % contre BKLN −0,02 %). Leçon du 18/12 confirmée dans l'autre sens : l'émetteur qui détache change, la méthode des jumeaux reste la même.
 
 ## Sources fiables et pièges
 
@@ -17,6 +19,8 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - Piège : percentiles d'OAS HY sur 3 ans seulement.
 - Piège (18/12/2026) : articles sur la détresse des CCC (Zawya/Reuters, Bloomberg Government, cryptobriefing) datés de septembre-novembre ou non datés ; aucune source spreads de moins de 72 h en deux recherches. Ne pas s'en servir comme chiffre d'appui.
 - Piège (18/12/2026) : HYG −0,27 % contre JNK +0,36 % le même jour = détachement iShares, pas un signal de crédit.
+- Piège (22/12/2026) : en deux recherches (CCC/spreads, prêts), aucune source de moins de 72 h. Serrari (15/12, chiffres incohérents entre eux), Goodwin Debt Download (17/12), Advisor Perspectives (04/12) : à ne pas utiliser comme chiffre d'appui.
+- Fiable (22/12/2026) : `docs/research/quant/models.md`, IC macro crédit de 0,019 sur toute l'histoire (t 0,99) et de 0,136 sur 52 semaines (t 1,6). Le signal macro positif du modèle sur HY n'est pas significatif.
 
 <!-- auto:start (GitHub, ne pas modifier) -->
 

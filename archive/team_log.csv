@@ -123,3 +123,9 @@ date,agent,status,task,summary,link
 2026-12-18,quant-researcher,terminé,Comité du 18/12 : revue de stratégie,Verdict « à surveiller » ; PBO à recalculer,docs/research/strategy/2026-12-18.md
 2026-12-18,stress-testing-analyst,terminé,Comité du 18/12 : revue de stratégie (statu quo),Acquis : perte maximale contre le 60/40,docs/research/strategy/2026-12-18.md
 2026-12-18,multi-strategy-analyst,terminé,Comité du 18/12 : revue de stratégie (poches),Aucune proposition de poche alternative,docs/research/strategy/2026-12-18.md
+2026-12-22,us-equity-analyst,terminé,Réunion du desk Actions par zone (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-22/synthese-actions-par-zone.md
+2026-12-22,financials-analyst,terminé,Réunion du desk Secteurs (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-22/synthese-secteurs.md
+2026-12-22,rates-credit-analyst,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-22/synthese-taux-credit-et-changes.md
+2026-12-22,high-yield-credit-analyst,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-22/synthese-taux-credit-et-changes.md
+2026-12-22,cta-trend-strategist,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-22/synthese-strategies-alternatives.md
+2026-12-22,volatility-tail-strategist,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-22/synthese-strategies-alternatives.md
