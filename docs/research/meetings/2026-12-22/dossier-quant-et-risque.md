@@ -49,14 +49,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,82 · Bloomberg (via Google News) · ASML Warns New US Export Curbs May Worsen Global Chip Shortages - Bloomberg.com (ASML, Semiconductors) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWVSV25hQXRLWURZdk5GUUZETGVxdFplbDRlZXV3dy0yd0JpTm5IcjAzcUFKYzBaQzJfYy1PaG9lOHFZaEhuVjNiOUp3YTVUMUkxYjQ5ekROTU1NSGpxMDdhMW5sUlF0U05fQnlDODdoQmpuNG5nYkNqdDE0aWRMdkRxaEoxampCbFBPN0VCX0JCMUxNZ2RvVGFHQnMydFktVm1EZHVtMVFId2U0aXlLZjJSc1M?oc=5
+- -0,95 · CNBC · ASML shares fall 3% after House passes bill tightening AI export controls (ASML, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
+- -0,95 · CNBC · ASML shares fall around 3% after House passes bill tightening AI export controls (ASML, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
 - -0,89 · Reuters (via Google News) · Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase - Reuters (NVIDIA, Semiconductors, China) — https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5
-- -0,93 · Financial Times markets · Euro set for biggest yearly drop in more than a decade (Euro) — https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1
-- -0,84 · CNBC · House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout (NVIDIA) — https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
-- -0,79 · BBC Business · US Congress passes AI chip export restrictions in wake of Nvidia scandal (NVIDIA, Semiconductors) — https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss
-- -0,94 · Japan and Asia markets (Google News) · South Korea's KOSPI Drops 2.21% Below 5,200 as Samsung Electronics, SK hynix Slide - 매일경제 (SK Hynix, Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wVWUxMWFTNlhfV1M4RkhjWmtOMThnZTMwVHpaSHZfUzUwcnpfbGZxcVh3OTB1dThIczdxdGM1MEdVRF8ySEZRZlZxZFF0eWc?oc=5
-- +0,90 · Financial Times markets · China is strengthening the plumbing for global use of the renminbi (China) — https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d
-- -0,95 · Memory chips (Google News) · Micron Delivers Record Financial Results, but Stock Price Retreats Under Pressure from Growth Expectations - NAI500 (Micron) — https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVUxSOXRMd0kwTkk3Nkk2eWFlTzkwRFMxQzd4Y1hkZ29DbUpyTnQ5UjhwQVJ6bzlkZnExNm9uMVVHblpzblVRWDloYmc3ZTJFN3pRMkRrWWFyX2FYRlRJZVg2TzRpcVpEV0dJUlJmVnR1OTNmNkNzZV92M19JY0dCLTM3UmJEZHUzLXRVV0g5bGEwMHRqRGlmc3VHeUhWenlDQnFjcDEtWTgwSlFsVVNWMjhlNUJTQW04eEdPT1VLR2dBQnE2VEQ2QWpHQ1o0WFpGdDUxeA?oc=5
-- -0,94 · Japan and Asia markets (Google News) · SK Hynix and the Kospi slide as Asia sells AI chip stocks while Wall Street rises - Startup Fortune (SK Hynix, Semiconductors, Korea and Taiwan, US stocks) — https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1hFX2Y4djgxQnpZdWY2MUtaeERFVnJsTVljUWxPR2pDczU5WUFScnZIUzZ0cmV4WFBjZ2NCZ2dMcGhIc0RDYWJpMnBxQ0lxeUxNR2x5aUpmcGxqRnVQMm1RVUMxa0RzNzIydl9jemJscUtSZjBkandkMVZRRTU1R2g4bjlTbnlFaVdDbTJTaFlIZTBEd3Q3bU16NEhuZnNRbnFLT0JZVE90REJET1E?oc=5
+- +0,79 · CNBC · U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns (ASML, Semiconductors, China) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
+- -0,94 · Reuters (via Google News) · Rupee logs worst drop in nearly three weeks troubled by outflows, dollar - Reuters (Dollar) — https://news.google.com/rss/articles/CBMitAFBVV95cUxPYW1WM2hTX2t6QklCc2pxQVN6TzNIdGdzcTUtRk9rcWJvZkR5UDdFanRuYUFyM3pRSC0zUEFCV2QzODdBcWRZV011WmZ6XzRkMzczR2U0clBxOUZ1aE9SWWJoa0E0MHdGb1RJdzFBeFp0WURkUDRVWlNaMmc0V0kxb1IxMVBkT2E2dlY2NEZRT0JLaHBIdGhGQlVKX0tFVzlnY1pqSXdIcDFNUm1fRGJIbW8yWWQ?oc=5
+- -0,92 · Reuters (via Google News) · European shares rise and Wall Street looks weaker on US chip curbs - Reuters (Semiconductors, Europe, US stocks) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5
+- -0,93 · Reuters (via Google News) · Asian shares weaken as US chip curb sours AI mood - Reuters (Semiconductors) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5
 
 ## Paris en cours du desk
 
@@ -187,7 +187,7 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,97 | 18/12 | -2 pb | -2 pb | +3 pb |
 | Spread haut rendement (OAS) | 3,65 | 18/12 | -6 pb | -15 pb | +13 pb |
-| VIX | 17,00 | 21/12 | -0,39 pt | -7,61 pt | -18,89 pt |
+| VIX | 17,64 | 22/12 | +0,64 pt | -7,76 pt | -8,98 pt |
 | VIX 3 mois | 20,29 | 18/12 | -1,72 pt | -3,93 pt | -4,00 pt |
 | MOVE (volatilité des taux) | 86,93 | 21/12 | -0,11 pt | -5,43 pt | -9,11 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
@@ -214,7 +214,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,84 | 18/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,00 | 21/12/2026 | 47 | -0,3 | 9,14 / 82,69 | 2006 |
+| VIX | 17,64 | 22/12/2026 | 51 | -0,2 | 9,14 / 82,69 | 2006 |
 | MOVE | 86,93 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |

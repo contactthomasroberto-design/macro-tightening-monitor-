@@ -37,14 +37,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,82 · Bloomberg (via Google News) · ASML Warns New US Export Curbs May Worsen Global Chip Shortages - Bloomberg.com (ASML, Semiconductors) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWVSV25hQXRLWURZdk5GUUZETGVxdFplbDRlZXV3dy0yd0JpTm5IcjAzcUFKYzBaQzJfYy1PaG9lOHFZaEhuVjNiOUp3YTVUMUkxYjQ5ekROTU1NSGpxMDdhMW5sUlF0U05fQnlDODdoQmpuNG5nYkNqdDE0aWRMdkRxaEoxampCbFBPN0VCX0JCMUxNZ2RvVGFHQnMydFktVm1EZHVtMVFId2U0aXlLZjJSc1M?oc=5
+- -0,95 · CNBC · ASML shares fall 3% after House passes bill tightening AI export controls (ASML, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
+- -0,95 · CNBC · ASML shares fall around 3% after House passes bill tightening AI export controls (ASML, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
 - -0,89 · Reuters (via Google News) · Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase - Reuters (NVIDIA, Semiconductors, China) — https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5
+- +0,79 · CNBC · U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns (ASML, Semiconductors, China) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
+- -0,92 · Reuters (via Google News) · European shares rise and Wall Street looks weaker on US chip curbs - Reuters (Semiconductors, Europe, US stocks) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5
+- -0,93 · Reuters (via Google News) · Asian shares weaken as US chip curb sours AI mood - Reuters (Semiconductors) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5
 - -0,84 · CNBC · House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout (NVIDIA) — https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
-- -0,79 · BBC Business · US Congress passes AI chip export restrictions in wake of Nvidia scandal (NVIDIA, Semiconductors) — https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss
-- -0,94 · Japan and Asia markets (Google News) · South Korea's KOSPI Drops 2.21% Below 5,200 as Samsung Electronics, SK hynix Slide - 매일경제 (SK Hynix, Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wVWUxMWFTNlhfV1M4RkhjWmtOMThnZTMwVHpaSHZfUzUwcnpfbGZxcVh3OTB1dThIczdxdGM1MEdVRF8ySEZRZlZxZFF0eWc?oc=5
-- -0,95 · Memory chips (Google News) · Micron Delivers Record Financial Results, but Stock Price Retreats Under Pressure from Growth Expectations - NAI500 (Micron) — https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVUxSOXRMd0kwTkk3Nkk2eWFlTzkwRFMxQzd4Y1hkZ29DbUpyTnQ5UjhwQVJ6bzlkZnExNm9uMVVHblpzblVRWDloYmc3ZTJFN3pRMkRrWWFyX2FYRlRJZVg2TzRpcVpEV0dJUlJmVnR1OTNmNkNzZV92M19JY0dCLTM3UmJEZHUzLXRVV0g5bGEwMHRqRGlmc3VHeUhWenlDQnFjcDEtWTgwSlFsVVNWMjhlNUJTQW04eEdPT1VLR2dBQnE2VEQ2QWpHQ1o0WFpGdDUxeA?oc=5
-- -0,94 · Japan and Asia markets (Google News) · SK Hynix and the Kospi slide as Asia sells AI chip stocks while Wall Street rises - Startup Fortune (SK Hynix, Semiconductors, Korea and Taiwan, US stocks) — https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1hFX2Y4djgxQnpZdWY2MUtaeERFVnJsTVljUWxPR2pDczU5WUFScnZIUzZ0cmV4WFBjZ2NCZ2dMcGhIc0RDYWJpMnBxQ0lxeUxNR2x5aUpmcGxqRnVQMm1RVUMxa0RzNzIydl9jemJscUtSZjBkandkMVZRRTU1R2g4bjlTbnlFaVdDbTJTaFlIZTBEd3Q3bU16NEhuZnNRbnFLT0JZVE90REJET1E?oc=5
-- +0,87 · Memory chips (Google News) · Samsung chip division employees to receive 100 pct bonus in H2 - The Korea Herald (Samsung, Semiconductors, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WYXQ5TUQ1d19qR21BUTloX0VVakFaSkY0XzRBOWZNZmhmSE9DS2gxb0F6RWhwLXJCWW9nZGdwQ0lRR3BzeTdLaW1SdFl3SW5xbENSLXotbw?oc=5
-- -0,94 · Memory chips (Google News) · SK Hynix stock struggles near 1.2 million won mark amid 6 key US semiconductor export control regulations - 재경일보 (SK Hynix, Semiconductors) — https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xbnZnRjk0ZVplSjM5N2c1c2dkR3Frb2ZhamZaTnd6ZjZvaFdIaDlndW5oRmtUVXFOVWRsQm5wVVhVU2VfM19qbElSZjlWRkFwQXV5czcyWGpXNDlaU280MUlB?oc=5
 
 ## Paris en cours du desk
 
@@ -173,11 +173,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,24 | 22/12 | +0,1 % | +0,5 % | +2,3 % |
-| EUR/USD | 1,07 | 22/12 | +0,1 % | -0,5 % | -2,6 % |
+| Dollar (DXY) | 106,13 | 22/12 | -0,0 % | +0,4 % | +2,2 % |
+| EUR/USD | 1,07 | 22/12 | +0,2 % | -0,4 % | -2,5 % |
 | USD/JPY | 161,57 | 22/12 | -0,1 % | -0,1 % | +1,7 % |
-| Brent | 88,46 | 22/12 | -2,4 % | +6,4 % | -4,4 % |
-| Or | 3616,40 | 22/12 | -0,5 % | -3,3 % | +2,9 % |
+| Brent | 89,65 | 22/12 | -1,1 % | +7,8 % | -3,2 % |
+| Or | 3604,50 | 22/12 | -0,9 % | -3,6 % | +2,5 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

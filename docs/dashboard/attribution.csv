@@ -10,7 +10,7 @@ TSM,0.001306,-0.000647,0.000848,semis,TSMC (ADR)
 VGK,0.000983,-0.001057,7.5e-05,equity,European equities
 EWZ,0.000898,0.000591,0.000217,equity,Brazilian equities
 ASML,0.00056,0.000547,0.000554,semis,ASML
-HYNIX,0.000523,0.000981,-0.000104,semis,SK Hynix
+HYNIX,0.00055,0.001007,-7.7e-05,semis,SK Hynix
 XLE,0.000437,0.00088,0.002876,sector,US energy sector
 VNQ,0.000351,0.000343,0.000409,real,US real estate (REITs)
 SOXX,0.00025,-0.000152,0.0,,
@@ -24,6 +24,6 @@ BIL,0.0,0.0,0.0,cash,Cash (US T-bills)
 GLD,0.0,0.0,0.0,real,Gold
 AGG,-0.000416,-0.000677,-0.00173,bond,US aggregate bonds
 SLV,-0.000615,-0.0006,5.6e-05,real,Silver
-SAMSUNG,-0.001077,-0.000503,-0.000211,semis,Samsung Electronics
+SAMSUNG,-0.001047,-0.000474,-0.000181,semis,Samsung Electronics
 NVDA,-0.003569,-0.003012,-0.004391,semis,NVIDIA
-TOTAL,0.033834,0.009932,0.025339,,rendement du livre papier depuis le 20/11/2026
+TOTAL,0.03389,0.009988,0.025395,,rendement du livre papier depuis le 20/11/2026
