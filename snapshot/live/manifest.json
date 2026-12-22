@@ -1,9 +1,9 @@
 {
-  "created": "2026-12-22T03:12:02Z",
-  "git_hash": "49ba0a7",
-  "data_version": 198,
-  "series": 187,
-  "observations": 796366,
+  "created": "2026-12-22T07:37:02Z",
+  "git_hash": "4b3096c",
+  "data_version": 196,
+  "series": 185,
+  "observations": 796367,
   "results": 21,
   "gmd_version": "2026_09"
 }

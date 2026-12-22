@@ -1,6 +1,6 @@
 # Volatilité, couverture et protection en baisse (calcul GitHub)
 
-*`volatility-tail-strategist` — 22/12/2026 03:10 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`volatility-tail-strategist` — 22/12/2026 07:35 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Downturn protection (in-house crisis offset) (-0.3 pt/an) ; le moins attractif : Long volatility (mid-term VIX futures, VIXM) (-1.9 pt/an). 1 désaccord(s) avec les vues publiées.
 
@@ -8,7 +8,7 @@
 - Structure par terme VIX / VIX3M 0.86 (normale (contango)).
 - Sleeve de protection CRISIS : **défensif (court actions, long Treasuries, or, dollar)** ; 1 mois -1,0 %, 12 mois -3,5 %.
 - Downturn protection (in-house crisis offset) : 1 mois -1,0 %, 12 mois -3,3 %, -7 % du plus haut, vol 9 % ; familles trend -0.4, macro -0.3, regime -0.1 → **negative** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
-- US Treasuries 20y+ : 1 mois +0,3 %, 12 mois -4,3 %, -8 % du plus haut, vol 12 % ; familles trend -0.4, macro -0.6, regime +0.2, carry +0.5, house -0.5 → **negative** (accord 60 %) ; vues publiées -0.5 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- US Treasuries 20y+ : 1 mois +0,3 %, 12 mois -4,3 %, -8 % du plus haut, vol 12 % ; familles trend -0.4, macro -0.6, regime +0.2, carry +0.6, house -0.5 → **negative** (accord 60 %) ; vues publiées -0.5 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - Anti-beta market neutral (BTAL) : 1 mois -5,0 %, 12 mois -9,4 %, -11 % du plus haut, vol 26 % ; familles trend -0.1, macro -0.3, regime -0.1 → **negative** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - Gold : 1 mois -1,2 %, 12 mois -17,0 %, -33 % du plus haut, vol 27 % ; familles trend -0.6, macro +0.1, regime -0.3, value -0.5, house +0.5 → **negative** (accord 60 %) ; vues publiées +0.5 (3) ; poids -1,0 % (-1,0 % vs 60/40).
 - Tail-risk ETF (Treasuries + puts) : 1 mois -3,3 %, 12 mois -10,6 %, -15 % du plus haut, vol 22 % ; familles trend -0.5, macro -0.5, regime -0.1 → **negative** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).

@@ -12,7 +12,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 30 % | — |
-| XLE | 5,4 % | 0,0 % | +5,4 pts | macro 43 %, trend 43 % | valeur |
+| XLE | 5,4 % | 0,0 % | +5,4 pts | trend 43 %, macro 43 % | valeur |
 | BNO | 4,2 % | 0,0 % | +4,2 pts | trend 57 %, macro 29 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 68 %, value 32 % | — |
 | MU | 2,1 % | 0,0 % | +2,1 pts | trend 44 %, micro 31 % | — |
@@ -37,14 +37,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,89 · Reuters (via Google News) · Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase - Reuters (NVIDIA, Semiconductors, China) — https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5
 - -0,84 · CNBC · House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout (NVIDIA) — https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
 - -0,79 · BBC Business · US Congress passes AI chip export restrictions in wake of Nvidia scandal (NVIDIA, Semiconductors) — https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss
-- -0,89 · Reuters (via Google News) · Shares climb in Asia, traders wary on Nvidia, inflation - Reuters (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5
-- -0,92 · Memory chips (Google News) · Opinion: Devices “Are Going to Need More Memory,” per Melius’s Ben Reitzes. Micron’s Consumer Slump Looks Temporary - TIKR.com (Micron) — https://news.google.com/rss/articles/CBMizwFBVV95cUxNMTRRVWN2WEVtYkpielJEd0xaUHV5bjZCWk54WVM2R05mZ3B4WF9BVmZuakthTjVNRWNoNlZaMk9iZ1g2VHNkQTNLOXFRenVoNURjYzdQX2NaM0VqeTFIOVFST3VJSU1pRXBjbHh0WE1SZkZwTmpPMG50c2o1aWJxU09FdEt4X3dGUUhyS1dTTHQzdEZVLWRRSEh3a1JCOWtkODhHM2xLNkVLeVlBRzBjbG1iSkRDQjdnY1RGN2ZzQnBpRGN4cjdjUWRRd2pKMU0?oc=5
-- -0,94 · Memory chips (Google News) · Concerns Over U.S. Export Controls on China; Samsung Electronics, SK hynix Fall 2% - 뉴스1 (SK Hynix, Samsung, Tariffs and trade, China) — https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pNWdSVjZXMDBFazhJcmN4Y0VGUjdRYmRHaTVoS3VQVThtaUJvaWtlSmkzekpRYlh4SE1hV1dBN3FlRTMwbndaYjNYOVYzUXhsMWtqNg?oc=5
-- -0,89 · Memory chips (Google News) · Samsung, SK Hynix shares fall as US House passes China AI chip controls - KED Global (SK Hynix, Samsung, Semiconductors, China) — https://news.google.com/rss/articles/CBMid0FVX3lxTE9OZDh3VHNmOGRSZ25UNUQtSkZNT2RrRzV6QTBSQmc1ekV5UkVURFA5eUJEVjBBNzVheWxNbFlJdGV2Vkd0azd2WFEtVlNhcGNnaThYLUU0SXBtOVR5WFduTl95em5makJGT2lCMGlqdWtqbWR5NE1J?oc=5
-- -0,95 · Memory chips (Google News) · Key facts: SK hynix Q3 net profit falls 58%; supply booked to 2029, 2026 returns planned - TradingView (SK Hynix) — https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdVM3Wk5MMW41M2hCNkdVZmh1U0h1aEhWLURKN3FaN3dVTEw0MXpEWXB3M1lMMUtsZk9wZzNIekItUjJMTEhKRVUtTXFWNWhoR1VEeUQxZkQzUzZ4clhlX04tWU9XWGxaRjlhay11Uk9aQnRRLTFCb2V2SG5MYVR2TDktbXMtOWN3T0ZWdEd3LTVZM0FVMnlvQndxcVVEYXVybUFtakRBSUxfUUZUNlo1QXBneTFqM2ZodmhhYTNLVld6OEdvUnBGdE9GNVYwNlk1TW9fWVR4R2FIYkRsZnNz?oc=5
-- -0,89 · Memory chips (Google News) · South Korea's Samsung Electronics, SK Hynix Fall Together in Premarket on Fears of Expanded US Semiconductor Export Controls - finance.biggo.com (SK Hynix, Samsung, Semiconductors, Tariffs and trade, Korea and Taiwan) — https://news.google.com/rss/articles/CBMidkFVX3lxTE5vdnBYeHhQa3pGTl9ad2NiMzlVNUFDNkZoR21CWkJmTS1YYWF0aXI4aXBXdnpNbDEwcDB6cEI5WnFVQnJnU0ZxLUlzZlhqWUV5VHdGWnJXamQ5Qkg4S2hDT0VabGJfYUlHMUtmdVlldERUczUtV1E?oc=5
+- -0,94 · Japan and Asia markets (Google News) · South Korea's KOSPI Drops 2.21% Below 5,200 as Samsung Electronics, SK hynix Slide - 매일경제 (SK Hynix, Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wVWUxMWFTNlhfV1M4RkhjWmtOMThnZTMwVHpaSHZfUzUwcnpfbGZxcVh3OTB1dThIczdxdGM1MEdVRF8ySEZRZlZxZFF0eWc?oc=5
+- -0,95 · Memory chips (Google News) · Micron Delivers Record Financial Results, but Stock Price Retreats Under Pressure from Growth Expectations - NAI500 (Micron) — https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVUxSOXRMd0kwTkk3Nkk2eWFlTzkwRFMxQzd4Y1hkZ29DbUpyTnQ5UjhwQVJ6bzlkZnExNm9uMVVHblpzblVRWDloYmc3ZTJFN3pRMkRrWWFyX2FYRlRJZVg2TzRpcVpEV0dJUlJmVnR1OTNmNkNzZV92M19JY0dCLTM3UmJEZHUzLXRVV0g5bGEwMHRqRGlmc3VHeUhWenlDQnFjcDEtWTgwSlFsVVNWMjhlNUJTQW04eEdPT1VLR2dBQnE2VEQ2QWpHQ1o0WFpGdDUxeA?oc=5
+- -0,94 · Japan and Asia markets (Google News) · SK Hynix and the Kospi slide as Asia sells AI chip stocks while Wall Street rises - Startup Fortune (SK Hynix, Semiconductors, Korea and Taiwan, US stocks) — https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1hFX2Y4djgxQnpZdWY2MUtaeERFVnJsTVljUWxPR2pDczU5WUFScnZIUzZ0cmV4WFBjZ2NCZ2dMcGhIc0RDYWJpMnBxQ0lxeUxNR2x5aUpmcGxqRnVQMm1RVUMxa0RzNzIydl9jemJscUtSZjBkandkMVZRRTU1R2g4bjlTbnlFaVdDbTJTaFlIZTBEd3Q3bU16NEhuZnNRbnFLT0JZVE90REJET1E?oc=5
+- +0,87 · Memory chips (Google News) · Samsung chip division employees to receive 100 pct bonus in H2 - The Korea Herald (Samsung, Semiconductors, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WYXQ5TUQ1d19qR21BUTloX0VVakFaSkY0XzRBOWZNZmhmSE9DS2gxb0F6RWhwLXJCWW9nZGdwQ0lRR3BzeTdLaW1SdFl3SW5xbENSLXotbw?oc=5
+- -0,94 · Memory chips (Google News) · SK Hynix stock struggles near 1.2 million won mark amid 6 key US semiconductor export control regulations - 재경일보 (SK Hynix, Semiconductors) — https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xbnZnRjk0ZVplSjM5N2c1c2dkR3Frb2ZhamZaTnd6ZjZvaFdIaDlndW5oRmtUVXFOVWRsQm5wVVhVU2VfM19qbElSZjlWRkFwQXV5czcyWGpXNDlaU280MUlB?oc=5
 
 ## Paris en cours du desk
 
@@ -173,11 +173,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,26 | 22/12 | +0,1 % | +0,5 % | +2,4 % |
+| Dollar (DXY) | 106,24 | 22/12 | +0,1 % | +0,5 % | +2,3 % |
 | EUR/USD | 1,07 | 22/12 | +0,1 % | -0,5 % | -2,6 % |
-| USD/JPY | 161,78 | 22/12 | +0,1 % | +0,0 % | +1,8 % |
-| Brent | 88,53 | 22/12 | -1,7 % | +4,4 % | -3,8 % |
-| Or | 3633,50 | 22/12 | -1,2 % | -1,5 % | -1,4 % |
+| USD/JPY | 161,57 | 22/12 | -0,1 % | -0,1 % | +1,7 % |
+| Brent | 88,46 | 22/12 | -2,4 % | +6,4 % | -4,4 % |
+| Or | 3616,40 | 22/12 | -0,5 % | -3,3 % | +2,9 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

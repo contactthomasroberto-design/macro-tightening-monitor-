@@ -12,7 +12,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | AGG | 28,4 % | 40,0 % | -11,6 pts | macro 84 %, value 11 % | tendance |
-| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 61 %, carry 28 % | valeur |
+| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 61 %, carry 29 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 81 % | — |
 
 ## Maisons publiées (6 derniers mois)
@@ -33,14 +33,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,93 · Financial Times markets · Euro set for biggest yearly drop in more than a decade (Euro) — https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1
 - -0,83 · Reuters (via Google News) · Gold slips to near three-week low as rate-hike bets lift yields - Reuters (Rates, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
 - -0,90 · Reuters (via Google News) · Gold slips on hawkish Fed rate outlook ahead of US inflation data - Reuters (Fed, Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5
-- -0,90 · Rates and bonds (Google News) · Gold and Silver Fall as US Treasury Yields Top 5%: 5 outlets compared - NewsCord (Rates, Gold and silver) — https://news.google.com/rss/articles/CBMivwFBVV95cUxOZGYzSFNzSUtTaC1xbmhLTGpCdVhnOWUtaHhkTWxNY2NteTc0V2N3Z3ZSaWVhSEFseG5ZWXNWSXFiTGp0VXFXeDJCNEcwZFhXd1ljSUpTbjdiV0dycG9DZkc4ajdVZl9CRDV5UmhkcTJMNU9GSzlXeVBkRkVLNy1QNUc4NG1TcG5VdE5kbGFTZWRqek90UC1xSXRhUXlPbmJHbjlzRnZacFU0YWs5Q21KRmFBQ19ySWJtM0lBejFvUQ?oc=5
-- -0,90 · Gold and metals (Google News) · Gold and silver prices plummet as US bond yields exceed 5% - Laodong.vn (Inflation, Rates, Gold and silver) — https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZDJQaFBreTJGZFExMVhJTVM4MTEyZlpQWlJpNm1ZNjV3X2dnMG9NT2VRUjkySndaeFhZcUNxa0Q3a2dVLXVEVHRIc19hZXIza3VaTlV2bXNVTmwxQTlMQXZtRnFGdlRQdnoyTWRxZmI3VnVNenpLalZlQWJJVlUxdGc1QWhEUnRJSVdfTDlBcHRzTURVX1Qxd1JFa2ZwMV9adUI2Z2d6MUU?oc=5
-- +0,79 · Bloomberg (via Google News) · No. 1 Stock Market in 2026 Gets Surprise Lift From Euro Adoption - Bloomberg.com (Euro) — https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1k2R1JnQ3RsT19lNF8xd05wZTFuWHZ6UUZHTU55bjlRdnNHOGFFMERGQ3FPZGNwSmwxMWRmZ1Vzc3ZHQ3VGcHhJc19GSGU5V3d4S0U1Nkg0cDdYMkZOYWp2MFVreXVCb3FRYTJEMkMtbEtiMHI2ay1tblp4di1ueGNEdnRyXzVWZmtsVENKQmZjLUhyaGhRZlFjS3lMei1lVVVSbzZONk05QnZuUGNrSGpJLXo?oc=5
-- -0,85 · Reuters (via Google News) · Dollar retreats from highs as traders prepare to stand down for holidays - Reuters (Dollar) — https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5
-- -0,91 · Currencies (Google News) · Yen May Weaken Vs. Some Currencies Amid Risk Appetite - WSJ (Yen) — https://news.google.com/rss/articles/CBMiogFBVV95cUxNcUJsRTdRb1N3ZGNOOFM2TnVaTjZidUVteHBrd2MwcTk3RnRaTkY1dGdENkVLNDhhVkJQdkQyTUlVZjgzZXVaTUFiejNFWWVVSTdlMWdraWljLXhmalhzX0E5cWFZbGR6UGpBQ25SY29aQ2lVTlVyNUVSX3NFQmZxeTJIam83TUFYZWlqWnhRdXFLdzJmVjNkYzVqNTMxSXVVWFE?oc=5
-- -0,96 · Rates and bonds (Google News) · Gold Sits 35% Below Its January Record as Treasury Yields Top 5% - PrimeXBT (Rates, Gold and silver) — https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEJvYWdiZHJwSzQteEVNNlJTZkZjVHZmbnFodUZwMmRsWEl4SGhWNjRuU3VwVDNtWks5QmRxM2xfaTkzMnJKek5TakxHWWxZTDZzNVdISGhBckR5SGctVE5iT0JSc094QjVKQzlHa1g2U3dkajExbHNub3pXaW84aG13VVowNWVvLXFIUHFrUG1KakU?oc=5
+- -0,96 · Rates and bonds (Google News) · Gold Price Forecast: XAUUSD Falls as Treasury Yields Cross 5% Ahead of PCE Data - FXLeaders (Rates, Gold and silver) — https://news.google.com/rss/articles/CBMioAFBVV95cUxQV3pwaVo2Vl9WbHZqU29CUjd4OTk5TmI3VmlGMW50OVRjSW4tZFlYemtKckdDaWV3TVVZWldENjM3NEFodmlnMTl4RGVNa3o5SHJuSnpjT1dZZ2FKdUNJY253UDhZY2ZPNzV5aDVpTkg5T1p3M1NHUGFySGZ5dmhfNl9ZQmdoN3VBX1diRmxULUNQZkQxcXlMZWFET2hMZ202?oc=5
+- +0,93 · Europe markets (Google News) · ECB expects euro area growth to remain steady despite energy shock - Cyprus Mail (ECB, Oil and energy, Euro) — https://news.google.com/rss/articles/CBMiowFBVV95cUxPbWJPcmNUMVlhbXNKZ201NWxkTG1NX0NDXzd0M3ZtVVVNcm55ajNpdFMwbXVHOF9HeWU2WXoyaTVaMlQxM1hkN2E4M2otVTRPRm5UUWMxWVRQMDYyNTd5Rk1xR2VqTGhIVGJLek9zSi1SR29tWEVYbHRUUVRzejF5MHhwelVBZl9nUnV4MHNMdW1QOUh2TmZaeW9Fc2N2a3dKOURv?oc=5
+- -0,93 · Rates and bonds (Google News) · Indian Rupee weakens again amid firm US Treasury Yields - FXStreet (Rates) — https://news.google.com/rss/articles/CBMinwFBVV95cUxORnhhUGxpdjlXU1NLQzVUN05vdjFscGFFTGRhRGVvZHNXZUt1RWxGbVRnaVF1WVp2aUtZcHduNDUxVXJVQjZUNll6YWhqN2txbXJVZ1BFZlE2Rm1JS010TWxnQ3ZJb0JPR1d2WnpuNFd5RXJwQnhfUmVGV21Cekx2ZUpud0szX010bFR1QXY2ZDN1ckdnZmhUSmRJd0N5ZjQ?oc=5
+- -0,87 · Oil and commodities (Google News) · Gold prices fall as dollar firms, Fed rate hike concerns weigh on bullion - Investing.com (Fed, Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaERRV2pTQUR2SEFZXzdTRkd3c0RjbGZBaGhHa2cxVDRFb2huODFKN1BYWm5CY2VwRW1rRjkzd3IzaDI3VWpSY2NUVmRQYkxqdGRmbjNYdXRRbm4wdG5DdDRsb21ZclRUV0ItU3R4NklWQUVnbWJxc0VsX0dLMEx1RFhqb3MxaUYyMlktZlN1WENRaHZsc0c5bU1pRDJQeGtMUHNmdTJJQXZZM1lhcXo0UGM2VnFfUGdKMHVNTDNEajQzZ1YzUWk5ME9QcXN1VEVYUUlR?oc=5
+- -0,94 · Currencies (Google News) · Rupee Vs US Dollar: Indian Currency Falls 11 Paise Against USD - ETV Bharat (Dollar) — https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN2NvbFE4VDlzTjFYSE1uUlFGaHJKQVdwLUtqNEdqNEdTUlRrR2U3WU51WFp1VHVsOHhyS01qWEdGZVZsMHA5NVo3SXpOelB3dkZkYmlFX25WWEdFUWlhQUhISG0tVVRPQTd5T0JpbUllTENWLXlhQ0d3bzBzamFKR0IzSzM5dkdaTWRaUUtwV21QRnhtcWFJQnZzUHBaaTlEaVEwd09WN23SAa4BQVVfeXFMTjR3b0VnTVVkMGVVZG00WElUSWR1VHJCUThtOGQwWXZBUTRaSXREUVl2M1NtcjRDVTFNaHMtQmgzdGxFSkI3V2pUcWpsdVJOaExDNXlyc0dMQ0g3SHB3a3Zuc3F0b2w3ekh2OFVIY2xZcS1CMGlZcThCUmhDVml3bW9LY0FqaXZOemZmbXJzUnR0dF9vdXp3MnhxTGVwb0NvQUNXVGMyX2dxcWszdVpn?oc=5
 
 ## Paris en cours du desk
 
@@ -189,11 +189,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,26 | 22/12 | +0,1 % | +0,5 % | +2,4 % |
+| Dollar (DXY) | 106,24 | 22/12 | +0,1 % | +0,5 % | +2,3 % |
 | EUR/USD | 1,07 | 22/12 | +0,1 % | -0,5 % | -2,6 % |
-| USD/JPY | 161,78 | 22/12 | +0,1 % | +0,0 % | +1,8 % |
-| Brent | 88,53 | 22/12 | -1,7 % | +4,4 % | -3,8 % |
-| Or | 3633,50 | 22/12 | -1,2 % | -1,5 % | -1,4 % |
+| USD/JPY | 161,57 | 22/12 | -0,1 % | -0,1 % | +1,7 % |
+| Brent | 88,46 | 22/12 | -2,4 % | +6,4 % | -4,4 % |
+| Or | 3616,40 | 22/12 | -0,5 % | -3,3 % | +2,9 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
