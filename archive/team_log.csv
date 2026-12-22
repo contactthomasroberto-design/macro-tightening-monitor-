@@ -129,3 +129,11 @@ date,agent,status,task,summary,link
 2026-12-22,high-yield-credit-analyst,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-22/synthese-taux-credit-et-changes.md
 2026-12-22,cta-trend-strategist,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-22/synthese-strategies-alternatives.md
 2026-12-22,volatility-tail-strategist,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-22/synthese-strategies-alternatives.md
+2026-12-22,chief-investment-officer,terminé,"Comité du 22/12 : aucune proposition, derisk maintenu sur mesure","Stress crédit −16,5 % sans derisk, −14,4 % avec ; trois invalidations notées",docs/research/daily/2026-12-22.md
+2026-12-22,us-equity-analyst,terminé,Comité du 22/12 : avocat du diable contre le derisk,Recommande de maintenir après mesure,docs/research/committee/2026-12-22/avocat-du-diable.md
+2026-12-22,risk-manager,terminé,Comité du 22/12 : réponse à l'avocat du diable,Défend la limite de stress de 15 %,docs/research/committee/2026-12-22/avocat-du-diable.md
+2026-12-22,rates-credit-analyst,terminé,Comité du 22/12 : desk taux,"Aucune proposition ; BIL, JNK, SRLN = distributions",docs/research/meetings/2026-12-22/synthese-taux-credit-et-changes.md
+2026-12-22,high-yield-credit-analyst,terminé,Comité du 22/12 : desk taux (scénario baissier),Aucune proposition,docs/research/meetings/2026-12-22/synthese-taux-credit-et-changes.md
+2026-12-22,volatility-tail-strategist,terminé,Comité du 22/12 : desk alternatives,"Pari VIX > 20 invalidé, non défendu",docs/research/meetings/2026-12-22/synthese-strategies-alternatives.md
+2026-12-22,cta-trend-strategist,terminé,Comité du 22/12 : desk alternatives (KMLM),"KMLM −4,5 % = distribution de fin d'année",docs/research/meetings/2026-12-22/synthese-strategies-alternatives.md
+2026-12-22,financials-analyst,terminé,Comité du 22/12 : desk secteurs,"Statu quo, aucune proposition",docs/research/meetings/2026-12-22/synthese-secteurs.md

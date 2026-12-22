@@ -59,3 +59,16 @@ Le comité la relit au début de chaque séance et y ajoute au plus 3 leçons pa
   actions japonaises baissent en yen dans 70 % des cas, mais EWJ ne finit négatif en dollars que dans 33 % des
   cas (10 ans du dépôt, avocat du diable du 18/12). Une thèse « BoJ restrictive donc EWJ en baisse » oublie que la
   même BoJ soutient le yen. Source : docs/research/committee/2026-12-18/avocat-du-diable.md.
+
+## 2026-12-22 (séance du soir)
+- **Une invalidation de niveau se vérifie sur la clôture du jour de la décision.** La décision
+  `2026-12-15-chief-investment-officer-1` (« SPY au-dessus de −3 % », invalidation « S&P 500 sous 6 910 en
+  clôture ») a été écrite le 15/12 au soir avec la clôture du 14/12 (6 984,58). Le S&P avait déjà clôturé à
+  6 893,46 le 15/12 (snapshot/live/data.parquet) : l'invalidation était touchée le jour même. Règle : le comité du
+  soir lit la clôture du jour avant d'écrire un seuil de niveau ; si elle n'est pas encore dans le dépôt, il
+  écrit l'invalidation en pourcentage depuis la clôture de la veille, et il le dit.
+- **Un stress prospectif à chocs fixes ne baisse pas quand le marché se détend.** Le scénario « crise de crédit »
+  est passé de −13,8 % à −14,4 % avec le derisk entre le 18 et le 22/12 alors que l'OAS HY se resserrait (3,71 à
+  3,57). Une condition de levée « stress recalculé sous 14 % » ne dépend donc que du livre, jamais du marché ; et
+  une estimation proportionnelle de l'effet d'un derisk (−15,3 % le 18/12) sous-estimait le vrai chiffre (−16,5 %).
+  Source : avocat du diable du 22/12.
