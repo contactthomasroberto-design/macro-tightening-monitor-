@@ -6,20 +6,20 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 ## Qualité des données (à lire d'abord)
 
 - BIL : -0,3 % le 2026-12-22 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
-- KMLM : -4,7 % le 2026-12-22 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- KMLM : -4,6 % le 2026-12-22 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,8 % | 38,4 % | -17,6 pts | value 59 %, committee 15 % | — |
+| SPY | 20,6 % | 38,4 % | -17,8 pts | value 62 %, committee 15 % | — |
 | AGG | 28,4 % | 40,0 % | -11,6 pts | macro 84 %, value 11 % | tendance |
-| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 61 %, carry 29 % | valeur |
-| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 70 %, value 30 % | — |
-| XLE | 5,4 % | 0,0 % | +5,4 pts | trend 43 %, macro 43 % | valeur |
+| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 55 %, carry 31 % | valeur |
+| XLV | 5,9 % | 0,0 % | +5,9 pts | trend 69 %, value 30 % | — |
+| XLE | 5,5 % | 0,0 % | +5,5 pts | trend 44 %, macro 42 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 81 % | — |
-| BNO | 4,2 % | 0,0 % | +4,2 pts | trend 57 %, macro 29 % | — |
-| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 68 %, value 32 % | — |
+| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 57 %, macro 28 % | — |
+| VNQ | 3,5 % | 0,0 % | +3,5 pts | trend 88 %, macro 11 % | régime |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -179,8 +179,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,84 | 18/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,63 | 22/12/2026 | 51 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,85 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,64 | 22/12/2026 | 51 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,83 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

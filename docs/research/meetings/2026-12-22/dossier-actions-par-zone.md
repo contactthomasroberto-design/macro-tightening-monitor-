@@ -11,8 +11,8 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,8 % | 38,4 % | -17,6 pts | value 59 %, committee 15 % | — |
-| VGK | 6,7 % | 9,0 % | -2,3 pts | value 84 %, regime 11 % | tendance, macro |
+| SPY | 20,6 % | 38,4 % | -17,8 pts | value 62 %, committee 15 % | — |
+| VGK | 6,7 % | 9,0 % | -2,3 pts | value 84 % | tendance, macro |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
 | EWY | 0,1 % | 0,8 % | -0,7 pts | micro 100 % | tendance, macro, régime, valeur |
 
@@ -43,8 +43,8 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,81 · MarketWatch · Nvidia and ASML stock fall after Congress passes the Match Act. Why Beijing may hold its fire. (NVIDIA, ASML, China) — https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories
 - -0,96 · Bloomberg (via Google News) · Reckitt Trims Revenue Outlook on Falling Demand in China - Bloomberg.com (China) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb3BBb2Znc3JDTXM0c3dGX3FfSnlTQ3ZlS3pRdXZ1cEJDWjJUbVAtXzFVYmZadDdCWVhXTWw2R3pCeDlXem9LaGZ5LXRDV09ta2tLRTZ4YlM1VnhoY2tsMzhpZ2JjS2liZXBGVGU3NnozeWlGbldrZEpNRkR4WkVWZFJ6T1k0WHpyX1ZFZnljcXAxTjJ5ZmVsU0w0SDlQOUlTVGk5a2taemNQTW8?oc=5
 - -0,92 · Reuters (via Google News) · European shares rise and Wall Street looks weaker on US chip curbs - Reuters (Semiconductors, Europe, US stocks) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5
-- -0,94 · Memory chips (Google News) · Why Is Micron Technology Stock Falling Tuesday? - Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGNlOHdEN0lrd1lJdDE1azNiamQwQnZBNXVreWN1Wi1MWkZONTUwbFFhQXlGS2J5dTVBS2xxdWpNZFhmZ19BZHJFMkEwUzk4bGhYbU9ZQkhXTkRHck9SZmVHb3NjcEZlazFSUkVmN3JvSTZFNTZ2RUt5R0JqQmxfNkQ5dXBwVWVGSDJuYnBPckw4WW9IQkwwZzhpX0owUXgwM0NUSTJVbEtKR1BrWGc?oc=5
-- -0,94 · China (Google News) · SK Hynix, Samsung and TSMC Stocks Slide as Congress Sends Trump the China Chip Bill - 24/7 Wall St. (SK Hynix, Samsung, TSMC, Semiconductors, China) — https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnBMNDNpbVZJLTlXdTBmOFRDdUFmX0toZGJBcGhSYmVabjVVdDdTNUpWM25MRkdBVVY3R0FtTHhpQUEtLTZLOG9pRzRQaENrVUU2aHpGbUtBa0JEX2RJMzBZNTRyeWtiYUdUNmJ4RUhVSk01VDRuQWlpTHBaWkQ2MXZHR3ZvV2ZhdFdfaVR5VVE1TXVkajFnRTFRSS1qaGxrNUozbDVULVVWQmVFX3RpNXd2cDJxMTB3Mm9oWVNzLW41MF94?oc=5
+- -0,93 · Memory chips (Google News) · 'I Think AMD Does Fine and MU Does, Too,' Says Jim Cramer. Micron Just Dropped 6% as China Threatens to Hit Back Over U.S. Chip Bill - 24/7 Wall St. (Micron, Semiconductors, China) — https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX2RRNjBtN0RQeVFOTC13NU5kb0w0RmZGQ3NVcEZTZFR2SDJmbHRMUG5nSHZVeXR1WE0xWk9YTHAwMEtEMy1JV2FuXzBJZEw1aVQ2TTlNT2UycUxRb25kTEhnTm9wSVgtSVJlc01pcFJXdkoyZ0xiYTJmUFprWUlwQU0tNlozUklfVHgzZHVRQ3JYT2h2SUZxYkxhVFctbkV6NndYalJUNEUtT20yYTZaQWlJa3JvZzJFVkc0ZWlhTTFzY3ZMT2dPREVhbm9KOHVMVFYyVVVHbURjdkJNT1hWd0stcC1BN3dSM21vdnZ0eVE4azRoOGloUVBiR0JtZw?oc=5
+- -0,91 · US stocks (Google News) · Drops for Nvidia and other chip stocks threaten Wall Street’s 4-day winning streak - KOB 4 (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMitAFBVV95cUxNQzM3SXNubmNpQnBNSjFmMzd1azBXd1E5NXJLM25Ja21OZVFvaXI5bXV3azNMMFYtU0RjcFJHc05TUDBrd29qdmpZeHRFZDMxZlJuall4Zzl3WXc5YU9CVUFyTUJSRmNVTDhmSnFhMTdQUWhxdG56UjhFZC10b1VjU3diemRjYUQwWWpmOUdEQmV1QW5JZWtpdmVScVR6Wm40MkJ0SGxlM1phLU54LXN1cUc5UHU?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| VNM | Actions émergentes | hors univers | +0,5 % | -3,8 % | -18,2 % | -0,65 |
-| EWS | Actions monde | hors univers | -0,4 % | -2,2 % | +0,6 % | -0,83 |
-| EWW | Actions émergentes | hors univers | -0,0 % | -2,0 % | +3,5 % | -0,14 |
-| TUR | Actions émergentes | hors univers | -1,7 % | -1,5 % | -14,3 % | -0,84 |
-| INDA | Actions émergentes | détenu | -1,0 % | -1,5 % | -3,6 % | +0,18 |
-| KSA | Actions émergentes | hors univers | +0,2 % | -1,0 % | -3,5 % | -0,47 |
-| QQQ | Actions US | hors univers | -1,6 % | +9,9 % | +9,2 % | +0,35 |
-| IWF | Actions US | hors univers | -1,6 % | +10,1 % | -5,1 % | +0,13 |
+| VNM | Actions émergentes | hors univers | +0,5 % | -3,8 % | -18,2 % | -0,64 |
+| EWS | Actions monde | hors univers | -0,2 % | -2,0 % | +0,8 % | -0,80 |
+| TUR | Actions émergentes | hors univers | -1,6 % | -1,4 % | -14,2 % | -0,83 |
+| EWW | Actions émergentes | hors univers | +0,6 % | -1,3 % | +4,2 % | -0,08 |
+| INDA | Actions émergentes | détenu | -0,8 % | -1,2 % | -3,3 % | +0,21 |
+| KSA | Actions émergentes | hors univers | +0,2 % | -1,1 % | -3,5 % | -0,47 |
+| QQQ | Actions US | hors univers | -1,3 % | +10,2 % | +9,5 % | +0,38 |
+| IWF | Actions US | hors univers | -1,2 % | +10,5 % | -4,8 % | +0,17 |
 | MTUM | Actions US | univers | -1,3 % | +10,7 % | +7,0 % | +0,16 |
-| EWT | Actions émergentes | détenu | -4,7 % | +11,1 % | +30,8 % | +0,22 |
-| EWY | Actions émergentes | détenu | -3,2 % | +13,2 % | +43,5 % | +0,39 |
-| ARGT | Actions émergentes | hors univers | +0,9 % | +14,5 % | -18,8 % | -0,06 |
+| EWT | Actions émergentes | détenu | -4,4 % | +11,5 % | +31,2 % | +0,24 |
+| EWY | Actions émergentes | détenu | -2,4 % | +14,1 % | +44,6 % | +0,43 |
+| ARGT | Actions émergentes | hors univers | +1,6 % | +15,3 % | -18,3 % | -0,01 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -221,18 +221,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Thématiques | 9 | +3,0 % | +7,3 % | -14,1 % |
-| Immobilier | 3 | +2,0 % | +4,3 % | -5,9 % |
-| Actions US | 13 | +4,4 % | +4,1 % | +9,2 % |
-| Actions monde | 18 | +2,9 % | +3,0 % | +5,2 % |
-| Actions émergentes | 22 | +1,5 % | +2,9 % | -3,6 % |
-| Secteurs US | 17 | +3,8 % | +2,3 % | +10,2 % |
-| Matières premières | 18 | +1,1 % | +0,8 % | -5,7 % |
-| Crédit | 16 | +0,0 % | +0,2 % | -0,7 % |
-| Stratégies alternatives | 15 | +0,1 % | +0,2 % | -1,8 % |
-| Obligations d'État | 12 | -0,9 % | -0,7 % | -0,9 % |
-| Devises | 9 | +0,1 % | -2,0 % | -3,4 % |
-| Crypto | 3 | -0,2 % | -22,4 % | -50,0 % |
+| Thématiques | 9 | +3,6 % | +8,0 % | -14,2 % |
+| Immobilier | 3 | +2,0 % | +4,3 % | -5,7 % |
+| Actions US | 13 | +4,5 % | +4,0 % | +9,4 % |
+| Actions monde | 18 | +3,2 % | +3,5 % | +5,4 % |
+| Actions émergentes | 22 | +2,0 % | +3,1 % | -3,4 % |
+| Secteurs US | 17 | +3,9 % | +2,6 % | +10,2 % |
+| Matières premières | 18 | +1,1 % | +1,2 % | -5,9 % |
+| Stratégies alternatives | 15 | +0,6 % | +0,5 % | -1,9 % |
+| Crédit | 16 | -0,0 % | +0,3 % | -0,7 % |
+| Obligations d'État | 12 | -1,0 % | -0,7 % | -0,9 % |
+| Devises | 9 | +0,2 % | -1,9 % | -3,3 % |
+| Crypto | 3 | -0,0 % | -22,3 % | -49,9 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

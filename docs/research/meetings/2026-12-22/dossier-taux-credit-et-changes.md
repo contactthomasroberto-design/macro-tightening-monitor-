@@ -12,7 +12,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | AGG | 28,4 % | 40,0 % | -11,6 pts | macro 84 %, value 11 % | tendance |
-| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 61 %, carry 29 % | valeur |
+| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 55 %, carry 31 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 81 % | — |
 
 ## Maisons publiées (6 derniers mois)
@@ -54,18 +54,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| UDN | Devises | hors univers | +0,2 % | -5,9 % | -9,8 % | -2,23 |
+| UDN | Devises | hors univers | +0,2 % | -5,8 % | -9,8 % | -2,23 |
+| EDV | Obligations d'État | hors univers | -0,2 % | -2,8 % | -8,4 % | -0,40 |
 | FXF | Devises | univers | +0,4 % | -2,7 % | -8,7 % | -1,09 |
-| EDV | Obligations d'État | hors univers | +0,1 % | -2,5 % | -8,1 % | -0,36 |
-| FXA | Devises | hors univers | +0,4 % | -2,4 % | -1,5 % | -0,97 |
-| FXE | Devises | univers | +0,1 % | -2,2 % | -8,1 % | -1,34 |
+| FXE | Devises | univers | +0,1 % | -2,3 % | -8,1 % | -1,35 |
 | FXB | Devises | hors univers | +0,2 % | -2,0 % | -3,1 % | -0,76 |
-| PCY | Crédit | hors univers | +0,0 % | +0,6 % | -3,1 % | -0,19 |
-| HYG | Crédit | univers | -0,1 % | +0,8 % | +0,2 % | +0,15 |
-| EMB | Crédit | univers | +0,2 % | +0,9 % | -1,5 % | -0,04 |
-| BKLN | Crédit | hors univers | -0,1 % | +1,0 % | +3,8 % | +1,11 |
-| PFF | Crédit | hors univers | -0,1 % | +3,4 % | -6,0 % | -0,24 |
-| CWB | Crédit | hors univers | -0,7 % | +6,1 % | +4,5 % | +0,11 |
+| FXY | Devises | univers | +0,1 % | -1,9 % | -3,3 % | -0,47 |
+| CEW | Devises | hors univers | -0,0 % | +0,6 % | +1,8 % | -0,02 |
+| EMB | Crédit | univers | +0,0 % | +0,8 % | -1,6 % | -0,07 |
+| HYG | Crédit | univers | -0,0 % | +0,8 % | +0,3 % | +0,17 |
+| BKLN | Crédit | hors univers | -0,1 % | +1,1 % | +3,8 % | +1,13 |
+| PFF | Crédit | hors univers | +0,3 % | +3,7 % | -5,6 % | -0,15 |
+| CWB | Crédit | hors univers | -0,6 % | +6,2 % | +4,7 % | +0,13 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -179,9 +179,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,97 | 18/12 | -2 pb | -2 pb | +3 pb |
 | Spread haut rendement (OAS) | 3,65 | 18/12 | -6 pb | -15 pb | +13 pb |
-| VIX | 17,63 | 22/12 | +0,63 pt | -7,77 pt | -8,99 pt |
-| VIX 3 mois | 20,29 | 18/12 | -1,72 pt | -3,93 pt | -4,00 pt |
-| MOVE (volatilité des taux) | 86,85 | 22/12 | -0,08 pt | -5,75 pt | -19,46 pt |
+| VIX | 17,64 | 22/12 | +0,64 pt | -7,76 pt | -8,98 pt |
+| VIX 3 mois | 19,89 | 21/12 | -0,40 pt | -5,17 pt | -7,14 pt |
+| MOVE (volatilité des taux) | 86,83 | 22/12 | -0,10 pt | -5,77 pt | -19,48 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -189,11 +189,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,12 | 22/12 | -0,0 % | +0,4 % | +2,2 % |
-| EUR/USD | 1,07 | 22/12 | +0,2 % | -0,4 % | -2,4 % |
-| USD/JPY | 161,66 | 22/12 | -0,0 % | -0,1 % | +1,7 % |
-| Brent | 91,36 | 22/12 | +0,8 % | +9,8 % | -1,3 % |
-| Or | 3611,50 | 22/12 | -0,7 % | -3,4 % | +2,7 % |
+| Dollar (DXY) | 106,05 | 22/12 | -0,1 % | +0,3 % | +2,2 % |
+| EUR/USD | 1,07 | 22/12 | +0,3 % | -0,3 % | -2,4 % |
+| USD/JPY | 161,56 | 22/12 | -0,1 % | -0,1 % | +1,7 % |
+| Brent | 90,89 | 22/12 | +0,3 % | +9,3 % | -1,8 % |
+| Or | 3622,70 | 22/12 | -0,4 % | -3,1 % | +3,1 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -216,8 +216,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,84 | 18/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,63 | 22/12/2026 | 51 | -0,2 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,85 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,64 | 22/12/2026 | 51 | -0,2 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,83 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

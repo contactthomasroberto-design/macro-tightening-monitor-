@@ -3,10 +3,10 @@
  "mode": "séance courte",
  "analysts": [
   "rates-credit-analyst",
+  "volatility-tail-strategist",
   "financials-analyst",
   "high-yield-credit-analyst",
-  "volatility-tail-strategist",
-  "energy-commodities-analyst"
+  "us-equity-analyst"
  ],
  "always": [
   "chief-investment-officer",
