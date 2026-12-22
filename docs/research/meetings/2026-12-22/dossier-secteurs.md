@@ -15,10 +15,10 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | XLE | 5,5 % | 0,0 % | +5,5 pts | trend 44 %, macro 42 % | valeur |
 | BNO | 4,0 % | 0,0 % | +4,0 pts | trend 58 %, macro 28 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 68 %, value 32 % | — |
-| MU | 2,0 % | 0,0 % | +2,0 pts | trend 42 %, micro 32 % | — |
-| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 48 %, macro 22 % | — |
+| MU | 2,0 % | 0,0 % | +2,0 pts | trend 43 %, micro 31 % | — |
+| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 47 %, macro 22 % | — |
 | NVDA | -1,7 % | 0,0 % | -1,7 pts | trend 70 %, micro 25 % | — |
-| HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 75 %, macro 13 % | — |
+| HYNIX | 1,5 % | 0,0 % | +1,5 pts | trend 74 %, macro 14 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -38,13 +38,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,94 · Reuters (via Google News) · Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move - Reuters (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5
+- +0,88 · CNBC · This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in (NVIDIA) — https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html
 - -0,94 · CNBC · Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight (NVIDIA) — https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html
 - -0,93 · CNBC · Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’ (NVIDIA) — https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html
 - -0,70 · Bloomberg (via Google News) · Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’ - Bloomberg.com (NVIDIA) — https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmQwS2djVjJiTjg5OS1fNllGT1BaQmtINnA3UU1mQ0oxaVYwZWlSV0pZcEJrRzZTSHhIMXp0eHNJM1dsVndHdDBxMlI2Tzc3amZ3TlBPRUNybklxdEh3X0JkQ3gxTnR2SzdEa3MwVXMwX1lsalh2MENodG55c1lpVXV0VHdJTjVEOGhTNDRfbmlVT1BFcWRYbml1SFNjSjktYTVyWlBFZzJmdy1DbE1NUUw5VQ?oc=5
 - -0,82 · Bloomberg (via Google News) · ASML Warns New US Export Curbs May Worsen Global Chip Shortages - Bloomberg.com (ASML, Semiconductors) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWVSV25hQXRLWURZdk5GUUZETGVxdFplbDRlZXV3dy0yd0JpTm5IcjAzcUFKYzBaQzJfYy1PaG9lOHFZaEhuVjNiOUp3YTVUMUkxYjQ5ekROTU1NSGpxMDdhMW5sUlF0U05fQnlDODdoQmpuNG5nYkNqdDE0aWRMdkRxaEoxampCbFBPN0VCX0JCMUxNZ2RvVGFHQnMydFktVm1EZHVtMVFId2U0aXlLZjJSc1M?oc=5
 - -0,95 · CNBC · ASML shares fall 3% after House passes bill tightening AI export controls (ASML, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
 - -0,95 · CNBC · ASML shares fall around 3% after House passes bill tightening AI export controls (ASML, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
-- -0,89 · Reuters (via Google News) · Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase - Reuters (NVIDIA, Semiconductors, China) — https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5
 
 ## Paris en cours du desk
 
@@ -61,18 +61,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | -0,2 % | -10,6 % | -4,1 % | -0,89 |
-| WEAT | Matières premières | hors univers | -1,3 % | -6,3 % | +0,6 % | -0,96 |
-| DBB | Matières premières | hors univers | -0,7 % | -5,2 % | -7,6 % | -1,07 |
-| DBC | Matières premières | univers | +0,6 % | -2,3 % | +28,1 % | -0,08 |
+| KRE | Secteurs US | hors univers | -0,1 % | -10,6 % | -4,1 % | -0,89 |
+| WEAT | Matières premières | hors univers | -1,1 % | -6,2 % | +0,8 % | -0,95 |
+| DBB | Matières premières | hors univers | -0,8 % | -5,3 % | -7,7 % | -1,08 |
+| UNG | Matières premières | hors univers | +1,4 % | -2,4 % | -15,9 % | -0,19 |
+| DBC | Matières premières | univers | +0,7 % | -2,3 % | +28,1 % | -0,08 |
 | DBA | Matières premières | hors univers | -0,7 % | -2,1 % | +0,3 % | -0,64 |
-| UNG | Matières premières | hors univers | +1,6 % | -2,1 % | -15,7 % | -0,19 |
-| URA | Thématiques | hors univers | -1,2 % | +11,6 % | -30,0 % | -0,37 |
-| TAN | Thématiques | hors univers | -1,7 % | +12,0 % | -22,5 % | -0,10 |
-| GDX | Thématiques | hors univers | -0,6 % | +12,3 % | -10,4 % | -0,04 |
-| ITA | Secteurs US | univers | -0,4 % | +12,6 % | +4,4 % | +0,91 |
-| GDXJ | Thématiques | hors univers | -0,8 % | +13,9 % | -18,6 % | -0,13 |
-| XLC | Secteurs US | hors univers | +0,7 % | +16,4 % | -0,2 % | +1,23 |
+| URA | Thématiques | hors univers | -0,8 % | +12,1 % | -29,7 % | -0,35 |
+| TAN | Thématiques | hors univers | -1,4 % | +12,2 % | -22,4 % | -0,09 |
+| GDX | Thématiques | hors univers | -0,5 % | +12,4 % | -10,4 % | -0,04 |
+| ITA | Secteurs US | univers | -0,5 % | +12,5 % | +4,3 % | +0,90 |
+| GDXJ | Thématiques | hors univers | -0,7 % | +14,1 % | -18,5 % | -0,13 |
+| XLC | Secteurs US | hors univers | +0,9 % | +16,6 % | -0,0 % | +1,25 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -176,11 +176,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,12 | 22/12 | -0,0 % | +0,4 % | +2,2 % |
+| Dollar (DXY) | 106,13 | 22/12 | -0,0 % | +0,4 % | +2,2 % |
 | EUR/USD | 1,07 | 22/12 | +0,2 % | -0,4 % | -2,4 % |
-| USD/JPY | 161,68 | 22/12 | -0,0 % | -0,1 % | +1,7 % |
-| Brent | 91,34 | 22/12 | +0,8 % | +9,8 % | -1,3 % |
-| Or | 3608,10 | 22/12 | -0,8 % | -3,5 % | +2,6 % |
+| USD/JPY | 161,69 | 22/12 | +0,0 % | -0,0 % | +1,7 % |
+| Brent | 91,45 | 22/12 | +0,9 % | +10,0 % | -1,2 % |
+| Or | 3613,30 | 22/12 | -0,6 % | -3,3 % | +2,8 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

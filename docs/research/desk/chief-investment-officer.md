@@ -1,10 +1,10 @@
 # Synthèse du desk GitHub (calcul GitHub)
 
-*`chief-investment-officer` — 22/12/2026 20:51 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`chief-investment-officer` — 22/12/2026 21:59 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : 32 point(s) à arbitrer au comité de ce soir.
 
-- Livre : US aggregate bonds +28,4 %, US equities (S&P 500) +20,6 %, US dollar index (long) +8,0 %, European equities +6,7 %, US health-care sector +5,9 %, US energy sector +5,5 %, US Treasuries 1-3y +5,1 %, Emerging-market equities (broad) +4,1 %.
+- Livre : US aggregate bonds +28,4 %, US equities (S&P 500) +20,7 %, US dollar index (long) +8,0 %, European equities +6,7 %, US health-care sector +5,9 %, US energy sector +5,5 %, US Treasuries 1-3y +5,1 %, Emerging-market equities (broad) +4,1 %.
 - 32 point(s) à arbitrer au comité de ce soir.
 
 **À surveiller / à débattre**
@@ -13,7 +13,7 @@
 - quant-researcher : Deflated Sharpe sous 0,5 : rester prudent sur les tailles.
 - data-quality-engineer : Vérifier les prix : BIL.
 - us-equity-analyst : US equities (S&P 500) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- us-equity-analyst : Mouvement anormal : Meta : 731 (+171 sur un mois, z +2.6 ; percentile 5 ans 95 %) ⚠.
+- us-equity-analyst : Mouvement anormal : Meta : 732 (+172 sur un mois, z +2.6 ; percentile 5 ans 95 %) ⚠.
 - europe-analyst : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - emerging-markets-analyst : Indian equities : corrélation au S&P 500 en rupture (-0.46 sur 3 mois).
 - energy-commodities-analyst : Brent crude oil : nos signaux (positive) contredisent les vues publiées (-0.5) — à débattre.

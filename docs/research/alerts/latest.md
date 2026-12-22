@@ -11,6 +11,6 @@ Aucun mouvement inhabituel.
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
 | BIL | Obligations d'État | détenu | -0,3 % | **-7,3** |
-| KMLM | Stratégies alternatives | détenu | -4,5 % | **-4,2** |
-| SRLN | Crédit | hors univers | -0,6 % | **-2,9** |
-| JNK | Crédit | hors univers | -0,7 % | **-2,6** |
+| KMLM | Stratégies alternatives | détenu | -4,5 % | **-4,1** |
+| SRLN | Crédit | hors univers | -0,6 % | **-3,0** |
+| JNK | Crédit | hors univers | -0,7 % | **-2,7** |

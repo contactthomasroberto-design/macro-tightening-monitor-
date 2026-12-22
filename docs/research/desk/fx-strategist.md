@@ -1,6 +1,6 @@
 # Changes (calcul GitHub)
 
-*`fx-strategist` — 22/12/2026 20:51 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`fx-strategist` — 22/12/2026 21:59 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US dollar index (long) (+0.4 pt/an) ; le moins attractif : Swiss franc (-0.6 pt/an).
 
@@ -9,13 +9,13 @@
 - Euro : 1 mois -2,3 %, 12 mois -8,1 %, -10 % du plus haut, vol 6 % ; familles trend -0.8, macro +0.1, regime -0.4, value +0.3, carry -0.8, house -1.0 → **negative** (accord 67 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - Swiss franc : 1 mois -3,0 %, 12 mois -9,0 %, -12 % du plus haut, vol 7 % ; familles trend -0.7, macro -0.1, regime -0.2, value -0.3 → **negative** (accord 100 %) ; vues publiées +0.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
-- DXY : 106 (+2 sur un mois, z +1.2 ; percentile 5 ans 84 %).
+- DXY : 106 (+2 sur un mois, z +1.3 ; percentile 5 ans 84 %).
 - broad dollar : 126 (+3 sur un mois, z +1.6 ; percentile 5 ans 90 %).
 - EUR/USD : 1.07 (-0.03 sur un mois, z -1.3 ; percentile 5 ans 26 %).
 - USD/JPY : 162 (+3 sur un mois, z +0.6 ; percentile 5 ans 98 %).
 - USD/KRW : 1,337 (-7 sur un mois, z -0.2 ; percentile 5 ans 41 %).
-- US-euro 2Y differential : 1.84 (+0.13 sur un mois, z +0.7 ; percentile 5 ans 54 %).
-- US-Japan 2Y differential : 2.94 (+0.01 sur un mois, z +0.3 ; percentile 5 ans 36 %).
+- US-euro 2Y differential : 1.88 (+0.24 sur un mois, z +1.4 ; percentile 5 ans 58 %).
+- US-Japan 2Y differential : 2.99 (+0.08 sur un mois, z +0.6 ; percentile 5 ans 37 %).
 - EUR futures: leveraged net : -79,224 (-23,001 sur un mois, z -0.9 ; percentile 5 ans 1 %).
 - JPY futures: leveraged net : -27,749 (-20,067 sur un mois, z -0.8 ; percentile 5 ans 67 %).
 - Valeur relative candidate : long US dollar index (long) / short Swiss franc — écart de vues +1.0 pt/an, corrélation 1 an -0.80, ratio à z +2.1 sur un an (le marché a déjà joué l'écart).
@@ -25,4 +25,4 @@
 | UUP | US dollar index (long) | +0.2% | +3.5% | +9.8% | -2.7% | +7.8% | +0.4 | positive | +66.7% | +0.2 | 2 | +8.0% | +8.0% | +9% | -0.15 | +99% | -0.03 | -0.07 | +0.01 |
 | FXY | Japanese yen | -2.0% | -1.8% | -3.3% | -6.1% | +5.4% | -0.4 | negative | +66.7% | -1.0 | 1 | +0.0% | +0.0% | -1% | -0.67 | +2% | -0.07 | -0.12 | -0.09 |
 | FXE | Euro | -2.3% | -5.7% | -8.1% | -10.4% | +6.0% | -0.4 | negative | +66.7% | -1.0 | 1 | +0.0% | +0.0% | -6% | -1.28 | +59% | +0.02 | +0.05 | +0.01 |
-| FXF | Swiss franc | -3.0% | -4.4% | -9.0% | -12.4% | +7.1% | -0.6 | negative | +100.0% | +0.0 | 1 | +0.0% | +0.0% | -6% | -1.34 | +56% | -0.05 | -0.10 | +0.12 |
+| FXF | Swiss franc | -3.0% | -4.4% | -9.0% | -12.4% | +7.1% | -0.6 | negative | +100.0% | +0.0 | 1 | +0.0% | +0.0% | -6% | -1.35 | +56% | -0.05 | -0.10 | +0.12 |

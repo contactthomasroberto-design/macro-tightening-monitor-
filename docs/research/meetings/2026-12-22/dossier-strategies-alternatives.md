@@ -44,18 +44,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | +0,8 % | -29,4 % | -28,6 % | -0,51 |
-| BITO | Crypto | hors univers | +5,1 % | -19,6 % | -48,1 % | -1,39 |
-| IBIT | Crypto | hors univers | +5,1 % | -19,5 % | -46,5 % | -1,37 |
-| VIXM | Stratégies alternatives | univers | -0,3 % | -11,5 % | -10,9 % | -0,41 |
-| TAIL | Stratégies alternatives | univers | +0,1 % | -7,7 % | -10,3 % | -0,72 |
-| BTAL | Stratégies alternatives | univers | +2,1 % | -5,5 % | -8,6 % | -0,12 |
-| VNQI | Immobilier | hors univers | +0,9 % | +3,0 % | -5,8 % | +0,13 |
-| PSP | Stratégies alternatives | hors univers | -0,6 % | +4,5 % | -11,1 % | +0,10 |
-| AMLP | Stratégies alternatives | hors univers | +0,6 % | +4,6 % | +16,8 % | +0,60 |
-| VNQ | Immobilier | détenu | +0,8 % | +4,8 % | +12,7 % | +0,88 |
-| REM | Immobilier | hors univers | -0,0 % | +6,8 % | -21,2 % | -0,44 |
-| MLPX | Stratégies alternatives | hors univers | +0,7 % | +8,1 % | +28,0 % | +1,21 |
+| VIXY | Stratégies alternatives | hors univers | +1,1 % | -29,2 % | -28,4 % | -0,51 |
+| BITO | Crypto | hors univers | +5,2 % | -19,5 % | -48,0 % | -1,38 |
+| IBIT | Crypto | hors univers | +5,2 % | -19,5 % | -46,4 % | -1,37 |
+| VIXM | Stratégies alternatives | univers | +0,3 % | -11,0 % | -10,3 % | -0,38 |
+| TAIL | Stratégies alternatives | univers | +0,2 % | -7,6 % | -10,2 % | -0,71 |
+| BTAL | Stratégies alternatives | univers | +2,0 % | -5,5 % | -8,6 % | -0,12 |
+| VNQI | Immobilier | hors univers | +0,9 % | +3,1 % | -5,7 % | +0,14 |
+| PSP | Stratégies alternatives | hors univers | -0,7 % | +4,3 % | -11,3 % | +0,08 |
+| AMLP | Stratégies alternatives | hors univers | +0,5 % | +4,5 % | +16,7 % | +0,59 |
+| VNQ | Immobilier | détenu | +0,7 % | +4,6 % | +12,6 % | +0,87 |
+| REM | Immobilier | hors univers | +0,1 % | +6,9 % | -21,1 % | -0,43 |
+| MLPX | Stratégies alternatives | hors univers | +0,5 % | +7,9 % | +27,9 % | +1,19 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -145,7 +145,7 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 21/12 | -1 pb | -5 pb | -2 pb |
 | Spread haut rendement (OAS) | 3,57 | 21/12 | -8 pb | -28 pb | -19 pb |
-| VIX | 17,61 | 22/12 | +0,61 pt | -7,79 pt | -9,01 pt |
+| VIX | 17,35 | 22/12 | +0,35 pt | -8,05 pt | -9,27 pt |
 | VIX 3 mois | 19,89 | 21/12 | -0,40 pt | -5,17 pt | -7,14 pt |
 | MOVE (volatilité des taux) | 86,89 | 22/12 | -0,04 pt | -5,71 pt | -19,42 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
@@ -170,14 +170,14 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Pente 10 ans - 2 ans | 0,16 | 21/12/2026 | 18 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,65 | 21/12/2026 | 65 | +0,2 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 21/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
-| Taux réel 10 ans | 2,84 | 18/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
+| Taux réel 10 ans | 2,87 | 21/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,61 | 22/12/2026 | 51 | -0,2 | 9,14 / 82,69 | 2006 |
+| VIX | 17,35 | 22/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2006 |
 | MOVE | 86,89 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
-| États-Unis - Japon 10 ans | 2,24 | 01/12/2026 | 61 | +0,2 | 0,53 / 3,93 | 2006 |
+| États-Unis - Japon 10 ans | 2,28 | 01/12/2026 | 62 | +0,2 | 0,53 / 3,93 | 2006 |
 | Haut rendement - IG (OAS) | 2,61 | 01/12/2026 | 95 | +1,7 | 1,83 / 2,85 | 2023 |
 
