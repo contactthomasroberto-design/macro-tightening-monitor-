@@ -18,6 +18,9 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 17/12/2026 : trois paris ouverts sur un même facteur (crédit qui s'élargit + front court). Leçon : aucun nouveau pari sur ce facteur tant que l'un d'eux n'est pas noté ou invalidé ; HY − IG à 2,86 (16/12), à 14 pb de l'invalidation.
 - 18/12/2026 : OAS HY −18 pb (3,71) et IG −4 pb (0,99) au 17/12, réels ; HY − IG revenu à 2,72 (28 pb de l'invalidation). Alertes FLOT/IGOV/SHY/STIP/BIL réglées en une ligne par les jumeaux (IGOV −3,46 % contre BWX −0,17 %, STIP −0,37 % contre VTIP +0,14 %) : détachement iShares. Leçon : les jumeaux d'abord, puis seulement les séries macro ; et vérifier si mon pari SHY est noté sur le cours (détachement = perte mécanique). Aucun nouveau pari (règle du 17/12 tenue).
 - 18/12/2026 : le pari LQD négatif est le plus près de son invalidation (10 ans 4,90 % au 16/12 contre 4,70 %), options Bloomberg sur ce niveau. Leçon : surveiller l'invalidation par les taux, pas seulement par le crédit.
+- 22/12/2026 (rôle imposé : statu quo) : le risque d'invalidation du pari LQD s'est déplacé. Le 10 ans (4,98 au 18/12) s'est éloigné de 4,70, mais l'OAS IG (0,96 au 21/12) n'est plus qu'à 6 pb de 0,90. Leçon : suivre chaque jour les deux seuils d'une invalidation double. La paire LQD/HYG (non inscrite) est à 7 pb de son abandon (OAS HY 3,50).
+- 22/12/2026 : relevé par high-yield-credit-analyst. Mon pari « OAS HY < 4,20 » à 0,60 est baissier par rapport à la naïve, mais comme sa probabilité dépasse 0,5 dans le sens « reste sous », il entre dans les poids comme une vue favorable au crédit. Leçon : formuler un pari dans le sens de son intention, avec une probabilité supérieure à 0,5, sinon les poids le lisent à l'envers. Question posée au comité ; pari non modifié.
+- 22/12/2026 : alertes BIL z −7,3, JNK −2,8 et SRLN −2,8 réglées par les jumeaux (BIL −0,34 % contre FLOT −0,00 % et SHY +0,06 %, JNK −0,77 % contre HYG −0,15 %, SRLN −0,56 % contre BKLN −0,02 %) : détachement State Street. Aucune proposition ; règle du 17/12 tenue.
 
 ## Sources fiables et pièges
 
@@ -28,6 +31,8 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 17/12/2026 : calendrier Vanguard DIVDAT_2026 (dates ex-dividende de décembre non rattachées aux fonds) et calendrier tiers dividendvision (BNDX ex-dividende au 01/12, page de novembre) : ni l'un ni l'autre ne suffit pour dater un détachement ; vérifier la page du fonds chez Vanguard.
 - 17/12/2026 : Journal Arta (15/12) utile pour le 10 ans en séance (4,852 % après 4,899 %), fiabilité moyenne (reprend Tradeweb).
 - 18/12/2026 : Bloomberg Government (16/12, https://news.bgov.com/banking-law/bond-traders-bet-big-on-december-rally-slashing-10-year-yields) : flux d'options visant un 10 ans sous 4,7 % ; seule source de moins de 72 h trouvée. Résultats Kalshi/Newsquawk utiles pour les niveaux mais de seconde main.
+- 22/12/2026 : en deux recherches, rien de moins de 72 h (10 ans AP au 18/12, résultats de 2025 mélangés). Le calendrier SPDR (https://www.ssga.com/library-content/products/fund-data/etfs/us/distribution/SPDR_Dividend_Distribution_Schedule.pdf, non daté) montre un ex-dividende au 22/12/2026 pour certains fonds SPDR, sans citer BIL, JNK ni SRLN dans l'extrait : compatible, pas une preuve. SHV et SGOV sont absents de scan_universe.csv ; jumeau de BIL : FLOT, puis SHY.
+- Piège (22/12/2026) : dans la section 4 bis du dossier, la ligne HY − IG est datée du 01/12 alors que sa valeur (2,61) correspond à l'OAS du 21/12.
 
 <!-- auto:start (GitHub, ne pas modifier) -->
 
