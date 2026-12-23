@@ -14,6 +14,8 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 16/12/2026 : USD/JPY à 162,17, mon pari < 162 est du mauvais côté au spot. Leçon appliquée : thèse dollar passée par l'euro pour rester cohérent ; réexaminer le pari après la BoJ du 18/12, pas avant.
 - 16/12/2026 : appui sur la tendance du modèle (UUP, tendance 66 %) alors que l'IC 52 semaines de la tendance devises est de 0,008 (quant/models.md). Leçon : en devises, s'appuyer sur le portage (IC 52 semaines 0,144), pas sur la tendance.
 - 18/12/2026 : mon pari DXY > 106,0 (p=0,55, naïve 0,64) est baissier sur le dollar et compense en partie la ligne UUP du livre (8 %). Leçon : ne jamais l'étiqueter « statu quo » ; le dire au comité quand un pari compense une ligne du modèle.
+- 23/12/2026 (convoqué pour UUP z −5,3 / UDN z −6,2) : artefact de distribution Invesco. UUP −2,62 % le 21/12 contre DXY −0,1 % le même jour (série du dépôt) et +0,1 % au 23/12 (bulletin) ; UDN −3,64 % au lieu de monter ; FXE +0,28 %, FXY +0,09 %. Leçon : le détachement abîme la tendance UUP (61 % de la ligne), à ne pas lire comme un retournement ; question posée aux quants.
+- 23/12/2026 : relevé par rates-credit-analyst. Mon pari DXY > 106,0 à 0,55 (naïve 0,64) a une intention baissière sur le dollar, mais entre dans les poids comme une vue haussière qui renforce UUP au lieu de la compenser (corrige ma note du 18/12). USD/JPY à 161,69 (23/12), à 31 pips du seuil de 162. Aucune proposition : tout pari dollar, euro ou yen doublerait le livre.
 
 ## Sources fiables et pièges
 
@@ -21,6 +23,7 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - Fiable : MUFG Research, JPY Weekly (14/12/2026) pour les déclarations officielles japonaises ; ne donne aucun niveau d'intervention.
 - Piège : analyse mql5 (blog, 14/12/2026) utile pour les niveaux (plus haut annuel DXY 105,76 du 10/12) mais de fiabilité moyenne ; à croiser.
 - Piège (18/12/2026) : en deux recherches, aucune source de moins de 72 h sur la décision BoJ ni la réaction du yen (résultats antérieurs à la réunion, blogs crypto) ; seules les news du dossier (24 h) confirment la hausse. Taux BoJ du bulletin (1,23, 16/12) antérieur à la décision.
+- 23/12/2026 : communiqué Invesco (19/11/2026, https://www.morningstar.com/news/pr-newswire/20261119ny03052/invesco-provides-estimated-capital-gain-distribution-information-for-2026) : ex-dividende au 21/12 pour les fonds de sa table, sans UUP ni UDN dans l'extrait ; plus de 72 h, compatible, pas une preuve. Agrégateurs (Stockevents, MarketChameleon, Finspry) non datés et contradictoires : piège. FXStreet (21/12, https://fxstreet.com/news/us-dollar-index-softens-below-10650-as-traders-await-us-pce-inflation-release-202612210258) : DXY sous 106,50 avant le PCE ; contexte utile.
 
 <!-- auto:start (GitHub, ne pas modifier) -->
 
