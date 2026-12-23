@@ -72,3 +72,11 @@ Le comité la relit au début de chaque séance et y ajoute au plus 3 leçons pa
   3,57). Une condition de levée « stress recalculé sous 14 % » ne dépend donc que du livre, jamais du marché ; et
   une estimation proportionnelle de l'effet d'un derisk (−15,3 % le 18/12) sous-estimait le vrai chiffre (−16,5 %).
   Source : avocat du diable du 22/12.
+
+## 2026-12-23 (séance du soir)
+- **Une série de taux directeur n'annonce pas une décision le jour même : vérifier le communiqué daté.** Le
+  17/12, la note du comité a écrit « dépôt BCE à 2,50 %, inchangé » d'après la série EA_DFR, qui n'enregistre une
+  décision qu'à sa date d'effet (2,75 % le 23/12 pour une hausse décidée le 17/12) ; même retard pour la BoJ
+  (JP_CALL_D à 1,48 % le 21/12 pour une décision du 18/12). Le jour d'une réunion de banque centrale, le comité cite
+  le communiqué ou une source datée de moins de 72 h, ou écrit « décision non vérifiée » ; il ne conclut jamais
+  « inchangé » d'après la série. Source : synthèse macro du 23/12, erratum dans docs/research/daily/2026-12-17.md.

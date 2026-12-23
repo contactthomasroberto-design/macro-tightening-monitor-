@@ -146,3 +146,11 @@ date,agent,status,task,summary,link
 2026-12-23,high-yield-credit-analyst,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-23/synthese-taux-credit-et-changes.md
 2026-12-23,fx-strategist,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-23/synthese-taux-credit-et-changes.md
 2026-12-23,volatility-tail-strategist,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-23/synthese-strategies-alternatives.md
+2026-12-23,chief-investment-officer,terminé,"Comité du 23/12 : aucune proposition, données arrêtées au 21/12",Rafraîchissement en panne (JP_CPI) ; erratum BCE du 17/12,docs/research/daily/2026-12-23.md
+2026-12-23,high-yield-credit-analyst,terminé,Comité du 23/12 : avocat du diable sur la duration mondiale,"IEF, T10YIE et JP_10Y : une seule exposition, du mauvais côté",docs/research/committee/2026-12-23/avocat-du-diable.md
+2026-12-23,risk-manager,terminé,Comité du 23/12 : contrôle des seuils,"IEF à 3 pb, T10YIE à 4 pb de leurs invalidations ; derisk jusqu'au 29/12",docs/research/daily/2026-12-23.md
+2026-12-23,central-bank-watcher,terminé,Comité du 23/12 : BCE et BoJ,"Hausses réelles, séries enregistrées avec retard",docs/research/meetings/2026-12-23/synthese-macro-et-strategie.md
+2026-12-23,fx-strategist,terminé,Comité du 23/12 : UUP,"Distribution Invesco non ajustée (UUP −2,62 % contre DXY −0,1 %)",docs/research/meetings/2026-12-23/synthese-taux-credit-et-changes.md
+2026-12-23,energy-commodities-analyst,terminé,"Comité du 23/12 : DBA, DBB, DBC",Distribution Invesco DB non ajustée,docs/research/meetings/2026-12-23/synthese-secteurs.md
+2026-12-23,rates-credit-analyst,terminé,Comité du 23/12 : desk taux,Aucune proposition,docs/research/meetings/2026-12-23/synthese-taux-credit-et-changes.md
+2026-12-23,europe-analyst,terminé,Comité du 23/12 : desk actions,Pari de queue VGK probablement invalidé (Euro Stoxx 50 à 6 160),docs/research/meetings/2026-12-23/synthese-actions-par-zone.md
