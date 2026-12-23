@@ -6,78 +6,78 @@
 
 | Classe | Instruments | Détenus | 1 semaine | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| Thématiques | 9 | 0 | +3,1 % | +7,5 % | -14,0 % | -0,13 |
-| Immobilier | 3 | 1 | +2,4 % | +4,6 % | -5,7 % | +0,14 |
-| Actions US | 13 | 1 | +4,5 % | +4,1 % | +9,2 % | +0,38 |
-| Actions monde | 18 | 2 | +3,4 % | +3,6 % | +5,5 % | +0,12 |
-| Actions émergentes | 22 | 5 | +2,2 % | +3,1 % | -3,4 % | -0,09 |
-| Secteurs US | 17 | 2 | +4,1 % | +2,2 % | +10,1 % | +0,54 |
-| Matières premières | 18 | 3 | +0,9 % | +1,0 % | -5,6 % | -0,58 |
-| Stratégies alternatives | 15 | 1 | +0,5 % | +0,4 % | -2,0 % | -0,12 |
-| Crédit | 16 | 1 | -0,0 % | +0,2 % | -0,7 % | -0,02 |
-| Obligations d'État | 12 | 2 | -1,1 % | -0,8 % | -0,9 % | -0,14 |
-| Devises | 9 | 1 | +0,1 % | -2,0 % | -3,4 % | -0,75 |
-| Crypto | 3 | 0 | +3,6 % | -19,5 % | -48,0 % | -1,37 |
+| Thématiques | 9 | 0 | +3,9 % | +3,6 % | -12,9 % | -0,29 |
+| Immobilier | 3 | 1 | +1,5 % | +3,0 % | -6,6 % | -0,14 |
+| Actions US | 13 | 1 | +3,0 % | +1,9 % | +9,5 % | +0,18 |
+| Actions émergentes | 22 | 5 | +1,4 % | +1,0 % | -3,2 % | -0,30 |
+| Secteurs US | 17 | 2 | +2,5 % | +0,7 % | +10,0 % | +0,36 |
+| Crédit | 16 | 1 | +0,1 % | +0,5 % | -0,7 % | -0,01 |
+| Actions monde | 18 | 2 | +1,9 % | +0,3 % | +4,7 % | -0,13 |
+| Stratégies alternatives | 15 | 1 | +1,0 % | +0,2 % | -1,8 % | -0,18 |
+| Obligations d'État | 12 | 2 | -1,0 % | +0,1 % | -1,0 % | -0,06 |
+| Matières premières | 18 | 3 | +1,6 % | -1,1 % | -5,1 % | -0,59 |
+| Devises | 9 | 1 | +0,0 % | -2,3 % | -3,4 % | -0,90 |
+| Crypto | 3 | 0 | -3,8 % | -28,0 % | -50,6 % | -1,63 |
 
 ## Plus forts mouvements de la semaine
 
 | Code | Classe | Statut | 1 semaine | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | -17,7 % | -29,2 % | -28,4 % | -0,51 |
-| BNO | Matières premières | détenu | +12,5 % | +3,7 % | +116,1 % | +1,23 |
-| USO | Matières premières | hors univers | +11,9 % | +2,1 % | +106,2 % | +0,95 |
-| ETHA | Crypto | hors univers | +8,7 % | -4,5 % | -48,8 % | -0,73 |
-| SMH | Secteurs US | hors univers | +8,7 % | +11,2 % | +23,6 % | +0,10 |
-| XLE | Secteurs US | détenu | +8,6 % | +2,2 % | +41,1 % | +0,75 |
-| XLK | Secteurs US | hors univers | +8,5 % | +10,7 % | +15,0 % | +0,25 |
-| XOP | Secteurs US | hors univers | +8,4 % | -1,9 % | +32,3 % | +0,09 |
-| VIXM | Stratégies alternatives | univers | -8,3 % | -11,0 % | -10,3 % | -0,38 |
-| XLC | Secteurs US | hors univers | +8,0 % | +16,6 % | -0,0 % | +1,25 |
-| IWF | Actions US | hors univers | +7,6 % | +10,5 % | -4,8 % | +0,16 |
-| EWT | Actions émergentes | détenu | +7,0 % | +11,9 % | +31,7 % | +0,26 |
+| VIXY | Stratégies alternatives | hors univers | -16,8 % | -20,6 % | -29,1 % | -0,38 |
+| SMH | Secteurs US | hors univers | +12,6 % | +4,4 % | +29,7 % | +0,03 |
+| XLK | Secteurs US | hors univers | +10,2 % | +5,1 % | +17,7 % | +0,11 |
+| EWT | Actions émergentes | détenu | +8,2 % | +3,9 % | +37,3 % | +0,08 |
+| IWF | Actions US | hors univers | +8,0 % | +5,1 % | -3,6 % | -0,08 |
+| UNG | Matières premières | hors univers | -7,5 % | -0,9 % | -17,0 % | -0,18 |
+| QQQ | Actions US | hors univers | +7,5 % | +5,3 % | +10,9 % | +0,18 |
+| VIXM | Stratégies alternatives | univers | -7,2 % | -8,8 % | -10,6 % | -0,31 |
+| BNO | Matières premières | détenu | +7,0 % | +0,9 % | +109,7 % | +1,13 |
+| MTUM | Actions US | univers | +6,8 % | +5,8 % | +8,4 % | +0,01 |
+| ARGT | Actions émergentes | hors univers | +6,5 % | +10,1 % | -19,6 % | -0,27 |
+| USO | Matières premières | hors univers | +6,5 % | -0,1 % | +99,5 % | +0,84 |
 
 ## Mouvements inhabituels sur un mois (|z| ≥ 2) : 4
 
 | Code | Classe | Statut | 1 semaine | 1 mois | Depuis le 1er janv. | Tendance | z 1 mois |
 |---|---|---|---|---|---|---|---|
-| UDN | Devises | hors univers | -4,2 % | -5,9 % | -9,8 % | -2,24 | -3.0 |
-| VTIP | Obligations d'État | hors univers | -1,4 % | -1,5 % | +0,4 % | -0,93 | -2.5 |
-| ITA | Secteurs US | univers | +4,4 % | +12,5 % | +4,3 % | +0,90 | +2.1 |
-| XLC | Secteurs US | hors univers | +8,0 % | +16,6 % | -0,0 % | +1,25 | +3.3 |
+| UDN | Devises | hors univers | -4,1 % | -6,0 % | -9,9 % | -2,34 | -3.0 |
+| VTIP | Obligations d'État | hors univers | -1,5 % | -1,3 % | +0,3 % | -0,95 | -2.1 |
+| XLC | Secteurs US | hors univers | +6,2 % | +12,5 % | -0,9 % | +0,90 | +2.5 |
+| BIL | Obligations d'État | détenu | +0,1 % | +0,3 % | +3,6 % | +10,15 | +5.2 |
 
 ## Hors portefeuille : tendance la plus forte et la plus faible
 
 | Code | Classe | Statut | 1 semaine | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| FLOT | Crédit | hors univers | +0,1 % | +0,4 % | +4,0 % | +1,83 |
-| XLC | Secteurs US | hors univers | +8,0 % | +16,6 % | -0,0 % | +1,25 |
-| MLPX | Stratégies alternatives | hors univers | +6,5 % | +7,9 % | +27,9 % | +1,19 |
-| IBB | Secteurs US | hors univers | +2,1 % | +10,1 % | +30,3 % | +1,17 |
-| BKLN | Crédit | hors univers | +0,3 % | +1,1 % | +3,8 % | +1,14 |
-| SCHD | Actions US | hors univers | +3,9 % | +2,0 % | +29,3 % | +1,09 |
-| QAT | Actions émergentes | hors univers | +1,1 % | +5,8 % | +2,3 % | +1,06 |
-| USMV | Actions US | univers | +3,9 % | +4,1 % | +9,7 % | +0,97 |
-| UDN | Devises | hors univers | -4,2 % | -5,9 % | -9,8 % | -2,24 |
-| BITO | Crypto | hors univers | +3,6 % | -19,5 % | -48,0 % | -1,38 |
-| IBIT | Crypto | hors univers | +3,6 % | -19,5 % | -46,4 % | -1,37 |
-| FXE | Devises | univers | -0,6 % | -2,3 % | -8,1 % | -1,36 |
-| FXF | Devises | univers | +0,3 % | -3,0 % | -9,0 % | -1,17 |
+| FLOT | Crédit | hors univers | +0,1 % | +0,4 % | +4,0 % | +1,86 |
+| QAT | Actions émergentes | hors univers | +1,6 % | +6,1 % | +3,0 % | +1,18 |
+| IBB | Secteurs US | hors univers | +1,7 % | +8,5 % | +31,1 % | +1,10 |
+| BKLN | Crédit | hors univers | +0,3 % | +0,9 % | +3,9 % | +1,07 |
+| MLPX | Stratégies alternatives | hors univers | +4,2 % | +5,5 % | +27,2 % | +1,01 |
+| SCHD | Actions US | hors univers | +1,7 % | +0,8 % | +28,7 % | +0,92 |
+| XLC | Secteurs US | hors univers | +6,2 % | +12,5 % | -0,9 % | +0,90 |
+| SOYB | Matières premières | hors univers | +3,9 % | +6,7 % | +24,2 % | +0,90 |
+| UDN | Devises | hors univers | -4,1 % | -6,0 % | -9,9 % | -2,34 |
+| BITO | Crypto | hors univers | -3,8 % | -28,1 % | -50,6 % | -1,64 |
+| IBIT | Crypto | hors univers | -3,9 % | -28,0 % | -49,1 % | -1,63 |
+| FXE | Devises | univers | -0,4 % | -2,5 % | -8,2 % | -1,45 |
+| FXF | Devises | univers | +0,0 % | -2,6 % | -9,1 % | -1,17 |
 
 ## Diversification : une tranche de 5 % sur 3 ans (non détenus)
 
-Sharpe du livre seul sur la période : 1.23. Sans coûts, période choisie après coup : à tester dans le labo avant toute décision.
+Sharpe du livre seul sur la période : 1.25. Sans coûts, période choisie après coup : à tester dans le labo avant toute décision.
 
 | Code | Classe | Statut | Δ Sharpe | Δ perte max | Corrélation au livre |
 |---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | +0.262 | +2,87 % | -0,80 |
-| USO | Matières premières | hors univers | +0.146 | +0,06 % | -0,02 |
-| VIXM | Stratégies alternatives | univers | +0.103 | +1,39 % | -0,73 |
-| GSG | Matières premières | hors univers | +0.073 | -0,02 % | +0,10 |
-| MLPX | Stratégies alternatives | hors univers | +0.072 | +0,15 % | +0,33 |
-| EWP | Actions monde | hors univers | +0.057 | +0,25 % | +0,57 |
+| VIXY | Stratégies alternatives | hors univers | +0.264 | +2,87 % | -0,80 |
+| USO | Matières premières | hors univers | +0.140 | +0,11 % | -0,02 |
+| VIXM | Stratégies alternatives | univers | +0.104 | +1,39 % | -0,73 |
+| GSG | Matières premières | hors univers | +0.071 | -0,02 % | +0,10 |
+| MLPX | Stratégies alternatives | hors univers | +0.071 | +0,19 % | +0,33 |
+| EWP | Actions monde | hors univers | +0.054 | +0,25 % | +0,57 |
 | GDX | Thématiques | hors univers | +0.054 | -0,65 % | +0,45 |
-| IAU | Matières premières | hors univers | +0.053 | -0,33 % | +0,35 |
+| IAU | Matières premières | hors univers | +0.054 | -0,33 % | +0,34 |
 | EPU | Actions émergentes | hors univers | +0.052 | -0,62 % | +0,62 |
-| GDXJ | Thématiques | hors univers | +0.047 | -0,97 % | +0,47 |
+| GDXJ | Thématiques | hors univers | +0.046 | -0,97 % | +0,46 |
 
 Source des prix : Yahoo Finance (API chart, usage personnel), clôtures ajustées, 3 ans. Portefeuille modèle sur papier, aucune recommandation.

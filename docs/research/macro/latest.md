@@ -1,4 +1,4 @@
-# Bulletin macro — 22/12/2026
+# Bulletin macro — 23/12/2026
 
 Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/series.yaml : FRED, BCE, BoJ, NY Fed, Yahoo…). Des faits et leurs sources : aucune prévision, aucune opinion. Portefeuille modèle sur papier.
 
@@ -19,12 +19,12 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Taux réel 10 ans (TIPS) | 2,87 | 21/12 | +3 pb | +9 pb | -1 pb |
 | Point mort d'inflation 10 ans | 2,16 | 22/12 | +1 pb | +9 pb | +1 pb |
 | Prime de terme 10 ans (ACM) | 0,65 | 21/12 | +2 pb | +12 pb | -4 pb |
-| BCE, taux de dépôt | 2,50 | 22/12 | +0 pb | +0 pb | +0 pb |
+| BCE, taux de dépôt | 2,75 | 23/12 | +25 pb | +25 pb | +25 pb |
 | Zone euro AAA 2 ans | 2,98 | 21/12 | +1 pb | +4 pb | -5 pb |
 | Zone euro AAA 10 ans | 3,26 | 21/12 | +2 pb | +10 pb | -10 pb |
-| BoJ, taux au jour le jour | 1,23 | 18/12 | -0 pb | +0 pb | +0 pb |
-| JGB 2 ans | 1,87 | 21/12 | +0 pb | +8 pb | +2 pb |
-| JGB 10 ans | 2,74 | 21/12 | +1 pb | +15 pb | -13 pb |
+| BoJ, taux au jour le jour | 1,48 | 21/12 | +25 pb | +25 pb | +25 pb |
+| JGB 2 ans | 1,87 | 22/12 | +0 pb | +6 pb | +5 pb |
+| JGB 10 ans | 2,75 | 22/12 | +1 pb | +13 pb | -8 pb |
 
 ## 3. Crédit (points de base), volatilité et stress (points)
 
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,12 | 22/12 | -0,0 % | +0,4 % | +2,2 % |
-| EUR/USD | 1,07 | 22/12 | +0,2 % | -0,4 % | -2,5 % |
-| USD/JPY | 161,61 | 22/12 | -0,0 % | -0,1 % | +1,7 % |
-| Brent | 91,52 | 22/12 | +1,0 % | +10,0 % | -1,1 % |
-| Or | 3615,80 | 22/12 | -0,6 % | -3,3 % | +2,9 % |
+| Dollar (DXY) | 106,16 | 23/12 | +0,0 % | +0,4 % | +2,3 % |
+| EUR/USD | 1,07 | 23/12 | -0,1 % | -0,6 % | -1,9 % |
+| USD/JPY | 161,68 | 23/12 | -0,0 % | -0,1 % | +1,7 % |
+| Brent | 91,05 | 23/12 | +0,5 % | +9,5 % | -1,6 % |
+| Or | 3609,10 | 23/12 | +0,0 % | -0,8 % | -1,2 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -75,7 +75,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
-| États-Unis - Japon 10 ans | 2,28 | 01/12/2026 | 62 | +0,2 | 0,53 / 3,93 | 2006 |
+| États-Unis - Japon 10 ans | 2,27 | 01/12/2026 | 61 | +0,2 | 0,53 / 3,93 | 2006 |
 | Haut rendement - IG (OAS) | 2,61 | 01/12/2026 | 95 | +1,7 | 1,83 / 2,85 | 2023 |
 
 ## 5. Croissance et inflation en un coup d'œil
@@ -209,18 +209,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Thématiques | 9 | +3,1 % | +7,5 % | -14,0 % |
-| Immobilier | 3 | +2,4 % | +4,6 % | -5,7 % |
-| Actions US | 13 | +4,5 % | +4,1 % | +9,2 % |
-| Actions monde | 18 | +3,4 % | +3,6 % | +5,5 % |
-| Actions émergentes | 22 | +2,2 % | +3,1 % | -3,4 % |
-| Secteurs US | 17 | +4,1 % | +2,2 % | +10,1 % |
-| Matières premières | 18 | +0,9 % | +1,0 % | -5,6 % |
-| Stratégies alternatives | 15 | +0,5 % | +0,4 % | -2,0 % |
-| Crédit | 16 | -0,0 % | +0,2 % | -0,7 % |
-| Obligations d'État | 12 | -1,1 % | -0,8 % | -0,9 % |
-| Devises | 9 | +0,1 % | -2,0 % | -3,4 % |
-| Crypto | 3 | +3,6 % | -19,5 % | -48,0 % |
+| Thématiques | 9 | +3,9 % | +3,6 % | -12,9 % |
+| Immobilier | 3 | +1,5 % | +3,0 % | -6,6 % |
+| Actions US | 13 | +3,0 % | +1,9 % | +9,5 % |
+| Actions émergentes | 22 | +1,4 % | +1,0 % | -3,2 % |
+| Secteurs US | 17 | +2,5 % | +0,7 % | +10,0 % |
+| Crédit | 16 | +0,1 % | +0,5 % | -0,7 % |
+| Actions monde | 18 | +1,9 % | +0,3 % | +4,7 % |
+| Stratégies alternatives | 15 | +1,0 % | +0,2 % | -1,8 % |
+| Obligations d'État | 12 | -1,0 % | +0,1 % | -1,0 % |
+| Matières premières | 18 | +1,6 % | -1,1 % | -5,1 % |
+| Devises | 9 | +0,0 % | -2,3 % | -3,4 % |
+| Crypto | 3 | -3,8 % | -28,0 % | -50,6 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 
@@ -228,7 +228,6 @@ Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest
 
 | Date | Publication |
 |---|---|
-| Tue 22/12 | Fed (communiqué du FOMC) |
 | Wed 23/12 | Commandes de biens durables |
 | Wed 23/12 | Fed (communiqué du FOMC) |
 | Wed 23/12 | Mises en chantier |

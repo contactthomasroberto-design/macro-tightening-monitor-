@@ -1,18 +1,18 @@
 # Dette émergente (calcul GitHub)
 
-*`em-debt-analyst` — 22/12/2026 22:27 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`em-debt-analyst` — 23/12/2026 02:02 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : EM sovereign debt (USD) (+0.1 pt/an) ; le moins attractif : EM local-currency debt (-0.1 pt/an).
 
-- EM sovereign debt (USD) : 1 mois +0,9 %, 12 mois -1,6 %, -4 % du plus haut, vol 6 % ; familles trend -0.2, macro +0.4, regime +0.1 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
-- EM local-currency debt : 1 mois +0,3 %, 12 mois -1,5 %, -6 % du plus haut, vol 6 % ; familles trend -0.2, macro +0.4, regime +0.3 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
+- EM sovereign debt (USD) : 1 mois +0,3 %, 12 mois -1,7 %, -4 % du plus haut, vol 7 % ; familles trend -0.2, macro +0.4, regime +0.1 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
+- EM local-currency debt : 1 mois +0,2 %, 12 mois -1,2 %, -6 % du plus haut, vol 7 % ; familles trend -0.2, macro +0.4, regime +0.3 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
 - broad dollar : 126 (+3 sur un mois, z +1.6 ; percentile 5 ans 90 %).
 - UST 10Y : 5.02 (-0.02 sur un mois, z -0.2 ; percentile 5 ans 98 %).
 - US HY OAS (risk appetite) : 3.57 (+0.05 sur un mois, z +0.1 ; percentile 5 ans 93 %).
-- Valeur relative candidate : long EM sovereign debt (USD) / short EM local-currency debt — écart de vues +0.2 pt/an, corrélation 1 an +0.76, ratio à z +0.9 sur un an .
+- Valeur relative candidate : long EM sovereign debt (USD) / short EM local-currency debt — écart de vues +0.2 pt/an, corrélation 1 an +0.76, ratio à z +0.6 sur un an .
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| EMB | EM sovereign debt (USD) | +0.9% | -0.7% | -1.6% | -4.2% | +6.2% | +0.1 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -2% | +0.18 | +79% | +0.25 | +0.60 | -0.12 |
-| EMLC | EM local-currency debt | +0.3% | -2.5% | -1.5% | -5.8% | +6.3% | -0.1 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -2% | -0.08 | +80% | +0.19 | +0.42 | +0.03 |
+| EMB | EM sovereign debt (USD) | +0.3% | -1.3% | -1.7% | -4.3% | +6.5% | +0.1 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -2% | -0.17 | +79% | +0.25 | +0.60 | -0.13 |
+| EMLC | EM local-currency debt | +0.2% | -2.9% | -1.2% | -5.7% | +6.7% | -0.1 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -1% | -0.10 | +80% | +0.19 | +0.42 | +0.02 |

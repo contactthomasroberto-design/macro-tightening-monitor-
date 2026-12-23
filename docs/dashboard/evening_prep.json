@@ -1,37 +1,53 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "alerts": [
   {
-   "id": "BIL",
-   "label": "BIL (Obligations d'État)",
-   "date": "2026-12-22",
-   "change": -0.00328,
-   "pct": true,
-   "z": -7.272120922032283
+   "id": "EA_DFR",
+   "label": "ECB deposit facility rate",
+   "date": "2026-12-23",
+   "change": 0.25,
+   "pct": false,
+   "z": 11.15813462250605
   },
   {
-   "id": "KMLM",
-   "label": "KMLM (Stratégies alternatives)",
-   "date": "2026-12-22",
-   "change": -0.04465,
-   "pct": true,
-   "z": -4.135819676941322
+   "id": "JP_CALL_D",
+   "label": "Japan uncollateralised overnight call rate, daily (Bank of Japan API)",
+   "date": "2026-12-21",
+   "change": 0.25,
+   "pct": false,
+   "z": 9.06473720581688
   },
   {
-   "id": "SRLN",
-   "label": "SRLN (Crédit)",
-   "date": "2026-12-22",
-   "change": -0.006,
+   "id": "UDN",
+   "label": "UDN (Devises)",
+   "date": "2026-12-21",
+   "change": -0.03636,
    "pct": true,
-   "z": -2.9635048910493236
+   "z": -6.201086227136347
   },
   {
-   "id": "JNK",
-   "label": "JNK (Crédit)",
-   "date": "2026-12-22",
-   "change": -0.00719,
+   "id": "UUP",
+   "label": "UUP (Devises)",
+   "date": "2026-12-21",
+   "change": -0.02624,
    "pct": true,
-   "z": -2.6543653851006153
+   "z": -5.268080010294791
+  },
+  {
+   "id": "DBA",
+   "label": "DBA (Matières premières)",
+   "date": "2026-12-21",
+   "change": -0.01753,
+   "pct": true,
+   "z": -2.6624581218692467
+  },
+  {
+   "id": "DBB",
+   "label": "DBB (Matières premières)",
+   "date": "2026-12-21",
+   "change": -0.0344,
+   "pct": true,
+   "z": -2.6620019040837066
   }
  ],
  "analogs": [
@@ -95,8 +111,8 @@
     "us-economist",
     "central-bank-watcher"
    ],
-   "path": "docs/research/meetings/2026-12-22/dossier-macro-et-strategie.md",
-   "synthese": "docs/research/meetings/2026-12-22/synthese-macro-et-strategie.md"
+   "path": "docs/research/meetings/2026-12-23/dossier-macro-et-strategie.md",
+   "synthese": "docs/research/meetings/2026-12-23/synthese-macro-et-strategie.md"
   },
   {
    "desk": "Actions par zone",
@@ -106,8 +122,8 @@
     "japan-asia-analyst",
     "emerging-markets-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-22/dossier-actions-par-zone.md",
-   "synthese": "docs/research/meetings/2026-12-22/synthese-actions-par-zone.md"
+   "path": "docs/research/meetings/2026-12-23/dossier-actions-par-zone.md",
+   "synthese": "docs/research/meetings/2026-12-23/synthese-actions-par-zone.md"
   },
   {
    "desk": "Secteurs",
@@ -119,8 +135,8 @@
     "financials-analyst",
     "defense-industrials-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-22/dossier-secteurs.md",
-   "synthese": "docs/research/meetings/2026-12-22/synthese-secteurs.md"
+   "path": "docs/research/meetings/2026-12-23/dossier-secteurs.md",
+   "synthese": "docs/research/meetings/2026-12-23/synthese-secteurs.md"
   },
   {
    "desk": "Taux, crédit et changes",
@@ -130,8 +146,8 @@
     "em-debt-analyst",
     "fx-strategist"
    ],
-   "path": "docs/research/meetings/2026-12-22/dossier-taux-credit-et-changes.md",
-   "synthese": "docs/research/meetings/2026-12-22/synthese-taux-credit-et-changes.md"
+   "path": "docs/research/meetings/2026-12-23/dossier-taux-credit-et-changes.md",
+   "synthese": "docs/research/meetings/2026-12-23/synthese-taux-credit-et-changes.md"
   },
   {
    "desk": "Stratégies alternatives",
@@ -140,8 +156,8 @@
     "volatility-tail-strategist",
     "multi-strategy-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-22/dossier-strategies-alternatives.md",
-   "synthese": "docs/research/meetings/2026-12-22/synthese-strategies-alternatives.md"
+   "path": "docs/research/meetings/2026-12-23/dossier-strategies-alternatives.md",
+   "synthese": "docs/research/meetings/2026-12-23/synthese-strategies-alternatives.md"
   },
   {
    "desk": "Quant et risque",
@@ -153,8 +169,8 @@
     "risk-manager",
     "stress-testing-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-22/dossier-quant-et-risque.md",
-   "synthese": "docs/research/meetings/2026-12-22/synthese-quant-et-risque.md"
+   "path": "docs/research/meetings/2026-12-23/dossier-quant-et-risque.md",
+   "synthese": "docs/research/meetings/2026-12-23/synthese-quant-et-risque.md"
   }
  ]
 }
