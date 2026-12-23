@@ -1,7 +1,7 @@
 date,family,d_sharpe,d_sharpe_recent,d_max_drawdown,d_2022,verdict
-2026-12-19,trend,-0.1146,-0.1835,-0.0075,-0.1142,garde sa place
-2026-12-19,macro,0.0099,-0.0061,0.0025,0.007,garde sa place
-2026-12-19,regime,0.0,0.0,0.0,0.0,à couper
-2026-12-19,value,0.013,-0.018,0.0106,-0.0185,garde sa place
-2026-12-19,carry,-0.0009,-0.0021,0.0,0.0,garde sa place
-2026-12-19,micro,0.0,0.0,0.0,0.0,à couper
+2026-12-23,trend,-0.0564,-0.1095,-0.0249,-0.0958,garde sa place
+2026-12-23,macro,0.0174,0.0389,-0.0085,-0.0146,à couper
+2026-12-23,regime,0.0028,-0.0283,-0.0048,0.0106,garde sa place
+2026-12-23,value,0.0382,0.0276,0.0127,-0.0095,à couper
+2026-12-23,carry,-0.0174,0.0194,-0.0067,0.0054,garde sa place
+2026-12-23,micro,0.0,0.0,0.0,0.0,à couper
