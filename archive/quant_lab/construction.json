@@ -15,8 +15,8 @@
    "IC 1 sem.": -0.003,
    "IC 13 sem.": -0.011,
    "IC 26 sem.": -0.048,
-   "t 1 sem.": 0.72,
-   "t 26 sem.": 0.012,
+   "t 1 sem.": 0.719,
+   "t 26 sem.": 0.011,
    "lecture": "sans preuve"
   },
   {
@@ -31,26 +31,26 @@
   {
    "famille": "regime",
    "IC 1 sem.": -0.027,
-   "IC 13 sem.": 0.062,
+   "IC 13 sem.": 0.061,
    "IC 26 sem.": 0.189,
-   "t 1 sem.": -0.134,
-   "t 26 sem.": 0.43,
+   "t 1 sem.": -0.135,
+   "t 26 sem.": 0.429,
    "lecture": "sans preuve"
   },
   {
    "famille": "trend",
    "IC 1 sem.": 0.035,
-   "IC 13 sem.": 0.004,
+   "IC 13 sem.": 0.003,
    "IC 26 sem.": -0.068,
    "t 1 sem.": 5.716,
-   "t 26 sem.": 2.264,
+   "t 26 sem.": 2.263,
    "lecture": "rapide"
   },
   {
    "famille": "value",
    "IC 1 sem.": 0.008,
    "IC 13 sem.": 0.021,
-   "IC 26 sem.": -0.002,
+   "IC 26 sem.": -0.001,
    "t 1 sem.": 0.729,
    "t 26 sem.": -0.479,
    "lecture": "sans preuve"
@@ -83,34 +83,34 @@
   "confirmed": false,
   "current": {
    "from": "1994-01",
-   "annual return": 0.0221445880743234,
-   "volatility": 0.1043237175106146,
-   "Sharpe": 0.18358092491350517,
-   "max drawdown": -0.3277477517410726
+   "annual return": 0.021718141216860554,
+   "volatility": 0.10428063134494632,
+   "Sharpe": 0.1796107607379623,
+   "max drawdown": -0.32774533748333134
   },
   "covariance": {
    "from": "1994-01",
-   "annual return": 0.0221445880743234,
-   "volatility": 0.1043237175106146,
-   "Sharpe": 0.18358092491350517,
-   "max drawdown": -0.3277477517410726
+   "annual return": 0.021718141216860554,
+   "volatility": 0.10428063134494632,
+   "Sharpe": 0.1796107607379623,
+   "max drawdown": -0.32774533748333134
   }
  },
  "H68_model": [
   {
    "index": "Modèle sans sélection, TREND actuel",
-   "annual return": 0.0691,
+   "annual return": 0.0693,
    "volatility": 0.0942,
-   "Sharpe": 0.576,
-   "Sharpe since 2019": 0.57,
+   "Sharpe": 0.5783,
+   "Sharpe since 2019": 0.5759,
    "max drawdown": -0.1891
   },
   {
    "index": "Modèle sans sélection, TREND H68",
-   "annual return": 0.0691,
+   "annual return": 0.0693,
    "volatility": 0.0942,
-   "Sharpe": 0.576,
-   "Sharpe since 2019": 0.57,
+   "Sharpe": 0.5783,
+   "Sharpe since 2019": 0.5759,
    "max drawdown": -0.1891
   }
  ],
@@ -119,10 +119,10 @@
   "table": [
    {
     "index": "Modèle sans sélection",
-    "annual return": 0.0691,
+    "annual return": 0.0693,
     "volatility": 0.0942,
-    "Sharpe": 0.576,
-    "Sharpe since 2019": 0.57,
+    "Sharpe": 0.5783,
+    "Sharpe since 2019": 0.5759,
     "max drawdown": -0.1891
    },
    {
@@ -138,7 +138,7 @@
     "annual return": 0.0252,
     "volatility": 0.0382,
     "Sharpe": 0.2259,
-    "Sharpe since 2019": -0.1446,
+    "Sharpe since 2019": -0.1447,
     "max drawdown": -0.1176
    },
    {
