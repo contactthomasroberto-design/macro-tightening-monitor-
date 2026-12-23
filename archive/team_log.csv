@@ -137,3 +137,12 @@ date,agent,status,task,summary,link
 2026-12-22,volatility-tail-strategist,terminé,Comité du 22/12 : desk alternatives,"Pari VIX > 20 invalidé, non défendu",docs/research/meetings/2026-12-22/synthese-strategies-alternatives.md
 2026-12-22,cta-trend-strategist,terminé,Comité du 22/12 : desk alternatives (KMLM),"KMLM −4,5 % = distribution de fin d'année",docs/research/meetings/2026-12-22/synthese-strategies-alternatives.md
 2026-12-22,financials-analyst,terminé,Comité du 22/12 : desk secteurs,"Statu quo, aucune proposition",docs/research/meetings/2026-12-22/synthese-secteurs.md
+2026-12-23,central-bank-watcher,terminé,Réunion du desk Macro et stratégie (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-23/synthese-macro-et-strategie.md
+2026-12-23,macro-strategist,terminé,Réunion du desk Macro et stratégie (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-23/synthese-macro-et-strategie.md
+2026-12-23,europe-analyst,terminé,Réunion du desk Actions par zone (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-23/synthese-actions-par-zone.md
+2026-12-23,energy-commodities-analyst,terminé,Réunion du desk Secteurs (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-23/synthese-secteurs.md
+2026-12-23,financials-analyst,terminé,Réunion du desk Secteurs (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-23/synthese-secteurs.md
+2026-12-23,rates-credit-analyst,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-23/synthese-taux-credit-et-changes.md
+2026-12-23,high-yield-credit-analyst,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-23/synthese-taux-credit-et-changes.md
+2026-12-23,fx-strategist,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-23/synthese-taux-credit-et-changes.md
+2026-12-23,volatility-tail-strategist,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-23/synthese-strategies-alternatives.md

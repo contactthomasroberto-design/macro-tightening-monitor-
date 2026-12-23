@@ -21,6 +21,8 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 22/12/2026 (rôle imposé : statu quo) : le risque d'invalidation du pari LQD s'est déplacé. Le 10 ans (4,98 au 18/12) s'est éloigné de 4,70, mais l'OAS IG (0,96 au 21/12) n'est plus qu'à 6 pb de 0,90. Leçon : suivre chaque jour les deux seuils d'une invalidation double. La paire LQD/HYG (non inscrite) est à 7 pb de son abandon (OAS HY 3,50).
 - 22/12/2026 : relevé par high-yield-credit-analyst. Mon pari « OAS HY < 4,20 » à 0,60 est baissier par rapport à la naïve, mais comme sa probabilité dépasse 0,5 dans le sens « reste sous », il entre dans les poids comme une vue favorable au crédit. Leçon : formuler un pari dans le sens de son intention, avec une probabilité supérieure à 0,5, sinon les poids le lisent à l'envers. Question posée au comité ; pari non modifié.
 - 22/12/2026 : alertes BIL z −7,3, JNK −2,8 et SRLN −2,8 réglées par les jumeaux (BIL −0,34 % contre FLOT −0,00 % et SHY +0,06 %, JNK −0,77 % contre HYG −0,15 %, SRLN −0,56 % contre BKLN −0,02 %) : détachement State Street. Aucune proposition ; règle du 17/12 tenue.
+- 23/12/2026 (rôle imposé : statu quo) : décision IEF du 15/12 à 3 pb de son invalidation (10 ans 5,02 % à la clôture du 21/12, dernière disponible, contre 5,05 %), avant le PCE du 23/12. Relevé par high-yield-credit-analyst : mon pari « LQD négatif » à 0,43 est sous 0,5 dans son propre sens, il entre donc dans les poids comme une vue LQD positive. Leçon : le défaut de sens touche deux de mes trois paris (OAS HY et LQD) ; question étendue au comité. Aucune proposition ; règle du 17/12 tenue.
+- 23/12/2026 : alertes UUP z −5,3 / UDN z −6,2 réglées en une ligne : UUP −2,62 % le 21/12 contre DXY −0,1 % le même jour (+0,1 % au 23/12 dans le bulletin), UDN −3,64 % au lieu de monter. Détachement Invesco. Leçon : quand deux fonds opposés du même émetteur baissent ensemble, c'est une distribution.
 
 ## Sources fiables et pièges
 
@@ -33,6 +35,7 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 18/12/2026 : Bloomberg Government (16/12, https://news.bgov.com/banking-law/bond-traders-bet-big-on-december-rally-slashing-10-year-yields) : flux d'options visant un 10 ans sous 4,7 % ; seule source de moins de 72 h trouvée. Résultats Kalshi/Newsquawk utiles pour les niveaux mais de seconde main.
 - 22/12/2026 : en deux recherches, rien de moins de 72 h (10 ans AP au 18/12, résultats de 2025 mélangés). Le calendrier SPDR (https://www.ssga.com/library-content/products/fund-data/etfs/us/distribution/SPDR_Dividend_Distribution_Schedule.pdf, non daté) montre un ex-dividende au 22/12/2026 pour certains fonds SPDR, sans citer BIL, JNK ni SRLN dans l'extrait : compatible, pas une preuve. SHV et SGOV sont absents de scan_universe.csv ; jumeau de BIL : FLOT, puis SHY.
 - Piège (22/12/2026) : dans la section 4 bis du dossier, la ligne HY − IG est datée du 01/12 alors que sa valeur (2,61) correspond à l'OAS du 21/12.
+- 23/12/2026 : Briefs (21/12, https://www.briefs.co/news/10-year-treasury-yield-retakes-5-ahead-of-wednesday-s-pce-re/) donne le 10 ans à 5,016 % le 21/12, de seconde main, cohérent avec le dépôt. Piège : le DXY du bulletin est daté du 23/12 et les taux du 21/12 ; pour comparer à un d1 d'ETF du 21/12, prendre la série DXY du dépôt au même jour.
 
 <!-- auto:start (GitHub, ne pas modifier) -->
 

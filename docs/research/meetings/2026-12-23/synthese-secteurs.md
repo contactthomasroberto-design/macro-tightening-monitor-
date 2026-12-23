@@ -1,0 +1,7 @@
+# Synthèse — Desk « Secteurs » — 23/12/2026 (energy-commodities-analyst, avec financials-analyst ; fonds modèle, aucune recommandation)
+
+1. **Rien de neuf** : les z −2,7 de DBA et DBB sont un artefact, une distribution annuelle Invesco DB non ajustée, et non un mouvement de marché. Au d1 du 21/12, les trois fonds Invesco DB baissent (DBA, DBB et DBC, ce dernier de l'univers) alors que GSG, CPER et les ETF céréaliers d'autres émetteurs montent (PV, section 0 ; scan_universe.csv).
+2. **Accords** : le 21/12 est un artefact, et aucun pari n'est recevable. DBB n'est pas dans le magasin. Un pari sur DBC parierait sur une clôture polluée. Un pari sur les métaux doublerait CPER, un pari sur XLF doublerait les paris XLF et LQD ouverts.
+3. **Désaccords** : le scénario baissier voit une baisse réelle sous l'artefact (DBB en tendance −1,12, métaux en recul selon les News du desk, report de la surcharge en capital par la Fed le 21/12). Le statu quo répond que cette tendance contient elle-même l'artefact et que CPER montait le même jour. Désaccord consigné, sans pari.
+4. **Suivi** : DBC (univers) est touché, comme les ETF Vanguard du 17/12 : à signaler à data-quality-engineer (ajuster les distributions avant de calculer les variations sur un mois et la tendance). Le statu quo est abandonné si DBA et DBB s'écartent encore de plus de 2 points de GSG et CPER sur une séance sans détachement après le 28/12.
+5. **Propositions** : aucune, `proposals: []`.

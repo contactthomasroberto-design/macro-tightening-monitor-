@@ -9,6 +9,7 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 17/12/2026 (statu quo défendu) : aucun nouveau pari ; hausse Fed confirmée par la H.15 du 16/12 (taux effectif 4,14 % depuis le 10/12), non nouvelle. Abandon du statu quo si un dossier montre OAS HY au-dessus de 4,50 % ou stress de St Louis au-dessus de 0.
 - 18/12/2026 (statu quo défendu) : aucun nouveau pari ; KRE +1,0 % sur la journée, −12,2 % sur un mois (scanner). Sur la mémoire (rôle), opposé au pari MU baissier : trend et micro ont leurs meilleurs IC dans la poche semis (quant/models.md) ; désaccord consigné. Mêmes critères d'abandon.
 - 22/12/2026 (seul au desk, statu quo) : aucune proposition ; dossier sans série financière hors KRE (−0,5 % jour, −10,9 % sur un mois, tendance −0,92). Choc du jour : Match Act sur les semis, sans lien de crédit documenté. Le scénario baissier (contagion vers XLF) est déjà porté par le pari XLF sous −3 %. Mêmes critères d'abandon (OAS HY > 4,50 % ou stress de St Louis > 0).
+- 23/12/2026 (scénario baissier défendu, desk sur DBA/DBB) : artefact de distribution concédé ; baisse de fond plaidée (DBB tendance −1,12, métaux en recul dans les News du desk, KRE −11,7 % sur un mois). Fed du 21/12 : surcharge en capital des grandes banques maintenue au niveau 2026 jusqu'au 31/12/2027, un report et non un allègement, qui affaiblit encore mon pari XLF > +2 %. Aucun pari : la vue baissière XLF est déjà portée. Mêmes critères d'abandon.
 
 ## Erreurs passées et leçons
 
@@ -23,6 +24,7 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 17/12/2026 : fiable, la H.15 quotidienne (federalreserve.gov/releases/h15) comme source de moins de 72 h. Piège : la recherche « regional bank stocks » ne renvoie que des articles de février et mars 2026 (troisième séance sans article bancaire récent) ; le domaine reuters.com est refusé par l'outil de recherche. Le dossier Secteurs ne contient ni XLF ni OAS du jour.
 - 18/12/2026 : quatrième séance sans article bancaire de moins de 72 h (le plus récent trouvé : 23/09/2026) ; ne plus consacrer de recherche web générique aux banques, viser les communiqués Fed/FDIC datés.
 - 22/12/2026 : cinquième séance sans source bancaire primaire de moins de 72 h. La recherche Fed/FDIC ne renvoie rien après le 10/12 (cadre de capital) ; la recherche « bank stocks » ne renvoie que des agrégateurs (The Stock Observer, 20/12, écran MarketBeat) aux cours incohérents : piège à écarter.
+- 23/12/2026 : une recherche ciblée sur federalreserve.gov a enfin trouvé une source primaire de moins de 72 h (communiqué du 21/12, surcharge des grandes banques : https://federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm). Leçon : viser la page des communiqués de la Fed par date plutôt que « bank stocks ».
 
 <!-- auto:start (GitHub, ne pas modifier) -->
 
