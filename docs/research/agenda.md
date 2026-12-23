@@ -58,11 +58,12 @@ Note du desk : [docs/research/desk/europe-analyst.md](desk/europe-analyst.md)
 | `high-yield-credit-analyst` | 3 | 0 | 1 | 3.1 |
 | `europe-analyst` | 2 | 0 | 5 | 2.7 |
 | `energy-commodities-analyst` | 2 | 0 | 2 | 2.3 |
+| `us-equity-analyst` | 2 | 0 | 1 | 2.1 |
 | `us-economist` | 1 | 0 | 5 | 1.7 |
 | `emerging-markets-analyst` | 1 | 0 | 5 | 1.7 |
 | `oil-gas-analyst` | 1 | 0 | 5 | 1.7 |
 | `metals-analyst` | 1 | 0 | 5 | 1.7 |
-| `us-equity-analyst` | 1 | 0 | 1 | 1.1 |
+| `macro-strategist` | 1 | 0 | 4 | 1.6 |
 | `central-bank-watcher` | 0 | 0 | 5 | 0.7 |
 | `japan-asia-analyst` | 0 | 0 | 5 | 0.7 |
 | `semis-tech-analyst` | 0 | 0 | 5 | 0.7 |
@@ -71,4 +72,3 @@ Note du desk : [docs/research/desk/europe-analyst.md](desk/europe-analyst.md)
 | `fx-strategist` | 0 | 0 | 5 | 0.7 |
 | `cta-trend-strategist` | 0 | 0 | 5 | 0.7 |
 | `multi-strategy-analyst` | 0 | 0 | 5 | 0.7 |
-| `macro-strategist` | 0 | 0 | 4 | 0.6 |

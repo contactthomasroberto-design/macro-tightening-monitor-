@@ -1,6 +1,6 @@
 # Global trend et managed futures (calcul GitHub)
 
-*`cta-trend-strategist` — 23/12/2026 02:02 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`cta-trend-strategist` — 23/12/2026 07:38 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Managed futures (trend replication) (+0.7 pt/an) ; le moins attractif : Global trend (in-house CTA) (+0.2 pt/an).
 

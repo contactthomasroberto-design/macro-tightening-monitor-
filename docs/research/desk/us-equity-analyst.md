@@ -1,6 +1,6 @@
 # Actions US : indices, styles, secteurs (calcul GitHub)
 
-*`us-equity-analyst` — 23/12/2026 02:02 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`us-equity-analyst` — 23/12/2026 07:38 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US energy sector (+2.7 pt/an) ; le moins attractif : US aerospace and defence (+0.6 pt/an). 1 désaccord(s) avec les vues publiées.
 
@@ -16,14 +16,14 @@
 - US utilities sector : 1 mois +0,4 %, 12 mois +4,2 %, -8 % du plus haut, vol 16 % ; familles trend +0.2, macro -0.3, regime +0.1, value +0.6 → **positive** (accord 75 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - US aerospace and defence : 1 mois +9,6 %, 12 mois +5,1 %, -11 % du plus haut, vol 26 % ; familles trend -0.1, macro -0.0, regime +0.4, value -1.0 → **negative** (accord 75 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
-- S&P 500 : 7,318 (+408 sur un mois, z +1.5 ; percentile 5 ans 89 %).
-- Philadelphia semis : 9,663 (+1,254 sur un mois, z +1.2 ; percentile 5 ans 88 %).
+- S&P 500 : 7,349 (+173 sur un mois, z +0.4 ; percentile 5 ans 89 %).
+- Philadelphia semis : 10,126 (+706 sur un mois, z +0.6 ; percentile 5 ans 89 %).
 - Nvidia : 141 (-4 sur un mois, z -0.4 ; percentile 5 ans 69 %).
 - Microsoft : 459 (-40 sur un mois, z -1.2 ; percentile 5 ans 80 %).
 - Alphabet : 290 (+18 sur un mois, z +0.6 ; percentile 5 ans 81 %).
 - Amazon : 270 (+12 sur un mois, z +0.5 ; percentile 5 ans 99 %).
 - Meta : 722 (+127 sur un mois, z +1.9 ; percentile 5 ans 94 %).
-- VIX : 17.35 (-9.27 sur un mois, z -1.9 ; percentile 5 ans 47 %).
+- VIX : 17.00 (-18.89 sur un mois, z -3.8 ; percentile 5 ans 43 %) ⚠.
 - S&P futures: leveraged funds net : -176,284 (+56,153 sur un mois, z +0.7 ; percentile 5 ans 92 %).
 - S&P futures: asset managers net : 890,877 (-25,673 sur un mois, z -0.5 ; percentile 5 ans 53 %).
 - Valeur relative candidate : long US energy sector / short US aerospace and defence — écart de vues +2.1 pt/an, corrélation 1 an -0.15, ratio à z +0.5 sur un an .
@@ -31,6 +31,7 @@
 **À surveiller / à débattre**
 
 - US equities (S&P 500) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
+- Mouvement anormal : VIX : 17.00 (-18.89 sur un mois, z -3.8 ; percentile 5 ans 43 %) ⚠.
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|

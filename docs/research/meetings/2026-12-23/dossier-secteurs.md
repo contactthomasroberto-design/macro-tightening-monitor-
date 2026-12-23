@@ -17,7 +17,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 68 %, value 32 % | — |
 | MU | 2,1 % | 0,0 % | +2,1 pts | trend 44 %, micro 31 % | — |
 | NVDA | -1,8 % | 0,0 % | -1,8 pts | trend 71 %, micro 24 % | — |
-| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 48 %, macro 22 % | — |
+| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 47 %, macro 22 % | — |
 | HYNIX | 1,5 % | 0,0 % | +1,5 pts | trend 75 %, macro 14 % | — |
 
 ## Maisons publiées (6 derniers mois)
@@ -37,14 +37,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,94 · CNBC · Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker (NVIDIA, Semiconductors) — https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html
 - -0,94 · Reuters (via Google News) · Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move - Reuters (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5
 - +0,88 · CNBC · This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in (NVIDIA) — https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html
 - -0,94 · CNBC · Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight (NVIDIA) — https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html
 - -0,93 · CNBC · Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’ (NVIDIA) — https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html
 - -0,70 · Bloomberg (via Google News) · Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’ - Bloomberg.com (NVIDIA) — https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmQwS2djVjJiTjg5OS1fNllGT1BaQmtINnA3UU1mQ0oxaVYwZWlSV0pZcEJrRzZTSHhIMXp0eHNJM1dsVndHdDBxMlI2Tzc3amZ3TlBPRUNybklxdEh3X0JkQ3gxTnR2SzdEa3MwVXMwX1lsalh2MENodG55c1lpVXV0VHdJTjVEOGhTNDRfbmlVT1BFcWRYbml1SFNjSjktYTVyWlBFZzJmdy1DbE1NUUw5VQ?oc=5
+- -0,88 · Bloomberg (via Google News) · Industrial Metals Fall as Chip Export Concerns Sap Risk Appetite - Bloomberg.com (Semiconductors, Copper and metals) — https://news.google.com/rss/articles/CBMitgFBVV95cUxQNm1CbTFEYzNzbElFdF80eEtZc2JxeW44MWNiTmNkc1V5VFRZUE9ZVWdQVmxMdXdDWENGaHdMLTNvaGtoeHVIYmZKMDlHQlhRTTYyVjdpVnAzUzJscm9ZMzZkNDlDSVJfVThHTzZXNTNjVTB6anF5N2F2SkpMbTJRSWh6SVVmYlVmRHBIdFF4XzVGcDdoWDdhbFg4WjBGUGdsbGlYUDQ1T0ZKTTBTS2w0WDBCMmNBUQ?oc=5
 - -0,82 · Bloomberg (via Google News) · ASML Warns New US Export Curbs May Worsen Global Chip Shortages - Bloomberg.com (ASML, Semiconductors) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWVSV25hQXRLWURZdk5GUUZETGVxdFplbDRlZXV3dy0yd0JpTm5IcjAzcUFKYzBaQzJfYy1PaG9lOHFZaEhuVjNiOUp3YTVUMUkxYjQ5ekROTU1NSGpxMDdhMW5sUlF0U05fQnlDODdoQmpuNG5nYkNqdDE0aWRMdkRxaEoxampCbFBPN0VCX0JCMUxNZ2RvVGFHQnMydFktVm1EZHVtMVFId2U0aXlLZjJSc1M?oc=5
-- -0,88 · Bloomberg (via Google News) · Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies - Bloomberg.com (Oil and energy) — https://news.google.com/rss/articles/CBMingFBVV95cUxPRlZWdnl1dXhXRjNEbHlfNVAwcnN2TGFJY3dVUF9LNlJxTENjQkZjNjI1eFNsTFdLMTBEaGdWTm9SLURSLXZOQ1lvSC1xUEJ6aXUwd3dvLXR3RGhzZmYyLXVOTV9SQ3NnMDRLMTRQbjB3elBTZjN5dXFDQW84M0dpOWp6Wmt1NGpKcWQzY0M3WnV5TUMxM3JHc0JhdmItdw?oc=5
-- -0,95 · CNBC · ASML shares fall 3% after House passes bill tightening AI export controls (ASML, Tariffs and trade) — https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html
 
 ## Paris en cours du desk
 
@@ -176,11 +176,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,16 | 23/12 | +0,0 % | +0,4 % | +2,3 % |
-| EUR/USD | 1,07 | 23/12 | -0,1 % | -0,6 % | -1,9 % |
-| USD/JPY | 161,68 | 23/12 | -0,0 % | -0,1 % | +1,7 % |
-| Brent | 91,05 | 23/12 | +0,5 % | +9,5 % | -1,6 % |
-| Or | 3609,10 | 23/12 | +0,0 % | -0,8 % | -1,2 % |
+| Dollar (DXY) | 106,26 | 23/12 | +0,1 % | +0,5 % | +2,4 % |
+| EUR/USD | 1,07 | 23/12 | -0,2 % | -0,7 % | -2,0 % |
+| USD/JPY | 161,69 | 23/12 | +0,0 % | -0,1 % | +1,7 % |
+| Brent | 89,82 | 23/12 | -4,3 % | +4,2 % | +0,5 % |
+| Or | 3612,40 | 23/12 | +0,1 % | -0,7 % | -1,1 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

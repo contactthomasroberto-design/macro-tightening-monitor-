@@ -1,4 +1,4 @@
-# Scanner du marché entier — données au 2026-12-22
+# Scanner du marché entier — données au 2026-12-21
 
 155 instruments de 12 classes d'actifs, détenus ou non (config/scanner.yaml). Calcul GitHub, sans IA : rendements, tendance, mouvements inhabituels et apport de diversification. C'est un dépistage, pas une preuve : un instrument n'entre dans l'univers qu'après un test du labo et la décision du propriétaire.
 
@@ -65,19 +65,19 @@
 
 ## Diversification : une tranche de 5 % sur 3 ans (non détenus)
 
-Sharpe du livre seul sur la période : 1.25. Sans coûts, période choisie après coup : à tester dans le labo avant toute décision.
+Sharpe du livre seul sur la période : 1.24. Sans coûts, période choisie après coup : à tester dans le labo avant toute décision.
 
 | Code | Classe | Statut | Δ Sharpe | Δ perte max | Corrélation au livre |
 |---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | +0.264 | +2,87 % | -0,80 |
-| USO | Matières premières | hors univers | +0.140 | +0,11 % | -0,02 |
-| VIXM | Stratégies alternatives | univers | +0.104 | +1,39 % | -0,73 |
+| VIXY | Stratégies alternatives | hors univers | +0.261 | +2,85 % | -0,80 |
+| USO | Matières premières | hors univers | +0.140 | +0,07 % | -0,01 |
+| VIXM | Stratégies alternatives | univers | +0.103 | +1,39 % | -0,73 |
+| MLPX | Stratégies alternatives | hors univers | +0.071 | +0,16 % | +0,33 |
 | GSG | Matières premières | hors univers | +0.071 | -0,02 % | +0,10 |
-| MLPX | Stratégies alternatives | hors univers | +0.071 | +0,19 % | +0,33 |
+| GDX | Thématiques | hors univers | +0.055 | -0,65 % | +0,45 |
 | EWP | Actions monde | hors univers | +0.054 | +0,25 % | +0,57 |
-| GDX | Thématiques | hors univers | +0.054 | -0,65 % | +0,45 |
-| IAU | Matières premières | hors univers | +0.054 | -0,33 % | +0,34 |
-| EPU | Actions émergentes | hors univers | +0.052 | -0,62 % | +0,62 |
-| GDXJ | Thématiques | hors univers | +0.046 | -0,97 % | +0,46 |
+| IAU | Matières premières | hors univers | +0.054 | -0,33 % | +0,35 |
+| EPU | Actions émergentes | hors univers | +0.053 | -0,62 % | +0,62 |
+| GDXJ | Thématiques | hors univers | +0.047 | -0,97 % | +0,47 |
 
 Source des prix : Yahoo Finance (API chart, usage personnel), clôtures ajustées, 3 ans. Portefeuille modèle sur papier, aucune recommandation.

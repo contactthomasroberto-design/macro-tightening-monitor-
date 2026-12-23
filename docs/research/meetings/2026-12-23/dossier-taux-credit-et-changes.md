@@ -37,10 +37,10 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,90 · Reuters (via Google News) · Dollar slips ahead of inflation data - Reuters (Inflation, Dollar) — https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5
 - -0,94 · Reuters (via Google News) · Rupee logs worst drop in nearly three weeks troubled by outflows, dollar - Reuters (Dollar) — https://news.google.com/rss/articles/CBMitAFBVV95cUxPYW1WM2hTX2t6QklCc2pxQVN6TzNIdGdzcTUtRk9rcWJvZkR5UDdFanRuYUFyM3pRSC0zUEFCV2QzODdBcWRZV011WmZ6XzRkMzczR2U0clBxOUZ1aE9SWWJoa0E0MHdGb1RJdzFBeFp0WURkUDRVWlNaMmc0V0kxb1IxMVBkT2E2dlY2NEZRT0JLaHBIdGhGQlVKX0tFVzlnY1pqSXdIcDFNUm1fRGJIbW8yWWQ?oc=5
 - -0,84 · Reuters (via Google News) · Gold extends losses as dollar firms ahead of US inflation data - Reuters (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5
-- -0,93 · Financial Times markets · Euro set for biggest yearly drop in more than a decade (Euro) — https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1
-- -0,73 · CNBC · IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected (Rates) — https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html
-- -0,96 · Rates and bonds (Google News) · South Korea's BBB-Rated Bond Market Collapses: Three Issuers Brought Down by Short-Term Borrowing, and the Cash Crunch Facing the Survivors - BigGo Finance (Rates, Korea and Taiwan) — https://news.google.com/rss/articles/CBMidkFVX3lxTE5jNm5UOXNHbktnTjRfVG04dXRfNHFCcWdTZndsYWdWdHNKcWpQcEhkRGRDb3V3cmx2MkZvY0w1YkpoUnNPVWhMaVVzc2FzSWZJZGR6dGZoenc4LXpjcl9LOVE2WG5CWXZYNmNCTmZQcXBNczdzSVE?oc=5
-- -0,91 · Oil and commodities (Google News) · US Dollar Weakens Against Canada's Loonie as Oil Prices Jump - marketscreener.com (Inflation, Oil and energy, Dollar) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNQkYtcTUxVE9kdjVDSmFkSDVDTWlFbl9COEhHQnY2RlpHeFNhQW90T0l2MDFjSnZTOXZHQkQwSGFhUkF3RHhlZ0JnSFYwLWJRZkZwZUNOeHZOUVhnbmV0Q19rSmswT3plNlpfWFN0WTl1YXltVHhDOTNVaF9qeU1ocm9vcTUtUDZWRHQ0eW9GLURPcllkMW0yWFJXZXdoWDUxNXRaSXlJa1Z6MzEta1RoaEh0WQ?oc=5
+- -0,93 · Japan and Asia markets (Google News) · Asia markets diverge: Nikkei falls on BOJ rate-hike signals; Hang Seng jumps on Intel AI chip news - TradingView (Semiconductors, BoJ, Japan) — https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdzh1bldXQng2NHBHS2g2Z3J0UFR0d0VlUUxoczRvT2R6WmJCcjR2ZEdsaERWTnBxTzF2QXNuWjh5TUpRbTJLdVQ4Tk1rVWtRNEtFdjNuXzRYNi0yLWNHdmlrZ0M3TzEyUk1YZmFnbGg1TlhMVXdCMEptenFIQ2dZQ3ZsYjdQRmNrTGRDUFBjdVRuSEpRbERnMVF6U2NaUFRKYVkwaW5JWHZVYlIzUHA1MTY0S0RvVHdBZE1ULVZYeWlIQXRRVjJrMlJCc1lpbTQ0QzI0c0V1cFZjdEMxVk5VZU9ISFdsX3U4UjI0eGQzYW0?oc=5
+- -0,94 · Oil and commodities (Google News) · Indian Rupee extends decline amid rising oil prices, bond yields - FXStreet (Inflation, Oil and energy, Rates) — https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUUyX2xCd2tRdkh5a2NQWnFuSXEtZ2lDelEzOUNKU18tX1Z2N3hEQ2tSUXdLQ2x3LWpFYTl4V0txSGx3Z1NDQTdCejZwRDRBbEpuTXF5aEM1d2thRU8xbFBnTVNZV0pieTJJd1dvamtESGg0LVdtR3poWno1RmFZeV83T1RfMDdFSEVDYWVjQm5GaHVDUHNmRXFMTThtN2ctUzNNTGpfUEVtZw?oc=5
+- -0,92 · Currencies (Google News) · Rupee hits record low of 92.95 against US dollar on December 23; what is driving the Indian currency's fall? - IBTimes India (Dollar, Emerging markets) — https://news.google.com/rss/articles/CBMiwwFBVV95cUxORzFhUjh1b29WbDhjV0RhbXdacnhhNkhkRU01eTlSLXlJaDFMTVRnbFJSWHpKejUtdnB6V015dHc4RnZ0dlpVdE9VaEpiSUlBTjFEckhNQ3ZzWU04U0VQeHVJSGxuVzFnRlRCb2t2ZWFLSGJ0b3VfUjlncGZJdjlnZXdpTl9GaFNyRjEwX3BKYWVzTE1FbkFVS1pfMjZvaTh3YW01V0Rsamc2ZnZNOFpBVnhBRDBONnYzV0psNldRX2JNeEU?oc=5
+- +0,90 · Rates and bonds (Google News) · India's corporate bond market heads for record December-quarter sales - Business Standard (Rates, Emerging markets) — https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNXJfeFd4RmJxT05KMi16QlQ0Z182bU9nYmNoUFFnYURSeUlwUkhlZzc5d2RkMERMZFNCbERVbUszU2pXZ1kteTMtOXYyTnpSSDlzbl9CTzNCZ3VyLWFwUGllZzBQYlNDaS1UaWRQbjIzZGt6RGRsN29JWE1kN1hhMzhqQ3YyeHFldERMb2ZIa0tZaG9STEdHYzg0WHR2RVRKM2pnWUZpSlNOQWNxVWtNdGVlMWY0cFZpd3RpN1ktZ1ZqUzdKY3Brdm9QZ21hQ1VEQkJQWFZaM2_SAdgBQVVfeXFMTzVyX3hXeEZicU9OSjItekJUNGdfNm1PZ2JjaFBRZ2FEUnlJcFJIZWc3OXdkZDBETGRTQmxEVW1LM1NqV2dZLXkzLTl2Mk56Ukg5c25fQk8zQmd1ci1hcFBpZWcwUGJTQ2ktVGlkUG4yM2RrekRkbDdvSVhNZDdYYTM4akN2MnhxZXRETG9mSGtLWWhvUkxHR2M4NFh0dkVUSjNqZ1lGaUpTTkFjcVVrTXRlZTFmNHBWaXd0aTdZLWdWalM3SmNwa3ZvUGdtYUNVREJCUFhWWjNv?oc=5
 
 ## Paris en cours du desk
 
@@ -188,9 +188,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 21/12 | -1 pb | -5 pb | -2 pb |
 | Spread haut rendement (OAS) | 3,57 | 21/12 | -8 pb | -28 pb | -19 pb |
-| VIX | 17,35 | 22/12 | +0,35 pt | -8,05 pt | -9,27 pt |
+| VIX | 17,00 | 21/12 | -0,39 pt | -7,61 pt | -18,89 pt |
 | VIX 3 mois | 19,89 | 21/12 | -0,40 pt | -5,17 pt | -7,14 pt |
-| MOVE (volatilité des taux) | 86,89 | 22/12 | -0,04 pt | -5,71 pt | -19,42 pt |
+| MOVE (volatilité des taux) | 86,93 | 21/12 | -0,11 pt | -5,43 pt | -9,11 pt |
 | Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
 
@@ -198,11 +198,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,16 | 23/12 | +0,0 % | +0,4 % | +2,3 % |
-| EUR/USD | 1,07 | 23/12 | -0,1 % | -0,6 % | -1,9 % |
-| USD/JPY | 161,68 | 23/12 | -0,0 % | -0,1 % | +1,7 % |
-| Brent | 91,05 | 23/12 | +0,5 % | +9,5 % | -1,6 % |
-| Or | 3609,10 | 23/12 | +0,0 % | -0,8 % | -1,2 % |
+| Dollar (DXY) | 106,26 | 23/12 | +0,1 % | +0,5 % | +2,4 % |
+| EUR/USD | 1,07 | 23/12 | -0,2 % | -0,7 % | -2,0 % |
+| USD/JPY | 161,69 | 23/12 | +0,0 % | -0,1 % | +1,7 % |
+| Brent | 89,82 | 23/12 | -4,3 % | +4,2 % | +0,5 % |
+| Or | 3612,40 | 23/12 | +0,1 % | -0,7 % | -1,1 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -225,8 +225,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,16 | 22/12/2026 | 37 | -0,2 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,87 | 21/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,35 | 22/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,89 | 22/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| VIX | 17,00 | 21/12/2026 | 47 | -0,3 | 9,14 / 82,69 | 2006 |
+| MOVE | 86,93 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

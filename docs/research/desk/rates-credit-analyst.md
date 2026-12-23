@@ -1,6 +1,6 @@
 # Taux et crédit (calcul GitHub)
 
-*`rates-credit-analyst` — 23/12/2026 02:02 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`rates-credit-analyst` — 23/12/2026 07:38 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US high yield (+0.2 pt/an) ; le moins attractif : International government bonds (unhedged) (-0.4 pt/an). 3 désaccord(s) avec les vues publiées.
 
@@ -23,7 +23,7 @@
 - 5y5y inflation : 2.16 (+0.04 sur un mois, z +0.5 ; percentile 5 ans 14 %).
 - ACM term premium 10Y : 0.65 (-0.06 sur un mois, z -0.5 ; percentile 5 ans 79 %).
 - Kim-Wright term premium 10Y : 0.88 (-0.07 sur un mois, z -0.7 ; percentile 5 ans 95 %).
-- MOVE : 87 (-14 sur un mois, z -0.9 ; percentile 5 ans 27 %).
+- MOVE : 87 (-19 sur un mois, z -1.3 ; percentile 5 ans 27 %).
 - IG OAS : 0.96 (+0.02 sur un mois, z +0.3 ; percentile 5 ans 85 %).
 - HY OAS : 3.57 (+0.05 sur un mois, z +0.1 ; percentile 5 ans 93 %).
 - excess bond premium : -0.07 (+0.19 sur un mois, z +1.6 ; percentile 5 ans 62 %).
