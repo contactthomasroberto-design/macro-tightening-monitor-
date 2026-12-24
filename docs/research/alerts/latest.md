@@ -1,6 +1,6 @@
 # Mouvements inhabituels du jour
 
-*Calculé par GitHub le 23/12/2026 : variation du dernier jour contre l'écart-type des variations quotidiennes de l'année précédente ; |z| ≥ 2 (environ 1 jour sur 20 par hasard). À traiter en priorité par le desk concerné.*
+*Calculé par GitHub le 24/12/2026 : variation du dernier jour contre l'écart-type des variations quotidiennes de l'année précédente ; |z| ≥ 2 (environ 1 jour sur 20 par hasard). À traiter en priorité par le desk concerné.*
 
 ## Séries macro et marchés
 

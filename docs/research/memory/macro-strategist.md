@@ -10,6 +10,7 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 15/12/2026 · Les taux longs US baissent d'ici le 22/01, par retrait partiel des +47 pb de hausses Fed intégrées (taux réel 10 ans 2,79 %, percentile 99 ; emplois −6 k). Proposition : IEF > +1 % au 22/01, p=0,46 contre une naïve estimée à ≈ 0,37. Abandon si le 10 ans clôture au-dessus de 5,05 % ou si le CPI core de décembre est à +0,4 % ou plus sur un mois.
 - 18/11/2026 · Taux réel 10 ans au-dessus de 2,70 % mi-février (p=0,65, naïve 0,74 : opinion en réalité légèrement baissière sur le taux réel). Cohérent avec la thèse précédente si la baisse du nominal passe par le point mort.
 - 23/12/2026 · Scénario baissier : resserrement synchronisé (Fed 9/12, BCE 17/12 face à une surprise HICP de −2,0 écarts-types, BoJ 18/12), activité US sous sa tendance. Il va contre mes paris IEF et T10YIE : DGS10 à 5,02 % (21/12), à 3 pb de l'invalidation ; T10YIE à 2,16 % (22/12), à 4 pb. JP_10Y à 2,75 % (22/12), dans le sens du scénario, haut de la fourchette MUFG (21/12). Aucune proposition : toute expression doublait la duration mondiale ou le pari VGK d'un autre desk.
+- 24/12/2026 · Aucune donnée fiable sur le PCE de novembre ni sur le 10 ans après le 21/12 ; paris IEF et T10YIE inchangés, invalidations toujours à 3-4 pb (clôtures 21-22/12). Aucune proposition.
 
 ## Erreurs passées et leçons
 
@@ -20,6 +21,7 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 16/12/2026 · Leçon : deux paris sur le même scénario (IEF et point mort) ne sont pas deux confirmations ; le signaler au comité comme une seule exposition.
 - 18/12/2026 · Leçon : sur une série longtemps administrée (JGB sous contrôle de la courbe), la naïve de 10 ans sous-estime les mouvements ; dire au comité quelle part de l'écart est mécanique et juger l'opinion face au régime récent.
 - 23/12/2026 · Leçon : IEF, T10YIE et JP_10Y sont une seule exposition (duration mondiale) ; quand deux invalidations sont à moins de 5 pb, le dire au comité plutôt que défendre la thèse.
+- 24/12/2026 · Piège : la recherche « Treasury yields » d'un jour donné renvoie des avant-papiers et des sites de second rang ; sans clôture datée, ne rien citer.
 
 ## Sources fiables et pièges
 
