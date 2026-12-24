@@ -80,3 +80,12 @@ Le comité la relit au début de chaque séance et y ajoute au plus 3 leçons pa
   (JP_CALL_D à 1,48 % le 21/12 pour une décision du 18/12). Le jour d'une réunion de banque centrale, le comité cite
   le communiqué ou une source datée de moins de 72 h, ou écrit « décision non vérifiée » ; il ne conclut jamais
   « inchangé » d'après la série. Source : synthèse macro du 23/12, erratum dans docs/research/daily/2026-12-17.md.
+
+## 2026-12-24 (séance du soir)
+- **Une action à échéance fixe se renouvelle avant une période où la séance peut manquer, jamais le jour même.**
+  Le derisk du 15/12 expirait le 29/12, entre deux jours fériés, pendant une panne de données et après une semaine
+  où deux séances avaient été perdues (21/12). Laisser l'échéance tomber aurait ramené le livre au-delà de la limite
+  de stress au premier rééquilibrage, sans décision. Règle : quand une action motivée par une limite expire dans
+  moins de 5 jours ouvrés et que les données ou l'agenda sont incertains, le comité la renouvelle avec une
+  condition de levée sur la limite, et le comité suivant garde le pouvoir de la lever. Source : action du 24/12,
+  avocat du diable du 24/12.

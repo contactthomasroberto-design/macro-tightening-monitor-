@@ -163,3 +163,6 @@ date,agent,status,task,summary,link
 2026-12-24,high-yield-credit-analyst,terminé,"Réunion courte du desk Taux, crédit et changes (données au 21/12)","Rien de neuf, aucune proposition",docs/research/meetings/2026-12-24/synthese-taux-credit-et-changes.md
 2026-12-24,fx-strategist,terminé,"Réunion courte du desk Taux, crédit et changes (données au 21/12)","Rien de neuf, aucune proposition",docs/research/meetings/2026-12-24/synthese-taux-credit-et-changes.md
 2026-12-24,volatility-tail-strategist,terminé,Réunion courte du desk Stratégies alternatives (données au 21/12),"Rien de neuf, aucune proposition",docs/research/meetings/2026-12-24/synthese-strategies-alternatives.md
+2026-12-24,chief-investment-officer,terminé,"Comité du 24/12 : derisk renouvelé jusqu'au 07/01, aucune proposition",Données arrêtées au 21/12 ; renouvellement sans changement d'échelle,docs/research/daily/2026-12-24.md
+2026-12-24,risk-manager,terminé,Comité du 24/12 : renouvellement du derisk,"Stress −16,5 % sans action ; levée sur la limite",archive/committee_actions.csv
+2026-12-24,rates-credit-analyst,terminé,Comité du 24/12 : avocat du diable contre le renouvellement,Recommande de renouveler avec levée sur la limite,docs/research/committee/2026-12-24/avocat-du-diable.md
