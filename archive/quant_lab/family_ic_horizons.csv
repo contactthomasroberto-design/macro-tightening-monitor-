@@ -1,33 +1,33 @@
 famille,classe,horizon (sem.),IC,t,assets,dates
-trend,toutes classes,1,0.0352,5.7166,60,1145
-trend,toutes classes,4,0.0397,4.2474,60,286
-trend,toutes classes,13,0.0035,3.0244,59,88
-trend,toutes classes,26,-0.0677,2.264,55,44
-trend,alt,1,0.0025,-0.1857,12,1145
-trend,alt,4,0.0028,-0.657,12,286
-trend,alt,13,-0.0157,-0.7583,11,88
-trend,alt,26,-0.0559,-1.1555,7,44
-trend,bond,1,0.0354,1.4466,6,1145
-trend,bond,4,0.0435,1.4971,6,286
-trend,bond,13,0.0249,1.1181,6,88
+trend,toutes classes,1,0.0352,5.7158,60,1145
+trend,toutes classes,4,0.0397,4.2475,60,286
+trend,toutes classes,13,0.0035,3.0242,59,88
+trend,toutes classes,26,-0.0678,2.2638,55,44
+trend,alt,1,0.0025,-0.1951,12,1145
+trend,alt,4,0.0028,-0.652,12,286
+trend,alt,13,-0.0156,-0.7647,11,88
+trend,alt,26,-0.056,-1.1621,7,44
+trend,bond,1,0.0354,1.4467,6,1145
+trend,bond,4,0.0435,1.4975,6,286
+trend,bond,13,0.0248,1.1182,6,88
 trend,bond,26,-0.0203,0.839,6,44
 trend,credit,1,0.019,-0.2287,4,1145
 trend,credit,4,0.0254,-0.559,4,286
-trend,credit,13,-0.066,-0.6849,4,88
+trend,credit,13,-0.0658,-0.6849,4,88
 trend,credit,26,-0.1211,-0.6487,4,44
-trend,equity,1,0.0229,0.6307,9,1145
-trend,equity,4,0.0125,0.265,9,286
+trend,equity,1,0.0229,0.6306,9,1145
+trend,equity,4,0.0125,0.2651,9,286
 trend,equity,13,-0.0346,-0.2254,9,88
 trend,equity,26,-0.1355,-0.7298,9,44
 trend,fx,1,0.022,0.9393,4,1049
 trend,fx,4,0.0311,0.8826,4,262
 trend,fx,13,-0.0186,0.5781,4,80
-trend,fx,26,-0.1187,0.0447,4,40
-trend,real,1,0.0314,1.1583,7,1112
+trend,fx,26,-0.1195,0.0447,4,40
+trend,real,1,0.0314,1.1582,7,1112
 trend,real,4,0.0388,0.6953,7,277
 trend,real,13,0.0044,0.0619,7,85
 trend,real,26,-0.0986,-0.7883,7,42
-trend,sector,1,0.022,0.4022,6,1145
+trend,sector,1,0.022,0.402,6,1145
 trend,sector,4,0.016,0.3537,6,286
 trend,sector,13,0.0175,0.1928,6,88
 trend,sector,26,-0.0011,-0.0358,6,44
@@ -35,25 +35,25 @@ trend,semis,1,0.0333,1.2264,6,1145
 trend,semis,4,0.0488,1.2775,6,286
 trend,semis,13,0.013,0.7688,6,88
 trend,semis,26,-0.0635,0.1795,6,44
-trend,style,1,0.0325,0.2327,5,1145
+trend,style,1,0.0325,0.2328,5,1145
 trend,style,4,0.0498,0.2571,5,286
 trend,style,13,-0.0355,-0.3183,5,88
 trend,style,26,-0.1558,-0.2622,5,44
-macro,toutes classes,1,-0.0034,0.7199,59,1145
-macro,toutes classes,4,-0.0027,0.6687,59,286
-macro,toutes classes,13,-0.0111,0.7594,58,88
-macro,toutes classes,26,-0.0481,0.0106,54,44
-macro,alt,1,-0.0394,-0.3941,12,1145
-macro,alt,4,-0.059,-0.0469,12,286
-macro,alt,13,-0.0629,-0.5864,11,88
-macro,alt,26,-0.1162,-0.9515,7,44
+macro,toutes classes,1,-0.0034,0.7208,59,1145
+macro,toutes classes,4,-0.0027,0.6696,59,286
+macro,toutes classes,13,-0.0111,0.7608,58,88
+macro,toutes classes,26,-0.0481,0.0117,54,44
+macro,alt,1,-0.0393,-0.3856,12,1145
+macro,alt,4,-0.0589,-0.0385,12,286
+macro,alt,13,-0.0629,-0.5673,11,88
+macro,alt,26,-0.1162,-0.9365,7,44
 macro,bond,1,0.0414,1.7876,6,1145
-macro,bond,4,0.0838,2.2546,6,286
-macro,bond,13,0.0978,1.5194,6,88
-macro,bond,26,0.0604,0.6305,6,44
+macro,bond,4,0.0838,2.2545,6,286
+macro,bond,13,0.0977,1.5193,6,88
+macro,bond,26,0.0604,0.6304,6,44
 macro,credit,1,-0.0298,0.4062,4,1145
 macro,credit,4,-0.0608,-0.5351,4,286
-macro,credit,13,-0.1499,-0.238,4,88
+macro,credit,13,-0.1498,-0.2381,4,88
 macro,credit,26,-0.1657,-0.4387,4,44
 macro,equity,1,0.0163,1.0508,9,1145
 macro,equity,4,0.0266,0.8758,9,286
@@ -62,7 +62,7 @@ macro,equity,26,0.0147,0.7094,9,44
 macro,fx,1,-0.007,0.5401,4,1071
 macro,fx,4,0.0087,0.2336,4,267
 macro,fx,13,0.0192,0.8771,4,82
-macro,fx,26,0.0225,0.8458,4,41
+macro,fx,26,0.0222,0.8458,4,41
 macro,real,1,-0.0103,-0.8398,7,1134
 macro,real,4,-0.0015,-0.4993,7,283
 macro,real,13,0.0094,0.387,7,87
@@ -79,21 +79,21 @@ macro,style,1,0.0004,1.1776,5,1145
 macro,style,4,-0.0048,1.1612,5,286
 macro,style,13,-0.0313,1.3296,5,88
 macro,style,26,0.0074,0.9079,5,44
-regime,toutes classes,1,-0.0273,-0.1363,60,1145
-regime,toutes classes,4,-0.0252,0.1068,59,286
-regime,toutes classes,13,0.0614,0.8566,56,88
+regime,toutes classes,1,-0.0273,-0.1351,60,1145
+regime,toutes classes,4,-0.0251,0.1076,59,286
+regime,toutes classes,13,0.0614,0.8565,56,88
 regime,toutes classes,26,0.1887,0.429,54,44
-regime,alt,1,-0.0528,0.8601,12,1145
-regime,alt,4,-0.0292,0.9785,11,286
-regime,alt,13,0.094,1.7229,8,88
-regime,alt,26,0.2361,2.2626,7,44
+regime,alt,1,-0.0527,0.8757,12,1145
+regime,alt,4,-0.0292,0.9894,11,286
+regime,alt,13,0.0941,1.7117,8,88
+regime,alt,26,0.2363,2.2131,7,44
 regime,bond,1,-0.0278,-1.2886,6,1054
-regime,bond,4,-0.0485,-1.1789,6,263
-regime,bond,13,0.0091,-0.3423,6,80
+regime,bond,4,-0.0486,-1.1792,6,263
+regime,bond,13,0.0091,-0.3424,6,80
 regime,bond,26,-0.0205,-0.3655,6,39
-regime,credit,1,-0.0111,-1.3825,4,1054
-regime,credit,4,-0.0035,0.177,4,263
-regime,credit,13,-0.0156,0.2671,4,80
+regime,credit,1,-0.0111,-1.3824,4,1054
+regime,credit,4,-0.0035,0.1772,4,263
+regime,credit,13,-0.0159,0.2671,4,80
 regime,credit,26,0.1635,1.2348,4,39
 regime,equity,1,-0.0154,0.1527,9,1145
 regime,equity,4,0.0025,0.965,9,286
@@ -102,12 +102,12 @@ regime,equity,26,0.3635,3.9628,9,44
 regime,fx,1,-0.0178,-0.7103,4,888
 regime,fx,4,-0.0126,-0.393,4,223
 regime,fx,13,0.0012,-0.2597,4,67
-regime,fx,26,0.0694,0.1777,4,33
+regime,fx,26,0.069,0.1777,4,33
 regime,real,1,-0.0142,-0.0067,7,955
 regime,real,4,-0.0128,0.6179,7,237
 regime,real,13,0.0732,1.1758,7,72
 regime,real,26,0.2712,3.7713,7,36
-regime,sector,1,-0.0118,-0.1962,6,1145
+regime,sector,1,-0.0118,-0.1961,6,1145
 regime,sector,4,-0.0196,0.4018,6,286
 regime,sector,13,0.069,1.8621,6,88
 regime,sector,26,0.2106,3.3444,6,44
@@ -115,14 +115,14 @@ regime,semis,1,-0.0325,-2.0165,6,1145
 regime,semis,4,-0.0495,-1.3163,6,286
 regime,semis,13,0.0595,1.2047,6,88
 regime,semis,26,0.0942,1.2171,6,44
-regime,style,1,-0.0399,-0.2005,5,1029
+regime,style,1,-0.0399,-0.2004,5,1029
 regime,style,4,-0.0607,0.8311,5,256
 regime,style,13,0.0151,1.2311,5,78
 regime,style,26,0.1965,2.2937,4,39
 value,toutes classes,1,0.0083,0.732,29,1145
 value,toutes classes,4,0.0089,0.138,29,286
 value,toutes classes,13,0.0212,-0.108,29,88
-value,toutes classes,26,-0.0016,-0.4791,24,44
+value,toutes classes,26,-0.0013,-0.4791,24,44
 value,alt,1,,,0,0
 value,alt,4,,,0,0
 value,alt,13,,,0,0
@@ -142,7 +142,7 @@ value,equity,26,-0.0227,-0.7229,9,44
 value,fx,1,0.0278,1.2881,4,802
 value,fx,4,0.0116,0.3041,4,200
 value,fx,13,0.0933,1.6501,4,61
-value,fx,26,0.064,1.2832,4,30
+value,fx,26,0.0658,1.2832,4,30
 value,real,1,0.024,1.0474,5,844
 value,real,4,0.0496,0.5162,5,210
 value,real,13,0.0283,-0.3993,5,64
@@ -159,18 +159,18 @@ value,style,1,0.0108,1.4884,5,480
 value,style,4,0.0139,1.2363,5,119
 value,style,13,0.0186,0.6462,5,36
 value,style,26,,-0.1169,0,18
-carry,toutes classes,1,0.0257,0.0323,10,1145
-carry,toutes classes,4,-0.01,0.1888,8,286
-carry,toutes classes,13,-0.0066,0.3727,8,88
-carry,toutes classes,26,0.0363,0.2208,5,44
+carry,toutes classes,1,0.0257,0.0322,10,1145
+carry,toutes classes,4,-0.01,0.1887,8,286
+carry,toutes classes,13,-0.0065,0.3726,8,88
+carry,toutes classes,26,0.0363,0.2207,5,44
 carry,alt,1,,,0,0
 carry,alt,4,,,0,0
 carry,alt,13,,,0,0
 carry,alt,26,,,0,0
-carry,bond,1,0.0167,-0.2303,5,1145
-carry,bond,4,0.0128,-0.1685,5,286
-carry,bond,13,0.0226,-0.0838,5,88
-carry,bond,26,0.0363,0.0469,5,44
+carry,bond,1,0.0167,-0.2304,5,1145
+carry,bond,4,0.0129,-0.1686,5,286
+carry,bond,13,0.0227,-0.0839,5,88
+carry,bond,26,0.0363,0.0468,5,44
 carry,credit,1,0.1423,1.1995,2,52
 carry,credit,4,,1.036,0,12
 carry,credit,13,,,0,3
