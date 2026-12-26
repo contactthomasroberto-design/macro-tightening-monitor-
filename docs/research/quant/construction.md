@@ -1,4 +1,4 @@
-# Laboratoire de construction (H66-H69), 2026-12-23
+# Laboratoire de construction (H66-H69), 2026-12-26
 
 ## H66 : chaque famille mesurée actif par actif, à plusieurs horizons
 
@@ -6,12 +6,12 @@ IC en série temporelle (rang du score contre rendement futur normalisé par la 
 
 | famille | IC 1 sem. | IC 13 sem. | IC 26 sem. | t 1 sem. | t 26 sem. | lecture |
 |---|---|---|---|---|---|---|
-| carry | 0.023 | -0.007 | 0.036 | 0.026 | 0.221 | sans preuve |
-| macro | -0.003 | -0.011 | -0.048 | 0.719 | 0.011 | sans preuve |
-| micro | 0.011 | 0.034 | 0.061 | 0.783 | 1.006 | sans preuve |
-| regime | -0.027 | 0.061 | 0.189 | -0.135 | 0.429 | sans preuve |
-| trend | 0.035 | 0.003 | -0.068 | 5.716 | 2.263 | rapide |
-| value | 0.008 | 0.021 | -0.001 | 0.729 | -0.479 | sans preuve |
+| carry | 0.026 | -0.007 | 0.036 | 0.032 | 0.221 | sans preuve |
+| macro | -0.003 | -0.011 | -0.048 | 0.720 | 0.011 | sans preuve |
+| micro | 0.011 | 0.034 | 0.061 | 0.778 | 1.006 | sans preuve |
+| regime | -0.027 | 0.061 | 0.189 | -0.136 | 0.429 | sans preuve |
+| trend | 0.035 | 0.003 | -0.068 | 5.717 | 2.264 | rapide |
+| value | 0.008 | 0.021 | -0.002 | 0.732 | -0.479 | sans preuve |
 
 Détail par classe d'actifs : `archive/quant_lab/family_ic_horizons.csv`.
 
@@ -33,8 +33,8 @@ Même signal, mêmes marchés, mêmes coûts ; seul le dimensionnement change. C
 
 | index | from | annual return | volatility | Sharpe | max drawdown |
 |---|---|---|---|---|---|
-| actuel (cible/√n) | 1994-01 | 0.022 | 0.104 | 0.180 | -0.328 |
-| H68 (covariance) | 1994-01 | 0.022 | 0.104 | 0.180 | -0.328 |
+| actuel (cible/√n) | 1994-01 | 0.021 | 0.104 | 0.176 | -0.328 |
+| H68 (covariance) | 1994-01 | 0.021 | 0.104 | 0.176 | -0.328 |
 
 Verdict H68 : **non confirmé**.
 
@@ -42,8 +42,8 @@ Effet sur le modèle (information, pas un critère) :
 
 | index | annual return | volatility | Sharpe | Sharpe since 2019 | max drawdown |
 |---|---|---|---|---|---|
-| Modèle sans sélection, TREND actuel | 0.069 | 0.094 | 0.578 | 0.576 | -0.189 |
-| Modèle sans sélection, TREND H68 | 0.069 | 0.094 | 0.578 | 0.576 | -0.189 |
+| Modèle sans sélection, TREND actuel | 0.069 | 0.094 | 0.577 | 0.569 | -0.190 |
+| Modèle sans sélection, TREND H68 | 0.069 | 0.094 | 0.577 | 0.569 | -0.190 |
 
 ## H69 : le modèle bat-il une allocation sans vues ?
 
@@ -51,9 +51,9 @@ ERC et HRP sans liquidités, sans stratégies maison ni sélection du gérant, r
 
 | index | annual return | volatility | Sharpe | Sharpe since 2019 | max drawdown |
 |---|---|---|---|---|---|
-| Modèle sans sélection | 0.069 | 0.094 | 0.578 | 0.576 | -0.189 |
-| ERC à la volatilité du 60/40 | 0.043 | 0.051 | 0.526 | 0.395 | -0.179 |
-| HRP à la volatilité du 60/40 | 0.025 | 0.038 | 0.226 | -0.145 | -0.118 |
-| 60/40 | 0.065 | 0.113 | 0.463 | 0.564 | -0.382 |
+| Modèle sans sélection | 0.069 | 0.094 | 0.577 | 0.569 | -0.190 |
+| ERC à la volatilité du 60/40 | 0.043 | 0.051 | 0.525 | 0.391 | -0.179 |
+| HRP à la volatilité du 60/40 | 0.025 | 0.038 | 0.227 | -0.142 | -0.118 |
+| 60/40 | 0.065 | 0.113 | 0.466 | 0.572 | -0.382 |
 
 Verdict H69 : **le modèle bat les deux références**.

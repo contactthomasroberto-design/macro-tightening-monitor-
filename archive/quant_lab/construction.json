@@ -1,12 +1,12 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-26",
  "H66": [
   {
    "famille": "carry",
-   "IC 1 sem.": 0.023,
+   "IC 1 sem.": 0.026,
    "IC 13 sem.": -0.007,
    "IC 26 sem.": 0.036,
-   "t 1 sem.": 0.026,
+   "t 1 sem.": 0.032,
    "t 26 sem.": 0.221,
    "lecture": "sans preuve"
   },
@@ -15,7 +15,7 @@
    "IC 1 sem.": -0.003,
    "IC 13 sem.": -0.011,
    "IC 26 sem.": -0.048,
-   "t 1 sem.": 0.719,
+   "t 1 sem.": 0.72,
    "t 26 sem.": 0.011,
    "lecture": "sans preuve"
   },
@@ -24,7 +24,7 @@
    "IC 1 sem.": 0.011,
    "IC 13 sem.": 0.034,
    "IC 26 sem.": 0.061,
-   "t 1 sem.": 0.783,
+   "t 1 sem.": 0.778,
    "t 26 sem.": 1.006,
    "lecture": "sans preuve"
   },
@@ -33,7 +33,7 @@
    "IC 1 sem.": -0.027,
    "IC 13 sem.": 0.061,
    "IC 26 sem.": 0.189,
-   "t 1 sem.": -0.135,
+   "t 1 sem.": -0.136,
    "t 26 sem.": 0.429,
    "lecture": "sans preuve"
   },
@@ -42,16 +42,16 @@
    "IC 1 sem.": 0.035,
    "IC 13 sem.": 0.003,
    "IC 26 sem.": -0.068,
-   "t 1 sem.": 5.716,
-   "t 26 sem.": 2.263,
+   "t 1 sem.": 5.717,
+   "t 26 sem.": 2.264,
    "lecture": "rapide"
   },
   {
    "famille": "value",
    "IC 1 sem.": 0.008,
    "IC 13 sem.": 0.021,
-   "IC 26 sem.": -0.001,
-   "t 1 sem.": 0.729,
+   "IC 26 sem.": -0.002,
+   "t 1 sem.": 0.732,
    "t 26 sem.": -0.479,
    "lecture": "sans preuve"
   }
@@ -83,35 +83,35 @@
   "confirmed": false,
   "current": {
    "from": "1994-01",
-   "annual return": 0.021718141216860554,
-   "volatility": 0.10428063134494632,
-   "Sharpe": 0.1796107607379623,
-   "max drawdown": -0.32774533748333134
+   "annual return": 0.02138170868772704,
+   "volatility": 0.1043061622853437,
+   "Sharpe": 0.17626212319064571,
+   "max drawdown": -0.32774709723990614
   },
   "covariance": {
    "from": "1994-01",
-   "annual return": 0.021718141216860554,
-   "volatility": 0.10428063134494632,
-   "Sharpe": 0.1796107607379623,
-   "max drawdown": -0.32774533748333134
+   "annual return": 0.02138170868772704,
+   "volatility": 0.1043061622853437,
+   "Sharpe": 0.17626212319064571,
+   "max drawdown": -0.32774709723990614
   }
  },
  "H68_model": [
   {
    "index": "Modèle sans sélection, TREND actuel",
-   "annual return": 0.0693,
+   "annual return": 0.0692,
    "volatility": 0.0942,
-   "Sharpe": 0.5783,
-   "Sharpe since 2019": 0.5759,
-   "max drawdown": -0.1891
+   "Sharpe": 0.5767,
+   "Sharpe since 2019": 0.5689,
+   "max drawdown": -0.19
   },
   {
    "index": "Modèle sans sélection, TREND H68",
-   "annual return": 0.0693,
+   "annual return": 0.0692,
    "volatility": 0.0942,
-   "Sharpe": 0.5783,
-   "Sharpe since 2019": 0.5759,
-   "max drawdown": -0.1891
+   "Sharpe": 0.5767,
+   "Sharpe since 2019": 0.5689,
+   "max drawdown": -0.19
   }
  ],
  "H69": {
@@ -119,34 +119,34 @@
   "table": [
    {
     "index": "Modèle sans sélection",
-    "annual return": 0.0693,
+    "annual return": 0.0692,
     "volatility": 0.0942,
-    "Sharpe": 0.5783,
-    "Sharpe since 2019": 0.5759,
-    "max drawdown": -0.1891
+    "Sharpe": 0.5767,
+    "Sharpe since 2019": 0.5689,
+    "max drawdown": -0.19
    },
    {
     "index": "ERC à la volatilité du 60/40",
     "annual return": 0.0432,
     "volatility": 0.0506,
-    "Sharpe": 0.5262,
-    "Sharpe since 2019": 0.395,
+    "Sharpe": 0.5252,
+    "Sharpe since 2019": 0.3914,
     "max drawdown": -0.1785
    },
    {
     "index": "HRP à la volatilité du 60/40",
-    "annual return": 0.0252,
+    "annual return": 0.0253,
     "volatility": 0.0382,
-    "Sharpe": 0.2259,
-    "Sharpe since 2019": -0.1447,
+    "Sharpe": 0.2272,
+    "Sharpe since 2019": -0.1415,
     "max drawdown": -0.1176
    },
    {
     "index": "60/40",
-    "annual return": 0.065,
+    "annual return": 0.0654,
     "volatility": 0.1133,
-    "Sharpe": 0.4633,
-    "Sharpe since 2019": 0.5644,
+    "Sharpe": 0.466,
+    "Sharpe since 2019": 0.5717,
     "max drawdown": -0.3818
    }
   ]
