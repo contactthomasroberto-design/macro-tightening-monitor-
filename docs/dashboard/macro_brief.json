@@ -1,88 +1,6 @@
 {
  "date": "2026-12-28",
- "releases": [
-  {
-   "id": "BACTSAMFRBDAL",
-   "description": "Dallas Fed Texas manufacturing outlook, current general business activity (replaces the Empire State survey, no longer on FRED)",
-   "period": "12/2026",
-   "kind": "niveau",
-   "value": "-1,90",
-   "prev": "6,80",
-   "region": "US"
-  },
-  {
-   "id": "ICSA",
-   "description": "Initial jobless claims",
-   "period": "19/12/2026",
-   "kind": "niveau",
-   "value": "181 000",
-   "prev": "181 000",
-   "region": "US"
-  },
-  {
-   "id": "MORTGAGE30US",
-   "description": "30-year fixed mortgage rate (Freddie Mac)",
-   "period": "24/12/2026",
-   "kind": "niveau",
-   "value": "7,21",
-   "prev": "7,15",
-   "region": "US"
-  },
-  {
-   "id": "NFCI",
-   "description": "Chicago Fed National Financial Conditions Index",
-   "period": "18/12/2026",
-   "kind": "sur un an",
-   "value": "-16,7 %",
-   "prev": "-16,2 %",
-   "region": "US"
-  },
-  {
-   "id": "PCEC96",
-   "description": "Real personal consumption expenditures",
-   "period": "11/2026",
-   "kind": "sur un an",
-   "value": "+2,5 %",
-   "prev": "+2,4 %",
-   "region": "US"
-  },
-  {
-   "id": "PCEPI",
-   "description": "PCE price index",
-   "period": "11/2026",
-   "kind": "sur un an",
-   "value": "+3,8 %",
-   "prev": "+3,9 %",
-   "region": "US"
-  },
-  {
-   "id": "PCEPILFE",
-   "description": "Core PCE price index",
-   "period": "11/2026",
-   "kind": "sur un an",
-   "value": "+3,4 %",
-   "prev": "+3,3 %",
-   "region": "US"
-  },
-  {
-   "id": "STLFSI4",
-   "description": "St. Louis Fed Financial Stress Index",
-   "period": "18/12/2026",
-   "kind": "sur un an",
-   "value": "-28,1 %",
-   "prev": "-36,4 %",
-   "region": "US"
-  },
-  {
-   "id": "WEI",
-   "description": "Weekly Economic Index (Lewis-Mertens-Stock, Dallas Fed via FRED)",
-   "period": "19/12/2026",
-   "kind": "niveau",
-   "value": "3,33",
-   "prev": "2,57",
-   "region": "US"
-  }
- ],
+ "releases": [],
  "markets": [
   {
    "group": "2. Taux et banques centrales (variations en points de base)",
@@ -257,11 +175,11 @@
   {
    "group": "3. Crédit (points de base), volatilité et stress (points)",
    "label": "VIX",
-   "value": 16.100000381469727,
+   "value": 15.90999984741211,
    "date": "2026-12-28",
-   "d1": 128.00006866455078,
-   "w1": -128.9999008178711,
-   "m1": -1069.999885559082,
+   "d1": 109.00001525878906,
+   "w1": -147.9999542236328,
+   "m1": -1088.9999389648438,
    "unit": "pt"
   },
   {
@@ -277,11 +195,11 @@
   {
    "group": "3. Crédit (points de base), volatilité et stress (points)",
    "label": "MOVE (volatilité des taux)",
-   "value": 90.27040100097656,
+   "value": 90.2863998413086,
    "date": "2026-12-28",
-   "d1": 754.0397644042969,
-   "w1": 323.0400085449219,
-   "m1": -726.9599914550781,
+   "d1": 755.6396484375,
+   "w1": 324.639892578125,
+   "m1": -725.360107421875,
    "unit": "pt"
   },
   {
@@ -307,51 +225,51 @@
   {
    "group": "4. Devises et matières premières",
    "label": "Dollar (DXY)",
-   "value": 106.41500091552734,
+   "value": 106.46299743652344,
    "date": "2026-12-28",
-   "d1": 0.0033471937121012374,
-   "w1": 0.0011760278382098033,
-   "m1": 0.02647827524901314,
+   "d1": 0.003799734935002741,
+   "w1": 0.0016275897968387465,
+   "m1": 0.02694124931907993,
    "unit": "pct"
   },
   {
    "group": "4. Devises et matières premières",
    "label": "EUR/USD",
-   "value": 1.0673497915267944,
+   "value": 1.067121982574463,
    "date": "2026-12-28",
-   "d1": -0.00010676154596522824,
-   "w1": -0.005326099297429887,
-   "m1": -0.027035958329883147,
+   "d1": -0.0003201729626385319,
+   "w1": -0.005538396728908768,
+   "m1": -0.02724362213489695,
    "unit": "pct"
   },
   {
    "group": "4. Devises et matières premières",
    "label": "USD/JPY",
-   "value": 162.5970001220703,
+   "value": 162.66799926757812,
    "date": "2026-12-28",
-   "d1": 0.004869904373832723,
-   "w1": 0.006817493373364236,
-   "m1": 0.02124174143120472,
+   "d1": 0.005308688019924013,
+   "w1": 0.007257127448151435,
+   "m1": 0.02168767395729132,
    "unit": "pct"
   },
   {
    "group": "4. Devises et matières premières",
    "label": "Brent",
-   "value": 87.5999984741211,
+   "value": 87.54000091552734,
    "date": "2026-12-28",
-   "d1": -0.03524233997891668,
-   "w1": -0.02688289556975565,
-   "m1": -0.07409366970729603,
+   "d1": -0.035903106020516384,
+   "w1": -0.027549387025333494,
+   "m1": -0.07472782633140229,
    "unit": "pct"
   },
   {
    "group": "4. Devises et matières premières",
    "label": "Or",
-   "value": 3598.39990234375,
+   "value": 3602.199951171875,
    "date": "2026-12-28",
-   "d1": -0.013244865076602608,
-   "w1": -0.02161559643027222,
-   "m1": 0.017704579628696093,
+   "d1": -0.012202813666010504,
+   "w1": -0.020582384834246015,
+   "m1": 0.018779314844389106,
    "unit": "pct"
   }
  ],
@@ -559,86 +477,86 @@
   {
    "classe": "Thématiques",
    "n": 9,
-   "w1": -0.00743,
-   "m1": 0.04233,
-   "ytd": -0.15023
+   "w1": -0.00677,
+   "m1": 0.04356,
+   "ytd": -0.15008
   },
   {
    "classe": "Immobilier",
    "n": 3,
-   "w1": 0.02379,
-   "m1": 0.01536,
-   "ytd": -0.04909
-  },
-  {
-   "classe": "Actions monde",
-   "n": 18,
-   "w1": 0.029464999999999998,
-   "m1": 0.01523,
-   "ytd": 0.06457
+   "w1": 0.02868,
+   "m1": 0.01585,
+   "ytd": -0.04864
   },
   {
    "classe": "Actions émergentes",
    "n": 22,
-   "w1": -0.0017699999999999999,
-   "m1": 0.015185,
-   "ytd": -0.046435000000000004
+   "w1": -0.00196,
+   "m1": 0.01533,
+   "ytd": -0.046915
+  },
+  {
+   "classe": "Actions monde",
+   "n": 18,
+   "w1": 0.028975,
+   "m1": 0.01506,
+   "ytd": 0.064315
   },
   {
    "classe": "Actions US",
    "n": 13,
-   "w1": 0.0136,
-   "m1": 0.0124,
-   "ytd": 0.10615
+   "w1": 0.01327,
+   "m1": 0.01157,
+   "ytd": 0.10546
   },
   {
    "classe": "Secteurs US",
    "n": 17,
-   "w1": 0.02455,
-   "m1": 0.01076,
-   "ytd": 0.12063
+   "w1": 0.02397,
+   "m1": 0.01064,
+   "ytd": 0.11984
   },
   {
    "classe": "Crédit",
    "n": 16,
-   "w1": 0.001375,
-   "m1": 0.000205,
-   "ytd": -0.00682
+   "w1": 0.0007149999999999999,
+   "m1": -0.0006,
+   "ytd": -0.00766
   },
   {
    "classe": "Obligations d'État",
    "n": 12,
-   "w1": -0.0015300000000000001,
-   "m1": -0.00986,
-   "ytd": -0.00869
-  },
-  {
-   "classe": "Stratégies alternatives",
-   "n": 15,
-   "w1": 0.00184,
-   "m1": -0.01334,
-   "ytd": -0.01913
+   "w1": -0.00244,
+   "m1": -0.01022,
+   "ytd": -0.009275
   },
   {
    "classe": "Matières premières",
    "n": 18,
-   "w1": -0.01629,
-   "m1": -0.013645000000000001,
-   "ytd": -0.06417500000000001
+   "w1": -0.015969999999999998,
+   "m1": -0.01046,
+   "ytd": -0.064105
+  },
+  {
+   "classe": "Stratégies alternatives",
+   "n": 15,
+   "w1": 0.00085,
+   "m1": -0.01051,
+   "ytd": -0.02145
   },
   {
    "classe": "Devises",
    "n": 9,
-   "w1": 0.00041,
-   "m1": -0.02214,
-   "ytd": -0.04014
+   "w1": 0.0,
+   "m1": -0.02539,
+   "ytd": -0.04048
   },
   {
    "classe": "Crypto",
    "n": 3,
-   "w1": 0.06049,
-   "m1": -0.19504,
-   "ytd": -0.46441
+   "w1": 0.06051,
+   "m1": -0.19475,
+   "ytd": -0.4644
   }
  ],
  "conditions": [
@@ -809,10 +727,10 @@
   },
   {
    "label": "VIX",
-   "value": 16.100000381469727,
+   "value": 15.90999984741211,
    "date": "2026-12-28",
-   "pct": 0.3979733757202464,
-   "z": -0.4233554248835175,
+   "pct": 0.3804887740909994,
+   "z": -0.44535898085913156,
    "min": 9.140000343322754,
    "max": 82.69000244140625,
    "start": "2006-12-28",
@@ -820,10 +738,10 @@
   },
   {
    "label": "MOVE",
-   "value": 90.27040100097656,
+   "value": 90.2863998413086,
    "date": "2026-12-28",
-   "pct": 0.6281376518218623,
-   "z": 0.12385412095513408,
+   "pct": 0.6283400809716599,
+   "z": 0.12435725297578357,
    "min": 36.619998931884766,
    "max": 264.6000061035156,
    "start": "2006-12-28",

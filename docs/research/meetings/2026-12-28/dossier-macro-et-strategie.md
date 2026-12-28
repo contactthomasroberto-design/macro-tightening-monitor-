@@ -15,7 +15,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 | SPY | 20,9 % | 38,4 % | -17,5 pts | value 58 %, committee 20 % | — |
 | AGG | 28,3 % | 40,0 % | -11,7 pts | macro 80 %, value 13 % | tendance, portage |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 62 %, carry 28 % | valeur |
-| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 29 % | — |
+| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 28 % | — |
 | XLE | 5,6 % | 0,0 % | +5,6 pts | macro 42 %, trend 40 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
 | BNO | 4,1 % | 0,0 % | +4,1 pts | trend 57 %, macro 21 % | — |
@@ -150,17 +150,7 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-| Série | Période | Lecture | Dernier | Précédent | Région |
-|---|---|---|---|---|---|
-| Dallas Fed Texas manufacturing outlook, current general business activity (replaces the Empire State survey, no longer on FRED) (`BACTSAMFRBDAL`) | 12/2026 | niveau | **-1,90** | 6,80 | US |
-| Initial jobless claims (`ICSA`) | 19/12/2026 | niveau | **181 000** | 181 000 | US |
-| 30-year fixed mortgage rate (Freddie Mac) (`MORTGAGE30US`) | 24/12/2026 | niveau | **7,21** | 7,15 | US |
-| Chicago Fed National Financial Conditions Index (`NFCI`) | 18/12/2026 | sur un an | **-16,7 %** | -16,2 % | US |
-| Real personal consumption expenditures (`PCEC96`) | 11/2026 | sur un an | **+2,5 %** | +2,4 % | US |
-| PCE price index (`PCEPI`) | 11/2026 | sur un an | **+3,8 %** | +3,9 % | US |
-| Core PCE price index (`PCEPILFE`) | 11/2026 | sur un an | **+3,4 %** | +3,3 % | US |
-| St. Louis Fed Financial Stress Index (`STLFSI4`) | 18/12/2026 | sur un an | **-28,1 %** | -36,4 % | US |
-| Weekly Economic Index (Lewis-Mertens-Stock, Dallas Fed via FRED) (`WEI`) | 19/12/2026 | niveau | **3,33** | 2,57 | US |
+Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -203,8 +193,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,18 | 24/12/2026 | 39 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 22/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 16,10 | 28/12/2026 | 40 | -0,4 | 9,14 / 82,69 | 2006 |
-| MOVE | 90,27 | 28/12/2026 | 63 | +0,1 | 36,62 / 264,60 | 2006 |
+| VIX | 15,91 | 28/12/2026 | 38 | -0,4 | 9,14 / 82,69 | 2006 |
+| MOVE | 90,29 | 28/12/2026 | 63 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

@@ -29,8 +29,8 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,87 · Reuters (via Google News) · Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5
 - -0,95 · Financial Times markets · Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market (Gold and silver, Emerging markets) — https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1
 - +0,71 · US stocks (Google News) · 3 S&P 500 Stocks Vault Past Nvidia To Be World's Top Dogs - Investor's Business Daily (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMipgFBVV95cUxOOU1pc3hyQ3d3Z1J4b19QVzkwNU9Hcmp4Q2cxbmFfaGg3cUZrOWt3UHF2dHdWVllLXzdDS1o5eFZ6V1ZISDdhS0xzTW9yR01pZ0Z0ZFNnS01seUFyOVFXOHpHYVBDa0JYczBaV3YyYk5Lb0JDYmhPSVZLdGJsSm0xWmpLYUJSaGdxc1BwRnJ0T3lOOE1ic05YRmVuNnpBNWxMeDJqbERB?oc=5
+- +0,63 · US stocks (Google News) · Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years - Yahoo Finance (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0ZSZGR4Q0RabDdwYjdBVTBQTk9WUC1ta2c0TU9xRVdBS01hSTZiR2RJTl8tS2RodTNEelJ5QlhIWllvSFZYNGdfV2pqQUx5aTZ3U1RoQzdxbXZEMFFPY05wVzNsczZjWmZHYlpEai1HRTZqREtFbnJxS016Yl80bVF2ZVF5RTFBeWpKdTVrbGsxNWstTXJxbXNzWndnTk94N3Q3UFpn?oc=5
 - -0,76 · Bloomberg (via Google News) · Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus - Bloomberg.com (Oil and energy) — https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZhOGN3c0IxbjhpRU1NX3R3M2IwWGRMS2M2UGNTQnFFTGJLNjZyOGszSG9wYXgwUkZZbENJQVpBUmJoZXhMWDBReXE0emhqbXo4bkNqd1hxTzdtLWRvTkhqTWtKRGVmdGZwWU4zcUt4RXNDenNkM0ZMaDY1Si1VYmdpelBEWHhkSVEtOU9oTkUzQnpuM2o2UWRGZTBPQQ?oc=5
-- -0,95 · Oil and commodities (Google News) · U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982 - Crude Oil Prices Today | OilPrice.com (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMiugFBVV95cUxNSk1KXzFJRHRHSk5vMTl5cGtKd1lyUEN1bzY5VWtDVmVpYlBsY1h2cy1DUnhiTWpWYVowV0NTVUJfTDMxS2VpNTdLeHdDeUI3OUhTc2w4QnlqN2RkMEFZdkFiUnVzWEc3YU5UZ2FxRXlzSzAwLXk1eFpyT3AzQ2lINHF6UDN2Q1NTZnFJeWRxemVuLWdUUDI1Z19sbllpR0JCTU42dEQ4UUVEd2pUbV93OXlNZXpiWnNscFHSAb8BQVVfeXFMUE9oeDZnZDlyNG53czF6LU9KOFlMRjdsYWpYM2ZReGNybG11c1lzUjRYeXJEX2wyYkRnU0U3S09yX3dJU1VmZkdXdGwtcThGYWp1WDhGLWZHcFRHbzV1NzIxQ0VlZ1gyb2prN3JhVGRPR3VQcXZPejIwd2pLUGJNVW94SGFmQVktS0Z5TWxJYXk4R200aGV3Q2M4NWR1WmNhLVhGUHZMVzR5WVUyM3BzcTVCY1RfTmVkd1RiYUN2dGM?oc=5
 
 ## Paris en cours du desk
 
@@ -44,18 +44,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | -0,9 % | -25,4 % | -32,3 % | -0,51 |
+| VIXY | Stratégies alternatives | hors univers | -1,8 % | -26,1 % | -32,9 % | -0,53 |
 | BITO | Crypto | hors univers | -2,3 % | -19,6 % | -46,4 % | -1,33 |
-| IBIT | Crypto | hors univers | -2,4 % | -19,5 % | -44,8 % | -1,32 |
-| VIXM | Stratégies alternatives | univers | -0,4 % | -10,2 % | -12,5 % | -0,42 |
+| IBIT | Crypto | hors univers | -2,4 % | -19,5 % | -44,7 % | -1,32 |
+| VIXM | Stratégies alternatives | univers | -1,2 % | -10,9 % | -13,1 % | -0,47 |
 | ETHA | Crypto | hors univers | -2,0 % | -8,7 % | -48,2 % | -0,79 |
-| CTA | Stratégies alternatives | univers | -1,6 % | -6,6 % | -8,3 % | -1,14 |
-| QAI | Stratégies alternatives | univers | -0,3 % | +1,3 % | +5,6 % | +0,27 |
-| DBMF | Stratégies alternatives | univers | +0,3 % | +1,5 % | +15,6 % | +0,51 |
-| VNQI | Immobilier | hors univers | -0,6 % | +1,5 % | -4,9 % | +0,07 |
+| CTA | Stratégies alternatives | univers | -1,3 % | -6,4 % | -8,1 % | -1,12 |
+| QAI | Stratégies alternatives | univers | -0,4 % | +1,2 % | +5,5 % | +0,24 |
+| DBMF | Stratégies alternatives | univers | +0,3 % | +1,6 % | +15,6 % | +0,52 |
+| VNQI | Immobilier | hors univers | -0,6 % | +1,6 % | -4,9 % | +0,08 |
 | VNQ | Immobilier | détenu | +0,1 % | +3,5 % | +15,0 % | +0,95 |
-| AMLP | Stratégies alternatives | hors univers | +0,3 % | +5,3 % | +18,4 % | +0,77 |
-| MLPX | Stratégies alternatives | hors univers | +0,1 % | +7,3 % | +30,0 % | +1,29 |
+| AMLP | Stratégies alternatives | hors univers | +0,1 % | +5,1 % | +18,2 % | +0,75 |
+| MLPX | Stratégies alternatives | hors univers | +0,0 % | +7,3 % | +30,0 % | +1,29 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -148,9 +148,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 24/12 | +0 pb | -3 pb | -3 pb |
 | Spread haut rendement (OAS) | 3,53 | 24/12 | -2 pb | -18 pb | -24 pb |
-| VIX | 16,10 | 28/12 | +1,28 pt | -1,29 pt | -10,70 pt |
+| VIX | 15,91 | 28/12 | +1,09 pt | -1,48 pt | -10,89 pt |
 | VIX 3 mois | 18,71 | 24/12 | -0,45 pt | -3,30 pt | -6,76 pt |
-| MOVE (volatilité des taux) | 90,27 | 28/12 | +7,54 pt | +3,23 pt | -7,27 pt |
+| MOVE (volatilité des taux) | 90,29 | 28/12 | +7,56 pt | +3,25 pt | -7,25 pt |
 | Conditions financières (Chicago Fed) | -0,44 | 18/12 | -0,01 pt | -0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,24 | 18/12 | -0,01 pt | +0,63 pt | +0,59 pt |
 
@@ -175,8 +175,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,18 | 24/12/2026 | 39 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 22/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 16,10 | 28/12/2026 | 40 | -0,4 | 9,14 / 82,69 | 2006 |
-| MOVE | 90,27 | 28/12/2026 | 63 | +0,1 | 36,62 / 264,60 | 2006 |
+| VIX | 15,91 | 28/12/2026 | 38 | -0,4 | 9,14 / 82,69 | 2006 |
+| MOVE | 90,29 | 28/12/2026 | 63 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

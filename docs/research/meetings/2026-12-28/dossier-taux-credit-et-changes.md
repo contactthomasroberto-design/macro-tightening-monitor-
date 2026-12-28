@@ -33,6 +33,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,88 · Reuters (via Google News) · US attack on Cuba pressures world stocks, lifts dollar - Reuters (Dollar) — https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5
 - -0,91 · Reuters (via Google News) · Upbeat dollar drags rupee to one-month low, forward premiums slide - Reuters (Dollar) — https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5
 - -0,94 · Bloomberg (via Google News) · Yen Slides to Weakest Since July in Thin Holiday Trading - Bloomberg.com (Yen) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXlVdWJqRHNqNmhpaS1CZVRDU01ZX3hsVkttcURhN3pQdFFEQW0yVWdvOGpnZ0tnNUY3bXE1Zi1hVFRhN1Z4RHcxcENCdDlBRjJ4ZDhJOWFUQlhCSmVsdWxjRWoyTWJxTkstbF9KZlpKZmd0b2hlb1RReElocFY3MGs0VkpDYS0xRXA5Slc0WmJRVUVxN1c0YWhWX2JjTFlkZUJ2cEI1WkdpSGJySTBTWExfWQ?oc=5
 - -0,94 · Reuters (via Google News) · Stocks falter on chip worries; yen hits five-month low - Reuters (Semiconductors, Yen) — https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5
@@ -40,7 +41,6 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,92 · Reuters (via Google News) · Rupee hits one-month low on firm dollar, waning foreign equity inflows - Reuters (Dollar) — https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5
 - -0,88 · Reuters (via Google News) · Risk-sensitive currencies slide on chip worries; yen on intervention watch - Reuters (Semiconductors, Yen) — https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5
 - -0,95 · Reuters (via Google News) · Euro set for worst year since 2015; yen on intervention watch - Reuters (Yen, Euro) — https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5
-- -0,76 · Bloomberg (via Google News) · BOJ Flagged Concerns Over Weak Yen During December Meeting - Bloomberg.com (BoJ, Yen) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNVk0zZHRJcW5idENLcWxvR0NTMU1sRWx6NFpCRnBGZ1NkbW93eDVQYlRLejR4TENRVHlDampEVFdMam9zcDdPVGNYX1BrRzlRejFEWFVOemlDTEs5NEZCTDBwTWpWeGxnMEI3RndxUkRyaVNzcFRPSEwwdHMyMW92UGtaNXE5U0pLRkNuY2VKOW5EOC1icExlb2xoQlhzR3ZMSlJtQnFUS3hkQ043WEE?oc=5
 
 ## Paris en cours du desk
 
@@ -54,18 +54,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| UDN | Devises | hors univers | -0,3 % | -6,4 % | -10,1 % | -2,39 |
-| EDV | Obligations d'État | hors univers | -0,1 % | -5,3 % | -8,9 % | -0,47 |
-| FXF | Devises | univers | -0,3 % | -4,0 % | -8,9 % | -1,27 |
+| UDN | Devises | hors univers | -0,4 % | -6,5 % | -10,1 % | -2,41 |
+| EDV | Obligations d'État | hors univers | -0,4 % | -5,6 % | -9,2 % | -0,50 |
+| FXF | Devises | univers | -0,4 % | -4,1 % | -9,0 % | -1,30 |
 | FXE | Devises | univers | -0,4 % | -2,8 % | -8,4 % | -1,49 |
-| CEW | Devises | hors univers | -3,5 % | -2,7 % | -1,6 % | -1,03 |
-| TLT | Obligations d'État | univers | +0,0 % | -2,3 % | -4,2 % | -0,19 |
-| HYG | Crédit | univers | -0,1 % | +0,8 % | +0,5 % | +0,30 |
-| JNK | Crédit | hors univers | -0,1 % | +0,9 % | +0,6 % | +0,32 |
-| SRLN | Crédit | hors univers | -0,1 % | +0,9 % | +4,0 % | +1,05 |
-| BKLN | Crédit | hors univers | -0,1 % | +1,0 % | +4,0 % | +1,20 |
-| PFF | Crédit | hors univers | -0,3 % | +2,2 % | -5,4 % | -0,25 |
-| CWB | Crédit | hors univers | -0,7 % | +4,0 % | +4,8 % | -0,01 |
+| CEW | Devises | hors univers | -3,4 % | -2,7 % | -1,5 % | -1,01 |
+| FXB | Devises | hors univers | -0,3 % | -2,5 % | -3,4 % | -0,94 |
+| SRLN | Crédit | hors univers | -0,2 % | +0,7 % | +3,8 % | +0,91 |
+| HYG | Crédit | univers | -0,1 % | +0,7 % | +0,5 % | +0,27 |
+| JNK | Crédit | hors univers | -0,2 % | +0,8 % | +0,6 % | +0,28 |
+| BKLN | Crédit | hors univers | -0,2 % | +0,9 % | +3,9 % | +1,13 |
+| PFF | Crédit | hors univers | -0,4 % | +2,1 % | -5,5 % | -0,27 |
+| CWB | Crédit | hors univers | -0,6 % | +4,0 % | +4,9 % | -0,00 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -196,9 +196,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 24/12 | +0 pb | -3 pb | -3 pb |
 | Spread haut rendement (OAS) | 3,53 | 24/12 | -2 pb | -18 pb | -24 pb |
-| VIX | 16,10 | 28/12 | +1,28 pt | -1,29 pt | -10,70 pt |
+| VIX | 15,91 | 28/12 | +1,09 pt | -1,48 pt | -10,89 pt |
 | VIX 3 mois | 18,71 | 24/12 | -0,45 pt | -3,30 pt | -6,76 pt |
-| MOVE (volatilité des taux) | 90,27 | 28/12 | +7,54 pt | +3,23 pt | -7,27 pt |
+| MOVE (volatilité des taux) | 90,29 | 28/12 | +7,56 pt | +3,25 pt | -7,25 pt |
 | Conditions financières (Chicago Fed) | -0,44 | 18/12 | -0,01 pt | -0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,24 | 18/12 | -0,01 pt | +0,63 pt | +0,59 pt |
 
@@ -206,11 +206,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,42 | 28/12 | +0,3 % | +0,1 % | +2,6 % |
-| EUR/USD | 1,07 | 28/12 | -0,0 % | -0,5 % | -2,7 % |
-| USD/JPY | 162,60 | 28/12 | +0,5 % | +0,7 % | +2,1 % |
-| Brent | 87,60 | 28/12 | -3,5 % | -2,7 % | -7,4 % |
-| Or | 3598,40 | 28/12 | -1,3 % | -2,2 % | +1,8 % |
+| Dollar (DXY) | 106,46 | 28/12 | +0,4 % | +0,2 % | +2,7 % |
+| EUR/USD | 1,07 | 28/12 | -0,0 % | -0,6 % | -2,7 % |
+| USD/JPY | 162,67 | 28/12 | +0,5 % | +0,7 % | +2,2 % |
+| Brent | 87,54 | 28/12 | -3,6 % | -2,8 % | -7,5 % |
+| Or | 3602,20 | 28/12 | -1,2 % | -2,1 % | +1,9 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -233,8 +233,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,18 | 24/12/2026 | 39 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 22/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 16,10 | 28/12/2026 | 40 | -0,4 | 9,14 / 82,69 | 2006 |
-| MOVE | 90,27 | 28/12/2026 | 63 | +0,1 | 36,62 / 264,60 | 2006 |
+| VIX | 15,91 | 28/12/2026 | 38 | -0,4 | 9,14 / 82,69 | 2006 |
+| MOVE | 90,29 | 28/12/2026 | 63 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

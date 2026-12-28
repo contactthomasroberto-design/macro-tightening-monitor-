@@ -12,7 +12,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 29 % | — |
+| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 28 % | — |
 | XLE | 5,6 % | 0,0 % | +5,6 pts | macro 42 %, trend 40 % | valeur |
 | BNO | 4,1 % | 0,0 % | +4,1 pts | trend 57 %, macro 21 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 70 %, value 30 % | — |
@@ -39,13 +39,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,78 · Reuters (via Google News) · Singapore prosecutors charge Megaspeed in case linked to Nvidia chips - Reuters (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5
+- -0,93 · Reuters (via Google News) · Wall St drops on China bill jitters, Cuba strikes; chipmakers fall - Reuters (Semiconductors, China) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
+- -0,89 · Reuters (via Google News) · Wall St falls as China chip bill, Cuba strikes rattle markets - Reuters (Semiconductors, China) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
 - -0,96 · Reuters (via Google News) · Oil stocks in US strategic petroleum reserve fall to lowest level on record - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjRVeUpXa2ZEbzI3TkVpWnlYcUd1RlR3OUxKSEE3NE9oSE5FbFVhWGlUOV82aGoyekphcWYxVzFBdU9tMk1jdEU4UENucDJGdEhJTXlmeGZha1M5WWdheDY4ZHZMalA2ODRLQVE5WkREQmtPS3ZHZzdmM0Z4MnRRc0g5QUFFV0t5VXl0bTM1cGpyZ1VTUmxVQ0h1RlVual8zWDk0NmR4RVJpejFBZTBNaVVnS0R1aUtITXc?oc=5
 - -0,93 · Reuters (via Google News) · Wall St opens lower as China chips bill, Cuba strikes weigh - Reuters (Semiconductors, China) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
 - -0,93 · CNBC · Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds (NVIDIA) — https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html
 - -0,94 · Reuters (via Google News) · US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite - Reuters (Semiconductors) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
 - -0,93 · Bloomberg (via Google News) · Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower - Bloomberg.com (Semiconductors, Emerging markets) — https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVFjaGNHTUV1V2paYk1wNUk1X2FJcDUxbGNiSVFHUEI5Y1dDRS1IWVFla1M0czZDMml4aWljOFNmOFB3cTVYWFpOMWhpVGl1TEV3UEd0QnBpUTU2MnM4VUx4QjlndXowM3d3cXlYaDIwUk1KU3U1ZjJXM09ucUNJdmd1ZXg1R0txRS1vbE42VW5udnM4di01aHJUa1NIR1ZpdGpMc21nbmprYjZGQ0dNYkp3bnQ?oc=5
-- -0,95 · China (Google News) · Nvidia, Chip Stocks Fall Amid U.S.-China Trade Tensions Over Export Curbs, Cuba Attack - Investor's Business Daily (NVIDIA, Semiconductors, China) — https://news.google.com/rss/articles/CBMipwFBVV95cUxNT24zRzB2eFprN0FqWUdvUkk3OWdHekJONlEzamY2c2VKczlaX0VvdUdIZm1qTGtUbU9vc3VLVTJCcHVDdE00RWM4dTI1M1dfSjZ0akVrS3JxMmJRV1BrU3JUNUN6MV8yRk9FcnMzR2tUTnVSWS1BVnpjSXJHaXNvZTdaUDQ2a0tMejd0TDZKV3V1U2dQUHM3dVVsSHdFN1FDMlpNT3pVZw?oc=5
-- -0,96 · Memory chips (Google News) · SK Hynix Falls 4% Despite Starting Mass Production of Its Next-Generation HBM4E Memory Chip Ahead of Schedule as Chip Stocks Slide - 24/7 Wall St. (SK Hynix, Memory chips, Semiconductors) — https://news.google.com/rss/articles/CBMigwJBVV95cUxNM3h5dGpvX2tLUHV2MHI1NXZwVlJicXdlTkxJcmNGQWtnZE1ITm4tYjVscXY2NzNEOU9oSkVKdWdUZHMyMDRjUWhoRGEzTmlYVHR0MkYxNzhKSTJqbXJsX2wxVFBtUjFXUGVfTW1QVjJ1NTFwWUpqTGZMTXowU2U5VTNYZDR4RURvdnZZbHRGSFFtS0laMXQ4cGtUcjFFbVJ4RWxNVmZfTWx5ZTR0OVRNT1diX29nckg1Q1Jyb2RjaC1mb0pPSEZuZjJ6SENjNmV3STdhQzdmckludkk0Ynd0bFAwX2phTHRTakE1RVFrWE9xREE1WURnREV2NzEyZ05JUHZr?oc=5
 
 ## Paris en cours du desk
 
@@ -64,18 +64,18 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| UNG | Matières premières | hors univers | -12,2 % | -13,6 % | -27,4 % | -0,63 |
-| KRE | Secteurs US | hors univers | -0,2 % | -11,4 % | -2,9 % | -0,89 |
-| XHB | Secteurs US | hors univers | -0,2 % | -7,5 % | -6,0 % | -0,44 |
-| WEAT | Matières premières | hors univers | -2,1 % | -7,2 % | -1,1 % | -1,05 |
-| DBB | Matières premières | hors univers | -0,6 % | -5,1 % | -8,7 % | -1,11 |
-| DBC | Matières premières | univers | -1,1 % | -4,4 % | +25,2 % | -0,37 |
-| PPLT | Matières premières | hors univers | -1,3 % | +6,8 % | -33,8 % | -0,51 |
-| XLK | Secteurs US | hors univers | -0,7 % | +7,0 % | +16,2 % | +0,12 |
-| URA | Thématiques | hors univers | -2,1 % | +8,5 % | -29,6 % | -0,40 |
-| TAN | Thématiques | hors univers | -0,7 % | +8,8 % | -22,1 % | -0,14 |
-| ITA | Secteurs US | univers | -0,6 % | +9,8 % | +5,8 % | +0,85 |
-| XLC | Secteurs US | hors univers | -0,9 % | +11,4 % | +0,6 % | +0,96 |
+| UNG | Matières premières | hors univers | -11,6 % | -13,0 % | -26,9 % | -0,61 |
+| KRE | Secteurs US | hors univers | -0,2 % | -11,4 % | -2,8 % | -0,88 |
+| XHB | Secteurs US | hors univers | -0,5 % | -7,9 % | -6,4 % | -0,47 |
+| WEAT | Matières premières | hors univers | -2,2 % | -7,3 % | -1,1 % | -1,05 |
+| DBB | Matières premières | hors univers | -0,7 % | -5,2 % | -8,7 % | -1,11 |
+| DBC | Matières premières | univers | -1,0 % | -4,2 % | +25,4 % | -0,35 |
+| XLK | Secteurs US | hors univers | -0,9 % | +6,8 % | +16,0 % | +0,10 |
+| PPLT | Matières premières | hors univers | -1,1 % | +7,0 % | -33,6 % | -0,50 |
+| TAN | Thématiques | hors univers | -1,2 % | +8,3 % | -22,5 % | -0,17 |
+| URA | Thématiques | hors univers | -2,0 % | +8,6 % | -29,6 % | -0,39 |
+| ITA | Secteurs US | univers | -0,4 % | +10,0 % | +6,0 % | +0,87 |
+| XLC | Secteurs US | hors univers | -0,7 % | +11,5 % | +0,8 % | +0,98 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -184,11 +184,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,42 | 28/12 | +0,3 % | +0,1 % | +2,6 % |
-| EUR/USD | 1,07 | 28/12 | -0,0 % | -0,5 % | -2,7 % |
-| USD/JPY | 162,60 | 28/12 | +0,5 % | +0,7 % | +2,1 % |
-| Brent | 87,60 | 28/12 | -3,5 % | -2,7 % | -7,4 % |
-| Or | 3598,40 | 28/12 | -1,3 % | -2,2 % | +1,8 % |
+| Dollar (DXY) | 106,46 | 28/12 | +0,4 % | +0,2 % | +2,7 % |
+| EUR/USD | 1,07 | 28/12 | -0,0 % | -0,6 % | -2,7 % |
+| USD/JPY | 162,67 | 28/12 | +0,5 % | +0,7 % | +2,2 % |
+| Brent | 87,54 | 28/12 | -3,6 % | -2,8 % | -7,5 % |
+| Or | 3602,20 | 28/12 | -1,2 % | -2,1 % | +1,9 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 
