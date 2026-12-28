@@ -11,6 +11,10 @@
 ## À compléter par l'auteur
 
 1. La thèse tient-elle encore, pour les raisons annoncées ?
+   Non. Le titre est à −7,22 % depuis le 18/11, à trois séances de l'échéance (29, 30 et 31/12). Les résultats battus ont été dominés par le facteur secteur et le facteur politique : projet de loi sur les puces destinées à la Chine, recul des fabricants de puces (News du desk, Reuters, 28/12) et inculpation par Singapour de Megaspeed, ancien client de Nvidia (CNBC, 27/12 : https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html). Le titre a repris une partie du terrain depuis le −19 % noté le 15/12, mais pas assez.
 2. L'invalidation a-t-elle été touchée ?
+   Le pari n'a aucune invalidation écrite (bets_live.csv). Le seul repère est le seuil, un rendement de 0 depuis le 18/11 : il est franchi à la baisse depuis plusieurs semaines.
 3. Avec ce qu'on sait aujourd'hui, quelle probabilité donnerais-tu ? (le pari enregistré ne change pas)
+   Environ 0,08. Il faut près de +7,8 % en trois séances, dans un secteur sous pression politique et alors que le modèle est négatif sur NVDA (−1,7 pt, trend 73 %). C'est un jugement, pas un calcul de fréquence.
 4. Leçon provisoire.
+   À 0,55 contre une naïve de 0,65, ce pari « haussier » était en réalité moins probable que l'histoire. Il était donc baissier dans les faits, mais mal étiqueté et sans invalidation. Pour la suite : comparer à la naïve avant de nommer le sens du pari ; écrire une invalidation sur une série du magasin (par exemple, NVDA à plus de −5 % depuis l'entrée) ; ne pas étendre un catalyseur d'une séance (les résultats) à un horizon de six semaines exposé au risque d'export.

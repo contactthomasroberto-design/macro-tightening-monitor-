@@ -1,0 +1,7 @@
+# Synthèse — Desk « Secteurs » — 28/12/2026 (energy-commodities-analyst, avec semis-tech-analyst ; fonds modèle, aucune recommandation)
+
+1. **Rien de neuf pour le livre** : le z −3,4 d'UNG est un vrai mouvement du gaz, lié à la météo (ENM News du 28/12), et non un roulement ou une distribution. UNG chute de 11,6 % alors que USO, BNO, GSG et XLE bougent de moins d'un point au d1 du 28/12. Réserve : le magasin n'a ni Henry Hub ni autre ETF gaz pour recouper (PV, section 0).
+2. **Accords** : UNG est hors univers et n'a aucun poids. Le gaz est déjà très vendu (CFTC, percentile 5 au 21/12), donc un pari baissier arriverait après le mouvement. Le pari NVDA est quasi perdu (−7,22 %, environ 0,08 selon son auteur). Ajouter une vue baissière doublerait NVDA (modèle −1,7 pt) ou MU (pari ouvert).
+3. **Désaccords** : le scénario baissier voit le projet de loi sur les puces et l'inculpation de Megaspeed (CNBC, 27/12) menacer le long mémoire du modèle (MU, SAMSUNG, HYNIX). Le statu quo répond qu'aucune clôture HYNIX ni SAMSUNG n'existe depuis le 24/12 et que XLK reste à +6,8 % sur un mois. Désaccord consigné, sans pari.
+4. **Suivi pour data-quality-engineer** : (a) ajouter une série Henry Hub ou un second ETF gaz pour pouvoir recouper UNG ; (b) le Brent du bulletin (−3,6 % sur un jour au 28/12) ne concorde pas avec BNO (+0,26 %) ni USO (−0,64 %) au d1 du même jour : probable décalage de date. Le statu quo est abandonné si le gaz CFTC remonte au-dessus du percentile 20 pendant que UNG continue de baisser.
+5. **Propositions** : aucune, `proposals: []`.
