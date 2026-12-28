@@ -1,52 +1,62 @@
-# Bulletin macro — 23/12/2026
+# Bulletin macro — 28/12/2026
 
 Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/series.yaml : FRED, BCE, BoJ, NY Fed, Yahoo…). Des faits et leurs sources : aucune prévision, aucune opinion. Portefeuille modèle sur papier.
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
+| Série | Période | Lecture | Dernier | Précédent | Région |
+|---|---|---|---|---|---|
+| Dallas Fed Texas manufacturing outlook, current general business activity (replaces the Empire State survey, no longer on FRED) (`BACTSAMFRBDAL`) | 12/2026 | niveau | **-1,90** | 6,80 | US |
+| Initial jobless claims (`ICSA`) | 19/12/2026 | niveau | **181 000** | 181 000 | US |
+| 30-year fixed mortgage rate (Freddie Mac) (`MORTGAGE30US`) | 24/12/2026 | niveau | **7,21** | 7,15 | US |
+| Chicago Fed National Financial Conditions Index (`NFCI`) | 18/12/2026 | sur un an | **-16,7 %** | -16,2 % | US |
+| Real personal consumption expenditures (`PCEC96`) | 11/2026 | sur un an | **+2,5 %** | +2,4 % | US |
+| PCE price index (`PCEPI`) | 11/2026 | sur un an | **+3,8 %** | +3,9 % | US |
+| Core PCE price index (`PCEPILFE`) | 11/2026 | sur un an | **+3,4 %** | +3,3 % | US |
+| St. Louis Fed Financial Stress Index (`STLFSI4`) | 18/12/2026 | sur un an | **-28,1 %** | -36,4 % | US |
+| Weekly Economic Index (Lewis-Mertens-Stock, Dallas Fed via FRED) (`WEI`) | 19/12/2026 | niveau | **3,33** | 2,57 | US |
 
 ## 2. Taux et banques centrales (variations en points de base)
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Fed, borne haute | 4,25 | 22/12 | +0 pb | +0 pb | +25 pb |
-| SOFR | 4,17 | 21/12 | -1 pb | +3 pb | +26 pb |
-| Treasury 2 ans | 4,86 | 21/12 | +5 pb | +14 pb | +10 pb |
-| Treasury 10 ans | 5,02 | 21/12 | +4 pb | +16 pb | -2 pb |
-| Treasury 30 ans | 5,41 | 21/12 | +4 pb | +17 pb | +1 pb |
-| Pente 10 ans - 2 ans | 0,17 | 22/12 | +1 pb | +0 pb | -12 pb |
-| Taux réel 10 ans (TIPS) | 2,87 | 21/12 | +3 pb | +9 pb | -1 pb |
-| Point mort d'inflation 10 ans | 2,16 | 22/12 | +1 pb | +9 pb | +1 pb |
-| Prime de terme 10 ans (ACM) | 0,65 | 21/12 | +2 pb | +12 pb | -4 pb |
-| BCE, taux de dépôt | 2,75 | 23/12 | +25 pb | +25 pb | +25 pb |
-| Zone euro AAA 2 ans | 2,98 | 21/12 | +1 pb | +4 pb | -5 pb |
-| Zone euro AAA 10 ans | 3,26 | 21/12 | +2 pb | +10 pb | -10 pb |
-| BoJ, taux au jour le jour | 1,48 | 21/12 | +25 pb | +25 pb | +25 pb |
-| JGB 2 ans | 1,87 | 22/12 | +0 pb | +6 pb | +5 pb |
-| JGB 10 ans | 2,75 | 22/12 | +1 pb | +13 pb | -8 pb |
+| Fed, borne haute | 4,25 | 28/12 | +0 pb | +0 pb | +25 pb |
+| SOFR | 4,22 | 24/12 | +3 pb | +5 pb | +28 pb |
+| Treasury 2 ans | 4,85 | 22/12 | -1 pb | +18 pb | +22 pb |
+| Treasury 10 ans | 5,02 | 22/12 | +0 pb | +18 pb | +10 pb |
+| Treasury 30 ans | 5,41 | 22/12 | +0 pb | +17 pb | +10 pb |
+| Pente 10 ans - 2 ans | 0,19 | 24/12 | +2 pb | +1 pb | -9 pb |
+| Taux réel 10 ans (TIPS) | 2,86 | 22/12 | -1 pb | +9 pb | +9 pb |
+| Point mort d'inflation 10 ans | 2,17 | 24/12 | +0 pb | +4 pb | +5 pb |
+| Prime de terme 10 ans (ACM) | 0,66 | 24/12 | +0 pb | +1 pb | +1 pb |
+| BCE, taux de dépôt | 2,75 | 28/12 | +0 pb | +0 pb | +25 pb |
+| Zone euro AAA 2 ans | 3,02 | 24/12 | -0 pb | +5 pb | +5 pb |
+| Zone euro AAA 10 ans | 3,30 | 24/12 | +0 pb | +9 pb | +4 pb |
+| BoJ, taux au jour le jour | 1,48 | 24/12 | +0 pb | +25 pb | +25 pb |
+| JGB 2 ans | 1,89 | 25/12 | +0 pb | +2 pb | +14 pb |
+| JGB 10 ans | 2,77 | 25/12 | -1 pb | +3 pb | +6 pb |
 
 ## 3. Crédit (points de base), volatilité et stress (points)
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Spread crédit IG (OAS) | 0,96 | 21/12 | -1 pb | -5 pb | -2 pb |
-| Spread haut rendement (OAS) | 3,57 | 21/12 | -8 pb | -28 pb | -19 pb |
-| VIX | 17,00 | 21/12 | -0,39 pt | -7,61 pt | -18,89 pt |
-| VIX 3 mois | 19,89 | 21/12 | -0,40 pt | -5,17 pt | -7,14 pt |
-| MOVE (volatilité des taux) | 86,93 | 21/12 | -0,11 pt | -5,43 pt | -9,11 pt |
-| Conditions financières (Chicago Fed) | -0,43 | 11/12 | -0,00 pt | +0,01 pt | +0,09 pt |
-| Stress financier (St. Louis Fed) | -0,22 | 11/12 | +0,23 pt | +0,27 pt | +0,47 pt |
+| Spread crédit IG (OAS) | 0,96 | 24/12 | +0 pb | -3 pb | -3 pb |
+| Spread haut rendement (OAS) | 3,53 | 24/12 | -2 pb | -18 pb | -24 pb |
+| VIX | 16,10 | 28/12 | +1,28 pt | -1,29 pt | -10,70 pt |
+| VIX 3 mois | 18,71 | 24/12 | -0,45 pt | -3,30 pt | -6,76 pt |
+| MOVE (volatilité des taux) | 90,27 | 28/12 | +7,54 pt | +3,23 pt | -7,27 pt |
+| Conditions financières (Chicago Fed) | -0,44 | 18/12 | -0,01 pt | -0,01 pt | +0,09 pt |
+| Stress financier (St. Louis Fed) | -0,24 | 18/12 | -0,01 pt | +0,63 pt | +0,59 pt |
 
 ## 4. Devises et matières premières
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,26 | 23/12 | +0,1 % | +0,5 % | +2,4 % |
-| EUR/USD | 1,07 | 23/12 | -0,2 % | -0,7 % | -2,0 % |
-| USD/JPY | 161,69 | 23/12 | +0,0 % | -0,1 % | +1,7 % |
-| Brent | 89,82 | 23/12 | -4,3 % | +4,2 % | +0,5 % |
-| Or | 3612,40 | 23/12 | +0,1 % | -0,7 % | -1,1 % |
+| Dollar (DXY) | 106,42 | 28/12 | +0,3 % | +0,1 % | +2,6 % |
+| EUR/USD | 1,07 | 28/12 | -0,0 % | -0,5 % | -2,7 % |
+| USD/JPY | 162,60 | 28/12 | +0,5 % | +0,7 % | +2,1 % |
+| Brent | 87,60 | 28/12 | -3,5 % | -2,7 % | -7,4 % |
+| Or | 3598,40 | 28/12 | -1,3 % | -2,2 % | +1,8 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -54,42 +64,42 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 
 | Indicateur | Dernier | Date | Percentile | Écart z | Min. / max. | Depuis |
 |---|---|---|---|---|---|---|
-| Conditions financières (Chicago Fed, NFCI) | -0,43 | 11/12/2026 | 57 | -0,2 | -0,79 / 3,09 | 2006 |
-| Stress financier (St. Louis Fed) | -0,22 | 11/12/2026 | 54 | -0,2 | -1,13 / 9,69 | 2006 |
+| Conditions financières (Chicago Fed, NFCI) | -0,44 | 18/12/2026 | 55 | -0,2 | -0,79 / 3,09 | 2006 |
+| Stress financier (St. Louis Fed) | -0,24 | 18/12/2026 | 54 | -0,2 | -1,13 / 9,69 | 2006 |
 | Impulsion des conditions financières sur la croissance (Fed, FCI-G 1 an) | 0,16 | 01/11/2026 | 81 | +0,6 | -1,61 / 2,08 | 2006 |
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
-| Baa moins Treasury 10 ans | 1,56 | 21/12/2026 | 6 | -1,1 | 1,36 / 6,16 | 2006 |
-| Spread IG (OAS ICE BofA) | 0,96 | 21/12/2026 | 85 | +1,0 | 0,73 / 1,21 | 2023 |
-| Spread haut rendement (OAS ICE BofA) | 3,57 | 21/12/2026 | 93 | +1,6 | 2,59 / 4,61 | 2023 |
-| Pente 10 ans - 3 mois | 0,57 | 22/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
-| Pente 10 ans - 2 ans | 0,17 | 22/12/2026 | 19 | -0,9 | -1,08 / 2,91 | 2006 |
-| Prime de terme 10 ans (ACM) | 0,65 | 21/12/2026 | 65 | +0,2 | -1,67 / 3,56 | 2006 |
-| Inflation anticipée 5 ans dans 5 ans | 2,16 | 22/12/2026 | 37 | -0,2 | 0,43 / 3,05 | 2006 |
-| Taux réel 10 ans | 2,87 | 21/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
-| Taux hypothécaire 30 ans | 7,15 | 17/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,00 | 21/12/2026 | 47 | -0,3 | 9,14 / 82,69 | 2006 |
-| MOVE | 86,93 | 21/12/2026 | 59 | +0,0 | 36,62 / 264,60 | 2006 |
+| Baa moins Treasury 10 ans | 1,58 | 23/12/2026 | 7 | -1,1 | 1,36 / 6,16 | 2006 |
+| Spread IG (OAS ICE BofA) | 0,96 | 24/12/2026 | 85 | +1,0 | 0,73 / 1,21 | 2023 |
+| Spread haut rendement (OAS ICE BofA) | 3,53 | 24/12/2026 | 92 | +1,4 | 2,59 / 4,61 | 2023 |
+| Pente 10 ans - 3 mois | 0,58 | 24/12/2026 | 31 | -0,5 | -1,89 / 3,83 | 2006 |
+| Pente 10 ans - 2 ans | 0,19 | 24/12/2026 | 20 | -0,9 | -1,08 / 2,91 | 2006 |
+| Prime de terme 10 ans (ACM) | 0,66 | 24/12/2026 | 65 | +0,3 | -1,67 / 3,56 | 2006 |
+| Inflation anticipée 5 ans dans 5 ans | 2,18 | 24/12/2026 | 39 | -0,1 | 0,43 / 3,05 | 2006 |
+| Taux réel 10 ans | 2,86 | 22/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
+| Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
+| VIX | 16,10 | 28/12/2026 | 40 | -0,4 | 9,14 / 82,69 | 2006 |
+| MOVE | 90,27 | 28/12/2026 | 63 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
-| États-Unis - Japon 10 ans | 2,27 | 01/12/2026 | 61 | +0,2 | 0,53 / 3,93 | 2006 |
-| Haut rendement - IG (OAS) | 2,61 | 01/12/2026 | 95 | +1,7 | 1,83 / 2,85 | 2023 |
+| États-Unis - Japon 10 ans | 2,25 | 01/12/2026 | 61 | +0,2 | 0,53 / 3,93 | 2006 |
+| Haut rendement - IG (OAS) | 2,57 | 01/12/2026 | 92 | +1,5 | 1,83 / 2,85 | 2023 |
 
 ## 5. Croissance et inflation en un coup d'œil
 
 | Série | Période | Lecture | Dernier | Précédent |
 |---|---|---|---|---|
-| Atlanta Fed GDPNow, latest nowcast for each quarter (external benchmark for the DFM nowcast) | 10/2026 | niveau | **1,47** | 3,27 |
-| Weekly Economic Index (Lewis-Mertens-Stock, Dallas Fed via FRED) | 12/12/2026 | niveau | **2,60** | 2,98 |
+| Atlanta Fed GDPNow, latest nowcast for each quarter (external benchmark for the DFM nowcast) | 10/2026 | niveau | **0,78** | 3,27 |
+| Weekly Economic Index (Lewis-Mertens-Stock, Dallas Fed via FRED) | 19/12/2026 | niveau | **3,33** | 2,57 |
 | CPI all items SA | 11/2026 | sur un an | **+3,7 %** | +4,1 % |
 | CPI less food and energy SA | 11/2026 | sur un an | **+2,9 %** | +2,9 % |
-| Core PCE price index | 10/2026 | sur un an | **+3,3 %** | +3,1 % |
+| Core PCE price index | 11/2026 | sur un an | **+3,4 %** | +3,3 % |
 | Unemployment rate | 11/2026 | niveau | **4,00** | 4,10 |
 | Nonfarm payrolls | 11/2026 | variation | **-6 k** | +144 k |
-| Initial jobless claims | 12/12/2026 | niveau | **181 000** | 195 000 |
+| Initial jobless claims | 19/12/2026 | niveau | **181 000** | 181 000 |
 | University of Michigan consumer sentiment | 11/2026 | sur un an | **+1,0 %** | -10,4 % |
 | HICP overall index | 11/2026 | sur un an | **+3,7 %** | +4,0 % |
 | HICP excl. energy | 11/2026 | sur un an | **+2,4 %** | +2,6 % |
@@ -103,8 +113,8 @@ Chaque publication mensuelle est comparée à la moyenne de ses 6 variations pr�
 
 | Panier | Aujourd'hui | Il y a 1 mois | Il y a 3 mois | Publications |
 |---|---|---|---|---|
-| Activité, États-Unis | **-0,18** | -0,10 | -0,04 | 30 |
-| Inflation, États-Unis | **+0,16** | +0,62 | -0,55 | 36 |
+| Activité, États-Unis | **-0,19** | -0,10 | -0,05 | 30 |
+| Inflation, États-Unis | **+0,18** | +0,64 | -0,55 | 36 |
 | Activité, zone euro | **-0,16** | -0,48 | -0,04 | 3 |
 | Inflation, zone euro | **-0,50** | +0,28 | -0,32 | 18 |
 
@@ -141,7 +151,7 @@ Sources : BNS (data.snb.ch), Banque d'Angleterre (base IADB).
 | Banque | Taux | Au | Taux précédent | Dernier jour à ce taux précédent |
 |---|---|---|---|---|
 | BNS, taux directeur | 0,00 | 01/11/2026 | 0,25 | 01/05/2025 |
-| Banque d'Angleterre, taux directeur | 4,00 | 21/12/2026 | 3,75 | 04/11/2026 |
+| Banque d'Angleterre, taux directeur | 4,00 | 23/12/2026 | 3,75 | 04/11/2026 |
 
 ## 5 quater. Indicateurs avancés de l'OCDE (CLI, amplitude ajustée)
 
@@ -166,10 +176,10 @@ Sources : BNS (data.snb.ch), Banque d'Angleterre (base IADB).
 
 | Stock | Niveau | Semaine du | Variation sur la semaine | Écart à la moyenne 5 ans |
 |---|---|---|---|---|
-| Pétrole brut hors réserve stratégique (milliers de barils) | 422 481 | 11/12/2026 | -2 074 | -1,2 % |
-| Essence (milliers de barils) | 226 344 | 11/12/2026 | +3 109 | +1,6 % |
-| Distillats (milliers de barils) | 113 340 | 11/12/2026 | +637 | -4,6 % |
-| Gaz naturel en stock, 48 États (milliards de pieds cubes) | 3 756 | 11/12/2026 | -55 | +6,2 % |
+| Pétrole brut hors réserve stratégique (milliers de barils) | 423 309 | 18/12/2026 | +828 | -0,5 % |
+| Essence (milliers de barils) | 227 221 | 18/12/2026 | +877 | +0,6 % |
+| Distillats (milliers de barils) | 115 001 | 18/12/2026 | +1 661 | -3,2 % |
+| Gaz naturel en stock, 48 États (milliards de pieds cubes) | 3 655 | 18/12/2026 | -101 | +6,3 % |
 
 ## 5 sexies. Positionnement des gérants spéculatifs sur les matières premières (CFTC)
 
@@ -177,14 +187,14 @@ Position nette des « managed money » (contrats à terme seuls, rapport désagr
 
 | Marché | Au | Net (contrats) | Variation semaine | Part de l'intérêt ouvert | Percentile 3 ans |
 |---|---|---|---|---|---|
-| Pétrole WTI (NYMEX) | 16/12 | -645 | +7 030 | -0,0 % | 7 |
-| Gaz naturel (NYMEX) | 16/12 | -238 685 | +6 257 | -15,8 % | 3 |
-| Or (COMEX) | 16/12 | +106 910 | -719 | +29,3 % | 27 |
-| Argent (COMEX) | 16/12 | -3 259 | +1 169 | -2,9 % | 4 |
-| Cuivre (COMEX) | 16/12 | +21 889 | -1 294 | +7,4 % | 32 |
-| Maïs (CBOT) | 16/12 | -186 190 | -36 591 | -10,1 % | 22 |
-| Soja (CBOT) | 16/12 | +124 382 | -13 638 | +12,4 % | 73 |
-| Blé (CBOT) | 16/12 | -81 465 | -5 947 | -14,8 % | 32 |
+| Pétrole WTI (NYMEX) | 21/12 | +9 680 | +10 325 | +0,5 % | 9 |
+| Gaz naturel (NYMEX) | 21/12 | -211 586 | +27 099 | -14,2 % | 5 |
+| Or (COMEX) | 21/12 | +105 651 | -1 259 | +28,5 % | 25 |
+| Argent (COMEX) | 21/12 | -3 097 | +162 | -2,7 % | 4 |
+| Cuivre (COMEX) | 21/12 | +24 131 | +2 242 | +8,1 % | 38 |
+| Maïs (CBOT) | 21/12 | -205 852 | -19 662 | -11,0 % | 20 |
+| Soja (CBOT) | 21/12 | +137 823 | +13 441 | +14,1 % | 76 |
+| Blé (CBOT) | 21/12 | -78 648 | +2 817 | -14,2 % | 34 |
 
 ## 5 septies. Adjudications du Trésor américain
 
@@ -209,18 +219,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Thématiques | 9 | +3,9 % | +3,6 % | -12,9 % |
-| Immobilier | 3 | +1,5 % | +3,0 % | -6,6 % |
-| Actions US | 13 | +3,0 % | +1,9 % | +9,5 % |
-| Actions émergentes | 22 | +1,4 % | +1,0 % | -3,2 % |
-| Secteurs US | 17 | +2,5 % | +0,7 % | +10,0 % |
-| Crédit | 16 | +0,1 % | +0,5 % | -0,7 % |
-| Actions monde | 18 | +1,9 % | +0,3 % | +4,7 % |
-| Stratégies alternatives | 15 | +1,0 % | +0,2 % | -1,8 % |
-| Obligations d'État | 12 | -1,0 % | +0,1 % | -1,0 % |
-| Matières premières | 18 | +1,6 % | -1,1 % | -5,1 % |
-| Devises | 9 | +0,0 % | -2,3 % | -3,4 % |
-| Crypto | 3 | -3,8 % | -28,0 % | -50,6 % |
+| Thématiques | 9 | -0,7 % | +4,2 % | -15,0 % |
+| Immobilier | 3 | +2,4 % | +1,5 % | -4,9 % |
+| Actions monde | 18 | +2,9 % | +1,5 % | +6,5 % |
+| Actions émergentes | 22 | -0,2 % | +1,5 % | -4,6 % |
+| Actions US | 13 | +1,4 % | +1,2 % | +10,6 % |
+| Secteurs US | 17 | +2,5 % | +1,1 % | +12,1 % |
+| Crédit | 16 | +0,1 % | +0,0 % | -0,7 % |
+| Obligations d'État | 12 | -0,2 % | -1,0 % | -0,9 % |
+| Stratégies alternatives | 15 | +0,2 % | -1,3 % | -1,9 % |
+| Matières premières | 18 | -1,6 % | -1,4 % | -6,4 % |
+| Devises | 9 | +0,0 % | -2,2 % | -4,0 % |
+| Crypto | 3 | +6,0 % | -19,5 % | -46,4 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 
@@ -228,16 +238,6 @@ Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest
 
 | Date | Publication |
 |---|---|
-| Wed 23/12 | Commandes de biens durables |
-| Wed 23/12 | Fed (communiqué du FOMC) |
-| Wed 23/12 | Mises en chantier |
-| Wed 23/12 | PIB |
-| Wed 23/12 | Revenus et dépenses des ménages (PCE) |
-| Thu 24/12 | Fed (communiqué du FOMC) |
-| Thu 24/12 | Inscriptions au chômage |
-| Fri 25/12 | Fed (communiqué du FOMC) |
-| Sat 26/12 | Fed (communiqué du FOMC) |
-| Sun 27/12 | Fed (communiqué du FOMC) |
 | Mon 28/12 | Fed (communiqué du FOMC) |
 | Tue 29/12 | Fed (communiqué du FOMC) |
 | Wed 30/12 | Fed (communiqué du FOMC) |
@@ -251,13 +251,16 @@ Estimation à partir de la dernière période publiée et du délai habituel de 
 | Série | Période attendue | Vers le |
 |---|---|---|
 | S&P CoreLogic Case-Shiller US national home price index (`CSUSHPISA`) | 10/2026 | 30/12 |
-| PCE price index (`PCEPI`) | 11/2026 | 30/12 |
-| Core PCE price index (`PCEPILFE`) | 11/2026 | 30/12 |
-| Real personal consumption expenditures (`PCEC96`) | 11/2026 | 30/12 |
 | Japan CPI all items (BIS long CPI series; replaces the discontinued OECD MEI series on FRED; BIS republishes national CPI with a ~2-month delay) (`JP_CPI`) | 10/2026 | 30/12 |
 | University of Michigan 1-year inflation expectations (`MICH`) | 12/2026 | 31/12 |
 | University of Michigan consumer sentiment (`UMCSENT`) | 12/2026 | 31/12 |
-| Dallas Fed Texas manufacturing outlook, current general business activity (replaces the Empire State survey, no longer on FRED) (`BACTSAMFRBDAL`) | 12/2026 | 31/12 |
 | NBER recession indicator (dated with long lags by NBER) (`USREC`) | 12/2026 | 31/12 |
 | Euro area unemployment rate (country group code may change with enlargement) (`EA_UNRATE`) | 11/2026 | 01/01 |
 | Japan uncollateralised overnight call rate, monthly average (Bank of Japan API; replaces the OECD MEI copy on FRED) (`JP_POLICY`) | 12/2026 | 01/01 |
+| Exports of goods and services (`BOPTEXP`) | 11/2026 | 04/01 |
+| NY Fed Global Supply Chain Pressure Index (`GSCPI`) | 12/2026 | 04/01 |
+| Excess bond premium (Gilchrist-Zakrajsek, Fed Board staff, revised monthly) (`EBP`) | 12/2026 | 05/01 |
+| Gilchrist-Zakrajsek corporate credit spread (Fed Board staff) (`GZ_SPREAD`) | 12/2026 | 05/01 |
+| Fed Board staff model probability of recession in the next 12 months (EBP model) (`EBP_PROB`) | 12/2026 | 05/01 |
+| Unemployment rate (`UNRATE`) | 12/2026 | 07/01 |
+| Nonfarm payrolls (`PAYEMS`) | 12/2026 | 07/01 |

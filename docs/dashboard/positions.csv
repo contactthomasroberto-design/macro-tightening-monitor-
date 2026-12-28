@@ -1,26 +1,25 @@
 asset,name,sleeve,target,current,trade,in_house,d1,ytd,price_date
-AGG,US aggregate bonds,bond,0.2842,0.2842,0.0,False,-0.002198,-0.005441,2026-12-21
-SPY,US equities (S&P 500),equity,0.20778,0.20778,0.0,False,0.005623,0.08458,2026-12-21
-UUP,US dollar index (long),fx,0.0801,0.0801,0.0,False,-0.026238,0.098409,2026-12-21
-VGK,European equities,equity,0.06694,0.06694,0.0,False,0.011135,0.020044,2026-12-21
-XLV,US health-care sector,sector,0.05886,0.05886,0.0,False,0.004139,0.16921,2026-12-21
-XLE,US energy sector,sector,0.05444,0.05444,0.0,False,0.015054,0.390338,2026-12-21
-SHY,US Treasuries 1-3y,bond,0.051,0.051,0.0,False,-0.00074,0.014515,2026-12-21
-EEM,Emerging-market equities (broad),equity,0.04203,0.04203,0.0,False,0.008589,0.072042,2026-12-21
-BNO,Brent crude oil,real,0.04187,0.04187,0.0,False,0.004738,1.096751,2026-12-21
-EWJ,Japanese equities,equity,0.03429,0.03429,0.0,False,0.009139,0.118291,2026-12-21
-SLV,Silver,real,-0.03008,-0.03008,0.0,False,-0.01584,-0.411673,2026-12-21
-VNQ,US real estate (REITs),real,0.02855,0.02855,0.0,False,0.00289,0.118481,2026-12-21
-MU,Micron Technology,semis,0.02108,0.02108,0.0,False,-0.0079,1.805035,2026-12-21
-NVDA,NVIDIA,semis,-0.0176,-0.0176,0.0,False,0.001558,-0.238619,2026-12-21
-SAMSUNG,Samsung Electronics,semis,0.01701,0.01701,0.0,False,0.004735,0.648555,2026-12-23
-INDA,Indian equities,equity,0.01547,0.01156,0.0039,False,-0.005291,-0.026087,2026-12-21
-HYNIX,SK Hynix,semis,0.01525,0.01525,0.0,False,-0.010029,0.978673,2026-12-23
-EWT,Taiwanese equities,equity,0.01376,0.01376,0.0,False,0.007126,0.37267,2026-12-21
-GLD,Gold,real,-0.00993,-0.00434,-0.00559,False,-0.008084,-0.164063,2026-12-21
-TSM,TSMC (ADR),semis,0.00778,0.00778,0.0,False,0.008393,0.191151,2026-12-21
-EWZ,Brazilian equities,equity,0.00648,0.00648,0.0,False,0.015162,-0.010448,2026-12-21
-ASML,ASML,semis,0.00477,0.00477,0.0,False,-0.018035,0.324654,2026-12-21
-KMLM,Managed futures (KFA Mount Lucas),alt,0.00303,0.00303,0.0,False,0.0,0.139114,2026-12-21
-BIL,Cash (US T-bills),cash,0.00201,0.00032,0.00169,False,0.000109,0.035687,2026-12-21
-EWY,Korean equities,equity,0.0009,0.0009,0.0,False,0.016191,0.481343,2026-12-21
+AGG,US aggregate bonds,bond,0.2834,0.2834,-0.0,False,-0.000275,-0.005089,2026-12-28
+SPY,US equities (S&P 500),equity,0.20857,0.20857,-0.0,False,-0.00489,0.092186,2026-12-28
+UUP,US dollar index (long),fx,0.08013,0.08013,-0.0,False,0.003875,0.102294,2026-12-28
+VGK,European equities,equity,0.06794,0.06794,-0.0,False,-0.006366,0.038665,2026-12-28
+XLV,US health-care sector,sector,0.05977,0.05977,-0.0,False,-0.000358,0.19124,2026-12-28
+XLE,US energy sector,sector,0.05583,0.05583,-0.0,False,0.003383,0.430292,2026-12-28
+SHY,US Treasuries 1-3y,bond,0.05088,0.05088,-0.0,False,-4.2e-05,0.015474,2026-12-28
+BNO,Brent crude oil,real,0.04128,0.04128,-0.0,False,-0.00136,1.073799,2026-12-28
+EEM,Emerging-market equities (broad),equity,0.04107,0.04107,-0.0,False,-0.012257,0.050989,2026-12-28
+EWJ,Japanese equities,equity,0.03403,0.03403,-0.0,False,-0.00918,0.113352,2026-12-28
+SLV,Silver,real,-0.02974,-0.02974,0.0,False,-0.018668,-0.416563,2026-12-28
+VNQ,US real estate (REITs),real,0.02927,0.02927,-0.0,False,0.001224,0.150358,2026-12-28
+MU,Micron Technology,semis,0.02196,0.02196,-0.0,False,-0.029045,1.588031,2026-12-28
+NVDA,NVIDIA,semis,-0.01744,-0.01744,0.0,False,-0.00899,-0.243383,2026-12-28
+SAMSUNG,Samsung Electronics,semis,0.01727,0.01727,-0.0,False,0.016101,0.678833,2026-12-24
+HYNIX,SK Hynix,semis,0.01525,0.01525,-0.0,False,0.00091,0.984889,2026-12-24
+EWT,Taiwanese equities,equity,0.01299,0.01299,-0.0,False,-0.006892,0.299649,2026-12-28
+INDA,Indian equities,equity,0.01134,0.01134,-0.0,False,-0.002792,-0.041721,2026-12-28
+TSM,TSMC (ADR),semis,0.00745,0.00745,-0.0,False,-0.013152,0.142883,2026-12-28
+ASML,ASML,semis,0.00467,0.00467,-0.0,False,0.028947,0.301049,2026-12-28
+USMV,US minimum volatility factor,style,0.00461,0.00462,-0.0,False,-4.8e-05,0.112239,2026-12-28
+GLD,Gold,real,-0.00428,-0.00428,0.0,False,-0.012032,-0.171255,2026-12-28
+KMLM,Managed futures (KFA Mount Lucas),alt,0.00287,0.00287,-0.0,False,0.008967,0.084008,2026-12-28
+EWY,Korean equities,equity,0.00087,0.00087,-0.0,False,-0.022969,0.439139,2026-12-28

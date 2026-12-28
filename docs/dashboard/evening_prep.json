@@ -1,59 +1,27 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-28",
  "alerts": [
   {
-   "id": "EA_DFR",
-   "label": "ECB deposit facility rate",
-   "date": "2026-12-23",
-   "change": 0.25,
-   "pct": false,
-   "z": 11.15813462250605
-  },
-  {
-   "id": "JP_CALL_D",
-   "label": "Japan uncollateralised overnight call rate, daily (Bank of Japan API)",
-   "date": "2026-12-21",
-   "change": 0.25,
-   "pct": false,
-   "z": 9.06473720581688
-  },
-  {
-   "id": "UDN",
-   "label": "UDN (Devises)",
-   "date": "2026-12-21",
-   "change": -0.03636,
+   "id": "CEW",
+   "label": "CEW (Devises)",
+   "date": "2026-12-28",
+   "change": -0.03501,
    "pct": true,
-   "z": -6.201086227136347
+   "z": -6.087923325689866
   },
   {
-   "id": "UUP",
-   "label": "UUP (Devises)",
-   "date": "2026-12-21",
-   "change": -0.02624,
+   "id": "UNG",
+   "label": "UNG (Matières premières)",
+   "date": "2026-12-28",
+   "change": -0.12192,
    "pct": true,
-   "z": -5.268080010294791
-  },
-  {
-   "id": "DBA",
-   "label": "DBA (Matières premières)",
-   "date": "2026-12-21",
-   "change": -0.01753,
-   "pct": true,
-   "z": -2.6624581218692467
-  },
-  {
-   "id": "DBB",
-   "label": "DBB (Matières premières)",
-   "date": "2026-12-21",
-   "change": -0.0344,
-   "pct": true,
-   "z": -2.6620019040837066
+   "z": -3.5170270744502443
   }
  ],
  "analogs": [
   {
    "date": "2006-06-01",
-   "distance": 0.5877938817000016,
+   "distance": 0.5823540800137469,
    "spx_3m": 0.051684795258805094,
    "spx_6m": 0.11659589304787343,
    "spx_12m": 0.18355379733636457,
@@ -62,18 +30,8 @@
    "recession_12m": "non"
   },
   {
-   "date": "2007-05-01",
-   "distance": 0.7973673113707231,
-   "spx_3m": -0.0369980825178472,
-   "spx_6m": -0.03232675688714082,
-   "spx_12m": -0.08508969610344308,
-   "ust10_12m_bp": -84.00000000000007,
-   "baa_12m_bp": 140.0,
-   "recession_12m": "oui"
-  },
-  {
    "date": "1995-12-01",
-   "distance": 0.8052109891761626,
+   "distance": 0.7864572898201244,
    "spx_3m": 0.048008714749801173,
    "spx_6m": 0.08880881408193542,
    "spx_12m": 0.20263666170303285,
@@ -82,8 +40,18 @@
    "recession_12m": "non"
   },
   {
+   "date": "2007-05-01",
+   "distance": 0.7962390553607627,
+   "spx_3m": -0.0369980825178472,
+   "spx_6m": -0.03232675688714082,
+   "spx_12m": -0.08508969610344308,
+   "ust10_12m_bp": -84.00000000000007,
+   "baa_12m_bp": 140.0,
+   "recession_12m": "oui"
+  },
+  {
    "date": "1997-10-01",
-   "distance": 0.8506322454052468,
+   "distance": 0.8470400379989477,
    "spx_3m": 0.07178941476265743,
    "spx_6m": 0.21553214005293508,
    "spx_12m": 0.2012311668350779,
@@ -92,17 +60,33 @@
    "recession_12m": "non"
   },
   {
-   "date": "1998-07-01",
-   "distance": 0.8894452495628564,
-   "spx_3m": -0.01963111276049556,
-   "spx_6m": 0.1418526100184423,
-   "spx_12m": 0.18564779872706683,
-   "ust10_12m_bp": 41.99999999999999,
-   "baa_12m_bp": 48.0,
+   "date": "2005-12-01",
+   "distance": 0.8770727371105478,
+   "spx_3m": 0.03731501061217335,
+   "spx_6m": 0.017551940193186066,
+   "spx_12m": 0.136194317382607,
+   "ust10_12m_bp": 32.00000000000003,
+   "baa_12m_bp": -18.000000000000014,
    "recession_12m": "non"
   }
  ],
- "bets_due": [],
+ "bets_due": [
+  {
+   "id": "2026-11-18-central-bank-watcher-1",
+   "agent": "central-bank-watcher",
+   "horizon": "2026-12-31"
+  },
+  {
+   "id": "2026-11-18-central-bank-watcher-2",
+   "agent": "central-bank-watcher",
+   "horizon": "2026-12-31"
+  },
+  {
+   "id": "2026-11-18-semis-tech-analyst-1",
+   "agent": "semis-tech-analyst",
+   "horizon": "2026-12-31"
+  }
+ ],
  "dossiers": [
   {
    "desk": "Macro et stratégie",
@@ -111,8 +95,8 @@
     "us-economist",
     "central-bank-watcher"
    ],
-   "path": "docs/research/meetings/2026-12-24/dossier-macro-et-strategie.md",
-   "synthese": "docs/research/meetings/2026-12-24/synthese-macro-et-strategie.md"
+   "path": "docs/research/meetings/2026-12-28/dossier-macro-et-strategie.md",
+   "synthese": "docs/research/meetings/2026-12-28/synthese-macro-et-strategie.md"
   },
   {
    "desk": "Actions par zone",
@@ -122,8 +106,8 @@
     "japan-asia-analyst",
     "emerging-markets-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-24/dossier-actions-par-zone.md",
-   "synthese": "docs/research/meetings/2026-12-24/synthese-actions-par-zone.md"
+   "path": "docs/research/meetings/2026-12-28/dossier-actions-par-zone.md",
+   "synthese": "docs/research/meetings/2026-12-28/synthese-actions-par-zone.md"
   },
   {
    "desk": "Secteurs",
@@ -135,8 +119,8 @@
     "financials-analyst",
     "defense-industrials-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-24/dossier-secteurs.md",
-   "synthese": "docs/research/meetings/2026-12-24/synthese-secteurs.md"
+   "path": "docs/research/meetings/2026-12-28/dossier-secteurs.md",
+   "synthese": "docs/research/meetings/2026-12-28/synthese-secteurs.md"
   },
   {
    "desk": "Taux, crédit et changes",
@@ -146,8 +130,8 @@
     "em-debt-analyst",
     "fx-strategist"
    ],
-   "path": "docs/research/meetings/2026-12-24/dossier-taux-credit-et-changes.md",
-   "synthese": "docs/research/meetings/2026-12-24/synthese-taux-credit-et-changes.md"
+   "path": "docs/research/meetings/2026-12-28/dossier-taux-credit-et-changes.md",
+   "synthese": "docs/research/meetings/2026-12-28/synthese-taux-credit-et-changes.md"
   },
   {
    "desk": "Stratégies alternatives",
@@ -156,8 +140,8 @@
     "volatility-tail-strategist",
     "multi-strategy-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-24/dossier-strategies-alternatives.md",
-   "synthese": "docs/research/meetings/2026-12-24/synthese-strategies-alternatives.md"
+   "path": "docs/research/meetings/2026-12-28/dossier-strategies-alternatives.md",
+   "synthese": "docs/research/meetings/2026-12-28/synthese-strategies-alternatives.md"
   },
   {
    "desk": "Quant et risque",
@@ -169,8 +153,8 @@
     "risk-manager",
     "stress-testing-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-24/dossier-quant-et-risque.md",
-   "synthese": "docs/research/meetings/2026-12-24/synthese-quant-et-risque.md"
+   "path": "docs/research/meetings/2026-12-28/dossier-quant-et-risque.md",
+   "synthese": "docs/research/meetings/2026-12-28/synthese-quant-et-risque.md"
   }
  ]
 }

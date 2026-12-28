@@ -1,7 +1,7 @@
 label,value,fmt,note
-"Nowcast PIB US (trimestre en cours, % ann.)",2.640505,num,2026Q4
-GDPNow (Atlanta Fed),1.4654,num,publication de la Fed d'Atlanta
-Probabilité de récession à 12 mois,0.080357,pct,"modèle maison, bande à 90 %"
+"Nowcast PIB US (trimestre en cours, % ann.)",2.61756,num,2026Q4
+GDPNow (Atlanta Fed),0.7758,num,publication de la Fed d'Atlanta
+Probabilité de récession à 12 mois,0.080353,pct,"modèle maison, bande à 90 %"
 "P(inflation US > 2,5 % dans 12 mois)",0.568174,pct,
-Taux Fed (moyenne du mois),3.88,num,2026-10
-Inflation US (règle de la Fed),3.261117,num,
+Taux Fed (moyenne du mois),3.880333,num,2026-11
+Inflation US (règle de la Fed),3.413079,num,
