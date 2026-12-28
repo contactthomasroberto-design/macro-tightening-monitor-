@@ -173,3 +173,9 @@ date,agent,status,task,summary,link
 2026-12-28,rates-credit-analyst,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-28/synthese-taux-credit-et-changes.md
 2026-12-28,em-debt-analyst,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-28/synthese-taux-credit-et-changes.md
 2026-12-28,volatility-tail-strategist,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-28/synthese-strategies-alternatives.md
+2026-12-28,chief-investment-officer,terminé,"Comité du 28/12 : gel d'UUP et KMLM, aucune proposition",Distributions non ajustées sur deux lignes détenues ; IEF à 1 pb de son invalidation,docs/research/daily/2026-12-28.md
+2026-12-28,rates-credit-analyst,terminé,Comité du 28/12 : avocat du diable contre le gel,Recommande de geler avec levée dès correction,docs/research/committee/2026-12-28/avocat-du-diable.md
+2026-12-28,risk-manager,terminé,Comité du 28/12 : actions de gel et derisk,"Derisk ×0,90 jusqu'au 07/01 sans trou",archive/committee_actions.csv
+2026-12-28,central-bank-watcher,terminé,Comité du 28/12 : fiches Fed et BoJ,Deux paris gagnants sur des hausses annoncées,docs/research/meetings/2026-12-28/synthese-macro-et-strategie.md
+2026-12-28,semis-tech-analyst,terminé,Comité du 28/12 : fiche NVDA,"Pari quasi perdu, environ 0,08",docs/research/meetings/2026-12-28/synthese-secteurs.md
+2026-12-28,volatility-tail-strategist,terminé,Comité du 28/12 : KMLM non ajusté,"Distribution définitive 1,449543 $",docs/research/meetings/2026-12-28/synthese-strategies-alternatives.md
