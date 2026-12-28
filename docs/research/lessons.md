@@ -89,3 +89,11 @@ Le comité la relit au début de chaque séance et y ajoute au plus 3 leçons pa
   moins de 5 jours ouvrés et que les données ou l'agenda sont incertains, le comité la renouvelle avec une
   condition de levée sur la limite, et le comité suivant garde le pouvoir de la lever. Source : action du 24/12,
   avocat du diable du 24/12.
+
+## 2026-12-28 (séance du soir)
+- **Une distribution non ajustée sur une ligne détenue se gèle, elle ne se discute pas.** Après les Vanguard (17/12),
+  les iShares (18/12), KraneShares et State Street (22/12) et Invesco (21-23/12), BIL a été rétro-ajusté en six jours,
+  mais UUP et KMLM ne l'étaient toujours pas sept jours après. Règle : dès qu'une ligne détenue montre un écart de
+  plusieurs fois avec son jumeau d'un autre émetteur, le comité la gèle (`freeze`) jusqu'à la correction de la série,
+  avec une levée écrite sur le rendement du jour de détachement. Source : action du 28/12 sur UUP et KMLM, avocat du
+  diable du 28/12.
