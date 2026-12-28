@@ -12,6 +12,8 @@ from macro.data.http import SourceError
 def live_db(tmp_path, monkeypatch):
     monkeypatch.setenv("MACRO_MODE", "live")
     monkeypatch.setenv("MACRO_DB", str(tmp_path / "live.sqlite"))
+    # isolate from the repo's snapshot
+    monkeypatch.setattr(data, "SNAPSHOT_DATA", tmp_path / "no-snapshot.parquet")
     data._stores.clear()
     yield
     data._stores.clear()
@@ -46,6 +48,32 @@ def test_live_degrades_to_cache_on_failure(live_db, monkeypatch):
     assert s.attrs["stale"] is True
     assert s.tolist() == [4.0, 4.1]
     assert data.store().last_failure("DGS10")[1].endswith("HTTP 503")
+
+
+def test_live_empty_cache_falls_back_to_snapshot(live_db, monkeypatch, tmp_path):
+    """Regression (23/12/2026): a fresh CI runner has an empty store, so one source down (BIS for JP_CPI)
+    raised DataUnavailable and stopped every model. The committed snapshot is now the last resort."""
+    snap = tmp_path / "data.parquet"
+    pd.DataFrame(
+        {
+            "series_id": ["DGS2", "DGS2", "DGS10"],
+            "date": pd.to_datetime(["2024-01-02", "2024-01-03", "2024-01-03"]),
+            "value": [4.2, 4.3, 9.9],
+            "source": ["fred"] * 3,
+            "fetched_at": ["2024-01-04T07:00:00"] * 3,
+        }
+    ).to_parquet(snap)
+    monkeypatch.setattr(data, "SNAPSHOT_DATA", snap)
+
+    def boom(spec, vintage=None):
+        raise SourceError("HTTP 503")
+
+    monkeypatch.setattr(data.sources, "fetch", boom)
+    s = data.get_series("DGS2")
+    assert s.tolist() == [4.2, 4.3]  # only this series' rows
+    assert s.attrs["stale"] is True
+    with pytest.raises(data.DataUnavailable):  # absent from the snapshot too: still unavailable
+        data.get_series("DGS5")
 
 
 def test_live_no_cache_raises(live_db, monkeypatch):

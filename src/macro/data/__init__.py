@@ -18,7 +18,7 @@ import logging
 
 import pandas as pd
 
-from macro.config import catalogue
+from macro.config import ROOT, catalogue
 from macro.data import demo, sources
 from macro.data.http import SourceError
 from macro.data.store import Store
@@ -84,6 +84,31 @@ def refresh_series(series_id: str, st: Store | None = None) -> tuple[bool, str]:
     return True, "ok"
 
 
+SNAPSHOT_DATA = ROOT / "snapshot" / "live" / "data.parquet"
+
+
+def _seed_from_snapshot(series_id: str, st: Store) -> bool:
+    """Fallback when a live source fails and the cache is empty (a fresh CI runner starts with an empty
+    store): write the last published copy of the series from the committed warm-start snapshot, keeping
+    its fetch time so the series stays marked stale. Returns True if rows were written. One source down
+    (e.g. BIS for JP_CPI, 23/12/2026) must not stop every model."""
+    if not SNAPSHOT_DATA.exists():
+        return False
+    try:
+        df = pd.read_parquet(SNAPSHOT_DATA, filters=[("series_id", "==", series_id)])
+    except Exception as exc:  # noqa: BLE001 - a bad snapshot leaves the series unavailable
+        log.warning("snapshot fallback failed for %s: %s", series_id, exc)
+        return False
+    if df.empty:
+        return False
+    rows = pd.DataFrame({"date": pd.to_datetime(df["date"]).to_numpy(), "value": df["value"].to_numpy(float)})
+    rows["vintage_date"] = pd.NaT
+    fetched = str(df["fetched_at"].astype(str).max())
+    st.write(series_id, rows, source=str(df["source"].astype(str).iloc[-1]), fetched_at=fetched)
+    log.warning("%s: live source failed, using the snapshot copy fetched %s", series_id, fetched)
+    return True
+
+
 def get_series(series_id: str, vintage: str | None = None, as_of=None, refresh: bool = False) -> pd.Series:
     """Return a series by catalogue id.
 
@@ -115,6 +140,8 @@ def get_series(series_id: str, vintage: str | None = None, as_of=None, refresh: 
                 ok, _ = refresh_series(series_id, st)
                 stale = not ok
         s = st.read(series_id)
+        if s.empty and stale and _seed_from_snapshot(series_id, st):
+            s = st.read(series_id)  # last published copy (snapshot/live), marked stale below
         if s.empty:
             raise DataUnavailable(f"{series_id}: source failed and no cached copy")
         s = _attach(s, spec.source, st.last_fetched(series_id), stale, None)
