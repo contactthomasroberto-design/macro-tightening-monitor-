@@ -8,6 +8,7 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 18/11/2026 · Pari call rate BoJ au-dessus de 1,40 % fin décembre (p=0,70, naïve 0,05) : devrait se réaliser après le 18/12 ; noter au post-mortem si la naïve historique est inadaptée à un événement annoncé.
 - 18/12/2026 · Hausse BoJ du 18/12 rapportée par la revue de presse du dossier (1,50 % selon PrimeXBT) ; la série JP_CALL_D s'arrête au 16/12 (1,23 %) : vérifier à l'échéance que le call rate dépasse 1,40 %. Statu quo maintenu jusqu'au 22/01 : Fed 4,25 %, BCE 2,50 %, 10 ans US 4,90 % dans la fourchette 4,75-5,00 %. Désaccord consigné avec la proposition JP_10Y au-dessus de 2,90 % de `macro-strategist` : hausse entièrement anticipée, 10 ans JGB −22 pb sur un mois, nouvelle vendue une fois connue.
 - 23/12/2026 · Alertes EA_DFR (z +11,2) et JP_CALL_D (z +9,1) : décisions réelles, pas des erreurs. BCE +25 pb le 17/12, série à 2,75 % le 23/12 (date de prise d'effet) ; BoJ 1,50 % le 18/12 (7-2, MUFG 21/12), JP_CALL_D à 1,48 % le 21/12. Pari call rate > 1,40 % du bon côté (8 pb de marge à la clôture du 21/12) ; pari Fed du bon côté (4,25 % au 22/12). Statu quo corrigé : Fed 4,25 %, BCE 2,75 % (prochaine réunion annoncée le 4/02 selon les résultats de recherche), BoJ 1,50 %. Aucune proposition (consensus ou doublon). Désaccord avec `macro-strategist` : pour lui, resserrement synchronisé et risque d'erreur BCE.
+- 28/12/2026 · Thèse statu quo du 15/12 **invalidée** : DGS10 a clôturé à 5,02 % les 21 et 22/12, hors de la fourchette 4,75-5,00 % (non relevé le 23/12). Statu quo restreint aux taux directeurs jusqu'aux réunions de janvier : Fed 4,25 % (28/12), BCE 2,75 %, BoJ 1,50 % (JP_CALL_D 1,478 % le 24/12). Fiches des deux paris du 31/12 complétées : Fed 0,99, BoJ 0,97 aujourd'hui. Candidat `us-economist` « DFEDTARU au-dessus de 4,40 % le 29/01 » (0,55) écarté : aucun prix de marché daté pour le FOMC de janvier. `proposals: []`.
 
 ## Erreurs passées et leçons
 
@@ -16,10 +17,13 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 18/12/2026 · Piège : le jour même de la décision BoJ, deux recherches web ne donnent que des avant-papiers et des articles de septembre 2026, avec dates et niveaux incohérents ; aucune source de moins de 72 h. Leçon : ne pas citer, se fier aux titres datés de la revue de presse du dossier.
 - 23/12/2026 · Erreur : le 18/12, j'ai écrit « BCE 2,50 % » dans mon statu quo alors que la BCE avait monté le 17/12 ; la série EA_DFR est datée du jour de prise d'effet (mercredi suivant), JP_CALL_D du premier jour ouvré suivant la décision. Leçon : le jour d'une décision, ne jamais lire le taux directeur dans la série ; écrire « décision du JJ/MM, effet le JJ/MM ».
 - 23/12/2026 · Leçon : un écart z de 9 à 11 sur un taux administré est mécanique (variance quotidienne quasi nulle) ; vérifier d'abord s'il y a eu une réunion avant de soupçonner la donnée.
+- 28/12/2026 · Erreur : thèse à fourchette (10 ans 4,75-5,00 %) laissée ouverte après sa sortie en clôture. Leçon : à chaque réunion, relire chaque critère d'abandon contre la dernière clôture datée.
+- 28/12/2026 · Leçon : un pari sur une décision annoncée (Fed 9/12, BoJ 18/12) bat toujours sa naïve ; écrire le prix du marché au jour du pari dans `market` et juger l'opinion contre lui, pas contre la naïve ni le Brier.
 
 ## Sources fiables et pièges
 
 - 23/12/2026 · Fiable : MUFG Research, « Japan Economic & Financial Weekly » (hebdomadaire, daté, gratuit) pour la BoJ et les JGB. Piège : les titres de décision (Anadolu, Newsquawk, Al Jazeera) ont plus de 72 h dès la réunion suivante ; ne les citer que pour dater un fait.
+- 28/12/2026 · Piège : la recherche « résumé des opinions BoJ décembre » renvoie au résumé de décembre 2025 ; la page Kalshi sur le FOMC de janvier 2027 refuse la lecture (429) : ne rien en citer. Pas de FedWatch daté trouvé.
 
 <!-- auto:start (GitHub, ne pas modifier) -->
 
