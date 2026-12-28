@@ -68,7 +68,11 @@ def main() -> int:
     print("run:", meta)
 
     for region in ("US", "EA", "JP"):
-        b = _step(f"inflation {region}", lambda r=region: pipeline.inflation_bundle(r, force=args.force))
+        try:  # one region's data source down must not stop the rest of the refresh (23/12/2026: BIS JP_CPI)
+            b = _step(f"inflation {region}", lambda r=region: pipeline.inflation_bundle(r, force=args.force))
+        except Exception as exc:  # noqa: BLE001
+            print(f"  inflation {region} FAILED: {type(exc).__name__}: {exc}")
+            continue
         if "oos" in b and is_demo() and not args.no_archive:
             n = backfill_demo_archive(b, region)
             print(f"    demo only: backfilled {n} pseudo out-of-sample forecasts into the demo archive")
