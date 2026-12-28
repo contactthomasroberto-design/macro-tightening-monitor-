@@ -1,9 +1,9 @@
 période,model (backtest),benchmark 60/40,paper book,model (backtest) − benchmark 60/40
-week,9e-05,-0.00286,0.0,0.00295
-month to date,9e-05,-0.00286,,0.00295
-last month (Dec 2026),0.0023,0.00927,-0.0033,-0.00696
-quarter to date,9e-05,-0.00286,,0.00295
-year to date,9e-05,-0.00286,,0.00295
-last 12 months,0.06928,0.04379,0.0388,0.02549
-2026,0.06918,0.04678,0.0388,0.02241
-since inception (annualised),0.08791,0.06519,0.46778,0.02272
+week,-0.00135,-0.00286,0.0,0.00151
+month to date,-0.00135,-0.00286,,0.00151
+last month (Dec 2026),0.00182,0.00927,-0.0033,-0.00744
+quarter to date,-0.00135,-0.00286,,0.00151
+year to date,-0.00135,-0.00286,,0.00151
+last 12 months,0.06672,0.04379,0.0388,0.02293
+2026,0.06816,0.04678,0.0388,0.02138
+since inception (annualised),0.08797,0.06519,0.46778,0.02278

@@ -1,4 +1,4 @@
-# Desk GitHub — 28/12/2026 21:34 UTC
+# Desk GitHub — 28/12/2026 22:01 UTC
 
 Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des familles de signaux sur tout l'univers, scans de tous les marchés suivis. Le comité du soir les débat.
 
@@ -8,12 +8,12 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `us-economist` | [Activité, emploi et inflation US (calcul GitHub)](us-economist.md) | Nowcast du PIB (2026Q4) : 2.6 % annualisé (68 % : 0.7 à 4.6). |
 | `central-bank-watcher` | [Banques centrales : prix de marché vs taux (calcul GitHub)](central-bank-watcher.md) | Fed funds effectif : 4.14 %. |
 | `quant-researcher` | [Robustesse du modèle et tests pré-enregistrés (calcul GitHub)](quant-researcher.md) | Deflated Sharpe 0.03 sur 10 configurations (< 0,95 : pas de preuve d'alpha au-delà de la chance). |
-| `signals-researcher` | [Contribution et cohérence des familles de signaux (calcul GitHub)](signals-researcher.md) | Poids de chaque famille dans les rendements attendus (somme des /contributions/, pt/an) : trend 39.9, macro 8.7, value 7.5, regime 6.8, carry 2.2, micro 1.4, committee 0.4, house 0.0, news 0.0. |
+| `signals-researcher` | [Contribution et cohérence des familles de signaux (calcul GitHub)](signals-researcher.md) | Poids de chaque famille dans les rendements attendus (somme des /contributions/, pt/an) : trend 39.9, macro 8.7, value 7.4, regime 6.9, carry 2.2, micro 1.4, committee 0.4, house 0.0, news 0.0. |
 | `portfolio-construction-quant` | [Construction : contraintes, brut, rotation (calcul GitHub)](portfolio-construction-quant.md) | Statut de l'optimiseur : optimal. Brut +110 % (plafond +160 %), actions nettes +55 %, 24 lignes, 3 shorts. |
 | `risk-manager` | [Risque du livre (calcul GitHub)](risk-manager.md) | Volatilité ex ante +8,0 % (60/40 +8,9 %), tracking error +4,5 %. |
 | `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-14,2 %) ; 0 hors limite. |
 | `execution-trading-analyst` | [Ordres et coûts (calcul GitHub)](execution-trading-analyst.md) | 60 ordres papier, rotation +0,0 % ; coût estimé 0.00 % de la VL (0 pb). |
-| `data-quality-engineer` | [Fraîcheur et anomalies des données (calcul GitHub)](data-quality-engineer.md) | Dernière date de prix : 28/12/2026 ; instruments en retard de plus de 3 jours : SAMSUNG (4 j), HYNIX (4 j). |
+| `data-quality-engineer` | [Fraîcheur et anomalies des données (calcul GitHub)](data-quality-engineer.md) | Dernière date de prix : 28/12/2026 ; instruments en retard de plus de 3 jours : aucun. |
 | `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 3336 titres notés (FinBERT) sur 3 jours. |
 | `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 1362 publications relevées sur 3 jours, 44 institutions. |
 | `us-equity-analyst` | [Actions US : indices, styles, secteurs (calcul GitHub)](us-equity-analyst.md) | Préféré : US energy sector (+2.8 pt/an) ; le moins attractif : US aerospace and defence (+0.7 pt/an). |
@@ -40,7 +40,7 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 
 - `us-economist` : CPI core réaccélère (3 mois +3,6 % > 12 mois +2,9 %).
 - `quant-researcher` : Deflated Sharpe sous 0,5 : rester prudent sur les tailles.
-- `us-equity-analyst` : Mouvement anormal : VIX : 15.44 (-11.36 sur un mois, z -2.2 ; percentile 5 ans 27 %) ⚠.
+- `us-equity-analyst` : Mouvement anormal : VIX : 15.43 (-11.37 sur un mois, z -2.2 ; percentile 5 ans 27 %) ⚠.
 - `europe-analyst` : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `europe-analyst` : Mouvement anormal : ECB deposit rate : 2.75 (+0.25 sur un mois, z +2.3 ; percentile 5 ans 62 %) ⚠.
 - `emerging-markets-analyst` : Indian equities : corrélation au S&P 500 en rupture (-0.49 sur 3 mois).
@@ -63,4 +63,4 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 - `volatility-tail-strategist` : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `volatility-tail-strategist` : Mouvement anormal : VIX : 14.82 (-13.47 sur un mois, z -2.7 ; percentile 5 ans 20 %) ⚠.
 - `volatility-tail-strategist` : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.41 sur 3 mois).
-- `macro-strategist` : [Volatility] VIX (equity vol) : 15.44 (-11.36 sur un mois, z -2.2 ; percentile 5 ans 27 %) ⚠.
+- `macro-strategist` : [Volatility] VIX (equity vol) : 15.43 (-11.37 sur un mois, z -2.2 ; percentile 5 ans 27 %) ⚠.

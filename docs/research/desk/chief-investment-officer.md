@@ -1,6 +1,6 @@
 # Synthèse du desk GitHub (calcul GitHub)
 
-*`chief-investment-officer` — 28/12/2026 21:34 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`chief-investment-officer` — 28/12/2026 22:01 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : 26 point(s) à arbitrer au comité de ce soir.
 
@@ -11,7 +11,7 @@
 
 - us-economist : CPI core réaccélère (3 mois +3,6 % > 12 mois +2,9 %).
 - quant-researcher : Deflated Sharpe sous 0,5 : rester prudent sur les tailles.
-- us-equity-analyst : Mouvement anormal : VIX : 15.44 (-11.36 sur un mois, z -2.2 ; percentile 5 ans 27 %) ⚠.
+- us-equity-analyst : Mouvement anormal : VIX : 15.43 (-11.37 sur un mois, z -2.2 ; percentile 5 ans 27 %) ⚠.
 - europe-analyst : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - europe-analyst : Mouvement anormal : ECB deposit rate : 2.75 (+0.25 sur un mois, z +2.3 ; percentile 5 ans 62 %) ⚠.
 - emerging-markets-analyst : Indian equities : corrélation au S&P 500 en rupture (-0.49 sur 3 mois).
@@ -34,4 +34,4 @@
 - volatility-tail-strategist : Gold : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - volatility-tail-strategist : Mouvement anormal : VIX : 14.82 (-13.47 sur un mois, z -2.7 ; percentile 5 ans 20 %) ⚠.
 - volatility-tail-strategist : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.41 sur 3 mois).
-- macro-strategist : [Volatility] VIX (equity vol) : 15.44 (-11.36 sur un mois, z -2.2 ; percentile 5 ans 27 %) ⚠.
+- macro-strategist : [Volatility] VIX (equity vol) : 15.43 (-11.37 sur un mois, z -2.2 ; percentile 5 ans 27 %) ⚠.

@@ -1,6 +1,6 @@
 # Taux et crédit (calcul GitHub)
 
-*`rates-credit-analyst` — 28/12/2026 21:34 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`rates-credit-analyst` — 28/12/2026 22:01 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US high yield (+0.2 pt/an) ; le moins attractif : International government bonds (unhedged) (-0.4 pt/an). 2 désaccord(s) avec les vues publiées.
 
@@ -14,11 +14,11 @@
 - International government bonds (unhedged) : 1 mois -1,9 %, 12 mois -6,2 %, -8 % du plus haut, vol 6 % ; familles trend -0.6, macro -0.2, regime -0.0, house +0.5 → **negative** (accord 75 %) ; vues publiées +0.5 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
 - UST 2Y : 4.85 (+0.22 sur un mois, z +0.9 ; percentile 5 ans 90 %).
-- UST 10Y : 5.02 (+0.10 sur un mois, z +0.4 ; percentile 5 ans 98 %).
-- UST 30Y : 5.41 (+0.10 sur un mois, z +0.4 ; percentile 5 ans 98 %).
+- UST 10Y : 5.04 (+0.13 sur un mois, z +0.5 ; percentile 5 ans 98 %).
+- UST 30Y : 5.43 (+0.13 sur un mois, z +0.5 ; percentile 5 ans 99 %).
 - 2s10s : 0.19 (-0.09 sur un mois, z -0.9 ; percentile 5 ans 53 %).
 - 3m10Y : 0.58 (+0.03 sur un mois, z -0.1 ; percentile 5 ans 75 %).
-- 10Y real : 2.86 (+0.09 sur un mois, z +0.4 ; percentile 5 ans 98 %).
+- 10Y real : 2.87 (+0.08 sur un mois, z +0.3 ; percentile 5 ans 98 %).
 - 10Y breakeven : 2.17 (+0.05 sur un mois, z +0.6 ; percentile 5 ans 7 %).
 - 5y5y inflation : 2.18 (+0.05 sur un mois, z +0.6 ; percentile 5 ans 19 %).
 - ACM term premium 10Y : 0.66 (+0.05 sur un mois, z +0.2 ; percentile 5 ans 82 %).
@@ -44,7 +44,7 @@
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| HYG | US high yield | +0.8% | +0.7% | +0.5% | -2.0% | +3.7% | +0.2 | negative | +40.0% | -1.0 | 1 | +0.0% | +0.0% | -0% | +0.25 | +87% | +0.22 | +0.75 | -0.11 |
+| HYG | US high yield | +0.8% | +0.6% | +0.5% | -2.0% | +3.7% | +0.2 | negative | +40.0% | -1.0 | 1 | +0.0% | +0.0% | -0% | +0.23 | +87% | +0.22 | +0.75 | -0.11 |
 | TIP | US inflation-linked Treasuries | -0.9% | +1.0% | -1.2% | -2.9% | +4.0% | +0.1 | positive | +50.0% |  | 0 | +0.0% | +0.0% | -0% | -1.04 | +72% | +0.03 | +0.10 | -0.58 |
 | LQD | US investment-grade credit | -0.5% | +2.2% | -2.4% | -3.7% | +5.3% | +0.0 | positive | +60.0% | -0.2 | 2 | +0.0% | +0.0% | -2% | -0.45 | +74% | +0.13 | +0.32 | -0.42 |
 | SHY | US Treasuries 1-3y | -0.0% | +1.2% | +1.6% | -0.1% | +1.6% | +0.0 | positive | +83.3% | +1.0 | 1 | +5.1% | +5.1% | +2% | -0.74 | +99% | -0.00 | -0.01 | -0.47 |

@@ -1,12 +1,12 @@
 # Global trend et managed futures (calcul GitHub)
 
-*`cta-trend-strategist` — 28/12/2026 21:34 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`cta-trend-strategist` — 28/12/2026 22:01 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Managed futures (trend replication) (+0.7 pt/an) ; le moins attractif : Global trend (in-house CTA) (+0.3 pt/an).
 
 - **CTA maison (TREND), positions de la semaine** (exposition en % du sleeve, signe = tendance 1, 3 et 12 mois) : .
-- TREND : 1 mois +2,1 %, 3 mois +3,0 %, 12 mois +5,1 % ; -1 % sous son plus haut de 3 ans ; corrélation hebdomadaire au S&P 500 sur un an -0.05.
-- Écart aux fonds de managed futures sur 3 mois : DBMF -1,4 %, KMLM -9,2 %, CTA -17,0 %, WTMF -2,4 % (TREND +3,0 %).
+- TREND : 1 mois +2,1 %, 3 mois +3,1 %, 12 mois +5,1 % ; -1 % sous son plus haut de 3 ans ; corrélation hebdomadaire au S&P 500 sur un an -0.05.
+- Écart aux fonds de managed futures sur 3 mois : DBMF -1,4 %, KMLM -9,2 %, CTA -17,0 %, WTMF -2,4 % (TREND +3,1 %).
 - Managed futures (trend replication) : 1 mois +1,6 %, 12 mois +14,0 %, -4 % du plus haut, vol 12 % ; familles trend +0.9, macro -0.2, regime -0.3, house +0.5 → **positive** (accord 50 %) ; vues publiées +0.5 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - Managed futures (KFA Mount Lucas) : 1 mois -2,5 %, 12 mois +8,4 %, -11 % du plus haut, vol 17 % ; familles trend +0.7, macro -0.2, regime -0.1 → **positive** (accord 33 %) ; poids +0,3 % (+0,3 % vs 60/40).
 - Managed futures (WisdomTree, WTMF) : 1 mois -1,7 %, 12 mois +6,1 %, -7 % du plus haut, vol 11 % ; familles trend +0.8, macro -0.2, regime +0.3 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).

@@ -1,6 +1,6 @@
 # Japon et Asie développée (calcul GitHub)
 
-*`japan-asia-analyst` — 28/12/2026 21:34 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`japan-asia-analyst` — 28/12/2026 22:01 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Korean equities (+2.5 pt/an) ; le moins attractif : Japanese yen (-0.4 pt/an).
 
@@ -11,12 +11,12 @@
 - **Marché au sens large**
 - Nikkei 225 : 60,245 (+1,534 sur un mois, z +0.3 ; percentile 5 ans 89 %).
 - USD/JPY : 163 (+4 sur un mois, z +0.8 ; percentile 5 ans 99 %).
-- USD/KRW : 1,339 (-4 sur un mois, z -0.1 ; percentile 5 ans 42 %).
+- USD/KRW : 1,339 (-4 sur un mois, z -0.2 ; percentile 5 ans 42 %).
 - Japan CPI : +2,1 % sur un an (précédent +1,9 %, au 09/2026).
 - BoJ policy rate : 1.23 (+0.00 sur un mois, z -0.6 ; percentile 5 ans 100 %).
 - JGB 2Y : 1.89 (+0.13 sur un mois, z +1.0 ; percentile 5 ans 98 %).
 - JGB 10Y : 2.77 (+0.06 sur un mois, z +0.0 ; percentile 5 ans 92 %).
-- US-Japan 10Y differential : 2.27 (+0.18 sur un mois, z +1.1 ; percentile 5 ans 27 %).
+- US-Japan 10Y differential : 2.27 (+0.14 sur un mois, z +0.9 ; percentile 5 ans 27 %).
 - JPY futures: leveraged funds net : -18,220 (+7,292 sur un mois, z +0.2 ; percentile 5 ans 80 %).
 - Valeur relative candidate : long Korean equities / short Japanese yen — écart de vues +2.9 pt/an, corrélation 1 an +0.16, ratio à z -0.3 sur un an (pas encore dans les prix).
 

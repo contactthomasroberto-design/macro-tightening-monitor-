@@ -1,6 +1,6 @@
 # Haut rendement (calcul GitHub)
 
-*`high-yield-credit-analyst` — 28/12/2026 21:34 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`high-yield-credit-analyst` — 28/12/2026 22:01 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US high yield (+0.2 pt/an) ; le moins attractif : US investment-grade credit (+0.0 pt/an). 1 désaccord(s) avec les vues publiées.
 
@@ -22,5 +22,5 @@
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| HYG | US high yield | +0.8% | +0.7% | +0.5% | -2.0% | +3.7% | +0.2 | negative | +40.0% | -1.0 | 1 | +0.0% | +0.0% | -0% | +0.25 | +87% | +0.22 | +0.75 | -0.11 |
+| HYG | US high yield | +0.8% | +0.6% | +0.5% | -2.0% | +3.7% | +0.2 | negative | +40.0% | -1.0 | 1 | +0.0% | +0.0% | -0% | +0.23 | +87% | +0.22 | +0.75 | -0.11 |
 | LQD | US investment-grade credit | -0.5% | +2.2% | -2.4% | -3.7% | +5.3% | +0.0 | positive | +60.0% | -0.2 | 2 | +0.0% | +0.0% | -2% | -0.45 | +74% | +0.13 | +0.32 | -0.42 |

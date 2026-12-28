@@ -1,6 +1,6 @@
 # Stratégies de hedge funds (multi-stratégie, arbitrage, risk parity) (calcul GitHub)
 
-*`multi-strategy-analyst` — 28/12/2026 21:34 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`multi-strategy-analyst` — 28/12/2026 22:01 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Hedge-fund multi-strategy replication (QAI) (+0.5 pt/an) ; le moins attractif : Anti-beta market neutral (BTAL) (-0.9 pt/an).
 
@@ -16,7 +16,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | QAI | Hedge-fund multi-strategy replication (QAI) | +1.4% | -1.8% | +5.2% | -3.7% | +8.8% | +0.5 | positive | +66.7% |  | 0 | +0.0% | +0.0% | +4% | +0.49 | +88% | +0.36 | +0.86 | +0.07 |
 | TREND | Global trend (in-house CTA) | +2.1% | +2.6% | +4.4% | -0.7% | +9.5% | +0.3 | negative | +66.7% |  | 0 | +0.0% | +0.0% | +3% | +0.81 | +91% | -0.01 | -0.01 | -0.27 |
-| RPAR | Risk parity (RPAR) | -0.6% | -2.7% | -3.2% | -11.1% | +10.0% | +0.2 | positive | +33.3% |  | 0 | +0.0% | +0.0% | -2% | -0.43 | +72% | +0.39 | +0.57 | +0.00 |
+| RPAR | Risk parity (RPAR) | -0.6% | -2.7% | -3.2% | -11.1% | +10.0% | +0.2 | positive | +33.3% |  | 0 | +0.0% | +0.0% | -2% | -0.42 | +72% | +0.39 | +0.57 | +0.00 |
 | MNA | Merger arbitrage (MNA) | -0.2% | +0.2% | +2.5% | -0.5% | +4.0% | +0.1 | positive | +66.7% |  | 0 | +0.0% | +0.0% | +3% | -0.80 | +98% | +0.10 | +0.35 | -0.03 |
 | CRISIS | Downturn protection (in-house crisis offset) | -1.0% | -0.2% | -4.2% | -6.9% | +9.3% | -0.2 | negative | +100.0% |  | 0 | +0.0% | +0.0% | -3% | -0.94 | +74% | -0.09 | -0.26 | -0.15 |
 | BTAL | Anti-beta market neutral (BTAL) | -4.8% | +10.0% | -6.6% | -9.3% | +26.3% | -0.9 | negative | +100.0% |  | 0 | +0.0% | +0.0% | -2% | -0.84 | +12% | -0.88 | -0.67 | -0.07 |

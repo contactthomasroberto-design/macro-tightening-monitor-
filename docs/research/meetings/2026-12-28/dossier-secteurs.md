@@ -5,8 +5,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- HYNIX : dernière clôture au 24/12 : **séance(s) absente(s)**, ne pas chercher plus loin.
-- SAMSUNG : dernière clôture au 24/12 : **séance(s) absente(s)**, ne pas chercher plus loin.
+Rien à signaler : toutes les clôtures du desk sont à jour.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -190,11 +189,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,44 | 28/12 | +0,4 % | +0,1 % | +2,7 % |
-| EUR/USD | 1,07 | 28/12 | -0,0 % | -0,6 % | -2,7 % |
-| USD/JPY | 162,73 | 28/12 | +0,6 % | +0,8 % | +2,2 % |
-| Brent | 88,15 | 28/12 | -2,9 % | -2,1 % | -6,8 % |
-| Or | 3607,20 | 28/12 | -1,1 % | -1,9 % | +2,0 % |
+| Dollar (DXY) | 106,43 | 28/12 | +0,3 % | +0,1 % | +2,7 % |
+| EUR/USD | 1,07 | 28/12 | -0,0 % | -0,5 % | -2,7 % |
+| USD/JPY | 162,75 | 28/12 | +0,6 % | +0,8 % | +2,2 % |
+| Brent | 88,12 | 28/12 | -3,0 % | -2,1 % | -6,9 % |
+| Or | 3605,90 | 28/12 | -1,1 % | -2,0 % | +2,0 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

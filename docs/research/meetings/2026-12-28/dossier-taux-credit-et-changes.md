@@ -183,11 +183,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 |---|---|---|---|---|---|
 | Fed, borne haute | 4,25 | 28/12 | +0 pb | +0 pb | +25 pb |
 | SOFR | 4,22 | 24/12 | +3 pb | +5 pb | +28 pb |
-| Treasury 2 ans | 4,85 | 22/12 | -1 pb | +18 pb | +22 pb |
-| Treasury 10 ans | 5,02 | 22/12 | +0 pb | +18 pb | +10 pb |
-| Treasury 30 ans | 5,41 | 22/12 | +0 pb | +17 pb | +10 pb |
+| Treasury 2 ans | 4,85 | 24/12 | -1 pb | +4 pb | +22 pb |
+| Treasury 10 ans | 5,04 | 24/12 | +1 pb | +5 pb | +13 pb |
+| Treasury 30 ans | 5,43 | 24/12 | +1 pb | +5 pb | +13 pb |
 | Pente 10 ans - 2 ans | 0,19 | 24/12 | +2 pb | +1 pb | -9 pb |
-| Taux réel 10 ans (TIPS) | 2,86 | 22/12 | -1 pb | +9 pb | +9 pb |
+| Taux réel 10 ans (TIPS) | 2,87 | 24/12 | +1 pb | +1 pb | +8 pb |
 | Point mort d'inflation 10 ans | 2,17 | 24/12 | +0 pb | +4 pb | +5 pb |
 | Prime de terme 10 ans (ACM) | 0,66 | 24/12 | +0 pb | +1 pb | +1 pb |
 | BCE, taux de dépôt | 2,75 | 28/12 | +0 pb | +0 pb | +25 pb |
@@ -203,9 +203,9 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 24/12 | +0 pb | -3 pb | -3 pb |
 | Spread haut rendement (OAS) | 3,53 | 24/12 | -2 pb | -18 pb | -24 pb |
-| VIX | 15,44 | 28/12 | +0,62 pt | -1,95 pt | -11,36 pt |
+| VIX | 15,43 | 28/12 | +0,61 pt | -1,96 pt | -11,37 pt |
 | VIX 3 mois | 18,71 | 24/12 | -0,45 pt | -3,30 pt | -6,76 pt |
-| MOVE (volatilité des taux) | 88,68 | 28/12 | +5,95 pt | +1,64 pt | -8,86 pt |
+| MOVE (volatilité des taux) | 88,69 | 28/12 | +5,96 pt | +1,65 pt | -8,85 pt |
 | Conditions financières (Chicago Fed) | -0,44 | 18/12 | -0,01 pt | -0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,24 | 18/12 | -0,01 pt | +0,63 pt | +0,59 pt |
 
@@ -213,11 +213,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,44 | 28/12 | +0,4 % | +0,1 % | +2,7 % |
-| EUR/USD | 1,07 | 28/12 | -0,0 % | -0,6 % | -2,7 % |
-| USD/JPY | 162,73 | 28/12 | +0,6 % | +0,8 % | +2,2 % |
-| Brent | 88,15 | 28/12 | -2,9 % | -2,1 % | -6,8 % |
-| Or | 3607,20 | 28/12 | -1,1 % | -1,9 % | +2,0 % |
+| Dollar (DXY) | 106,43 | 28/12 | +0,3 % | +0,1 % | +2,7 % |
+| EUR/USD | 1,07 | 28/12 | -0,0 % | -0,5 % | -2,7 % |
+| USD/JPY | 162,75 | 28/12 | +0,6 % | +0,8 % | +2,2 % |
+| Brent | 88,12 | 28/12 | -3,0 % | -2,1 % | -6,9 % |
+| Or | 3605,90 | 28/12 | -1,1 % | -2,0 % | +2,0 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -238,15 +238,15 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Pente 10 ans - 2 ans | 0,19 | 24/12/2026 | 20 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,66 | 24/12/2026 | 65 | +0,3 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,18 | 24/12/2026 | 39 | -0,1 | 0,43 / 3,05 | 2006 |
-| Taux réel 10 ans | 2,86 | 22/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
+| Taux réel 10 ans | 2,87 | 24/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,44 | 28/12/2026 | 34 | -0,5 | 9,14 / 82,69 | 2006 |
-| MOVE | 88,68 | 28/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
+| VIX | 15,43 | 28/12/2026 | 34 | -0,5 | 9,14 / 82,69 | 2006 |
+| MOVE | 88,69 | 28/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
-| États-Unis - Japon 10 ans | 2,25 | 01/12/2026 | 61 | +0,2 | 0,53 / 3,93 | 2006 |
+| États-Unis - Japon 10 ans | 2,27 | 01/12/2026 | 62 | +0,2 | 0,53 / 3,93 | 2006 |
 | Haut rendement - IG (OAS) | 2,57 | 01/12/2026 | 92 | +1,5 | 1,83 / 2,85 | 2023 |
 
 ## 5 septies. Adjudications du Trésor américain
