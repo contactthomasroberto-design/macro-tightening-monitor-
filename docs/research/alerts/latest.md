@@ -10,5 +10,5 @@ Aucun mouvement inhabituel.
 
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
-| CEW | Devises | hors univers | -3,4 % | **-6,0** |
-| UNG | Matières premières | hors univers | -11,6 % | **-3,4** |
+| CEW | Devises | hors univers | -3,5 % | **-6,1** |
+| UNG | Matières premières | hors univers | -11,5 % | **-3,3** |

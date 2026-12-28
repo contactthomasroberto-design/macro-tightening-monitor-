@@ -11,7 +11,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,9 % | 38,4 % | -17,5 pts | value 58 %, committee 20 % | — |
+| SPY | 20,9 % | 38,4 % | -17,5 pts | value 57 %, committee 20 % | — |
 | VGK | 6,8 % | 9,0 % | -2,2 pts | value 77 %, regime 14 % | tendance, macro, portage |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
 | EWY | 0,1 % | 0,8 % | -0,7 pts | value 60 %, micro 40 % | tendance, macro |
@@ -39,12 +39,12 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 - -0,93 · Reuters (via Google News) · Wall St drops on China bill jitters, Cuba strikes; chipmakers fall - Reuters (Semiconductors, China) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
 - -0,89 · Reuters (via Google News) · Wall St falls as China chip bill, Cuba strikes rattle markets - Reuters (Semiconductors, China) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
+- -0,82 · Reuters (via Google News) · Wall Street dips as China chip curbs, Cuba attack dampen risk appetite - Reuters (Semiconductors, China, US stocks) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
 - -0,93 · Reuters (via Google News) · Wall St opens lower as China chips bill, Cuba strikes weigh - Reuters (Semiconductors, China) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
+- -0,95 · China (Google News) · Consumer staples stocks gain as Nvidia and China tech shares slide on chip export bill - PrimeXBT (NVIDIA, Semiconductors, China) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcVMtTE96ZXdMN0pjR3FIb25HalZuX1Z0UFVqaDdWODVHakZLU28zT2JjOGNBWFQ5OGNiZmdzWWVtN2F1RUhzS091c1NkOE5PeEdDREFrc3F6ci1WaEJpVUxpNDIxb3BhaGVvWjd2aUZBUnVjOFBpS1dkTXd1RUhPSWhVZDhLMlNrYkFCblpqc1ZwT1lkX0J5TDljQ3gyQkNkNTVMcjIzaFFiY0k?oc=5
+- -0,94 · Memory chips (Google News) · Micron Stock Drops As China's CXMT Is Removed From Pentagon Restricted List - Investor's Business Daily (Micron, China) — https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGlYM2RyWllQZ3FRU2NacnI5NEoxVFZqQ05uS09waHBKUllacGpibWR1WjJfX3RBbmpXWllzSllGU19ETVRDOFlIdjdFZkZZbG5uaTk0VEUwSENKWENGbUxOSVBGQVo2QUx5UTg3ZjNtcjJRZUpWc05KZDVqUW1Mb1o2S2NoVXRmdXBuXzYtcnpZWmxSM2c?oc=5
+- -0,96 · China (Google News) · US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6% - BigGo Finance (NVIDIA, China) — https://news.google.com/rss/articles/CBMidkFVX3lxTE1NZ0J5NHhoZnAzV21ucEpvN1liTXJqeUN1MGR2QUxwOFRqLU1KY1NQSG4xLUU1QlpWYVllU0RZb1o1Sm1jUkl6WGlZYmN1WU1HdEJYT1FIbjROV3Z1Q3F4UlRZTURGbVdlQlM1OTllM0QzMXpfMmc?oc=5
 - -0,93 · Bloomberg (via Google News) · Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower - Bloomberg.com (Semiconductors, Emerging markets) — https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVFjaGNHTUV1V2paYk1wNUk1X2FJcDUxbGNiSVFHUEI5Y1dDRS1IWVFla1M0czZDMml4aWljOFNmOFB3cTVYWFpOMWhpVGl1TEV3UEd0QnBpUTU2MnM4VUx4QjlndXowM3d3cXlYaDIwUk1KU3U1ZjJXM09ucUNJdmd1ZXg1R0txRS1vbE42VW5udnM4di01aHJUa1NIR1ZpdGpMc21nbmprYjZGQ0dNYkp3bnQ?oc=5
-- -0,93 · Memory chips (Google News) · A 67-Year-Old Who Bought 1,000 Micron Shares at $286 Just Watched a Pentagon Reversal on China's CXMT Send It Down 3%. Here's What's Left of Her $474,000 Gain - 24/7 Wall St. (Micron, China) — https://news.google.com/rss/articles/CBMingJBVV95cUxNdkoxRFhqY1NMWDNOLXI4bXdQbTl1RF9kOHU5N2lQQ21Qek91QWdUa0diN0dZNFEwX2VGV0tVelVsRVYxVUpmT3E4VWtwODhJNE1hYll2ZTlUUjFwUFlPUlNLaEtnZUk5Z0lUQkIxN09yQnFTT3ZJdFBZWWJFUXM0S2lYX3hIUlo3cmZJUmFvdl9VbTJYVVA3eDlHbmRMajlfSVVPanhnN2VfUGJ1RlA2aVhqYy0xMEZpd0lBSGJYc1ExTDVMMDhDNWk0NXhsdVpxWFN0Qm1jWmhwN3pua0NQZEJZU1M4YXVobkhrdDZuYUlBN0t0LVB5a1NPXzY2RWdCYjdyMUpVT2p1Q3d1VmJvVlBJQ0V0MmQzLVV5cGlR?oc=5
-- -0,95 · China (Google News) · Nvidia, Chip Stocks Fall Amid U.S.-China Trade Tensions Over Export Curbs, Cuba Attack - Investor's Business Daily (NVIDIA, Semiconductors, China) — https://news.google.com/rss/articles/CBMipwFBVV95cUxNT24zRzB2eFprN0FqWUdvUkk3OWdHekJONlEzamY2c2VKczlaX0VvdUdIZm1qTGtUbU9vc3VLVTJCcHVDdE00RWM4dTI1M1dfSjZ0akVrS3JxMmJRV1BrU3JUNUN6MV8yRk9FcnMzR2tUTnVSWS1BVnpjSXJHaXNvZTdaUDQ2a0tMejd0TDZKV3V1U2dQUHM3dVVsSHdFN1FDMlpNT3pVZw?oc=5
-- -0,96 · China (Google News) · US Chip Stocks Fall: Nvidia, AMD, Micron and Intel Slide as Trump Allows China Export Curbs to Become Law - Kotak Neo (Micron, NVIDIA, Semiconductors, China) — https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcWMzZDMzX1YzY2t1VENyeHl5aDBobjluVGEzbFpFLW1EU3hrOVNoU3lWSlNTRlRNX3ZZeFlnc2xIRU1GbHBhbzdSM3QtSS1rNFQxREZfS0F0dnFDcjdiNHlROC0tWThZanFfTExkY2taZ1FxR1I1UnlyWDVTZlNrXy0ycU9YMHdpZm40T1BWbUJ5VW16aVE3MThfdUpYMF8xWXhSWjc2R1Z1dnNsQVRCNVlJOWwyQTU5aFotRjh0T3lOOVZxeE5GX0ZBalRMWXhYUFhlejlHU21ZUjFNVXpCeA?oc=5
-- -0,95 · Memory chips (Google News) · Micron shares fall as chip export curbs loom over China demand - StreetInsider (Micron, Semiconductors, China) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNTjRReXVXRl9VWWZIT0dxU0VrMXpvXzh0U1cxa1Zzb0RwVDFMRWNVUmQwcmpDcnNNMWFoSVgxTUNial9mYW1KQ1dSOTJyMW1pdFdseWpDN05kVksxeGhPUVU1RFpQbllfYm1GcUJ2amRuVTJja3VOYk85Vms3cWYxSThScGNNb05BcDh5QS1iN2VWY0llQVJJM09IRWRRRl9Pc294THNzdGpqVnZzQ1hyQzJRS1Y0VUk?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| VNM | Actions émergentes | hors univers | -1,8 % | -9,0 % | -20,9 % | -1,01 |
-| INDA | Actions émergentes | détenu | -0,3 % | -2,7 % | -4,2 % | +0,15 |
-| KSA | Actions émergentes | hors univers | -1,0 % | -2,6 % | -5,2 % | -0,69 |
-| EWS | Actions monde | hors univers | -0,4 % | -2,2 % | +1,7 % | -0,84 |
-| EWL | Actions monde | hors univers | -0,8 % | -1,9 % | +6,6 % | +0,15 |
-| EWW | Actions émergentes | hors univers | -0,5 % | -1,7 % | +5,5 % | -0,05 |
-| IWF | Actions US | hors univers | -0,8 % | +6,0 % | -3,9 % | -0,05 |
-| QAT | Actions émergentes | hors univers | +0,7 % | +6,2 % | +3,5 % | +1,24 |
-| QQQ | Actions US | hors univers | -0,8 % | +6,8 % | +10,5 % | +0,24 |
-| EWY | Actions émergentes | détenu | -2,3 % | +8,3 % | +44,0 % | +0,23 |
-| ARGT | Actions émergentes | hors univers | -1,1 % | +8,4 % | -19,7 % | -0,22 |
-| MTUM | Actions US | univers | -0,5 % | +9,6 % | +8,2 % | +0,13 |
+| VNM | Actions émergentes | hors univers | -1,6 % | -8,8 % | -20,7 % | -1,00 |
+| INDA | Actions émergentes | détenu | -0,4 % | -2,7 % | -4,3 % | +0,14 |
+| KSA | Actions émergentes | hors univers | -0,9 % | -2,5 % | -5,1 % | -0,67 |
+| EWS | Actions monde | hors univers | -0,3 % | -2,0 % | +1,9 % | -0,82 |
+| EWL | Actions monde | hors univers | -0,6 % | -1,7 % | +6,9 % | +0,18 |
+| EIDO | Actions émergentes | hors univers | -0,8 % | -1,5 % | -43,7 % | -0,97 |
+| QAT | Actions émergentes | hors univers | +0,6 % | +6,1 % | +3,4 % | +1,22 |
+| IWF | Actions US | hors univers | -0,4 % | +6,5 % | -3,5 % | -0,01 |
+| QQQ | Actions US | hors univers | -0,3 % | +7,2 % | +11,0 % | +0,29 |
+| ARGT | Actions émergentes | hors univers | -0,9 % | +8,6 % | -19,6 % | -0,21 |
+| EWY | Actions émergentes | détenu | -1,4 % | +9,3 % | +45,3 % | +0,28 |
+| MTUM | Actions US | univers | +0,0 % | +10,2 % | +8,7 % | +0,18 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -229,18 +229,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Thématiques | 9 | -0,7 % | +4,4 % | -15,0 % |
-| Immobilier | 3 | +2,9 % | +1,6 % | -4,9 % |
-| Actions émergentes | 22 | -0,2 % | +1,5 % | -4,7 % |
-| Actions monde | 18 | +2,9 % | +1,5 % | +6,4 % |
-| Actions US | 13 | +1,3 % | +1,2 % | +10,5 % |
-| Secteurs US | 17 | +2,4 % | +1,1 % | +12,0 % |
-| Crédit | 16 | +0,1 % | -0,1 % | -0,8 % |
+| Thématiques | 9 | +0,2 % | +4,8 % | -14,5 % |
+| Actions émergentes | 22 | -0,2 % | +2,0 % | -4,7 % |
+| Actions monde | 18 | +3,1 % | +1,8 % | +6,7 % |
+| Immobilier | 3 | +2,7 % | +1,7 % | -4,8 % |
+| Actions US | 13 | +1,5 % | +1,4 % | +11,0 % |
+| Secteurs US | 17 | +2,3 % | +1,1 % | +12,3 % |
+| Crédit | 16 | +0,1 % | -0,0 % | -0,7 % |
+| Matières premières | 18 | -1,3 % | -0,8 % | -6,3 % |
+| Stratégies alternatives | 15 | +0,3 % | -0,8 % | -1,9 % |
 | Obligations d'État | 12 | -0,2 % | -1,0 % | -0,9 % |
-| Matières premières | 18 | -1,6 % | -1,0 % | -6,4 % |
-| Stratégies alternatives | 15 | +0,1 % | -1,1 % | -2,1 % |
-| Devises | 9 | +0,0 % | -2,5 % | -4,0 % |
-| Crypto | 3 | +6,1 % | -19,5 % | -46,4 % |
+| Devises | 9 | +0,1 % | -2,5 % | -4,1 % |
+| Crypto | 3 | +6,5 % | -19,2 % | -46,2 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

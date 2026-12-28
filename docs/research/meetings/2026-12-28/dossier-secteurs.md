@@ -12,7 +12,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 28 % | — |
+| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 29 % | — |
 | XLE | 5,6 % | 0,0 % | +5,6 pts | macro 42 %, trend 40 % | valeur |
 | BNO | 4,1 % | 0,0 % | +4,1 pts | trend 57 %, macro 21 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 70 %, value 30 % | — |
@@ -41,11 +41,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,78 · Reuters (via Google News) · Singapore prosecutors charge Megaspeed in case linked to Nvidia chips - Reuters (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5
 - -0,93 · Reuters (via Google News) · Wall St drops on China bill jitters, Cuba strikes; chipmakers fall - Reuters (Semiconductors, China) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
 - -0,89 · Reuters (via Google News) · Wall St falls as China chip bill, Cuba strikes rattle markets - Reuters (Semiconductors, China) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
+- -0,82 · Reuters (via Google News) · Wall Street dips as China chip curbs, Cuba attack dampen risk appetite - Reuters (Semiconductors, China, US stocks) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
 - -0,96 · Reuters (via Google News) · Oil stocks in US strategic petroleum reserve fall to lowest level on record - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjRVeUpXa2ZEbzI3TkVpWnlYcUd1RlR3OUxKSEE3NE9oSE5FbFVhWGlUOV82aGoyekphcWYxVzFBdU9tMk1jdEU4UENucDJGdEhJTXlmeGZha1M5WWdheDY4ZHZMalA2ODRLQVE5WkREQmtPS3ZHZzdmM0Z4MnRRc0g5QUFFV0t5VXl0bTM1cGpyZ1VTUmxVQ0h1RlVual8zWDk0NmR4RVJpejFBZTBNaVVnS0R1aUtITXc?oc=5
 - -0,93 · Reuters (via Google News) · Wall St opens lower as China chips bill, Cuba strikes weigh - Reuters (Semiconductors, China) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
+- -0,95 · Memory chips (Google News) · Micron Is Down 37% From Its June High. Morgan Stanley Still Sees $1,000 - TIKR.com (Micron) — https://news.google.com/rss/articles/CBMizwFBVV95cUxNRDBOSkV3NlRHbEdieFc3aVFWd1daN0RGYk9LLWE2MEF2X0w4amxfcmxlTDltRXNUSHVad0lGUlhPMkFmWU1UWjJpTXFNaWpNaUhsQ04zanJ5S3U5YjJ0b0w4RjVBWDcyX2tyTHdsRE5QaWJCY0Q0enk0Q1BheG9oV2RpS3ZpS0hKZG9RSFhlNExvZnNORjEwRlJSWnF1TEppZ3VZT3FSbUFueW02cldKWG1EUkRXUDZxbXpNWURtcTJjdkgxN093UlhOWkpEMHc?oc=5
 - -0,93 · CNBC · Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds (NVIDIA) — https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html
-- -0,94 · Reuters (via Google News) · US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite - Reuters (Semiconductors) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
-- -0,93 · Bloomberg (via Google News) · Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower - Bloomberg.com (Semiconductors, Emerging markets) — https://news.google.com/rss/articles/CBMitAFBVV95cUxNZVFjaGNHTUV1V2paYk1wNUk1X2FJcDUxbGNiSVFHUEI5Y1dDRS1IWVFla1M0czZDMml4aWljOFNmOFB3cTVYWFpOMWhpVGl1TEV3UEd0QnBpUTU2MnM4VUx4QjlndXowM3d3cXlYaDIwUk1KU3U1ZjJXM09ucUNJdmd1ZXg1R0txRS1vbE42VW5udnM4di01aHJUa1NIR1ZpdGpMc21nbmprYjZGQ0dNYkp3bnQ?oc=5
 
 ## Paris en cours du desk
 
@@ -64,18 +64,18 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| UNG | Matières premières | hors univers | -11,6 % | -13,0 % | -26,9 % | -0,61 |
-| KRE | Secteurs US | hors univers | -0,2 % | -11,4 % | -2,8 % | -0,88 |
-| XHB | Secteurs US | hors univers | -0,5 % | -7,9 % | -6,4 % | -0,47 |
-| WEAT | Matières premières | hors univers | -2,2 % | -7,3 % | -1,1 % | -1,05 |
-| DBB | Matières premières | hors univers | -0,7 % | -5,2 % | -8,7 % | -1,11 |
-| DBC | Matières premières | univers | -1,0 % | -4,2 % | +25,4 % | -0,35 |
-| XLK | Secteurs US | hors univers | -0,9 % | +6,8 % | +16,0 % | +0,10 |
-| PPLT | Matières premières | hors univers | -1,1 % | +7,0 % | -33,6 % | -0,50 |
-| TAN | Thématiques | hors univers | -1,2 % | +8,3 % | -22,5 % | -0,17 |
-| URA | Thématiques | hors univers | -2,0 % | +8,6 % | -29,6 % | -0,39 |
-| ITA | Secteurs US | univers | -0,4 % | +10,0 % | +6,0 % | +0,87 |
-| XLC | Secteurs US | hors univers | -0,7 % | +11,5 % | +0,8 % | +0,98 |
+| UNG | Matières premières | hors univers | -11,5 % | -12,9 % | -26,8 % | -0,60 |
+| KRE | Secteurs US | hors univers | -0,1 % | -11,3 % | -2,7 % | -0,88 |
+| XHB | Secteurs US | hors univers | -0,1 % | -7,5 % | -6,0 % | -0,44 |
+| WEAT | Matières premières | hors univers | -2,2 % | -7,3 % | -1,2 % | -1,05 |
+| DBB | Matières premières | hors univers | -0,3 % | -4,8 % | -8,4 % | -1,07 |
+| DBC | Matières premières | univers | -0,8 % | -4,1 % | +25,5 % | -0,33 |
+| URNM | Matières premières | hors univers | -0,5 % | +7,6 % | -30,9 % | -0,35 |
+| XLK | Secteurs US | hors univers | -0,1 % | +7,6 % | +16,8 % | +0,16 |
+| TAN | Thématiques | hors univers | -0,2 % | +9,4 % | -21,7 % | -0,11 |
+| URA | Thématiques | hors univers | -0,9 % | +9,8 % | -28,8 % | -0,34 |
+| ITA | Secteurs US | univers | -0,4 % | +10,0 % | +5,9 % | +0,86 |
+| XLC | Secteurs US | hors univers | -0,9 % | +11,4 % | +0,6 % | +0,96 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -85,33 +85,39 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 
 - 15/12/2026 (rôle statu quo imposé) : poche mémoire inchangée, modèle positif à 100 % d'accord sur HYNIX, SAMSUNG, MU ; catalyseur Micron le 17/12. Abandon si la chute EWY/EWT du 15/12 est confirmée par une source primaire ou si la guidance Micron passe sous 60 Md$. **18/12 : abandonnée (rôle baissier) : MU −7 à −10 % après les résultats du 17/12, guidance jugée décevante (News du desk).**
 - 18/12/2026 (rôle baissier imposé) : MU en rendement négatif du 18/12 au 22/01 proposé à 0,55, jugé plus probable que l'histoire, contre le modèle (MU +2,6 pts) et contre les maisons (+1 du 13/11). Abandon si MU reclôture au-dessus de sa clôture du 17/12, ou si HYNIX et SAMSUNG gagnent chacun plus de 5 % depuis le 18/12.
+- 28/12/2026 (rôle baissier imposé) : le projet de loi sur les puces destinées à la Chine (News du desk, Reuters) et l'inculpation de Megaspeed (CNBC, 27/12) menacent le long mémoire du modèle (MU +2,2, SAMSUNG +1,7, HYNIX +1,5 pt). Aucun pari : NVDA est déjà porté par le modèle (−1,7 pt), MU par mon pari, et HYNIX et SAMSUNG n'ont pas de clôture depuis le 24/12. Abandon si HYNIX et SAMSUNG, une fois leurs clôtures revenues, gagnent chacun plus de 5 % depuis le 24/12.
 
 #### Erreurs passées et leçons
 
 - 15/12/2026 : pari NVDA (au-dessus du cours du 17/11 fin décembre, p 0,55 contre 0,65 historique) à −19 %, très probablement perdu. Leçon : « résultats battus » ne protège pas contre une baisse sectorielle ; vérifier l'écart à la naïve.
 - 18/12/2026 : mon critère d'abandon « guidance Micron sous 60 Md$ » s'est révélé invérifiable en séance (aucune source ne chiffrait la guidance). Leçon : écrire les critères d'abandon sur des séries du magasin de données (clôture d'un titre, rendement), pas sur un chiffre d'entreprise que le dossier ne fournit pas.
+- 28/12/2026 (fiche postmortem du pari NVDA) : pari à −7,22 % à trois séances de l'échéance, probabilité revue à environ 0,08. À 0,55 contre une naïve de 0,65, il était baissier dans les faits, mal étiqueté et sans invalidation écrite. Leçon : nommer le sens d'un pari d'après l'écart à la naïve, toujours écrire une invalidation sur une série du magasin, et ne pas étendre un catalyseur d'une séance à six semaines exposées au risque d'export.
 
 #### Sources fiables et pièges
 
 - Piège : EWY −13,9 % et EWT −11,0 % le 15/12 sans confirmation par TSM ADR (−0,4 %), SOXX, MU ni le won : toujours recouper les ETF pays avec les titres et la devise. Le parquet n'a pas la séance de Séoul du 15/12.
 - 18/12/2026 : les News du desk (24 h) sont la seule source fraîche sur Micron ; la recherche web sur la guidance renvoie la guidance du T1 publiée le 30/09 et des articles du 16/11 au 10/12 (plus de 72 h). Le dossier n'a pas la séance de Séoul du 18/12.
+- 28/12/2026 : fiable, CNBC (article daté à la minute) pour Megaspeed. Piège : les recherches « Nvidia chip bill » renvoient des articles du 22/12 (plus de 72 h) et un article de thestandard.com.hk sans date (identifiant voisin d'un article du 09/11) ; ne pas les citer. L'article CNBC ne donne aucun mouvement de cours.
 
 ### `energy-commodities-analyst`
 
 #### Thèses ouvertes
 
-- 18/12/2026 : shorts spéculatifs encombrés sur WTI (percentile 6), gaz (2) et argent (2) au 14/12 (CFTC) : risque de rachat contre le court SLV du modèle et le pari BNO baissier d'oil-gas ; pas de pari (doublerait ou contredirait BNO). Abandon si le percentile WTI repasse au-dessus de 30 ou si l'argent CFTC sort des 10 % les plus vendeurs. **23/12 : maintenue** (CFTC au 16/12 : WTI percentile 7, gaz 3, argent 4).
+- 18/12/2026 : shorts spéculatifs encombrés sur WTI (percentile 6), gaz (2) et argent (2) au 14/12 (CFTC) : risque de rachat contre le court SLV du modèle et le pari BNO baissier d'oil-gas ; pas de pari (doublerait ou contredirait BNO). Abandon si le percentile WTI repasse au-dessus de 30 ou si l'argent CFTC sort des 10 % les plus vendeurs. **23/12 : maintenue** (CFTC au 16/12 : WTI percentile 7, gaz 3, argent 4). **28/12 : maintenue** (CFTC au 21/12 : WTI percentile 9, gaz 5, argent 4).
 - 23/12/2026 (statu quo défendu) : DBA et DBB à z −2,7 = distribution annuelle Invesco DB non ajustée (d1 du 21/12 : DBA −1,75 %, DBB −3,44 %, DBC −2,43 % contre GSG +0,56 %, CPER +0,83 %, CORN/WEAT/SOYB +1,2 à +1,8 %). Aucun pari. Abandon si DBA et DBB s'écartent encore de plus de 2 points de GSG et CPER sur une séance sans détachement après le 28/12.
+- 28/12/2026 (statu quo défendu) : UNG z −3,4 (d1 −11,55 %) = vrai mouvement du gaz lié à la météo, pas un roulement ni une distribution. Les autres ETF énergie bougent de moins d'un point (USO −0,64 %, BNO +0,26 %, GSG −0,87 %, XLE +0,28 %), et ENM News (28/12) rapporte des prévisions plus douces. Aucun pari : UNG est hors univers et le gaz est déjà très vendu (percentile CFTC 5). Abandon si le gaz CFTC remonte au-dessus du percentile 20 pendant que UNG continue de baisser.
 
 #### Erreurs passées et leçons
 
 - 18/12/2026 (présidence du desk) : un pari pris contre les familles les mieux notées d'une poche (trend et micro en semis) reste à probabilité modeste ; arbitrer sur l'écart à la naïve et l'exposition déjà ouverte, pas sur le récit du jour.
 - 23/12/2026 : DBC (univers) est touché par la distribution Invesco du 21/12, au même titre que DBA et DBB hors univers ; sa variation sur un mois et sa tendance au scanner contiennent l'artefact. Leçon : en décembre, comparer le d1 de tout fonds Invesco DB à GSG (iShares), ne pas prendre PDBC comme « autre émetteur » (Invesco aussi), et signaler tout ETF de l'univers touché à data-quality-engineer.
+- 28/12/2026 : le magasin n'a ni série Henry Hub ni autre ETF gaz. Le verdict UNG repose donc sur une seule source de presse et sur des ETF pétrole qui ne bougent pas (critique du scénario baissier, recevable). Leçon : demander une série gaz à data-quality-engineer, et ne pas faire du positionnement CFTC un frein mesuré à la baisse.
 
 #### Sources fiables et pièges
 
 - 18/12/2026 : fiable, le bulletin (Brent, stocks EIA, CFTC) pour le prix du jour. Piège : la recherche « Brent 18/12 » renvoie des pages Kalshi des 14-15/12 et des pages non datées (plus de 72 h) : ne pas les citer.
 - 23/12/2026 : fiable, la colonne d1 de docs/dashboard/scan_universe.csv comparée entre émetteurs. Piège : aucun avis de distribution Invesco 2026 trouvé de moins de 72 h ; les agrégateurs (stockevents.app, finspry.com) donnent des dates de détachement divergentes (21/12 ou 26/12) : ne pas fonder un verdict sur eux seuls. Précédent : avis Invesco du 09/12/2025 (DBA 0,91237 $, détachement 22/12).
+- 28/12/2026 : fiable, ENM News (URL datée) pour le gaz. Pièges : la recherche « Henry Hub 28/12 » ne renvoie que des pages Kalshi des 22-23/12 (plus de 72 h) ; les titres qui chiffrent la baisse (−6 %, −8 %, −11 %) ne sont pas datés et ne concordent pas. Écart à signaler : Brent du bulletin à −3,6 % sur un jour au 28/12, contre BNO à +0,26 % au d1.
 
 ### `oil-gas-analyst`
 
@@ -184,11 +190,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,46 | 28/12 | +0,4 % | +0,2 % | +2,7 % |
+| Dollar (DXY) | 106,44 | 28/12 | +0,4 % | +0,1 % | +2,7 % |
 | EUR/USD | 1,07 | 28/12 | -0,0 % | -0,6 % | -2,7 % |
-| USD/JPY | 162,67 | 28/12 | +0,5 % | +0,7 % | +2,2 % |
-| Brent | 87,54 | 28/12 | -3,6 % | -2,8 % | -7,5 % |
-| Or | 3602,20 | 28/12 | -1,2 % | -2,1 % | +1,9 % |
+| USD/JPY | 162,73 | 28/12 | +0,6 % | +0,8 % | +2,2 % |
+| Brent | 88,15 | 28/12 | -2,9 % | -2,1 % | -6,8 % |
+| Or | 3607,20 | 28/12 | -1,1 % | -1,9 % | +2,0 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

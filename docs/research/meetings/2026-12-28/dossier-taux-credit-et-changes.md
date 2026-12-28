@@ -12,7 +12,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | AGG | 28,3 % | 40,0 % | -11,7 pts | macro 80 %, value 13 % | tendance, portage |
-| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 62 %, carry 28 % | valeur |
+| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 62 %, carry 29 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
 
 ## Maisons publiées (6 derniers mois)
@@ -54,18 +54,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| UDN | Devises | hors univers | -0,4 % | -6,5 % | -10,1 % | -2,41 |
-| EDV | Obligations d'État | hors univers | -0,4 % | -5,6 % | -9,2 % | -0,50 |
-| FXF | Devises | univers | -0,4 % | -4,1 % | -9,0 % | -1,30 |
+| UDN | Devises | hors univers | -0,4 % | -6,5 % | -10,1 % | -2,42 |
+| EDV | Obligations d'État | hors univers | -0,0 % | -5,2 % | -8,8 % | -0,46 |
+| FXF | Devises | univers | -0,4 % | -4,1 % | -9,0 % | -1,29 |
 | FXE | Devises | univers | -0,4 % | -2,8 % | -8,4 % | -1,49 |
-| CEW | Devises | hors univers | -3,4 % | -2,7 % | -1,5 % | -1,01 |
-| FXB | Devises | hors univers | -0,3 % | -2,5 % | -3,4 % | -0,94 |
+| CEW | Devises | hors univers | -3,5 % | -2,7 % | -1,6 % | -1,03 |
+| FXB | Devises | hors univers | -0,3 % | -2,5 % | -3,3 % | -0,91 |
 | SRLN | Crédit | hors univers | -0,2 % | +0,7 % | +3,8 % | +0,91 |
-| HYG | Crédit | univers | -0,1 % | +0,7 % | +0,5 % | +0,27 |
-| JNK | Crédit | hors univers | -0,2 % | +0,8 % | +0,6 % | +0,28 |
-| BKLN | Crédit | hors univers | -0,2 % | +0,9 % | +3,9 % | +1,13 |
-| PFF | Crédit | hors univers | -0,4 % | +2,1 % | -5,5 % | -0,27 |
-| CWB | Crédit | hors univers | -0,6 % | +4,0 % | +4,9 % | -0,00 |
+| HYG | Crédit | univers | -0,1 % | +0,8 % | +0,5 % | +0,28 |
+| JNK | Crédit | hors univers | -0,1 % | +0,8 % | +0,6 % | +0,30 |
+| BKLN | Crédit | hors univers | -0,2 % | +0,9 % | +3,9 % | +1,12 |
+| PFF | Crédit | hors univers | -0,3 % | +2,3 % | -5,3 % | -0,24 |
+| CWB | Crédit | hors univers | -0,3 % | +4,4 % | +5,2 % | +0,05 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -92,6 +92,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - 22/12/2026 : alertes BIL z −7,3, JNK −2,8 et SRLN −2,8 réglées par les jumeaux (BIL −0,34 % contre FLOT −0,00 % et SHY +0,06 %, JNK −0,77 % contre HYG −0,15 %, SRLN −0,56 % contre BKLN −0,02 %) : détachement State Street. Aucune proposition ; règle du 17/12 tenue.
 - 23/12/2026 (rôle imposé : statu quo) : décision IEF du 15/12 à 3 pb de son invalidation (10 ans 5,02 % à la clôture du 21/12, dernière disponible, contre 5,05 %), avant le PCE du 23/12. Relevé par high-yield-credit-analyst : mon pari « LQD négatif » à 0,43 est sous 0,5 dans son propre sens, il entre donc dans les poids comme une vue LQD positive. Leçon : le défaut de sens touche deux de mes trois paris (OAS HY et LQD) ; question étendue au comité. Aucune proposition ; règle du 17/12 tenue.
 - 23/12/2026 : alertes UUP z −5,3 / UDN z −6,2 réglées en une ligne : UUP −2,62 % le 21/12 contre DXY −0,1 % le même jour (+0,1 % au 23/12 dans le bulletin), UDN −3,64 % au lieu de monter. Détachement Invesco. Leçon : quand deux fonds opposés du même émetteur baissent ensemble, c'est une distribution.
+- 28/12/2026 (rôle imposé : statu quo, après la panne du 23 au 28/12) : décision IEF du 15/12 ouverte, non invalidée, mais la dernière clôture du 10 ans dans le dépôt reste 5,02 % au 22/12 (DGS10 et DGS2 sans 23-24/12) ; IEF −1,28 % au cours depuis le 15/12. LQD −0,75 % (du côté de l'énoncé), OAS IG 0,96 au 24/12 à 6 pb de 0,90. SHY −0,15 % contre +0,25 % visé, DGS2 4,85 à 20 pb de 5,05. Relevé par em-debt-analyst : « rien à faire » ne doit pas cacher que deux paris sont du mauvais côté au cours. Leçon : « données à jour » ne veut pas dire séries FRED à jour ; dater chaque clôture d'invalidation et dire au comité qu'un seuil a pu être touché hors du dépôt. CEW z −6,0 réglé par EMLC (−3,42 % contre −0,56 %) : distribution WisdomTree. Aucune proposition.
 
 #### Sources fiables et pièges
 
@@ -105,6 +106,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - 22/12/2026 : en deux recherches, rien de moins de 72 h (10 ans AP au 18/12, résultats de 2025 mélangés). Le calendrier SPDR (https://www.ssga.com/library-content/products/fund-data/etfs/us/distribution/SPDR_Dividend_Distribution_Schedule.pdf, non daté) montre un ex-dividende au 22/12/2026 pour certains fonds SPDR, sans citer BIL, JNK ni SRLN dans l'extrait : compatible, pas une preuve. SHV et SGOV sont absents de scan_universe.csv ; jumeau de BIL : FLOT, puis SHY.
 - Piège (22/12/2026) : dans la section 4 bis du dossier, la ligne HY − IG est datée du 01/12 alors que sa valeur (2,61) correspond à l'OAS du 21/12.
 - 23/12/2026 : Briefs (21/12, https://www.briefs.co/news/10-year-treasury-yield-retakes-5-ahead-of-wednesday-s-pce-re/) donne le 10 ans à 5,016 % le 21/12, de seconde main, cohérent avec le dépôt. Piège : le DXY du bulletin est daté du 23/12 et les taux du 21/12 ; pour comparer à un d1 d'ETF du 21/12, prendre la série DXY du dépôt au même jour.
+- 28/12/2026 : en deux recherches, rien de moins de 72 h. Kalkine (https://kalkine.com.au/news/economic-news/why-has-the-10-year-us-yield-held-at-502-after-an-encouraging-20-year-auction) confirme 5,02 % le 22/12, plus de 72 h. Piège : résumé Newsquawk non daté (https://www.newsquawk.com/headlines/treasury-wrap-t-note-futures-h7-settle-7-ticks-lower-at-105-31) sur un « lundi » : non retenu.
 
 ### `high-yield-credit-analyst`
 
@@ -134,13 +136,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 #### Thèses ouvertes
 
-_(thèse, date, ce qui la ferait abandonner)_
+- 28/12/2026 (rôle imposé : baissier) : dollar fort (DXY 106,46 au 28/12), taux réel 10 ans au percentile 99 (2,86 au 22/12) et hausses Fed, BCE, BoJ sur le mois poussent à sortir de l'émergent local (EMLC −0,2 pt/an dans la note calculée). Aucun pari : EMLC négatif double le DXY et UUP, EMB négatif double l'OAS HY et IEF, EMB/EMLC est relatif. Abandon si EMLC monte avec un DXY ferme ; à reprendre si EMLC décroche du DXY hors détachement.
 
 #### Erreurs passées et leçons
 
-_(date, erreur, leçon)_
+- 28/12/2026 (convoqué pour CEW z −6,0) : CEW −3,42 % sur le jour contre EMLC −0,56 % (6,2 fois) et EMB −0,16 % (d1 de scan_universe.csv) ; −2,9 % sur la semaine contre +0,07 %. Distribution de fin d'année WisdomTree, pas un mouvement de change. Leçon (celle du 17/12) : comparer d'abord à EMLC ; un écart de plusieurs fois est une distribution. Le 1 mois et la tendance de CEW portent désormais le détachement.
+- 28/12/2026 : relevé par rates-credit-analyst. Ma thèse baissière ne se distingue pas d'un pari dollar tant qu'EMLC suit le DXY (EMLC −0,1 %, EMB +0,1 % sur un mois). Leçon : avant de proposer sur l'émergent local, montrer un écart à l'indice dollar, sinon c'est doubler DXY et UUP.
 
 #### Sources fiables et pièges
+
+- Piège (28/12/2026) : Stockevents (non daté, https://stockevents.app/en/stock/CEW/dividends) projette un ex-dividende CEW au 28/12/2026 de 0,47 $ (comme le 26/12/2025) : compatible, pas une preuve ; vérifier la page WisdomTree du fonds.
+- Piège (28/12/2026) : recherche « devises émergentes 28/12 » : rien de moins de 72 h (tableau Reuters du 17/12, articles de mai et d'octobre). Les news du dossier (24 h, roupie au plus bas d'un mois) restent le seul appui frais.
+- Fiable : `docs/research/desk/em-debt-analyst.md` (note calculée) et `docs/research/quant/models.md` (IC 52 semaines du portage devises 0,154, t 1,49 ; tendance −0,012).
 
 ### `fx-strategist`
 
@@ -196,9 +203,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 24/12 | +0 pb | -3 pb | -3 pb |
 | Spread haut rendement (OAS) | 3,53 | 24/12 | -2 pb | -18 pb | -24 pb |
-| VIX | 15,91 | 28/12 | +1,09 pt | -1,48 pt | -10,89 pt |
+| VIX | 15,44 | 28/12 | +0,62 pt | -1,95 pt | -11,36 pt |
 | VIX 3 mois | 18,71 | 24/12 | -0,45 pt | -3,30 pt | -6,76 pt |
-| MOVE (volatilité des taux) | 90,29 | 28/12 | +7,56 pt | +3,25 pt | -7,25 pt |
+| MOVE (volatilité des taux) | 88,68 | 28/12 | +5,95 pt | +1,64 pt | -8,86 pt |
 | Conditions financières (Chicago Fed) | -0,44 | 18/12 | -0,01 pt | -0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,24 | 18/12 | -0,01 pt | +0,63 pt | +0,59 pt |
 
@@ -206,11 +213,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,46 | 28/12 | +0,4 % | +0,2 % | +2,7 % |
+| Dollar (DXY) | 106,44 | 28/12 | +0,4 % | +0,1 % | +2,7 % |
 | EUR/USD | 1,07 | 28/12 | -0,0 % | -0,6 % | -2,7 % |
-| USD/JPY | 162,67 | 28/12 | +0,5 % | +0,7 % | +2,2 % |
-| Brent | 87,54 | 28/12 | -3,6 % | -2,8 % | -7,5 % |
-| Or | 3602,20 | 28/12 | -1,2 % | -2,1 % | +1,9 % |
+| USD/JPY | 162,73 | 28/12 | +0,6 % | +0,8 % | +2,2 % |
+| Brent | 88,15 | 28/12 | -2,9 % | -2,1 % | -6,8 % |
+| Or | 3607,20 | 28/12 | -1,1 % | -1,9 % | +2,0 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -233,8 +240,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,18 | 24/12/2026 | 39 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 22/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,91 | 28/12/2026 | 38 | -0,4 | 9,14 / 82,69 | 2006 |
-| MOVE | 90,29 | 28/12/2026 | 63 | +0,1 | 36,62 / 264,60 | 2006 |
+| VIX | 15,44 | 28/12/2026 | 34 | -0,5 | 9,14 / 82,69 | 2006 |
+| MOVE | 88,68 | 28/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

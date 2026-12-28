@@ -12,10 +12,10 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,9 % | 38,4 % | -17,5 pts | value 58 %, committee 20 % | — |
+| SPY | 20,9 % | 38,4 % | -17,5 pts | value 57 %, committee 20 % | — |
 | AGG | 28,3 % | 40,0 % | -11,7 pts | macro 80 %, value 13 % | tendance, portage |
-| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 62 %, carry 28 % | valeur |
-| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 28 % | — |
+| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 62 %, carry 29 % | valeur |
+| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 29 % | — |
 | XLE | 5,6 % | 0,0 % | +5,6 pts | macro 42 %, trend 40 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
 | BNO | 4,1 % | 0,0 % | +4,1 pts | trend 57 %, macro 21 % | — |
@@ -51,13 +51,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,76 · Bloomberg (via Google News) · BOJ Flagged Concerns Over Weak Yen During December Meeting - Bloomberg.com (BoJ, Yen) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNVk0zZHRJcW5idENLcWxvR0NTMU1sRWx6NFpCRnBGZ1NkbW93eDVQYlRLejR4TENRVHlDampEVFdMam9zcDdPVGNYX1BrRzlRejFEWFVOemlDTEs5NEZCTDBwTWpWeGxnMEI3RndxUkRyaVNzcFRPSEwwdHMyMW92UGtaNXE5U0pLRkNuY2VKOW5EOC1icExlb2xoQlhzR3ZMSlJtQnFUS3hkQ043WEE?oc=5
+- -0,90 · Rates and bonds (Google News) · US Treasury Yields Rise After Weak Auction Demand - Finimize (Rates) — https://news.google.com/rss/articles/CBMihAFBVV95cUxQMmtiWEhRN3FFdWlIeVdwNGhBRGIzNU5MQUs3U2NzR0k5bVJNaTF5OTMtYzVUbjZNeHByYUh1T2xnY1p4bUt0cUt5bmpaNjZ4UFlCS2hzQXBUeHhJaTVBTlBWQTlSX2ZpXzlraHJsYWkzQl82QnViQlhma3RYZU43Q1AyLWM?oc=5
+- -0,92 · Gold and metals (Google News) · Gold prices fall to JD73.70 per gram in local market - Ammon News (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0WFphc0JFSGdyZ1c5dEpZTlBHMHN5UERXZzhJVzlXT1dnYW9MQ2R3VUF3b29WT042X3MyaEdOZDg3bGFEYkNZSUZ3SmhfNTA?oc=5
+- -0,86 · Oil and commodities (Google News) · U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump - Crude Oil Prices Today | OilPrice.com (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU2NYQWoyWVIyWXU1OERfTHhZX2YxSmZTSFBVN0QyYlN3NVoxVzlwUnAtYlJZdm1WT3pKc1BkNlExdzFPSkxUOVBwTkp5alk4dUpMWFVZamhialI0TjNLZDJVb3lOenpvLWdxRzk1ZXNUV2NRdWtCYTJzWTU0bG1OQWduY3pBNkZSSV9QdUd0aVVnNW5xRHVOMzFEZE5Zd1NTUmtKUzlrY1ZyZVA4OE5pWFc4Qmx3M3FJU0llTjJMZi1yZ9IBxwFBVV95cUxNVVB1QTdic2F2NGtURGxEdjdma0dKNXZSVmc0bVowajE1X3pTMmxyMDV1bWpuNnMzQUxtM0Y0STRwbUgxWThIRzlKcGtCakNQX0RWRnZiQ0kwbzAzUlRlcl9leWliUkU4QjM5Z2FSN21iUUFjMk54Umd3X1dLUXV2eFVES3E0YUNWNUVfWExUUEFwbFFjX3BZaEd6V3dRNXk1VjBmdmdzdTBZUFBZOGxxZnVoSTcwbGttNmRrMXJtSFc0WGgwUk9v?oc=5
+- -0,90 · Oil and commodities (Google News) · Maine heating oil prices continue to fall below $5 per gallon - WABI (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMimwFBVV95cUxPVTJlcW5rb05Sc0pKLUNKYTRFZFNaM2VxMVZhT1NWU01CVVJPckdhMG8xWi12Z0VaWnl5T18xLXNQYXJsV1BGSGNjS29TdVJJc0Jrek4za2RrcmZVWW9OYnNsQTc0ZjNlTTQ2TjRxZlJTbDE5RmRpdmtqNzhMb2FQWlNfV3RZblBiWE90NWpEZzZtYW5rek9MeGY5Yw?oc=5
+- -0,91 · Rates and bonds (Google News) · Turkey's fund crisis deepens in bond market as Bulls Yatirim defaults on second lira bond in six weeks - IntelliNews (Rates, Credit) — https://news.google.com/rss/articles/CBMiygFBVV95cUxPbEd0ZHZiWm1kZTVIUDBMaC1xVGRPTGFELV9hVWpyR2FjdUc0NjBTTlRWeFJmZGdpNmtwVzlPWWtPemtScXBZMW1waVJOMVpFcDdyVmhabG5UX0NMNHlEM1BsYlhxeHByQ1dEWjc4elN0bUNjbzJhY1dRVXZ4NTZBTTJyMmxWNnJDZUZrLUQxMEJPUlRHVEhKcThldzFvdUdYVEwwMlRBTmRSVDBKUzRnQ21SdnphMWg1Mmg5MFBzSDRDMHZuY09RbFZ3?oc=5
 - +0,86 · Memory chips (Google News) · Samsung reportedly targets US$435 billion operating profit in 2027 on HBM contracts, rising DRAM prices - digitimes (Samsung, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1FlZjJXdkNsVG1ZdVMxaXNBQWtvcFZBb0Z3dU50b203bWxwSERuMkdkVXpwVHBZMjczeFBta1Q4QnJlTklhMmdFTFBlZF9XeTB3UElXV3dCblhzWDlydmx2TjF4WnlkUXZMM1pnMXhlVnVTOFhrMWUxYmkyR3NOaVRvVjRZNmRtbkdCY3FlNjNacDg?oc=5
 - -0,95 · Oil and commodities (Google News) · U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982 - Crude Oil Prices Today | OilPrice.com (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMiugFBVV95cUxNSk1KXzFJRHRHSk5vMTl5cGtKd1lyUEN1bzY5VWtDVmVpYlBsY1h2cy1DUnhiTWpWYVowV0NTVUJfTDMxS2VpNTdLeHdDeUI3OUhTc2w4QnlqN2RkMEFZdkFiUnVzWEc3YU5UZ2FxRXlzSzAwLXk1eFpyT3AzQ2lINHF6UDN2Q1NTZnFJeWRxemVuLWdUUDI1Z19sbllpR0JCTU42dEQ4UUVEd2pUbV93OXlNZXpiWnNscFHSAb8BQVVfeXFMUE9oeDZnZDlyNG53czF6LU9KOFlMRjdsYWpYM2ZReGNybG11c1lzUjRYeXJEX2wyYkRnU0U3S09yX3dJU1VmZkdXdGwtcThGYWp1WDhGLWZHcFRHbzV1NzIxQ0VlZ1gyb2prN3JhVGRPR3VQcXZPejIwd2pLUGJNVW94SGFmQVktS0Z5TWxJYXk4R200aGV3Q2M4NWR1WmNhLVhGUHZMVzR5WVUyM3BzcTVCY1RfTmVkd1RiYUN2dGM?oc=5
-- -0,92 · Rates and bonds (Google News) · Treasury Yields Edge Lower After Cuba Attack - Finimize (Rates) — https://news.google.com/rss/articles/CBMifkFVX3lxTE45WXF6QVhQWDRMS0NIcUdESnBKZ3ZTb202Z3cxdnZzUVJaeFdCNjRibXJKdjNxcGEwUjFva1dtMlFyNFhzM2xSUDdiM0ttX0FUZzZ3ZG5lTTZscmNxTHBESmxhT3ZtdGU2ZE1QU2xySXhTTmI1V2JJVHk2bWNYdw?oc=5
-- -0,95 · Gold and metals (Google News) · Gold prices today, Monday, December 28, 2026: Gold prices down significantly following airstrikes on Cuba - Yahoo Finance (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiiAJBVV95cUxQaWk2QWdGdzFWdGpCNWhIRkpaU1YtRTFQZHlkNWxtRXFDcFNfSjZxWWFCS2NNWUpoLWdySkRYUXdqTERZZEVEdWhGdy00RU1taUNVR0VmY2NqVmZwRUxOZWNBTzZtX2J0TzJCTUJzdTA4ZXBJX29GN2NldGFUTFRBSDNnQ0ZHOVlCZTNMMkJ3QjNrRDBHQXAzVEtBRnBHVnFocENES1VTVHdNR045anZkeU0yWTNndzJPNlBGMThXQmQ1VUR4a0FZVFNfTDBfWV9ydGl1dWJZeUZCOEIzaXFBM2x4UDg2aGFtckdiTkx2TnQzcEF6Znp2NnNJVmlSWjcwRm5sTE1iNC0?oc=5
-- -0,93 · Gold and metals (Google News) · Crude oil, gold prices fall in early US trade amid geopolitical tensions following US strike on Cuba - ANI News (Inflation, Oil and energy, Gold and silver) — https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeURhN3Q0QlE0VzR2VGFvUDdQU2pzdVFmQkd5Y2NuOGh2US1sZmJVMTMxaVBnY1JYRURqd0FfTDFYdjA2a3Q2LXVLbXRFVUdzM3RlQ3Ytb2liZ04ya2c0RlVTNzhPSkdfRU9GaktHcW9oNV9MZ1JZWThZWERrN0toVXdZMG1neVNNT0x3QWJjdS1LSk5WNUZ1Znk0VXNhX1dzelB6TFZnY3JmU25TR1dxaG1wSTFmTVFCcE1WWU8ybUNJQW43eUw4S21TbUNRcklXd0xidWxzV21tUTFTYnZ2djBPU2czZw?oc=5
-- -0,93 · Gold and metals (Google News) · Silver prices today, Monday, December 28, 2026: Silver prices sliding after U.S. conducts Cuban airstrikes - Yahoo Finance (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMihwJBVV95cUxNMEUyMF83bEFhWmZFRUVhOUN4eUpielItY3hkempkNThueDl3MjJhNWN0OEtDdjMza1BTeEZhUWhUR1Z0bHZBZ1dWek9BTTAyd19idC1QSFNHUjFVVjBELTNMUGZIZ2pMTFhTcWcwU3FzS3ZRSHQySFZENlV4amhUclZFLVV0TFB1cTBYT2c0dmtBOFpBZDV2VzB4QTh6SHp0VU5qQ21lV25LdEdNYm9KREJITFN4a2lIYW5kVlA1SU1kaVNXbGc0b3ExdGRTemhnVkxMRi16cmI1c2I5X0dLMjFiYl9BMG5CYzBHN0RPaHhYZjRPUkVyakI1Y09aZktXLVV6enVSaw?oc=5
-- -0,90 · Europe markets (Google News) · Euro zone yields retreat as market digests Cuba attacks - www.marketscreener.com (Rates, Euro, Europe) — https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ0JPNV9kR3pFdnl1cVZHSnVNN21YMEVWS3VCMUFUMTlNaGUzYlVsQnRfeXpDd1EtaXpjLUpnWFN2RkxVdGpEVDZtd0I2cEMzTWVUeWswQWk0RHgwYXJCLWw4ZEdvY01taDl3THpwUUhFVEpTeTJBdDZiMjRxWnE0djBsa1cyaDFCU3d3VEZrSC1iX2pDelpEb0ZVVzRYOXJHYS1lRlVKTjVtYU9s?oc=5
 
 ## Paris en cours du desk
 
@@ -108,6 +108,7 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 - 17/12/2026 · Le recul du front end (2 ans −16 pb sur une semaine) ne se prolonge pas : Fed qui vient de monter, inscriptions 181 000, chômage 4,0 %, services et alimentation au-dessus de leur tendance. Proposition : DGS2 au-dessus de 4,50 % le 22/01, p=0,60, contre la tendance du modèle sur SHY et contre le pari IEF de `macro-strategist`. Abandon si DGS2 clôture sous 4,45 % ou si le PCE core de novembre (23/12) est sous +0,2 % sur un mois. Le pari gagne aussi dans le statu quo : le retirer si la naïve GitHub réduit l'écart sous 5 points.
 - 18/12/2026 · Mise à jour : pari DGS2 retiré le 17/12 (naïve 0,87 : à 0,60 il pariait sur une baisse des taux ; lessons.md). Thèse stagflation maintenue à 25 %, affaiblie par Michigan final en hausse avec des anticipations d'inflation en baisse (Kitco, revue de presse du 18/12). Scénario baissier du jour : resserrement mondial synchronisé (BoE 17/12, BoJ 18/12, Fed restrictive), activité US sous sa tendance. Soutien à la direction du pari JGB de `macro-strategist`, pas à son horizon. Abandon inchangé : PCE core de novembre (23/12) sous +0,25 % sur un mois.
 - 24/12/2026 · Thèse stagflation en suspens : PCE core de novembre (23/12) introuvable de source fiable (une seule page de calendrier, 3,4 % sans base ni m/m) ; critère d'abandon (sous +0,25 % m/m) non testé. À trancher au premier refresh qui charge PCEPILFE.
+- 28/12/2026 · PCE core de novembre : +0,246 % m/m (PCEPILFE du dépôt, 131,710 contre 131,387), +3,4 % a/a (dossier) ; publication BEA du 23/12 (Fox Business, 23/12). La moitié PCE du critère d'abandon (sous +0,25 % m/m) est remplie de justesse ; l'autre moitié attend le CPI core de décembre. Stagflation ramenée à 20 %. Scénario baissier du jour : taux longs hauts (réel 2,86 %, percentile 99) et activité sous tendance (surprises −0,19), SPY et AGG en baisse ensemble. Candidat DFEDTARU au-dessus de 4,40 % le 29/01 (0,55) non proposé : pas de prix de marché daté.
 
 #### Erreurs passées et leçons
 
@@ -119,10 +120,12 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 - 17/12/2026 · Piège : GDPNow et sentiment Michigan du dossier portent la période 10/2026 ; ne pas les utiliser comme nowcast courant.
 - 18/12/2026 · Leçon : un canal (rapatriement des capitaux japonais) n'est pas une donnée ; le présenter comme mécanisme tant que rien dans le dossier ne le mesure.
 - 24/12/2026 · Piège : une page de calendrier économique affichant une valeur sans base (m/m ou a/a) n'est pas une source ; exiger le communiqué BEA ou un article daté qui donne les deux variations.
+- 28/12/2026 · Leçon : le m/m exact se calcule sur la série du dépôt (PCEPILFE) ; un arrondi de presse (+0,2 %) ne suffit pas à trancher un seuil à 0,25. Leçon : un pari sur la Fed sans prix de marché daté (`market`) ne se situe pas ; le chercher avant d'avancer une probabilité.
 
 #### Sources fiables et pièges
 
 - 18/12/2026 · Piège : la recherche « Michigan final décembre » renvoie aux publications de décembre 2025 et des années précédentes ; pour la lecture du jour, s'en tenir au titre Kitco de la revue de presse du dossier.
+- 28/12/2026 · Fiable pour dater le PCE : Fox Business, 23/12/2026 (core +0,2 % m/m, +3,4 % a/a, global +0,1 % m/m). Piège : TheStreet Pro donne un chiffre non arrondi mais est réservé aux abonnés ; ne pas le citer.
 
 ### `central-bank-watcher`
 
@@ -132,6 +135,7 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 - 18/11/2026 · Pari call rate BoJ au-dessus de 1,40 % fin décembre (p=0,70, naïve 0,05) : devrait se réaliser après le 18/12 ; noter au post-mortem si la naïve historique est inadaptée à un événement annoncé.
 - 18/12/2026 · Hausse BoJ du 18/12 rapportée par la revue de presse du dossier (1,50 % selon PrimeXBT) ; la série JP_CALL_D s'arrête au 16/12 (1,23 %) : vérifier à l'échéance que le call rate dépasse 1,40 %. Statu quo maintenu jusqu'au 22/01 : Fed 4,25 %, BCE 2,50 %, 10 ans US 4,90 % dans la fourchette 4,75-5,00 %. Désaccord consigné avec la proposition JP_10Y au-dessus de 2,90 % de `macro-strategist` : hausse entièrement anticipée, 10 ans JGB −22 pb sur un mois, nouvelle vendue une fois connue.
 - 23/12/2026 · Alertes EA_DFR (z +11,2) et JP_CALL_D (z +9,1) : décisions réelles, pas des erreurs. BCE +25 pb le 17/12, série à 2,75 % le 23/12 (date de prise d'effet) ; BoJ 1,50 % le 18/12 (7-2, MUFG 21/12), JP_CALL_D à 1,48 % le 21/12. Pari call rate > 1,40 % du bon côté (8 pb de marge à la clôture du 21/12) ; pari Fed du bon côté (4,25 % au 22/12). Statu quo corrigé : Fed 4,25 %, BCE 2,75 % (prochaine réunion annoncée le 4/02 selon les résultats de recherche), BoJ 1,50 %. Aucune proposition (consensus ou doublon). Désaccord avec `macro-strategist` : pour lui, resserrement synchronisé et risque d'erreur BCE.
+- 28/12/2026 · Thèse statu quo du 15/12 **invalidée** : DGS10 a clôturé à 5,02 % les 21 et 22/12, hors de la fourchette 4,75-5,00 % (non relevé le 23/12). Statu quo restreint aux taux directeurs jusqu'aux réunions de janvier : Fed 4,25 % (28/12), BCE 2,75 %, BoJ 1,50 % (JP_CALL_D 1,478 % le 24/12). Fiches des deux paris du 31/12 complétées : Fed 0,99, BoJ 0,97 aujourd'hui. Candidat `us-economist` « DFEDTARU au-dessus de 4,40 % le 29/01 » (0,55) écarté : aucun prix de marché daté pour le FOMC de janvier. `proposals: []`.
 
 #### Erreurs passées et leçons
 
@@ -140,10 +144,13 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 - 18/12/2026 · Piège : le jour même de la décision BoJ, deux recherches web ne donnent que des avant-papiers et des articles de septembre 2026, avec dates et niveaux incohérents ; aucune source de moins de 72 h. Leçon : ne pas citer, se fier aux titres datés de la revue de presse du dossier.
 - 23/12/2026 · Erreur : le 18/12, j'ai écrit « BCE 2,50 % » dans mon statu quo alors que la BCE avait monté le 17/12 ; la série EA_DFR est datée du jour de prise d'effet (mercredi suivant), JP_CALL_D du premier jour ouvré suivant la décision. Leçon : le jour d'une décision, ne jamais lire le taux directeur dans la série ; écrire « décision du JJ/MM, effet le JJ/MM ».
 - 23/12/2026 · Leçon : un écart z de 9 à 11 sur un taux administré est mécanique (variance quotidienne quasi nulle) ; vérifier d'abord s'il y a eu une réunion avant de soupçonner la donnée.
+- 28/12/2026 · Erreur : thèse à fourchette (10 ans 4,75-5,00 %) laissée ouverte après sa sortie en clôture. Leçon : à chaque réunion, relire chaque critère d'abandon contre la dernière clôture datée.
+- 28/12/2026 · Leçon : un pari sur une décision annoncée (Fed 9/12, BoJ 18/12) bat toujours sa naïve ; écrire le prix du marché au jour du pari dans `market` et juger l'opinion contre lui, pas contre la naïve ni le Brier.
 
 #### Sources fiables et pièges
 
 - 23/12/2026 · Fiable : MUFG Research, « Japan Economic & Financial Weekly » (hebdomadaire, daté, gratuit) pour la BoJ et les JGB. Piège : les titres de décision (Anadolu, Newsquawk, Al Jazeera) ont plus de 72 h dès la réunion suivante ; ne les citer que pour dater un fait.
+- 28/12/2026 · Piège : la recherche « résumé des opinions BoJ décembre » renvoie au résumé de décembre 2025 ; la page Kalshi sur le FOMC de janvier 2027 refuse la lecture (429) : ne rien en citer. Pas de FedWatch daté trouvé.
 
 
 ## Extraits du bulletin macro
@@ -193,8 +200,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,18 | 24/12/2026 | 39 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 22/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,91 | 28/12/2026 | 38 | -0,4 | 9,14 / 82,69 | 2006 |
-| MOVE | 90,29 | 28/12/2026 | 63 | +0,1 | 36,62 / 264,60 | 2006 |
+| VIX | 15,44 | 28/12/2026 | 34 | -0,5 | 9,14 / 82,69 | 2006 |
+| MOVE | 88,68 | 28/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

@@ -23,14 +23,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,82 · Reuters (via Google News) · Wall Street dips as China chip curbs, Cuba attack dampen risk appetite - Reuters (Semiconductors, China, US stocks) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
 - -0,96 · Reuters (via Google News) · Oil stocks in US strategic petroleum reserve fall to lowest level on record - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjRVeUpXa2ZEbzI3TkVpWnlYcUd1RlR3OUxKSEE3NE9oSE5FbFVhWGlUOV82aGoyekphcWYxVzFBdU9tMk1jdEU4UENucDJGdEhJTXlmeGZha1M5WWdheDY4ZHZMalA2ODRLQVE5WkREQmtPS3ZHZzdmM0Z4MnRRc0g5QUFFV0t5VXl0bTM1cGpyZ1VTUmxVQ0h1RlVual8zWDk0NmR4RVJpejFBZTBNaVVnS0R1aUtITXc?oc=5
+- +0,87 · US stocks (Google News) · Nvidia Stock: Wall Street Sees 61% Upside from Here as Valuation Looks Attractive - Barchart.com (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMiwAFBVV95cUxNclBKTGR5WnhRcjdLaUcwck5VbDN0ZzlWNllrR1RseVpldUx3R0x5S3h1QWV5ZHc2UUNuc1JtVXJyaWtvZ2RXRzlybzVLRXVzaEZmQXhOS2tpREtnTy01M3ZnUERZUnFyVHBvNlQwd3BWeDNTT1lVa3JOdDhHLTliQ1J2X1VjUlhqc3JpQjNBWGM0dlVmUXRkTkw5M2Ixa19YeXF0V1VHdXNpelNXQWwwcExrLTd2djFsbFZrd00xajQ?oc=5
 - -0,96 · Rates and bonds (Google News) · US Markets Today: Nvidia, Intel, Broadcom shares fall up to 4% on chip concerns, Cuba strikes rattle Wall Street - Livemint (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRnlEQTQwRHo4Z1JfOVA5UTgyN1JCZ0VFX0wwN1dLcDBGSkZRR3VoZ1kxVGl2LXVNN2s4eEw1aWN0NC12Q2QtWlB1eC1lSkUxa0ZlZE1RSmRsdG4tWHVpVGlzN2tyakFrZXlrSGh2cm5TdS1oRGVLSl80WE5IX2JRekZ1Q2szdnJoRjdEQThVUi1iWGNTaHVCRDBDaGFWMEotUGowbzZrQl8tVWl4U0NQWFRZXzBIZ0JiUmpqWVdvS1VQR3R6MWU2d2FPUW9GbXFyaXFmV2ZsTVNSc21KOU43SVVnREV4eHZ6S1hLMmtLWVBwTHQzNlhJWGhZQzZDcVJpTmQ1Rzg4YznSAY4CQVVfeXFMT3JnU01ERDRIVjE5VkRBQ1VZd0RMMGlHTzdmdHc1RWl1RF9QNV9sMjBPYWxrU3Y2RklLNGVBY2tGdnVXQjdDdG9TYWR3MHB3MmFWcC1BLW82b3QxbHA5Zl9ZbzUyNmhSclZSZU9xNVh0VWtMZDBpbkczRnVkbGc2TkxmbEExNjdyd3d3TDVTS1BIS1VYOG9pY3p5RzQ4Smx3SzRvaUlNRDRNVDA0dHRRcTJkT3lHejBuc0U2SEF5aUxXMG5oRmNCZnFhbk1IUVFXb3RwdTY2cW83MWNqS3BIQmpEWXhqWS1kRVQ0bGlyTmZwU3hSdDZXMU5DSjc1ZVpPSWpTNDFnWjhzODBvV1VB?oc=5
 - -0,96 · Memory chips (Google News) · US Markets today: Nasdaq Futures down 1%; Nvidia, Anthropic, Micron fall up to 4%; can Cuba tensions spoil Santa Rally? - Livemint (Micron, NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMijgJBVV95cUxPcDZpVFF6X3VQLWxqLVA2Vm5WdWc2ekRubmlfYTdSLVc2WV85T1JqR1dRTUNHazVYd3hwUmNDajhwNi1FZGZNTFpDOUtxS29ENkJmRDQ0X0NMdmJDUnNkcmdNVm03UW1oTkpMRVR4M1FJT0l0dlB3T0lSWkdlb3pCUXRxNU1IQm5BaFYxblpfQjJLT0VUVjRtNTZ2cnlJQ3NnVlpTNnQ3RlVEd1JScGdfNWFzc0d0UzAyVEtNeGVGcGhYLVpPSXlHd1FnaXNNTG92cGFhUmtiWlZXQUE0Rmdwb1QyTjhjd0o0SFpBeVpJcjYxNUVXNXZxejJhakRHWVhGdFdqMFowTDhZN2NIdWfSAZMCQVVfeXFMTTdVM2NuY1dXcXZVdXdSTzl0eDJjSFB5MllCdVZIdVMzd1E3T01hOTJUMFBqRC1VZjdVdkN5MXRjSnpIOE85b29PYmozRUU5RlZEblY5MWFpWGtHd0tjMzluLUVadllrSENuazhaTndidk9lUVpjZ05xWGxCaHdWc1FoZnJNWnFibkVzdFgzZlpHVWtPTi02c3h2bEF5U09qQk9TVm5MS0FDME1ySTJyRlJrbTRUcG9QYnB4WmZuSDZBM2pmMjRGWTB4Y2dDQUR3eWxmczdPN0czbTU2Um15UXBNdUNoOWRUZ0pscVo5elpZa2h2T0ViUlJtbkxBdmtubDhLMW9JTE5zOGxIVlF6emR4azQ?oc=5
 - -0,87 · Reuters (via Google News) · Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5
 - -0,95 · Financial Times markets · Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market (Gold and silver, Emerging markets) — https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1
-- +0,71 · US stocks (Google News) · 3 S&P 500 Stocks Vault Past Nvidia To Be World's Top Dogs - Investor's Business Daily (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMipgFBVV95cUxOOU1pc3hyQ3d3Z1J4b19QVzkwNU9Hcmp4Q2cxbmFfaGg3cUZrOWt3UHF2dHdWVllLXzdDS1o5eFZ6V1ZISDdhS0xzTW9yR01pZ0Z0ZFNnS01seUFyOVFXOHpHYVBDa0JYczBaV3YyYk5Lb0JDYmhPSVZLdGJsSm0xWmpLYUJSaGdxc1BwRnJ0T3lOOE1ic05YRmVuNnpBNWxMeDJqbERB?oc=5
-- +0,63 · US stocks (Google News) · Forget Palantir and Nvidia: Comfort Systems Beat Every S&P 500 Stock Over 5 Years - Yahoo Finance (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0ZSZGR4Q0RabDdwYjdBVTBQTk9WUC1ta2c0TU9xRVdBS01hSTZiR2RJTl8tS2RodTNEelJ5QlhIWllvSFZYNGdfV2pqQUx5aTZ3U1RoQzdxbXZEMFFPY05wVzNsczZjWmZHYlpEai1HRTZqREtFbnJxS016Yl80bVF2ZVF5RTFBeWpKdTVrbGsxNWstTXJxbXNzWndnTk94N3Q3UFpn?oc=5
-- -0,76 · Bloomberg (via Google News) · Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus - Bloomberg.com (Oil and energy) — https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZhOGN3c0IxbjhpRU1NX3R3M2IwWGRMS2M2UGNTQnFFTGJLNjZyOGszSG9wYXgwUkZZbENJQVpBUmJoZXhMWDBReXE0emhqbXo4bkNqd1hxTzdtLWRvTkhqTWtKRGVmdGZwWU4zcUt4RXNDenNkM0ZMaDY1Si1VYmdpelBEWHhkSVEtOU9oTkUzQnpuM2o2UWRGZTBPQQ?oc=5
+- -0,93 · Reuters (via Google News) · Nasdaq, S&P 500 end lower as Cuba attack dampens risk appetite - Reuters (US stocks) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
 
 ## Paris en cours du desk
 
@@ -44,18 +44,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | -1,8 % | -26,1 % | -32,9 % | -0,53 |
-| BITO | Crypto | hors univers | -2,3 % | -19,6 % | -46,4 % | -1,33 |
-| IBIT | Crypto | hors univers | -2,4 % | -19,5 % | -44,7 % | -1,32 |
-| VIXM | Stratégies alternatives | univers | -1,2 % | -10,9 % | -13,1 % | -0,47 |
-| ETHA | Crypto | hors univers | -2,0 % | -8,7 % | -48,2 % | -0,79 |
-| CTA | Stratégies alternatives | univers | -1,3 % | -6,4 % | -8,1 % | -1,12 |
-| QAI | Stratégies alternatives | univers | -0,4 % | +1,2 % | +5,5 % | +0,24 |
+| VIXY | Stratégies alternatives | hors univers | -3,5 % | -27,4 % | -34,1 % | -0,57 |
+| BITO | Crypto | hors univers | -1,9 % | -19,3 % | -46,2 % | -1,32 |
+| IBIT | Crypto | hors univers | -2,1 % | -19,2 % | -44,6 % | -1,31 |
+| VIXM | Stratégies alternatives | univers | -2,2 % | -11,8 % | -14,0 % | -0,53 |
+| ETHA | Crypto | hors univers | -1,2 % | -7,9 % | -47,8 % | -0,77 |
+| CTA | Stratégies alternatives | univers | -1,5 % | -6,5 % | -8,3 % | -1,13 |
+| QAI | Stratégies alternatives | univers | -0,2 % | +1,4 % | +5,7 % | +0,29 |
 | DBMF | Stratégies alternatives | univers | +0,3 % | +1,6 % | +15,6 % | +0,52 |
-| VNQI | Immobilier | hors univers | -0,6 % | +1,6 % | -4,9 % | +0,08 |
-| VNQ | Immobilier | détenu | +0,1 % | +3,5 % | +15,0 % | +0,95 |
-| AMLP | Stratégies alternatives | hors univers | +0,1 % | +5,1 % | +18,2 % | +0,75 |
-| MLPX | Stratégies alternatives | hors univers | +0,0 % | +7,3 % | +30,0 % | +1,29 |
+| VNQI | Immobilier | hors univers | -0,5 % | +1,7 % | -4,8 % | +0,09 |
+| VNQ | Immobilier | détenu | +0,0 % | +3,4 % | +14,9 % | +0,93 |
+| AMLP | Stratégies alternatives | hors univers | +0,0 % | +5,0 % | +18,0 % | +0,73 |
+| MLPX | Stratégies alternatives | hors univers | -0,3 % | +6,9 % | +29,6 % | +1,25 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -94,6 +94,7 @@ _(thèse, date, ce qui la ferait abandonner)_
 - 18/12/2026 — État du pari VIX > 20 : VIX à 18,22 (daté 18/12), donc sous l'eau ; OAS HY à 3,71, à 6 pb de l'invalidation 3,65. Ne pas défendre la thèse au-delà de son invalidation. Écart de naïve signalé au comité : 0,522 au dossier et dans proposals_check.csv, 0,827 dans la consigne de séance.
 - 22/12/2026 — Pari VIX > 20 invalidé selon ses termes : OAS HY à 3,57 le 21/12, sous 3,65 (VIX 17,89 le 22/12, au-dessus de 17). Plus défendu ; signalé au comité, non modifié. La thèse du 17/12 perd son pilier crédit. Scénario baissier maintenu en veille sur le choc des puces (titres d'ouverture du 22/12, pas encore des clôtures). Abandon de la veille si le VIX reste sous 20 et l'OAS HY sous 3,65 à la mi-janvier.
 - 23/12/2026 — Régime calme : VIX 17,00 et VIX 3 mois 19,89, tous deux datés du 21/12, rapport 0,85 (contango) ; OAS HY 3,57. Aucune proposition : toute idée de volatilité ou de baisse doublait une exposition du livre. Veille baissière (puces + pétrole du 22/12) maintenue, à confronter aux clôtures des 22 et 23/12. Concentration du livre signalée au comité (quatre des cinq paris du desk gagnent dans un marché calme). Abandon de la veille inchangé.
+- 28/12/2026 — Régime calme confirmé : VIX 15,91 (28/12), OAS HY 3,53 (24/12). Pari VIX > 20 invalidé aussi par sa 2e condition (VIX sous 17 deux clôtures, veille déduite à 14,82) ; signalé, non modifié. Aucune proposition (doublons). À suivre : MOVE +7,56 pts sur la séance (90,29), seule volatilité en hausse. Concentration du livre sur le calme re-signalée. Abandon de la veille inchangé.
 
 #### Erreurs passées et leçons
 
@@ -115,6 +116,7 @@ _(date, erreur, leçon)_
 - 18/12/2026 — Le VIX du bulletin est daté du 18/12 et le VIX 3 mois du 17/12 : pas de rapport calculé. Note Cboe « Week of 12/14/2026 » (titre seul) : plus de 72 h le 18/12, donc non retenue.
 - 22/12/2026 — VIX du 22/12, VIX 3 mois du 21/12 : pas de rapport. Pas de note Cboe « Week of 12/21/2026 » ; la dernière reste celle du 14/12. Une recherche « VIX 22 décembre » ne remonte que 2025 : rien de moins de 72 h.
 - 23/12/2026 — Toujours pas de note Cboe « Week of 12/21/2026 ». Source retenue de moins de 72 h : IG (21/12) sur le vote de la loi sur les puces. Le dossier dit « clôtures à jour » alors que scan_universe.csv est daté du 21/12 : vérifier la date du scanner. KMLM : la ligne du scanner est datée du 21/12 (jour 0,0 %), la séance du 22/12 manque ; rétro-ajustement non démontré.
+- 28/12/2026 — KMLM : séance du 22/12 toujours NON ajustée au scanner (−4,70 % sur 1 semaine contre ~0 % pour DBMF/WTMF). Distribution définitive de l'émetteur : 1,449543 $ (revenu ordinaire, ex 22/12), pas l'estimation de 1,084 $ ; PDF kraneshares.com/resources/2026_12_30_kraneshares_cap_gain.pdf (lisible via pdftotext). Piège : le résumé de la recherche web donnait 1,431591 $, faux ; toujours lire le document.
 
 ### `multi-strategy-analyst`
 
@@ -148,9 +150,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 24/12 | +0 pb | -3 pb | -3 pb |
 | Spread haut rendement (OAS) | 3,53 | 24/12 | -2 pb | -18 pb | -24 pb |
-| VIX | 15,91 | 28/12 | +1,09 pt | -1,48 pt | -10,89 pt |
+| VIX | 15,44 | 28/12 | +0,62 pt | -1,95 pt | -11,36 pt |
 | VIX 3 mois | 18,71 | 24/12 | -0,45 pt | -3,30 pt | -6,76 pt |
-| MOVE (volatilité des taux) | 90,29 | 28/12 | +7,56 pt | +3,25 pt | -7,25 pt |
+| MOVE (volatilité des taux) | 88,68 | 28/12 | +5,95 pt | +1,64 pt | -8,86 pt |
 | Conditions financières (Chicago Fed) | -0,44 | 18/12 | -0,01 pt | -0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,24 | 18/12 | -0,01 pt | +0,63 pt | +0,59 pt |
 
@@ -175,8 +177,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,18 | 24/12/2026 | 39 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,86 | 22/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,91 | 28/12/2026 | 38 | -0,4 | 9,14 / 82,69 | 2006 |
-| MOVE | 90,29 | 28/12/2026 | 63 | +0,1 | 36,62 / 264,60 | 2006 |
+| VIX | 15,44 | 28/12/2026 | 34 | -0,5 | 9,14 / 82,69 | 2006 |
+| MOVE | 88,68 | 28/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

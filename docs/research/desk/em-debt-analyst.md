@@ -1,6 +1,6 @@
 # Dette émergente (calcul GitHub)
 
-*`em-debt-analyst` — 28/12/2026 18:09 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`em-debt-analyst` — 28/12/2026 21:34 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : EM sovereign debt (USD) (+0.1 pt/an) ; le moins attractif : EM local-currency debt (-0.2 pt/an).
 
@@ -14,5 +14,5 @@
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| EMB | EM sovereign debt (USD) | +0.1% | +0.4% | -1.7% | -4.1% | +5.8% | +0.1 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -2% | -0.30 | +80% | +0.25 | +0.60 | -0.11 |
-| EMLC | EM local-currency debt | -0.1% | -1.9% | -2.1% | -5.8% | +6.2% | -0.2 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -2% | -0.26 | +79% | +0.19 | +0.42 | +0.04 |
+| EMB | EM sovereign debt (USD) | +0.1% | +0.4% | -1.7% | -4.1% | +5.8% | +0.1 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -2% | -0.29 | +80% | +0.25 | +0.60 | -0.11 |
+| EMLC | EM local-currency debt | -0.1% | -2.0% | -2.1% | -5.9% | +6.2% | -0.2 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -2% | -0.29 | +79% | +0.19 | +0.42 | +0.04 |
