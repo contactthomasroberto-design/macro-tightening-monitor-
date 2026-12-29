@@ -39,12 +39,12 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 - -0,93 · Reuters (via Google News) · FTSE 100 ends flat as energy gains offset defensive losses in thin trading - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMingFBVV95cUxPU0xHUWtERFJKbHRjNTBGeTZFQWJmMGNaTWhNRFVYQlU0WWNTU2huTDh6OHBlRDJabmZXMDhLV1pCamhaazV6WVVkRTNjV1lJOWFKV3dWU3lKOXJXM2pPdDEtZ24tNFBhd0pVYXZQbExqVDl4eVJJODh6T2ZCS2xiVGl5ODZPRGZncHR3VWVPdHRIRmczR0RxV1ljX2tDUQ?oc=5
 - -0,94 · Memory chips (Google News) · TrendForce Sees Memory Price Gains Slowing to 3%-8%. Micron Stock Falls - GuruFocus (Micron) — https://news.google.com/rss/articles/CBMitwJBVV95cUxONTg2OHBmVGhiMGRxM2NkNUFmUWs5ZkZ1aTBkMmI5bTVPLVFCRkFxMTVWU2JXY01ybF8tNFlHSzhUblBGWGhLUHRraXhKTERiOThCQUUtUm1NeXN1SWt1Umx0TjZRUWE5eUFhajRqTGFjWGF0bERvNXg0V3RjRlVVQVdfemhlZ2dJdU1UY3NGMEF1VVpjLTh5V3BPeDRVdldPdkZnOEoyS1g5Vk5Ob3BtNlMtLTB2MG5NM1U0MVpaY1dZSGp4MmRCajdaXzJNLUtPeC1GV2RCSVVwMjBXNk5rcWt3WTA1X3I3Y3RfN212c2JDbVpmenNWSVQ2Q29pY0FUQ2QxNGh5aXJTLW5LSVN1N1JmbE5pMGFrdEdhUGhrUFZLY0djNnJCUVFPRExXUk54TmYzY0Q1VQ?oc=5
+- -0,91 · Memory chips (Google News) · Micron Falls 5% on Softer Memory Price Outlook as Pentagon Delists China Rival - TIKR.com (Micron, China) — https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZWt5NzRqZjg1YjlSbnAwRDlVMkxoWUhLczJpQUFFUVgwYnhqQWRuX2JKUlhIWnVodFBGRHUtLVhHNnQzX3labjNEWTV1UzhndXRZWktIa1ZYX241UEczeHVkdWdSQ3pYSEVidGU4a0p1QXdlTkJ6M2FuZkhtYnZxazF4WkpULUdvLXV6bTFmaWNOc0ZmQzVtOElESlBjM3hpRmdoeVNiYzRQcHdHZnFfQjdPNjhHOG5MYXpHdjFqZzlWVnBqTHNvTjl1VGx0ZkwxVlJtYXVDLUd1NzBB?oc=5
 - -0,95 · US stocks (Google News) · Most-Active S&P 500 Stocks Fall on December 29; NVIDIA Leads Volume - ChartMill (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMiugFBVV95cUxON2pIOG1LOXJ3SkZFUjBXd2RWcno1SmhYUnVFSHRoaWlhakRsV2NSQVJ6UzFKaDQtaFl3di02U2RtYzMtTnhqcVYwSmI4cmZ5RGJSQlJWdEl6VWhFT2h0NkpJaWZFU01uRGpwbEdEQ0lScjB1a2VtRjdXT0NTbFBxSDF4RndOWWNPWVFUcGRnUE5EOTlRVHdKbzZHM2prRmZIRnE1OGdGdkdoT1MzdGRtZ01DS3RFOEJOV0E?oc=5
+- +0,87 · Memory chips (Google News) · SK hynix Stock: HBM4E Production Starts Early After an 80% Margin Quarter - GuruFocus (SK Hynix) — https://news.google.com/rss/articles/CBMivAJBVV95cUxQMHdVdklJdDBiQTZWMV94NmR2U0djQldodF9sLS1HUy16N0RCaEVKOHJjUllTSlp3OFdtQ2M5ZmNuOXp1WmVjQXlMZUNPR3JiV0daRDlLbldJcGFhZ2c0Qzd1RFA2TDh4d0k4bDBGaDAtT2NTSGVXRjUyUWlSNDVKazlBTnphYzdDM2JMM2dSTUxrT2hEN2dacU1CQzBOVVM0RG9ka1d3NWlMamNOZFJWa2d3WVZHai1KZjh2MDM4OFQ3YzZUellISU82MU90RG15aEI5WHFzazc5V0JiNmNRLS0yTFpkRUhoblFVcDNpTWJMTzNMT0JSdXpKVFpTelNFekhEY2tSMVR4VHFzb24tTUpzTU9RdG5ERmNWRkNlZW1XeVA3Sm5VdFdqVWJ0QkRYdVo1aENnandzcTN5?oc=5
 - -0,95 · Memory chips (Google News) · Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea — $128,000 SK hynix RAM heist, stolen battery-plant SSDs, and warehouse GPU theft detailed - Tom's Hardware (SK Hynix, Inflation, Korea and Taiwan) — https://news.google.com/rss/articles/CBMixgJBVV95cUxOeFJ5ZGNfUnZieWlVblhoSUlpaFFLekt2bEszTzdkcV9HVjdra0xxQUpHczF1RnN1ZjJvSXJQc2xycm5oQU9aVnJOcjZfc2lwVG9Lc296eWlGSkhiMWl3M1hZOFlYaEpsTlZKNUw1MDVCVWUwaGJoNGV1U01MYnNBR0FsZUNudi0tRG1lZW9rX2dENVpMMmRqNnJsdXpNNndBZ3M0OHVPUERCbEFESXlWOXNPRVRsNjNVRVBWT2JvOHNXYTlPMUhDZjF2QmhOX3RsclFBclhIajlNYkJja3hlcUdQUHBqWlZpdVRQcVdtcHdfcFp1akZMWE84bS1SczhqLWhPQUJXVVJhVWxuTmdieDJLcFJ5UnZzTFMzdVN5TzE1ZDZrVHdnVThzREl0cW5TWFNxbk84azF5dkhtTFEtV2FPVFZYUQ?oc=5
 - -0,93 · Memory chips (Google News) · Micron Slips 1.8% as the Pentagon Drops China’s Top DRAM Maker From Its Blacklist - TIKR.com (Micron, Memory chips, China) — https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLVRZQVB5UC1EXzk4elA0LUxtT25KVUtidWRVYUNROUY2OHpRdWlHY3owU0xBMzdVeVd3aG1ydExLU3BtdDJKNXZ2eW4xN3gwdnBISTBLcmdhd2NPbWt5dlREcC1QMkNueXNqRHNRd2pKcmZOeThFSjROUUg2UVJ3dDBiZ0JzLWlXWGl4NlFzNWpCYlgyWC1MVjFvLS1tSTR0czVqVzliRWg?oc=5
 - -0,95 · Memory chips (Google News) · Micron shares fall as export rules and CXMT delisting weigh - StreetInsider (Micron) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNcWFsRVMwcnVmQzRYdFFpZ3NoZTlmeTZwYkNKNUtYajJXdEpiTUtDa1JjNEIwaHpUOGZ4azB0emxwazB1VVBkWmphdmNBSTQ3R2hPQUl0QzRGQUNNNGluQnhxdEhzUEVQWlhVMDRvcGlJWEtIQ2Q4NEprUVctX0dFclFKWThEYjVTRFhQT254Zkx4NGRJaGJEbmE1aV9HckpIYWhLVUliVHJmalIzWEtKTWRRZw?oc=5
-- -0,89 · Memory chips (Google News) · Why Micron shares are down on Tuesday? - Invezz (Micron) — https://news.google.com/rss/articles/CBMiggFBVV95cUxPVVV1bFRuRTNIN0ctLTFuWVNJUEZiWnBZYWxZMVEwcjR4TC1rd2xvNml6ZW1wMWFRYXVnLU9JMUNBVFNZdTZkbFNWa0RaeHp2Ym1rYk9SUXJZanVrbGZqOHA0OW16TmlzeTVtUWJUcWdVcl94TV9iN0tudl9FX0VPM1V3?oc=5
-- -0,96 · Memory chips (Google News) · TrendForce Warns of 8% NAND Price Drop as Micron Faces Pressure - TradingView (Micron, Memory chips) — https://news.google.com/rss/articles/CBMivwFBVV95cUxORVhldDBKdDkxeUVLTzgwV1JiZElXb0RkdkhpWFMzRFhTcTNYbzczUWNMMFRIc3lHREJEOWcyamRyUkRvSzFmOUNReGs0Nzg4N3RoU1dqRjZpbzdId3JxX0tCYVJQU29obDMxWlFIck5XaHljSlVlaURKMmZZaVpad1EyRmQtdmhFWDByeVFVQVBPMk5rLTZhYzd3U3FJdW1Sdk9RdjYydm5ORElpLW5CUHNPUFB1VTZPc3NtMXdRdw?oc=5
 
 ## Paris en cours du desk
 
@@ -195,11 +195,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,79 | 29/12 | +0,4 % | +0,6 % | +2,7 % |
-| EUR/USD | 1,06 | 29/12 | -0,6 % | -0,5 % | -3,1 % |
-| USD/JPY | 162,74 | 29/12 | +0,5 % | +0,6 % | +2,2 % |
-| Brent | 86,86 | 29/12 | -3,6 % | -4,1 % | -9,0 % |
-| Or | 3555,70 | 29/12 | -1,3 % | -2,2 % | -2,3 % |
+| Dollar (DXY) | 106,78 | 29/12 | +0,4 % | +0,6 % | +2,7 % |
+| EUR/USD | 1,06 | 29/12 | -0,7 % | -0,5 % | -3,1 % |
+| USD/JPY | 162,65 | 29/12 | +0,5 % | +0,6 % | +2,1 % |
+| Brent | 86,92 | 29/12 | -3,6 % | -4,1 % | -8,9 % |
+| Or | 3556,20 | 29/12 | -1,3 % | -2,2 % | -2,3 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

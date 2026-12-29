@@ -2,19 +2,19 @@ asset,name,sleeve,target,current,trade,in_house,d1,ytd,price_date
 AGG,US aggregate bonds,bond,0.28327,0.28327,-0.0,False,-0.001049,-0.00638,2026-12-29
 SPY,US equities (S&P 500),equity,0.20805,0.20805,-0.0,False,-0.003128,0.091682,2026-12-29
 UUP,US dollar index (long),fx,0.08056,0.08056,0.0,False,0.004701,0.106918,2026-12-29
-VGK,European equities,equity,0.06759,0.0676,-0.0,False,-0.00575,0.034574,2026-12-29
+VGK,European equities,equity,0.0676,0.0676,-0.0,False,-0.00575,0.034574,2026-12-29
 XLV,US health-care sector,sector,0.05993,0.05993,-0.0,False,0.001985,0.193177,2026-12-29
 XLE,US energy sector,sector,0.05659,0.05659,-0.0,False,0.013002,0.44912,2026-12-29
 SHY,US Treasuries 1-3y,bond,0.05091,0.05091,-0.0,False,-0.000123,0.015266,2026-12-29
 EEM,Emerging-market equities (broad),equity,0.04107,0.04107,-0.0,False,-0.000705,0.056951,2026-12-29
 BNO,Brent crude oil,real,0.04072,0.04072,-0.0,False,-0.014199,1.059322,2026-12-29
-EWJ,Japanese equities,equity,0.03411,0.03411,-0.0,False,0.001788,0.121042,2026-12-29
+EWJ,Japanese equities,equity,0.03412,0.03412,-0.0,False,0.001788,0.121042,2026-12-29
 SLV,Silver,real,-0.02925,-0.02925,0.0,False,-0.016967,-0.424402,2026-12-29
 VNQ,US real estate (REITs),real,0.0291,0.0291,-0.0,False,-0.006525,0.14192,2026-12-29
-MU,Micron Technology,semis,0.02097,0.02097,-0.0,False,-0.04544,1.498202,2026-12-29
-SAMSUNG,Samsung Electronics,semis,0.01753,0.01753,-0.0,False,0.014823,0.661076,2026-12-29
+MU,Micron Technology,semis,0.02097,0.02097,-0.0,False,-0.04544,1.498201,2026-12-29
+SAMSUNG,Samsung Electronics,semis,0.01753,0.01753,-0.0,False,0.014671,0.660826,2026-12-29
 NVDA,NVIDIA,semis,-0.01723,-0.01723,0.0,False,-0.012267,-0.245778,2026-12-29
-HYNIX,SK Hynix,semis,0.01559,0.01559,-0.0,False,0.021685,0.956577,2026-12-29
+HYNIX,SK Hynix,semis,0.01559,0.01559,-0.0,False,0.021531,0.956283,2026-12-29
 EWT,Taiwanese equities,equity,0.01312,0.01312,-0.0,False,0.009357,0.328441,2026-12-29
 INDA,Indian equities,equity,0.0113,0.0113,-0.0,False,-0.003865,-0.046438,2026-12-29
 TSM,TSMC (ADR),semis,0.00733,0.00733,-0.0,False,-0.015631,0.139751,2026-12-29
