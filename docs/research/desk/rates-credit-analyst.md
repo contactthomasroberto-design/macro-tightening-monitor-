@@ -1,10 +1,10 @@
 # Taux et crédit (calcul GitHub)
 
-*`rates-credit-analyst` — 29/12/2026 04:15 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`rates-credit-analyst` — 29/12/2026 07:41 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US high yield (+0.2 pt/an) ; le moins attractif : International government bonds (unhedged) (-0.4 pt/an). 2 désaccord(s) avec les vues publiées.
 
-- US high yield : 1 mois +0,8 %, 12 mois +0,5 %, -2 % du plus haut, vol 4 % ; familles trend -0.0, macro +0.5, regime +0.1, carry +0.4, house -1.0 → **negative** (accord 40 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- US high yield : 1 mois +0,8 %, 12 mois +0,5 %, -2 % du plus haut, vol 4 % ; familles trend -0.0, macro +0.5, regime +0.1, carry +0.3, house -1.0 → **negative** (accord 40 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - US inflation-linked Treasuries : 1 mois -0,9 %, 12 mois -1,2 %, -3 % du plus haut, vol 4 % ; familles trend -0.3, macro +0.3, regime -0.1, carry +0.8 → **positive** (accord 50 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - US investment-grade credit : 1 mois -0,5 %, 12 mois -2,4 %, -4 % du plus haut, vol 5 % ; familles trend -0.4, macro +0.3, regime +0.4, carry +0.1, house -0.2 → **positive** (accord 60 %) ; vues publiées -0.2 (2) ; poids +0,0 % (+0,0 % vs 60/40).
 - US Treasuries 1-3y : 1 mois -0,0 %, 12 mois +1,6 %, -0 % du plus haut, vol 2 % ; familles trend +0.7, macro -0.1, regime +0.4, carry +0.2, house +1.0, committee +0.5 → **positive** (accord 83 %) ; vues publiées +1.0 (1) ; poids +5,1 % (+5,1 % vs 60/40).

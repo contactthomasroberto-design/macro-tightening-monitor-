@@ -1,10 +1,10 @@
 # Haut rendement (calcul GitHub)
 
-*`high-yield-credit-analyst` — 29/12/2026 04:15 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`high-yield-credit-analyst` — 29/12/2026 07:41 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US high yield (+0.2 pt/an) ; le moins attractif : US investment-grade credit (+0.0 pt/an). 1 désaccord(s) avec les vues publiées.
 
-- US high yield : 1 mois +0,8 %, 12 mois +0,5 %, -2 % du plus haut, vol 4 % ; familles trend -0.0, macro +0.5, regime +0.1, carry +0.4, house -1.0 → **negative** (accord 40 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- US high yield : 1 mois +0,8 %, 12 mois +0,5 %, -2 % du plus haut, vol 4 % ; familles trend -0.0, macro +0.5, regime +0.1, carry +0.3, house -1.0 → **negative** (accord 40 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - US investment-grade credit : 1 mois -0,5 %, 12 mois -2,4 %, -4 % du plus haut, vol 5 % ; familles trend -0.4, macro +0.3, regime +0.4, carry +0.1, house -0.2 → **positive** (accord 60 %) ; vues publiées -0.2 (2) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
 - HY OAS : 3.53 (-0.19 sur un mois, z -0.6 ; percentile 5 ans 92 %).

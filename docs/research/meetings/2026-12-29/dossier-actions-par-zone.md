@@ -11,7 +11,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,8 % | 38,4 % | -17,6 pts | value 57 %, committee 20 % | — |
+| SPY | 20,8 % | 38,4 % | -17,6 pts | value 58 %, committee 20 % | — |
 | VGK | 6,8 % | 9,0 % | -2,2 pts | value 77 %, regime 14 % | tendance, macro, portage |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
 | EWY | 0,1 % | 0,8 % | -0,7 pts | value 60 %, micro 40 % | tendance, macro |
@@ -37,14 +37,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,96 · Memory chips (Google News) · Micron Stock Is Down 40% From Highs Over AI Demand Fears - Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMiygFBVV95cUxPbXVqRVlTRnhoYzR6SnRKM3U3UVhqZWJubHpxVTZuWjZ1RmhuaFd2U2QwQVRSTV9maS00REFiR05aRm9ldXB3UndUdFhwU3k4U0d4LUVhaDQ2Vks1QldSQk1yY2xNVkV1MU4yU3ViYXhfOVZsejBNMDUyTW5CVHRqZ0dKMzNoUmdXb202YUYyaHd6eEZtTFQwUVh1SVVmS2NTSDFhZmJTcmg0ZXRvVUlEQ3ZlbHZOTEFiMnI4Sm0wSjZoMEdxZWhqVjVB?oc=5
 - -0,92 · Financial Times markets · Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026 (China) — https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1
+- -0,96 · Memory chips (Google News) · Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist - Benzinga (SK Hynix, Micron, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSmhNejVROHVkNTZoVUdpcnR2aXFfODZNWk9pOHB2eFZmdF94Wi13Q0w3Q3NqZGZGNVdMQXFpQk1lQi11VzBsX1M1eUdBdmpGYmEzLWRaSFdBLUotWDRqTWdyUlQxUjE4RG1oeGpqWklHZnRYcGVYVlQ1VGRWUE1PUEhrVWdoOHpmWVFER1JGdnhTalFHS0Ffby1iUFVldFZiQVpmbVJmYk05bFRyZUVneFdKYzlQSldnSUlKZDdGdzBHeG1oM1E0NllpbjNXOU5TdWtoNGxnbkFsMDhXcWZ0UkhTR2pxNEFJOUNDMzVNaXRlVTA?oc=5
 - -0,94 · Bloomberg (via Google News) · US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment - Bloomberg (China) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFuMkUxR1dGNHNhaUVzODdCbHpid0Mwcm92Z3J5dTNReEh3S2ZERHlXRGY5VG9rUzJ5TlF1eGg0OFV1Q1FCUFk3ZDNBUlFlc1VkMEh3RmlIQ2VlR25HTGYxemlBbXFNdEd5LXYtRDBsejdOQWU0SVowUlNwTGlJdkRpbnJPcERwZ3hJN09kQkxmTUtlZnpyVFdxYktLT0ZqVVFfNnNGUlhTLWtNeS1XT1Rrdw?oc=5
+- +0,87 · CNBC · Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test (Semiconductors, China) — https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html
+- -0,86 · US stocks (Google News) · Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030. - The Motley Fool (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaFFFaExUSzBtQXg2WHVJeHgxY0lYNkd3N2hnNWVFRzVQcW5admpFSE5qYXVJT1M3enRmeUs3Z0UwRDJ1QmtJV3lEZVNhcDloZ1RkUWE3a1NXTmtXZDhmcGtkZzYwaGloRDhtZF9rbldERVNmc21qODJFd0pqQ2REUFFybTlzbzIwcVRTQ0hfTTJFWGlMcXRueGU4MlVzbEhaTXQzYXN3ZWR1ZmZMcnd2YjExTHgxSGJNNVdfRFBCNWlMR3N3S0FSSFVFWkc0TFExejNoSUVuWWVSdHZBWDg1TmxvVUhBQQ?oc=5
 - +0,87 · Bloomberg (via Google News) · Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term - Bloomberg (Rates, Emerging markets) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPLUdXYklfSGJpeDdqX3hNQndFeTMweXZCNUJHTmxyckdyb2wxSTkwRXd3NXRSbmF0V3VuSmZ4eXp2N1FxZXRzRjNNeGJSdHZUM09RRnZKaGxYeE1iWjktdzNEcmN1WFloODNwOEZ1VV9HOFpweUpiWTRwT3JIcHAyMWx1S05xUjJwRXYtRjRkbVlldG9qYnNfMjNjRzAxNHVuZVVTOGxyLW9NN3pVbkkwUUN2bTdIQQ?oc=5
 - +0,90 · Japan and Asia markets (Google News) · KOSPI Rises Nearly 1% in Early Trading... SK hynix Up 2% [fn Opening Market Update] - 파이낸셜뉴스 (SK Hynix, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tYXpIVHJNaWtwSllZek40OVhPelRJLTBlZExPM1JZYnZZZ0dnOS1rX0hxQmN3YW10dEZkWFBTRU9XMHVrX3NTLS1weVMyWkZUTHFtRVIyT3k?oc=5
-- +0,88 · Japan and Asia markets (Google News) · KOSPI and KOSDAQ rise by over 1%… Samsung Electronics and SK Hynix up despite U.S. airstrike on Cuba - 머니투데이 (SK Hynix, Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMibEFVX3lxTE9ySThkVTdjQ1JXTEp1RkZnVkQtT3RidVJRcDNiVEQ4VHA1bmpIU2VTZ2V4WGZQaW9Hbk1ldXE5VEoxZ2ZYRmxqa2V5X2tOVmdMN3JEVl9PZmluQjZ2QmdnSXVNTzlQZTZQSEgzNQ?oc=5
-- +0,86 · Memory chips (Google News) · South Korea's SK Hynix Rises Over 2% Early; Samsung Electronics Holds Firm on Ex-Dividend Day - BigGo Finance (SK Hynix, Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMidkFVX3lxTE0xR2psSEVlRHhvWFpCcEhiYXc0RUk5WWZHdm5xdVRYZ0dlZTdRNmNVbU5DbGtJNElSTjZpR1RsZGdTaHczOFBkMlBLWVVUOEJfYktSSE1ZdzhTSHdrYzVRMHFyd2IxUXp3ZkM3dC1MTld0YlgwbHc?oc=5
-- -0,93 · Reuters (via Google News) · Wall St drops on China bill jitters, Cuba strikes; chipmakers fall - Reuters (Semiconductors, China) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
-- -0,89 · Reuters (via Google News) · Wall St falls as China chip bill, Cuba strikes rattle markets - Reuters (Semiconductors, China) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
 
 ## Paris en cours du desk
 

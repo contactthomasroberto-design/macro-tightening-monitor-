@@ -12,13 +12,13 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 29 % | — |
-| XLE | 5,6 % | 0,0 % | +5,6 pts | macro 42 %, trend 40 % | valeur |
+| XLE | 5,6 % | 0,0 % | +5,6 pts | macro 41 %, trend 40 % | valeur |
 | BNO | 4,1 % | 0,0 % | +4,1 pts | trend 57 %, macro 21 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 70 %, value 30 % | — |
 | MU | 2,2 % | 0,0 % | +2,2 pts | trend 41 %, micro 32 % | — |
-| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 43 %, macro 20 % | — |
+| SAMSUNG | 1,8 % | 0,0 % | +1,8 pts | trend 43 %, macro 20 % | — |
 | NVDA | -1,7 % | 0,0 % | -1,7 pts | trend 73 %, micro 22 % | — |
-| HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 74 %, macro 11 % | — |
+| HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 75 %, macro 11 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -37,14 +37,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,96 · Memory chips (Google News) · Micron Stock Is Down 40% From Highs Over AI Demand Fears - Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMiygFBVV95cUxPbXVqRVlTRnhoYzR6SnRKM3U3UVhqZWJubHpxVTZuWjZ1RmhuaFd2U2QwQVRSTV9maS00REFiR05aRm9ldXB3UndUdFhwU3k4U0d4LUVhaDQ2Vks1QldSQk1yY2xNVkV1MU4yU3ViYXhfOVZsejBNMDUyTW5CVHRqZ0dKMzNoUmdXb202YUYyaHd6eEZtTFQwUVh1SVVmS2NTSDFhZmJTcmg0ZXRvVUlEQ3ZlbHZOTEFiMnI4Sm0wSjZoMEdxZWhqVjVB?oc=5
+- -0,96 · Memory chips (Google News) · Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist - Benzinga (SK Hynix, Micron, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSmhNejVROHVkNTZoVUdpcnR2aXFfODZNWk9pOHB2eFZmdF94Wi13Q0w3Q3NqZGZGNVdMQXFpQk1lQi11VzBsX1M1eUdBdmpGYmEzLWRaSFdBLUotWDRqTWdyUlQxUjE4RG1oeGpqWklHZnRYcGVYVlQ1VGRWUE1PUEhrVWdoOHpmWVFER1JGdnhTalFHS0Ffby1iUFVldFZiQVpmbVJmYk05bFRyZUVneFdKYzlQSldnSUlKZDdGdzBHeG1oM1E0NllpbjNXOU5TdWtoNGxnbkFsMDhXcWZ0UkhTR2pxNEFJOUNDMzVNaXRlVTA?oc=5
 - -0,96 · Memory chips (Google News) · SK hynix (SKHY) Down 2.4%, Now Undervalued? - GuruFocus (SK Hynix) — https://news.google.com/rss/articles/CBMiggFBVV95cUxOWk5IR05nbjZnTzZadVVpRktZNG1FalRURHdORnNLUGY3MUV0dW5XYW1xVUxUNmo3UXNPaWtNbVhTZzJ6WWpvbU5aMU5fbVFHMjJZbWVPcnBJcjdoUjNCVnRGbGJGamRvMTFDNjNzLUN3NzV4YXJLU3E3WE5EeTVQNkdB?oc=5
 - -0,96 · Memory chips (Google News) · Micron Technology (MU) Down 1.8%, Now Undervalued? - GuruFocus (Micron) — https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdzgwRGk3R1lSc0FyUVROZng5bnlTNWpaYU1vdUtWZEc5R292OWk2dloxYk9ZcjJnWmxRYk1SSUdMblc4bVotT21rOHFsT0N4bGluLUU0YUxrWmVXc3N2Z252SGxjOWQ3LXhpalNzUGZZX0drUWJEV3JPX1pHRllpOTRzTlFLYzdIbnNr?oc=5
+- +0,87 · CNBC · Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test (Semiconductors, China) — https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html
+- -0,86 · US stocks (Google News) · Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030. - The Motley Fool (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaFFFaExUSzBtQXg2WHVJeHgxY0lYNkd3N2hnNWVFRzVQcW5admpFSE5qYXVJT1M3enRmeUs3Z0UwRDJ1QmtJV3lEZVNhcDloZ1RkUWE3a1NXTmtXZDhmcGtkZzYwaGloRDhtZF9rbldERVNmc21qODJFd0pqQ2REUFFybTlzbzIwcVRTQ0hfTTJFWGlMcXRueGU4MlVzbEhaTXQzYXN3ZWR1ZmZMcnd2YjExTHgxSGJNNVdfRFBCNWlMR3N3S0FSSFVFWkc0TFExejNoSUVuWWVSdHZBWDg1TmxvVUhBQQ?oc=5
 - -0,93 · Memory chips (Google News) · Nvidia's share of HBM demand set to fall below 50% in 2027 - digitimes (NVIDIA, Memory chips) — https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN29pNjEzN1VyMkdNVUVWYndvaVc1WFZGeEZrdmU3NnRnVnVlaUZLX0VBQTRGb1BEWGpvcEZCM3RpZ2QzX2hsS09FQm9ISl95WEVXOHkzM0lsbFd3UHJjTUxXamZfZFNxczRiTGRwb1FLM0RuMjVCZzBDcy1nbEZfc2JIQmMxalkw?oc=5
 - +0,90 · Japan and Asia markets (Google News) · KOSPI Rises Nearly 1% in Early Trading... SK hynix Up 2% [fn Opening Market Update] - 파이낸셜뉴스 (SK Hynix, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tYXpIVHJNaWtwSllZek40OVhPelRJLTBlZExPM1JZYnZZZ0dnOS1rX0hxQmN3YW10dEZkWFBTRU9XMHVrX3NTLS1weVMyWkZUTHFtRVIyT3k?oc=5
-- -0,78 · Reuters (via Google News) · Singapore prosecutors charge Megaspeed in case linked to Nvidia chips - Reuters (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5
-- -0,85 · Bloomberg (via Google News) · Gold Edges Lower as Investors Assess Rising Mideast Tensions - Bloomberg (Gold and silver) — https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRxWjU0NXdxZW9wbVlESU1ZYS1mN0tzRjVRRXVjMmtLUW5lWmVOZEFpNEN1YjVVSHhmMUVyQm5FR29PSGJoQXpMcjBFeDI0WjJuQ2hXUkdjSktmTjBPZDRvcXBhYU1ublF2Y1pkZnZWZ3dpZ1hXZEo4WDR3aWlMdTJ2R3BTb2poNmlzRUt4ZVRZdGlXRDJ1ZlM5WXVMZEhIUWR3Wmt2cWMxVkVFYjIzeQ?oc=5
-- -0,84 · Bloomberg (via Google News) · Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZhOGN3c0IxbjhpRU1NX3R3M2IwWGRMS2M2UGNTQnFFTGJLNjZyOGszSG9wYXgwUkZZbENJQVpBUmJoZXhMWDBReXE0emhqbXo4bkNqd1hxTzdtLWRvTkhqTWtKRGVmdGZwWU4zcUt4RXNDenNkM0ZMaDY1Si1VYmdpelBEWHhkSVEtOU9oTkUzQnpuM2o2UWRGZTBPQQ?oc=5
-- +0,88 · Japan and Asia markets (Google News) · KOSPI and KOSDAQ rise by over 1%… Samsung Electronics and SK Hynix up despite U.S. airstrike on Cuba - 머니투데이 (SK Hynix, Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMibEFVX3lxTE9ySThkVTdjQ1JXTEp1RkZnVkQtT3RidVJRcDNiVEQ4VHA1bmpIU2VTZ2V4WGZQaW9Hbk1ldXE5VEoxZ2ZYRmxqa2V5X2tOVmdMN3JEVl9PZmluQjZ2QmdnSXVNTzlQZTZQSEgzNQ?oc=5
 
 ## Paris en cours du desk
 
@@ -189,11 +189,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,46 | 29/12 | +0,1 % | +0,3 % | +2,4 % |
+| Dollar (DXY) | 106,43 | 29/12 | +0,0 % | +0,3 % | +2,3 % |
 | EUR/USD | 1,07 | 29/12 | -0,3 % | -0,1 % | -2,8 % |
-| USD/JPY | 162,67 | 29/12 | +0,5 % | +0,6 % | +2,1 % |
-| Brent | 89,04 | 29/12 | -1,2 % | -1,7 % | -6,7 % |
-| Or | 3623,30 | 29/12 | +0,6 % | -0,3 % | -0,4 % |
+| USD/JPY | 162,68 | 29/12 | +0,5 % | +0,6 % | +2,1 % |
+| Brent | 88,84 | 29/12 | -1,5 % | -2,0 % | -6,9 % |
+| Or | 3631,70 | 29/12 | +0,8 % | -0,1 % | -0,2 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

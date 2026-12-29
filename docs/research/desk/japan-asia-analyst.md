@@ -1,17 +1,17 @@
 # Japon et Asie développée (calcul GitHub)
 
-*`japan-asia-analyst` — 29/12/2026 04:15 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`japan-asia-analyst` — 29/12/2026 07:41 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Korean equities (+2.5 pt/an) ; le moins attractif : Japanese yen (-0.4 pt/an).
 
 - Korean equities : 1 mois +9,3 %, 12 mois +47,4 %, -36 % du plus haut, vol 62 % ; familles trend +0.7, macro +0.4, regime +0.2, value -0.5, house +0.7 → **positive** (accord 80 %) ; vues publiées +0.7 (3) ; poids +0,1 % (-0,7 % vs 60/40).
 - Taiwanese equities : 1 mois +0,2 %, 12 mois +32,7 %, -29 % du plus haut, vol 68 % ; familles trend +0.7, macro +0.4, regime +0.1, house +0.2 → **positive** (accord 100 %) ; vues publiées +0.2 (4) ; poids +1,3 % (+0,1 % vs 60/40).
 - Japanese equities : 1 mois +3,0 %, 12 mois +11,6 %, -10 % du plus haut, vol 25 % ; familles trend +0.5, macro +0.4, regime +0.0, value +0.2, house +1.0 → **positive** (accord 100 %) ; vues publiées +1.0 (4) ; poids +3,4 % (+0,1 % vs 60/40).
-- Japanese yen : 1 mois -2,2 %, 12 mois -4,2 %, -7 % du plus haut, vol 5 % ; familles trend -0.3, macro -0.3, regime +0.3, value +1.0, carry -1.0, house -1.0 → **negative** (accord 67 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
+- Japanese yen : 1 mois -2,2 %, 12 mois -4,2 %, -7 % du plus haut, vol 5 % ; familles trend -0.3, macro -0.3, regime +0.3, value +1.0, carry -0.9, house -1.0 → **negative** (accord 67 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
-- Nikkei 225 : 60,448 (+92 sur un mois, z -0.2 ; percentile 5 ans 89 %).
-- USD/JPY : 163 (+3 sur un mois, z +0.7 ; percentile 5 ans 99 %).
-- USD/KRW : 1,333 (-10 sur un mois, z -0.3 ; percentile 5 ans 37 %).
+- Nikkei 225 : 60,756 (+400 sur un mois, z -0.1 ; percentile 5 ans 90 %).
+- USD/JPY : 163 (+3 sur un mois, z +0.8 ; percentile 5 ans 99 %).
+- USD/KRW : 1,330 (-14 sur un mois, z -0.4 ; percentile 5 ans 35 %).
 - Japan CPI : +2,1 % sur un an (précédent +1,9 %, au 09/2026).
 - BoJ policy rate : 1.23 (+0.00 sur un mois, z -0.6 ; percentile 5 ans 100 %).
 - JGB 2Y : 1.89 (+0.13 sur un mois, z +1.0 ; percentile 5 ans 98 %).
