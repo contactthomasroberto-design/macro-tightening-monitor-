@@ -37,14 +37,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,86 · Bloomberg (via Google News) · China’s Economic Support to Cuba Faces Test After US Strikes - Bloomberg (China) — https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2NWRnEzLXFDYVpFbE5xTEh5a01MZU5xcDNvNmVIMV9aLW96eHluMWlRZVJ0NVU2RDZZbExyd29meElnSjQ5MHUyaUtKQkdkZHVmelljZkZuTVRHRDBrT0s0bTREWXY5SEFRbFE1by10TnlIM0txa29KRWYtVXB1UVE0clBiTEFZSDlaOWhqalJhSlBTRzdUVkhmcFBPb3FjSXJkUDZTOHhyVmRRSjlYSw?oc=5
+- -0,95 · Memory chips (Google News) · Micron and SK Hynix shares fall as the Pentagon takes China's top RAM maker off blacklist - TechSpot (SK Hynix, Micron, China) — https://news.google.com/rss/articles/CBMilAFBVV95cUxNc2dTZVh2YUJudGk2QUprMURPeUlrVmdmZHMtX18wbmM1WHJmZEdxeWZEZ19BQ0NvQ3phVk5GYjlhX0V0VHM5UzRxMjZ3SDZCTVpsZzNaYUhnbFlfUUI3SXBoeHRhYkFqZk9CQkkwTThNd3lHYzBfYTlSZHZ4NjhRSFpYOXZwNk1TMjNWdVUyVnh0bHlt?oc=5
 - -0,93 · Memory chips (Google News) · Micron Stock Is Down 39% Since June. Are Cheap Chinese Chips A Reason To Sell? - Trefis (Micron, Semiconductors, China) — https://news.google.com/rss/articles/CBMizwFBVV95cUxPY3Z4NExrbndScXRteHpiazY3ZVdtZnFrYjk5NXd3NGRMTTlENzFnNjhUSkg3UDFVaGxzUjBtZGlHdnh0bHpQblF5ekNQNVBCcnhCZFI2Q0xDSnEzNmpDODFvY1AyOVYwUlA4b0lGaHIwMngtUlI1bjBoNklwM0p3aS1Jd3hsczY3bzF1NzRuY3hSOVdwVXhfUVJzSGM1TDVuVlVWMjZiQmRRRGFaQlBSbHAxWEk1U1oxbHJsRXlEM0ZCV1VPMVIyQzZwa3RaUG8?oc=5
+- -0,85 · Bloomberg (via Google News) · Chinese Cities Abruptly Clamp Down on End-of-Year Festivities - Bloomberg (China) — https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbmtfRHpZUjJxYWx4RVFlc2FQalo1SlRKcXNBbmhvckZDN0tlY2I5cUdQZHlhREdPTGFOR1hfQzlsYVdiLWY4VjdzNm8tTTVRd2hzbVFiSlZEWXNSeHlkLU5OMjhZZW5lUjVMTDI2NnJia0hKdWt6MTVhSXZWRXJxWmhXNEtTSW1YOHVQbmhlZTlRTXVlRXA4cjlWd3duTzdUb3R0SUJOSlp0bG83N25PVXM2aW15QVRiQzd4MkV4Y01OeVk?oc=5
+- +0,92 · Memory chips (Google News) · Netlist (NLST.US) Surges Over 600% in 2026, Outperforming Micron and Western Digital; Returns to Nasdaq After Seven-Year Absence Amid Wall Street Bullishness - Moomoo (Micron, US stocks) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzRtZnd3TS1Iano2MlB4emxPRVoyTVVfNHZRU2pEbG1yR0l5cmdzcDhYMmktV0NXa1laMFJQRUpvWGJXcTlLa0dvQW5LbTVKSTZTTi15N1Z2UFNwWHJ5Rzd6SEVfeG02TW5jOWJVOG5EMFpZVlo0U3hRLWtyWnh1SkJJV2paTzNPdmFoc1NrbEdfSGRkakhuS1hJSElBRWVJR21GRm9TNS1ES3c?oc=5
 - +0,84 · Reuters (via Google News) · South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll - Reuters (Semiconductors, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHlrcmhyTXVzdHV5cWRiQm5jaFR1NThtdFl2M20tdjBPRFJHbThUN0R3bFFGU2g2allGSjl2MTI0RkpXODhGUmRPNFplTTQzbkdCNzVOZm9wcy1mLVFSV2c1LXlUTVBYWUFSZWhQTDlaeWVDems2NngzbVBZWFZxeHI1VWg4UGlkcjNqVWEyamdMOFFaZkF2QURZOTBGWlBrVU9MTTFsajRSOWtmRjFyTUFFazNlZkM3?oc=5
 - -0,96 · Memory chips (Google News) · Micron Stock Is Down 40% From Highs Over AI Demand Fears - Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMiygFBVV95cUxPbXVqRVlTRnhoYzR6SnRKM3U3UVhqZWJubHpxVTZuWjZ1RmhuaFd2U2QwQVRSTV9maS00REFiR05aRm9ldXB3UndUdFhwU3k4U0d4LUVhaDQ2Vks1QldSQk1yY2xNVkV1MU4yU3ViYXhfOVZsejBNMDUyTW5CVHRqZ0dKMzNoUmdXb202YUYyaHd6eEZtTFQwUVh1SVVmS2NTSDFhZmJTcmg0ZXRvVUlEQ3ZlbHZOTEFiMnI4Sm0wSjZoMEdxZWhqVjVB?oc=5
-- -0,92 · Financial Times markets · Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026 (China) — https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1
-- +0,73 · Reuters (via Google News) · EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target - Reuters (China) — https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR19lUGFMZXFhdHN6QUZsOVktUnBDNmx3Z0JsakRCNFlTenZHY01XWGJjMG1Hbms1QlQxWkxDU0p1ZzJnQU9kWm43SnZJdU5WYS1jX080R1psb0d1M2hhU1RuUXVOaGtsT2FmZUJXTm5LNDE3Z1NHSEJlQTYxaW1GSXJUYjIwLUdYVlVnaWo2UVNkRV9KVWpickN3MENYQ1gyTkJiR3BHM1dhRHVwa2duamlEbU1sSU9CZ1lIRVlaNWFpdw?oc=5
-- -0,96 · Memory chips (Google News) · Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist - Benzinga (SK Hynix, Micron, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSmhNejVROHVkNTZoVUdpcnR2aXFfODZNWk9pOHB2eFZmdF94Wi13Q0w3Q3NqZGZGNVdMQXFpQk1lQi11VzBsX1M1eUdBdmpGYmEzLWRaSFdBLUotWDRqTWdyUlQxUjE4RG1oeGpqWklHZnRYcGVYVlQ1VGRWUE1PUEhrVWdoOHpmWVFER1JGdnhTalFHS0Ffby1iUFVldFZiQVpmbVJmYk05bFRyZUVneFdKYzlQSldnSUlKZDdGdzBHeG1oM1E0NllpbjNXOU5TdWtoNGxnbkFsMDhXcWZ0UkhTR2pxNEFJOUNDMzVNaXRlVTA?oc=5
-- -0,94 · Bloomberg (via Google News) · US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment - Bloomberg (China) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFuMkUxR1dGNHNhaUVzODdCbHpid0Mwcm92Z3J5dTNReEh3S2ZERHlXRGY5VG9rUzJ5TlF1eGg0OFV1Q1FCUFk3ZDNBUlFlc1VkMEh3RmlIQ2VlR25HTGYxemlBbXFNdEd5LXYtRDBsejdOQWU0SVowUlNwTGlJdkRpbnJPcERwZ3hJN09kQkxmTUtlZnpyVFdxYktLT0ZqVVFfNnNGUlhTLWtNeS1XT1Rrdw?oc=5
-- -0,71 · Bloomberg (via Google News) · Chinese Cities Abruptly Clamp Down on End-of-Year Festivities - Bloomberg.com (China) — https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbmtfRHpZUjJxYWx4RVFlc2FQalo1SlRKcXNBbmhvckZDN0tlY2I5cUdQZHlhREdPTGFOR1hfQzlsYVdiLWY4VjdzNm8tTTVRd2hzbVFiSlZEWXNSeHlkLU5OMjhZZW5lUjVMTDI2NnJia0hKdWt6MTVhSXZWRXJxWmhXNEtTSW1YOHVQbmhlZTlRTXVlRXA4cjlWd3duTzdUb3R0SUJOSlp0bG83N25PVXM2aW15QVRiQzd4MkV4Y01OeVk?oc=5
+- -0,87 · Bloomberg (via Google News) · US Removes Chinese Memory Linchpin CXMT from Pentagon Blacklist - Bloomberg (China) — https://news.google.com/rss/articles/CBMitAFBVV95cUxNc2Eza3p2NkFSMHBUcDdhOVctZl95Nk0yWU50WUxrclFsWE9jdEFwUFRMVWg1cFl1cVJ3MUlBamtfbGxyVnhOcWNibXRnVXpTMC1PN3owUVZUZ3E5U0R3Q2ZjaGVFZlg5WUVBNnFvaklZdWhqbUpRaEZvbnMzTm9KOWRXVk1CTTlGMmZhWUN2eHZFUlF6ck03a0RkemotWW1NcEpfZDc4VWRmTmk5d2FMWFlCaUM?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| VNM | Actions émergentes | hors univers | -1,6 % | -8,8 % | -20,7 % | -1,00 |
-| INDA | Actions émergentes | détenu | -0,4 % | -2,7 % | -4,3 % | +0,14 |
-| KSA | Actions émergentes | hors univers | -0,9 % | -2,5 % | -5,1 % | -0,67 |
-| EWS | Actions monde | hors univers | -0,3 % | -2,0 % | +1,9 % | -0,82 |
-| EWL | Actions monde | hors univers | -0,6 % | -1,7 % | +6,9 % | +0,18 |
-| EIDO | Actions émergentes | hors univers | -0,8 % | -1,5 % | -43,7 % | -0,97 |
-| QAT | Actions émergentes | hors univers | +0,6 % | +6,1 % | +3,4 % | +1,22 |
-| IWF | Actions US | hors univers | -0,4 % | +6,5 % | -3,5 % | -0,01 |
-| QQQ | Actions US | hors univers | -0,3 % | +7,2 % | +11,0 % | +0,29 |
-| ARGT | Actions émergentes | hors univers | -0,9 % | +8,6 % | -19,6 % | -0,21 |
-| EWY | Actions émergentes | détenu | -1,4 % | +9,3 % | +45,3 % | +0,28 |
-| MTUM | Actions US | univers | +0,0 % | +10,2 % | +8,7 % | +0,18 |
+| EWZ | Actions émergentes | univers | +0,2 % | -5,8 % | -0,9 % | -0,59 |
+| VNM | Actions émergentes | hors univers | +0,8 % | -5,7 % | -20,1 % | -0,79 |
+| EIDO | Actions émergentes | hors univers | -0,2 % | -4,3 % | -43,8 % | -1,09 |
+| EPU | Actions émergentes | hors univers | +0,1 % | -3,5 % | +3,7 % | -0,58 |
+| VWO | Actions émergentes | hors univers | +0,2 % | -3,1 % | -2,3 % | -0,72 |
+| EWS | Actions monde | hors univers | +0,8 % | -2,7 % | +2,7 % | -0,81 |
+| IWF | Actions US | hors univers | +0,0 % | +4,3 % | -3,4 % | -0,13 |
+| QQQ | Actions US | hors univers | +0,0 % | +4,5 % | +11,1 % | +0,14 |
+| QAT | Actions émergentes | hors univers | -0,1 % | +5,7 % | +3,3 % | +1,27 |
+| ARGT | Actions émergentes | hors univers | +1,0 % | +5,9 % | -18,8 % | -0,28 |
+| EWY | Actions émergentes | détenu | +1,9 % | +6,0 % | +48,1 % | +0,20 |
+| MTUM | Actions US | univers | +0,2 % | +7,1 % | +8,9 % | +0,04 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -229,18 +229,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Thématiques | 9 | +0,2 % | +4,8 % | -14,5 % |
-| Actions émergentes | 22 | -0,2 % | +2,0 % | -4,7 % |
-| Actions monde | 18 | +3,1 % | +1,8 % | +6,7 % |
-| Immobilier | 3 | +2,7 % | +1,7 % | -4,8 % |
-| Actions US | 13 | +1,5 % | +1,4 % | +11,0 % |
-| Secteurs US | 17 | +2,3 % | +1,1 % | +12,3 % |
-| Crédit | 16 | +0,1 % | -0,0 % | -0,7 % |
-| Matières premières | 18 | -1,3 % | -0,8 % | -6,3 % |
-| Stratégies alternatives | 15 | +0,3 % | -0,8 % | -1,9 % |
-| Obligations d'État | 12 | -0,2 % | -1,0 % | -0,9 % |
-| Devises | 9 | +0,1 % | -2,2 % | -4,1 % |
-| Crypto | 3 | +6,5 % | -19,2 % | -46,2 % |
+| Immobilier | 3 | +2,0 % | +1,2 % | -4,7 % |
+| Thématiques | 9 | -0,0 % | +0,9 % | -14,4 % |
+| Secteurs US | 17 | +1,5 % | +0,2 % | +12,4 % |
+| Actions US | 13 | +1,0 % | +0,1 % | +10,9 % |
+| Actions monde | 18 | +1,7 % | +0,1 % | +6,7 % |
+| Crédit | 16 | +0,0 % | -0,4 % | -0,9 % |
+| Actions émergentes | 22 | +0,1 % | -0,8 % | -4,9 % |
+| Stratégies alternatives | 15 | +0,2 % | -0,9 % | -1,9 % |
+| Obligations d'État | 12 | -0,1 % | -1,1 % | -1,0 % |
+| Matières premières | 18 | -0,9 % | -2,0 % | -6,2 % |
+| Devises | 9 | +0,1 % | -2,0 % | -4,1 % |
+| Crypto | 3 | +8,6 % | -18,9 % | -46,4 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

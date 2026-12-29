@@ -1,6 +1,6 @@
 # Europe : actions, euro, franc, obligations (calcul GitHub)
 
-*`europe-analyst` — 29/12/2026 11:10 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`europe-analyst` — 29/12/2026 14:33 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : European equities (+0.5 pt/an) ; le moins attractif : Swiss franc (-0.6 pt/an). 1 désaccord(s) avec les vues publiées.
 
@@ -9,14 +9,14 @@
 - Euro : 1 mois -2,8 %, 12 mois -8,6 %, -11 % du plus haut, vol 6 % ; familles trend -0.8, macro +0.1, regime -0.4, value +0.3, carry -0.8, house -1.0 → **negative** (accord 67 %) ; vues publiées -1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - Swiss franc : 1 mois -4,1 %, 12 mois -9,4 %, -12 % du plus haut, vol 7 % ; familles trend -0.8, macro -0.2, regime -0.2, value -0.3 → **negative** (accord 100 %) ; vues publiées +0.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
-- Euro Stoxx 50 : 6,292 (+277 sur un mois, z +1.1 ; percentile 5 ans 96 %).
-- EUR/USD : 1.07 (-0.03 sur un mois, z -1.4 ; percentile 5 ans 24 %).
+- Euro Stoxx 50 : 6,293 (+278 sur un mois, z +1.1 ; percentile 5 ans 96 %).
+- EUR/USD : 1.07 (-0.03 sur un mois, z -1.4 ; percentile 5 ans 25 %).
 - HICP : +3,7 % sur un an (précédent +4,0 %, au 11/2026).
 - HICP core : +2,4 % sur un an (précédent +2,6 %, au 11/2026).
 - HICP services : +3,1 % sur un an (précédent +3,3 %, au 11/2026).
 - unemployment : 6.60 (+0.00 sur un mois, z +0.0 ; percentile 5 ans 75 %).
 - ECB deposit rate : 2.75 (+0.25 sur un mois, z +2.3 ; percentile 5 ans 62 %) ⚠.
-- euro 2Y AAA : 3.02 (+0.05 sur un mois, z +0.2 ; percentile 5 ans 90 %).
+- euro 2Y AAA : 3.00 (-0.03 sur un mois, z -0.2 ; percentile 5 ans 88 %).
 - Bund 10Y (moyenne mensuelle BCE) : 3.29 (-0.12 sur un mois, z -0.9 ; percentile 5 ans 97 %).
 - BTP-Bund spread (moyenne mensuelle BCE) : 1.20 (-0.06 sur un mois, z -0.4 ; percentile 5 ans 38 %).
 - OAT-Bund spread (moyenne mensuelle BCE) : 1.52 (+0.04 sur un mois, z +0.2 ; percentile 5 ans 100 %).

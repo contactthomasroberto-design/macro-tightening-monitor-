@@ -10,4 +10,4 @@ Aucun mouvement inhabituel.
 
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
-| UNG | Matières premières | hors univers | -11,5 % | **-3,3** |
+| BIZD | Stratégies alternatives | hors univers | -3,1 % | **-2,6** |

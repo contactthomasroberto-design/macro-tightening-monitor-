@@ -2,12 +2,12 @@
  "date": "2026-12-29",
  "alerts": [
   {
-   "id": "UNG",
-   "label": "UNG (Matières premières)",
-   "date": "2026-12-28",
-   "change": -0.11451,
+   "id": "BIZD",
+   "label": "BIZD (Stratégies alternatives)",
+   "date": "2026-12-29",
+   "change": -0.03105,
    "pct": true,
-   "z": -3.3419555747615277
+   "z": -2.643481010679681
   }
  ],
  "analogs": [

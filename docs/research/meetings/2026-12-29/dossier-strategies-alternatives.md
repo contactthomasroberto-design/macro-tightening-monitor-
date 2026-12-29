@@ -24,13 +24,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - +0,92 · Bloomberg (via Google News) · Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUNBT0tSSEw4dzljaldSdUFRNjJmV2FNWlZ6MXFwbEY3TmxFeC13WDJvQVpaWWxLRkM5emN1ME9TSk1iME9UaW9GRWJJd3ZPWTAtTlZRTmNNdElGSXpIZVBWR1kxbUhiTGlQeS1vMXhkNTRNb2lDTXc3R01COWpMT0ZKbUhnTE9TbXROSndnQzhTdktxUW5DTzR4Rlo2Y1lkb2lIVk1tZjljU2lsNGxtOVR2dkNSdw?oc=5
+- +0,92 · Memory chips (Google News) · Netlist (NLST.US) Surges Over 600% in 2026, Outperforming Micron and Western Digital; Returns to Nasdaq After Seven-Year Absence Amid Wall Street Bullishness - Moomoo (Micron, US stocks) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzRtZnd3TS1Iano2MlB4emxPRVoyTVVfNHZRU2pEbG1yR0l5cmdzcDhYMmktV0NXa1laMFJQRUpvWGJXcTlLa0dvQW5LbTVKSTZTTi15N1Z2UFNwWHJ5Rzd6SEVfeG02TW5jOWJVOG5EMFpZVlo0U3hRLWtyWnh1SkJJV2paTzNPdmFoc1NrbEdfSGRkakhuS1hJSElBRWVJR21GRm9TNS1ES3c?oc=5
 - -0,96 · Memory chips (Google News) · Micron Stock Is Down 40% From Highs Over AI Demand Fears - Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMiygFBVV95cUxPbXVqRVlTRnhoYzR6SnRKM3U3UVhqZWJubHpxVTZuWjZ1RmhuaFd2U2QwQVRSTV9maS00REFiR05aRm9ldXB3UndUdFhwU3k4U0d4LUVhaDQ2Vks1QldSQk1yY2xNVkV1MU4yU3ViYXhfOVZsejBNMDUyTW5CVHRqZ0dKMzNoUmdXb202YUYyaHd6eEZtTFQwUVh1SVVmS2NTSDFhZmJTcmg0ZXRvVUlEQ3ZlbHZOTEFiMnI4Sm0wSjZoMEdxZWhqVjVB?oc=5
 - -0,84 · Bloomberg (via Google News) · Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh - Bloomberg (Copper and metals) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGxMQnhRbk9xN2xrRG9hMDVXcjRGaWpURklIblA2V1pVaTFQSDBpc1BUanNpdkJLOVVGT3lmR1dRUTdUdV9iZGMzajdoSVRHZTNtQ2l6cHhPY3ZRRWtwTUxnY0ZVeEJBaVhEekgzSTFhMG9zRDcxN2QzTUlWcld0dHhGTEpEUHpfMnJ2VEhGN2NhVlotdC1uYmRlRFh3QUUzTDZRTlhiU3MwaUtUdFJoNw?oc=5
+- +0,59 · Bloomberg (via Google News) · South Africa’s Rand Hits Record Correlation With Gold Prices - Bloomberg.com (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQc09vMTZULXN2UVhqOXdRejhnekdDUXNmdERqRDNjNy1MMXQzcW9SN1JKTDVkYUpiYjVhS0tGcExQUi1hQzJNcFo5MHBKdkhFM2V3TUVoNko2aWhNXzJ2MDl1VHdpcnUyVG10bUtPeUR4WjEzNFhLbFNzalA5THRlVXVXcDBDN1NXS0M0Njd5ZWM0NlFIdVA3RDdHUE5IS0oydDVicDNaeEtXNVJldEJxSA?oc=5
 - -0,86 · US stocks (Google News) · Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030. - The Motley Fool (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaFFFaExUSzBtQXg2WHVJeHgxY0lYNkd3N2hnNWVFRzVQcW5admpFSE5qYXVJT1M3enRmeUs3Z0UwRDJ1QmtJV3lEZVNhcDloZ1RkUWE3a1NXTmtXZDhmcGtkZzYwaGloRDhtZF9rbldERVNmc21qODJFd0pqQ2REUFFybTlzbzIwcVRTQ0hfTTJFWGlMcXRueGU4MlVzbEhaTXQzYXN3ZWR1ZmZMcnd2YjExTHgxSGJNNVdfRFBCNWlMR3N3S0FSSFVFWkc0TFExejNoSUVuWWVSdHZBWDg1TmxvVUhBQQ?oc=5
 - -0,85 · Bloomberg (via Google News) · Gold Edges Lower as Investors Assess Rising Mideast Tensions - Bloomberg (Gold and silver) — https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRxWjU0NXdxZW9wbVlESU1ZYS1mN0tzRjVRRXVjMmtLUW5lWmVOZEFpNEN1YjVVSHhmMUVyQm5FR29PSGJoQXpMcjBFeDI0WjJuQ2hXUkdjSktmTjBPZDRvcXBhYU1ublF2Y1pkZnZWZ3dpZ1hXZEo4WDR3aWlMdTJ2R3BTb2poNmlzRUt4ZVRZdGlXRDJ1ZlM5WXVMZEhIUWR3Wmt2cWMxVkVFYjIzeQ?oc=5
 - -0,84 · Bloomberg (via Google News) · Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZhOGN3c0IxbjhpRU1NX3R3M2IwWGRMS2M2UGNTQnFFTGJLNjZyOGszSG9wYXgwUkZZbENJQVpBUmJoZXhMWDBReXE0emhqbXo4bkNqd1hxTzdtLWRvTkhqTWtKRGVmdGZwWU4zcUt4RXNDenNkM0ZMaDY1Si1VYmdpelBEWHhkSVEtOU9oTkUzQnpuM2o2UWRGZTBPQQ?oc=5
-- +0,82 · Memory chips (Google News) · Samsung Electronics, SK hynix rise despite Wall Street losses - mkbn.mk.co.kr (SK Hynix, Samsung, US stocks) — https://news.google.com/rss/articles/CBMiVkFVX3lxTFBram5panBLZnlyaXh5TWVyNWFwbjlnZTBlUjd5cU5ILUtKWjEySnhQcmJuUUY3RGtub2ZMdVNsU0lBWTM3QzZqWk1RcVNqdFZpeFUxZE1R?oc=5
-- -0,82 · Reuters (via Google News) · Wall Street dips as China chip curbs, Cuba attack dampen risk appetite - Reuters (Semiconductors, China, US stocks) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
 
 ## Paris en cours du desk
 
@@ -44,18 +44,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | -3,5 % | -27,4 % | -34,1 % | -0,57 |
-| BITO | Crypto | hors univers | -1,9 % | -19,3 % | -46,2 % | -1,32 |
-| IBIT | Crypto | hors univers | -2,1 % | -19,2 % | -44,6 % | -1,31 |
+| VIXY | Stratégies alternatives | hors univers | -0,5 % | -21,7 % | -34,4 % | -0,48 |
+| BITO | Crypto | hors univers | -0,3 % | -19,1 % | -46,4 % | -1,32 |
+| IBIT | Crypto | hors univers | -0,2 % | -18,9 % | -44,7 % | -1,31 |
 | VIXM | Stratégies alternatives | univers | -2,2 % | -11,8 % | -14,0 % | -0,53 |
-| ETHA | Crypto | hors univers | -1,2 % | -7,9 % | -47,8 % | -0,77 |
-| CTA | Stratégies alternatives | univers | -1,5 % | -6,5 % | -8,3 % | -1,13 |
+| ETHA | Crypto | hors univers | +0,3 % | -6,7 % | -47,6 % | -0,75 |
+| CTA | Stratégies alternatives | univers | +0,6 % | -6,1 % | -7,8 % | -1,05 |
+| DBMF | Stratégies alternatives | univers | +0,0 % | +1,1 % | +15,6 % | +0,46 |
+| VNQI | Immobilier | hors univers | +0,1 % | +1,2 % | -4,7 % | +0,09 |
 | QAI | Stratégies alternatives | univers | -0,2 % | +1,4 % | +5,7 % | +0,29 |
-| DBMF | Stratégies alternatives | univers | +0,3 % | +1,6 % | +15,6 % | +0,52 |
-| VNQI | Immobilier | hors univers | -0,5 % | +1,7 % | -4,8 % | +0,09 |
-| VNQ | Immobilier | détenu | +0,0 % | +3,4 % | +14,9 % | +0,94 |
-| AMLP | Stratégies alternatives | hors univers | +0,0 % | +5,0 % | +18,0 % | +0,73 |
-| MLPX | Stratégies alternatives | hors univers | -0,3 % | +6,9 % | +29,6 % | +1,25 |
+| VNQ | Immobilier | détenu | -0,2 % | +2,5 % | +14,7 % | +0,86 |
+| AMLP | Stratégies alternatives | hors univers | -0,1 % | +4,1 % | +18,0 % | +0,72 |
+| MLPX | Stratégies alternatives | hors univers | +0,0 % | +6,4 % | +29,7 % | +1,27 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -150,9 +150,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 24/12 | +0 pb | -3 pb | -3 pb |
 | Spread haut rendement (OAS) | 3,53 | 24/12 | -2 pb | -18 pb | -24 pb |
-| VIX | 15,95 | 29/12 | +0,52 pt | -1,05 pt | -7,86 pt |
+| VIX | 15,69 | 29/12 | +0,26 pt | -1,31 pt | -8,12 pt |
 | VIX 3 mois | 18,71 | 24/12 | -0,45 pt | -3,30 pt | -6,76 pt |
-| MOVE (volatilité des taux) | 88,69 | 28/12 | +5,96 pt | +1,65 pt | -8,85 pt |
+| MOVE (volatilité des taux) | 88,98 | 29/12 | +0,29 pt | +2,05 pt | -6,32 pt |
 | Conditions financières (Chicago Fed) | -0,44 | 18/12 | -0,01 pt | -0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,24 | 18/12 | -0,01 pt | +0,63 pt | +0,59 pt |
 
@@ -177,8 +177,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 28/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,87 | 24/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,95 | 29/12/2026 | 38 | -0,4 | 9,14 / 82,69 | 2006 |
-| MOVE | 88,69 | 28/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
+| VIX | 15,69 | 29/12/2026 | 36 | -0,5 | 9,14 / 82,69 | 2006 |
+| MOVE | 88,98 | 29/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

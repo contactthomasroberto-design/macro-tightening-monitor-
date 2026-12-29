@@ -50,13 +50,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,93 · Bloomberg (via Google News) · Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears - Bloomberg (Inflation, Rates) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0pBbkhqWC1rSmhUUDVyaDhjdlpuWjVnQkJ6TXZlVHZFYU1qN0o3MTEyb2RwemJnWjhaNlVCc3NsX2lrcFZuUTFna0xQZXFUOHRhNFdWR1M3ZFYxZVRWNEExd0pHMGx5S1hJWDRvalJOODZ1clB0WndMTm5JS2V3aXoyalhHeGJsaEJJWmd4MGJXc2NDRHpMZDdvYURCdmhuNURoeUg2MTJ0dnNRLV9QbjM0TQ?oc=5
+- -0,93 · MarketWatch · How weak U.S. Treasury auctions are leading global bond markets lower (Rates) — https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories
+- +0,59 · Bloomberg (via Google News) · South Africa’s Rand Hits Record Correlation With Gold Prices - Bloomberg.com (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQc09vMTZULXN2UVhqOXdRejhnekdDUXNmdERqRDNjNy1MMXQzcW9SN1JKTDVkYUpiYjVhS0tGcExQUi1hQzJNcFo5MHBKdkhFM2V3TUVoNko2aWhNXzJ2MDl1VHdpcnUyVG10bUtPeUR4WjEzNFhLbFNzalA5THRlVXVXcDBDN1NXS0M0Njd5ZWM0NlFIdVA3RDdHUE5IS0oydDVicDNaeEtXNVJldEJxSA?oc=5
 - +0,87 · Bloomberg (via Google News) · Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term - Bloomberg (Rates, Emerging markets) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPLUdXYklfSGJpeDdqX3hNQndFeTMweXZCNUJHTmxyckdyb2wxSTkwRXd3NXRSbmF0V3VuSmZ4eXp2N1FxZXRzRjNNeGJSdHZUM09RRnZKaGxYeE1iWjktdzNEcmN1WFloODNwOEZ1VV9HOFpweUpiWTRwT3JIcHAyMWx1S05xUjJwRXYtRjRkbVlldG9qYnNfMjNjRzAxNHVuZVVTOGxyLW9NN3pVbkkwUUN2bTdIQQ?oc=5
 - -0,67 · Bloomberg (via Google News) · Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap - Bloomberg.com (Rates, Dollar) — https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5
-- -0,95 · Memory chips (Google News) · DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand, Says TrendForce - TrendForce (Memory chips, Inflation, Tariffs and trade) — https://news.google.com/rss/articles/CBMicEFVX3lxTE9RMjhlWm5Wek8yTWxPUURNcnFzWjFtSFgwU1c4d1Mxc04yRHdiOU0ycVlCYnpqOHRySnJQaDF4QWRnNm5FRkkyWmxHYWo4UkQ2bG10MzFtaEtDVC1JUTVldmFBemRxR0JlMnA5dEJIcUM?oc=5
-- -0,94 · Oil and commodities (Google News) · Crude Oil Prices Slip in Futures Market, 29 Dec 2026 - CMB News (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMinAFBVV95cUxOUzB4QVg2Q2dybVhVTmwtMHF5ZTVmWjVhcnZJWE1URUp4RklqemlZa2Z6bmVJY3Mxb3BReFZwZnc4NTdJbS1rZEhVdkw0dWJqWVRoMmFCTXdVaGtVeHJZb3ZfUXNua0lqUm1ORzczMzFxaHdZSTlCNjNodnJsNHlNR2NhSE9WV0pORVJ2ZWU2MnVvbmd3bkVwRTFkNmY?oc=5
-- -0,94 · Memory chips (Google News) · TrendForce forecasts DRAM prices up, NAND flash down in 1Q27 - Crypto Briefing (Memory chips, Inflation) — https://news.google.com/rss/articles/CBMid0FVX3lxTE01MGwtbW9sVUpwQldEVXNLN2E0a2l6UzRfM3FydDhtbHBjM2ZZd0Z6RG80RXdwSS1rQ3NMeTJIZlNDY05ILWU3NXdXcjhtcGxzUVFqYThrVGVFODRCejh5NUEwUWNWSVM4ZXBkcE5SYjlzSExmQnhn?oc=5
-- +0,89 · China (Google News) · 3 Chip Stocks Gaining From US Export Controls on China - Simply Wall St (Semiconductors, Tariffs and trade, China) — https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX1d6WVZxak9RN0UtQlU0NXJ2TGp2TTd3T2ZYMUZGMHlBYTlfYVhIaEk1YWEyMENJdnhZUXU4ZXEyYXF5dlBkRU5aSEx4WG5GVFdPd3A4Mm5hcERpNDBJLXJWTGNkRHdKQkd3akpJYUJSVEpYWEFpRVdHRmpsVkdLS0swQ3pmeUx3OWtIV1hTWktoZUJDM2dUWVgxbVpNQ1h4M3FkczRxWTlsbzVmQlFBZlBZMnFmS1d4U0gycEtCRnhWSHNfeHJwSGdJT2hTVi15VjRfTmNlaUlCcXZMOVAzMdIB5gFBVV95cUxOazRNV1pvcE5OODcyNEFLMXZlMTZMMjRrYmdWd2NsbWNMdVJfbFJWaFZrQXByODhTajBQTTV3bHZUSkVqZW5TcWZqdUpIY2xZb3NDaGVkWTh0MUpSTENrdGd0RFJnOGlHNzR1QWlxSHUwVHJrSlgwb2xjNDhYM0tTQW5COXNwbmhBM19DR2R2bUk4OUFTX2ROdzU1eFA3dmxuTFlVTjBVQXhHZ1RBY19CUEhQVWhhRmdRbGc4TFJ3TGZDNUxFVU9PQzZxc3haQkpxOUVlMlZoeFNETHlCNnE1ZWtWWGlqQQ?oc=5
-- +0,89 · Oil and commodities (Google News) · Treasury and European Yields Rise on Improved Risk Sentiment, Higher Oil Prices - www.marketscreener.com (Inflation, Oil and energy, Rates, Europe) — https://news.google.com/rss/articles/CBMizAJBVV95cUxOWDRHUGlYZHRSRVZyWlpwdUp4MWFPNHZCUGRJYldGVjhadnk1dTVwc3NVWVpMdmkxd1FqajlLeHJVZEJNb3ozTUNjYmR4a2ZxMXo0Q0VOQnd4LTRpNzdhTnBBc3phcVUxZkFCaE14NmVoLURJdjlLcUhRWDlrVFJlS3hJUlVOOURkQzBhejkxU3FZdjFJaUNKNGpzUzJIT3BqYUdMR1RGbDF2UEZySGVGTGZvaGMxZnV6dXRXQjlnY3lMUDJhdmc1NlpTaE9rVUlPbjdKSW1qVU1MOEVrUTVyTWRVZmNhSFNpRThDb3YzMUlLenJ6TThHb3hnV3ZyVE5Lcjd4OEJMb0RmaWpqc2NXTnV5ZTVLNVBLSWE4QlR3b2gxWVM2akU5YWdSQmhLQ19KaVU2bmxYRncwM3lKSDNwVGVfYXdhVHFBcHVYMg?oc=5
+- +0,93 · Oil and commodities (Google News) · YDDL Guides FY2026 Revenue Up 12% on Copper Prices - GuruFocus (Inflation, Copper and metals) — https://news.google.com/rss/articles/CBMikgFBVV95cUxNalRfUUEyTkMxbFFlaHFsUGhseW5PUkNuYW01SkpxbmQ2ZmJYd1l2d0taQlRrb0RRQ1N4VVdHdm9pUTRUVzVDWklMODdmbUxCRkUtTXNyS0lndW9DMXRGZ2syd2t2Z2lVQVFMTXRGQXdXRHVlVG0tZDRwdVhyODdHTFNtVnpwbkgxemo3Nm9ZekllQQ?oc=5
+- -0,92 · Rates and bonds (Google News) · Dow futures fall 105 points, S&P 500 and Nasdaq 100 dip as AI worries and rising Treasury yields weigh on Wall Street | Hindustan Times - Hindustan Times (Rates, US stocks) — https://news.google.com/rss/articles/CBMilgJBVV95cUxOQ1h6X0NfMmMwc2NQR3VMRTNWRkp4VWRfYXVqUVpKY2lCcTJUS2o0UFZDTUpoOVlVV0s0RGp2N1hua2lOS3IzcDFMTVpVYTN4V0Z6ZXloWDFhOUZPVUx5X0hGYWJuTDV6NUh2Q3AxdldfWFlpQVhhWEltUE14UFZxZTMtZThySkwyWHpJcWVhQTlMWUxnWUhYbW1IN1R6WWhURV9EbGt5b0I4aG5TbGVfaWRaMzgzVWhranBvMUJVak0xODRTS1JJdzZOZXY1YVUweG1CMEtfUHl4RU8tOUxCSDhYcTcwaTgwZDd0SlJKWkllNzM1SWgtbHBKUUcwT29WVXg5SU9DWXJzWFZDY1JldWY5dEFPZ9IBmwJBVV95cUxNU3RpWVVzUFh2V2cwUGhvWmlfcllGYk9RRnpNdVRRNVR2U0pjZlg0UERyM1hEMUVSMTl0TmdYUFEzdjlCWV91UGpWYldYV1N3OTNOT21mSlFfRkR1UmpmVGRUSDdFcGwweU04TnBkMmJmN1lCT21iMzhvSkFNYW1OX2Nlb2loeGFhWHk4NEVIZFo3bXdUaU4tcXZ5THJvSFhrd2hvQUI1Q2Q0UEt0Zm90LURqY0N2aHFwRTdIMWtoLWtmTFFCOHJpNEZSYlFzSjBnQ3JLVHpsYWZQUTVyN21fRk5FTmd2M0g3bUthbTdHUTlBODM2TnA5QUcwTFM3MER1QmpmbG1MZmVfQlJ3cmQ0V1NXNWRhcjJ1OFFz?oc=5
+- -0,92 · Rates and bonds (Google News) · Treasury and European Bond Yields Climb Due to Geopolitical Concerns - WSJ (Rates, Europe) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPQWFSbjFFamhMYmY0bzBkLThIWEd1ZDBCaEtRaExOT0ZFX3haeFNFVlJ3WlZjQ0d0UkNiN2JteWZEVEozNWVxNlU4MHNrMmFrNTgxUF9VN1lyc09CNzdORXRQd2U2ZHlvbHcwQTd2WkJsUTdEM29GZzRxcm1BaFNJRjFSZVVYeEkyNm56MmRCQ3FpdGhsZXBJaXozTjVmeWQ0VS12RlNLTU9NR1pRa090N09fMFBjUQ?oc=5
 
 ## Paris en cours du desk
 
@@ -162,8 +162,8 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Fed, borne haute | 4,25 | 28/12 | +0 pb | +0 pb | +25 pb |
-| SOFR | 4,22 | 24/12 | +3 pb | +5 pb | +28 pb |
+| Fed, borne haute | 4,25 | 29/12 | +0 pb | +0 pb | +25 pb |
+| SOFR | 4,22 | 28/12 | +0 pb | +4 pb | +27 pb |
 | Treasury 2 ans | 4,85 | 24/12 | -1 pb | +4 pb | +22 pb |
 | Treasury 10 ans | 5,04 | 24/12 | +1 pb | +5 pb | +13 pb |
 | Treasury 30 ans | 5,43 | 24/12 | +1 pb | +5 pb | +13 pb |
@@ -172,8 +172,8 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Point mort d'inflation 10 ans | 2,17 | 28/12 | +0 pb | +3 pb | +5 pb |
 | Prime de terme 10 ans (ACM) | 0,66 | 24/12 | +0 pb | +1 pb | +1 pb |
 | BCE, taux de dépôt | 2,75 | 29/12 | +0 pb | +0 pb | +25 pb |
-| Zone euro AAA 2 ans | 3,02 | 24/12 | -0 pb | +5 pb | +5 pb |
-| Zone euro AAA 10 ans | 3,30 | 24/12 | +0 pb | +9 pb | +4 pb |
+| Zone euro AAA 2 ans | 3,00 | 28/12 | -2 pb | +4 pb | -3 pb |
+| Zone euro AAA 10 ans | 3,31 | 28/12 | +1 pb | +7 pb | +0 pb |
 | BoJ, taux au jour le jour | 1,48 | 25/12 | -0 pb | +25 pb | +25 pb |
 | JGB 2 ans | 1,89 | 25/12 | +0 pb | +2 pb | +14 pb |
 | JGB 10 ans | 2,77 | 25/12 | -1 pb | +3 pb | +6 pb |
@@ -199,8 +199,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 28/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,87 | 24/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,95 | 29/12/2026 | 38 | -0,4 | 9,14 / 82,69 | 2006 |
-| MOVE | 88,69 | 28/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
+| VIX | 15,69 | 29/12/2026 | 36 | -0,5 | 9,14 / 82,69 | 2006 |
+| MOVE | 88,98 | 29/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

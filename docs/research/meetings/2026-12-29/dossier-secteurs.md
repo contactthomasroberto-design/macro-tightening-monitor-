@@ -37,14 +37,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,96 · Memory chips (Google News) · TrendForce Warns of 8% NAND Price Drop as Micron Faces Pressure - TradingView (Micron, Memory chips) — https://news.google.com/rss/articles/CBMivwFBVV95cUxORVhldDBKdDkxeUVLTzgwV1JiZElXb0RkdkhpWFMzRFhTcTNYbzczUWNMMFRIc3lHREJEOWcyamRyUkRvSzFmOUNReGs0Nzg4N3RoU1dqRjZpbzdId3JxX0tCYVJQU29obDMxWlFIck5XaHljSlVlaURKMmZZaVpad1EyRmQtdmhFWDByeVFVQVBPMk5rLTZhYzd3U3FJdW1Sdk9RdjYydm5ORElpLW5CUHNPUFB1VTZPc3NtMXdRdw?oc=5
 - +0,92 · Bloomberg (via Google News) · Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUNBT0tSSEw4dzljaldSdUFRNjJmV2FNWlZ6MXFwbEY3TmxFeC13WDJvQVpaWWxLRkM5emN1ME9TSk1iME9UaW9GRWJJd3ZPWTAtTlZRTmNNdElGSXpIZVBWR1kxbUhiTGlQeS1vMXhkNTRNb2lDTXc3R01COWpMT0ZKbUhnTE9TbXROSndnQzhTdktxUW5DTzR4Rlo2Y1lkb2lIVk1tZjljU2lsNGxtOVR2dkNSdw?oc=5
+- -0,95 · Memory chips (Google News) · Micron and SK Hynix shares fall as the Pentagon takes China's top RAM maker off blacklist - TechSpot (SK Hynix, Micron, China) — https://news.google.com/rss/articles/CBMilAFBVV95cUxNc2dTZVh2YUJudGk2QUprMURPeUlrVmdmZHMtX18wbmM1WHJmZEdxeWZEZ19BQ0NvQ3phVk5GYjlhX0V0VHM5UzRxMjZ3SDZCTVpsZzNaYUhnbFlfUUI3SXBoeHRhYkFqZk9CQkkwTThNd3lHYzBfYTlSZHZ4NjhRSFpYOXZwNk1TMjNWdVUyVnh0bHlt?oc=5
+- +0,93 · Memory chips (Google News) · SK Hynix Accelerates AI Memory Production With 20% Efficiency Gain - TradingView (SK Hynix) — https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUHgya2pTU0tpcFh3ejRJYkxIS1prQVI3WVczLV9RcFA1b215V09XbkwwM3NPOEk3ODMxT0RyejF6NVlseVdNeU9LTkFpM2hBTGtjdUJNclIwRmpHMkFPU3B2MUdhQVRXMTVQR2VMYjFTRVFlVlRaUTdrMzZaS0g4TWs3VWJqcDBoaWkzU0pzMDVLZTVnaGxiRUxxajdpRzY2cy04bW5uWlA4QVVnSnpiaDlnLVFrLTlYZ3lPQnBMUDZoWkU?oc=5
+- -0,91 · Memory chips (Google News) · Micron’s AI boom carries a costly warning for shoppers - TheStreet (Micron) — https://news.google.com/rss/articles/CBMikwFBVV95cUxNRlRrcVZfTlRNbEZaWC1LeF8tRzVMV2wwUV9UTlhhVHVuMmY0X2FIUkpVbTV0WTJaWUR1RmJTZHNPWlFONzNtazFMd0RaQTVLZXNOd2hrZGNuUDh1eFVFekVrQUNNaF9rTlI2eFNaWkk5UlVTRTlqU3pIaWlBdmpZQVNQTzdyU2ZWR2ZIb2VwM01FeDg?oc=5
 - -0,96 · Memory chips (Google News) · 6 Red Days In A Row: Micron Technology Stock Is Down 13% - Trefis (Micron) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPaUJiZTJHMnVpRWJUNEFQVjFneDdrd0NvWG1zcXd1UTRfd3EwZ3Nkck5WMkh1M2ZhV25ZTW92dm01dEd0WTdyUjViei1ESy1ScWtxT2daRG9vMkgyUE5EY1dqRFBqdVJxV182S3VCaG5zTnhRdTNRLTdoeWZQT09xNFVsdzRBdE44d1BYQTY3Mk1Pa3JQcVE5SlBPVFdfdjl4MEE0SXhuaUxVNGI5MURXV2RGSQ?oc=5
 - -0,93 · Memory chips (Google News) · Micron Stock Is Down 39% Since June. Are Cheap Chinese Chips A Reason To Sell? - Trefis (Micron, Semiconductors, China) — https://news.google.com/rss/articles/CBMizwFBVV95cUxPY3Z4NExrbndScXRteHpiazY3ZVdtZnFrYjk5NXd3NGRMTTlENzFnNjhUSkg3UDFVaGxzUjBtZGlHdnh0bHpQblF5ekNQNVBCcnhCZFI2Q0xDSnEzNmpDODFvY1AyOVYwUlA4b0lGaHIwMngtUlI1bjBoNklwM0p3aS1Jd3hsczY3bzF1NzRuY3hSOVdwVXhfUVJzSGM1TDVuVlVWMjZiQmRRRGFaQlBSbHAxWEk1U1oxbHJsRXlEM0ZCV1VPMVIyQzZwa3RaUG8?oc=5
-- +0,84 · Reuters (via Google News) · South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll - Reuters (Semiconductors, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHlrcmhyTXVzdHV5cWRiQm5jaFR1NThtdFl2M20tdjBPRFJHbThUN0R3bFFGU2g2allGSjl2MTI0RkpXODhGUmRPNFplTTQzbkdCNzVOZm9wcy1mLVFSV2c1LXlUTVBYWUFSZWhQTDlaeWVDems2NngzbVBZWFZxeHI1VWg4UGlkcjNqVWEyamdMOFFaZkF2QURZOTBGWlBrVU9MTTFsajRSOWtmRjFyTUFFazNlZkM3?oc=5
-- -0,96 · Memory chips (Google News) · Micron Stock Is Down 40% From Highs Over AI Demand Fears - Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMiygFBVV95cUxPbXVqRVlTRnhoYzR6SnRKM3U3UVhqZWJubHpxVTZuWjZ1RmhuaFd2U2QwQVRSTV9maS00REFiR05aRm9ldXB3UndUdFhwU3k4U0d4LUVhaDQ2Vks1QldSQk1yY2xNVkV1MU4yU3ViYXhfOVZsejBNMDUyTW5CVHRqZ0dKMzNoUmdXb202YUYyaHd6eEZtTFQwUVh1SVVmS2NTSDFhZmJTcmg0ZXRvVUlEQ3ZlbHZOTEFiMnI4Sm0wSjZoMEdxZWhqVjVB?oc=5
-- -0,96 · Memory chips (Google News) · Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist - Benzinga (SK Hynix, Micron, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSmhNejVROHVkNTZoVUdpcnR2aXFfODZNWk9pOHB2eFZmdF94Wi13Q0w3Q3NqZGZGNVdMQXFpQk1lQi11VzBsX1M1eUdBdmpGYmEzLWRaSFdBLUotWDRqTWdyUlQxUjE4RG1oeGpqWklHZnRYcGVYVlQ1VGRWUE1PUEhrVWdoOHpmWVFER1JGdnhTalFHS0Ffby1iUFVldFZiQVpmbVJmYk05bFRyZUVneFdKYzlQSldnSUlKZDdGdzBHeG1oM1E0NllpbjNXOU5TdWtoNGxnbkFsMDhXcWZ0UkhTR2pxNEFJOUNDMzVNaXRlVTA?oc=5
-- -0,87 · Memory chips (Google News) · CXMT Removed From US Blacklist, Micron Falls 6% Intraday;… - Longbridge (Micron) — https://news.google.com/rss/articles/CBMiW0FVX3lxTE94YjBLeUVUdTBraHBNX2k3R1NLUm5LSk5NcWNYSkJqUkM3WFdIdXdSQTR2VDFHRGFhcVVnWDM3NUVLbnJPREJPVllsR0hZNFpOWGgwN3l1SnNYbjg?oc=5
-- -0,84 · Bloomberg (via Google News) · Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh - Bloomberg (Copper and metals) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGxMQnhRbk9xN2xrRG9hMDVXcjRGaWpURklIblA2V1pVaTFQSDBpc1BUanNpdkJLOVVGT3lmR1dRUTdUdV9iZGMzajdoSVRHZTNtQ2l6cHhPY3ZRRWtwTUxnY0ZVeEJBaVhEekgzSTFhMG9zRDcxN2QzTUlWcld0dHhGTEpEUHpfMnJ2VEhGN2NhVlotdC1uYmRlRFh3QUUzTDZRTlhiU3MwaUtUdFJoNw?oc=5
+- +0,92 · Memory chips (Google News) · Netlist (NLST.US) Surges Over 600% in 2026, Outperforming Micron and Western Digital; Returns to Nasdaq After Seven-Year Absence Amid Wall Street Bullishness - Moomoo (Micron, US stocks) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzRtZnd3TS1Iano2MlB4emxPRVoyTVVfNHZRU2pEbG1yR0l5cmdzcDhYMmktV0NXa1laMFJQRUpvWGJXcTlLa0dvQW5LbTVKSTZTTi15N1Z2UFNwWHJ5Rzd6SEVfeG02TW5jOWJVOG5EMFpZVlo0U3hRLWtyWnh1SkJJV2paTzNPdmFoc1NrbEdfSGRkakhuS1hJSElBRWVJR21GRm9TNS1ES3c?oc=5
 
 ## Paris en cours du desk
 
@@ -63,18 +63,18 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| UNG | Matières premières | hors univers | -11,5 % | -12,9 % | -26,8 % | -0,60 |
-| KRE | Secteurs US | hors univers | -0,1 % | -11,3 % | -2,7 % | -0,88 |
-| XHB | Secteurs US | hors univers | -0,1 % | -7,5 % | -6,0 % | -0,44 |
-| WEAT | Matières premières | hors univers | -2,2 % | -7,3 % | -1,2 % | -1,05 |
-| DBB | Matières premières | hors univers | -0,3 % | -4,8 % | -8,4 % | -1,07 |
-| DBC | Matières premières | univers | -0,8 % | -4,1 % | +25,5 % | -0,33 |
-| URNM | Matières premières | hors univers | -0,5 % | +7,6 % | -30,9 % | -0,35 |
-| XLK | Secteurs US | hors univers | -0,1 % | +7,6 % | +16,8 % | +0,16 |
-| TAN | Thématiques | hors univers | -0,2 % | +9,4 % | -21,7 % | -0,11 |
-| URA | Thématiques | hors univers | -0,9 % | +9,8 % | -28,8 % | -0,34 |
-| ITA | Secteurs US | univers | -0,4 % | +10,0 % | +5,9 % | +0,86 |
-| XLC | Secteurs US | hors univers | -0,9 % | +11,4 % | +0,6 % | +0,96 |
+| KRE | Secteurs US | hors univers | -0,0 % | -12,0 % | -2,8 % | -0,88 |
+| XHB | Secteurs US | hors univers | -0,4 % | -8,6 % | -6,4 % | -0,50 |
+| UNG | Matières premières | hors univers | +0,9 % | -8,0 % | -26,2 % | -0,47 |
+| WEAT | Matières premières | hors univers | +1,4 % | -6,8 % | +0,3 % | -0,98 |
+| DBB | Matières premières | hors univers | -0,3 % | -6,6 % | -8,7 % | -1,24 |
+| DBC | Matières premières | univers | +0,1 % | -4,9 % | +25,7 % | -0,34 |
+| XLK | Secteurs US | hors univers | +0,2 % | +4,8 % | +17,0 % | +0,05 |
+| URA | Thématiques | hors univers | +0,9 % | +5,3 % | -28,1 % | -0,44 |
+| PALL | Matières premières | hors univers | +2,0 % | +5,8 % | -41,2 % | -0,62 |
+| PPLT | Matières premières | hors univers | +3,2 % | +7,1 % | -31,2 % | -0,46 |
+| ITA | Secteurs US | univers | -0,3 % | +7,2 % | +5,6 % | +0,71 |
+| XLC | Secteurs US | hors univers | -0,4 % | +8,7 % | +0,2 % | +0,75 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -189,11 +189,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,40 | 29/12 | +0,0 % | +0,2 % | +2,3 % |
-| EUR/USD | 1,07 | 29/12 | -0,2 % | -0,0 % | -2,7 % |
-| USD/JPY | 162,77 | 29/12 | +0,5 % | +0,7 % | +2,2 % |
-| Brent | 88,78 | 29/12 | -1,5 % | -2,0 % | -7,0 % |
-| Or | 3603,50 | 29/12 | +0,0 % | -0,9 % | -1,0 % |
+| Dollar (DXY) | 106,37 | 29/12 | -0,0 % | +0,2 % | +2,3 % |
+| EUR/USD | 1,07 | 29/12 | -0,1 % | +0,0 % | -2,6 % |
+| USD/JPY | 162,74 | 29/12 | +0,5 % | +0,6 % | +2,2 % |
+| Brent | 88,14 | 29/12 | -2,2 % | -2,7 % | -7,6 % |
+| Or | 3602,60 | 29/12 | -0,0 % | -0,9 % | -1,0 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

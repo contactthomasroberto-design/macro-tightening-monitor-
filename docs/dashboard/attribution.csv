@@ -12,7 +12,7 @@ XLV,0.001295,0.000497,0.001129,sector,US health-care sector
 VNQ,0.001155,0.001119,0.000777,real,US real estate (REITs)
 TSM,0.001083,-0.000422,-0.000216,semis,TSMC (ADR)
 EWZ,0.00094,-0.00095,4.1e-05,,
-HYNIX,0.000884,0.000711,-0.000478,semis,SK Hynix
+HYNIX,0.000883,0.00071,-0.000479,semis,SK Hynix
 ASML,0.000336,0.000326,-0.000216,semis,ASML
 SOXX,0.00025,-7e-06,0.0,,
 SHY,5.2e-05,5e-05,5e-05,bond,US Treasuries 1-3y
@@ -24,7 +24,7 @@ KMLM,-0.000143,-0.000142,-0.000172,alt,Managed futures (KFA Mount Lucas)
 INDA,-0.000152,-0.000118,-0.000154,equity,Indian equities
 BNO,-0.000187,-0.000122,-0.000401,real,Brent crude oil
 AGG,-0.000231,-0.000492,0.000179,bond,US aggregate bonds
-SAMSUNG,-0.000265,0.000154,0.00017,semis,Samsung Electronics
+SAMSUNG,-0.000265,0.000153,0.000169,semis,Samsung Electronics
 SLV,-0.000943,-0.000913,-0.000317,real,Silver
 NVDA,-0.003619,-0.003207,-4.8e-05,semis,NVIDIA
-TOTAL,0.039437,0.006303,0.003971,,rendement du livre papier depuis le 20/11/2026
+TOTAL,0.039435,0.006301,0.003969,,rendement du livre papier depuis le 20/11/2026
