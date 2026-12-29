@@ -1,6 +1,6 @@
 # Japon et Asie développée (calcul GitHub)
 
-*`japan-asia-analyst` — 29/12/2026 21:28 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`japan-asia-analyst` — 29/12/2026 21:58 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Korean equities (+2.5 pt/an) ; le moins attractif : Japanese yen (-0.4 pt/an).
 
@@ -22,7 +22,7 @@
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| EWY | Korean equities | +3.9% | -22.8% | +43.0% | -35.6% | +61.5% | +2.5 | positive | +80.0% | +0.7 | 3 | +0.1% | -0.7% | +42% | +0.08 | +87% | +1.52 | +0.58 | +0.22 |
+| EWY | Korean equities | +3.9% | -22.8% | +43.0% | -35.6% | +61.5% | +2.5 | positive | +80.0% | +0.7 | 3 | +0.1% | -0.7% | +42% | +0.07 | +87% | +1.52 | +0.58 | +0.22 |
 | EWT | Taiwanese equities | -2.6% | -25.2% | +33.3% | -28.5% | +68.4% | +2.3 | positive | +100.0% | +0.2 | 4 | +1.3% | +0.1% | +38% | -0.64 | +87% | +1.45 | +0.72 | +0.16 |
 | EWJ | Japanese equities | +1.1% | -7.6% | +11.6% | -9.4% | +25.0% | +1.2 | positive | +100.0% | +1.0 | 4 | +3.4% | +0.1% | +11% | -0.06 | +88% | +0.91 | +0.73 | +0.21 |
 | FXY | Japanese yen | -2.1% | -3.4% | -3.8% | -6.8% | +4.9% | -0.4 | negative | +66.7% | -1.0 | 1 | +0.0% | +0.0% | -2% | -0.67 | +1% | -0.07 | -0.13 | -0.14 |

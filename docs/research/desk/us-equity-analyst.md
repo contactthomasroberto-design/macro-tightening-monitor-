@@ -1,6 +1,6 @@
 # Actions US : indices, styles, secteurs (calcul GitHub)
 
-*`us-equity-analyst` — 29/12/2026 21:28 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`us-equity-analyst` — 29/12/2026 21:58 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US energy sector (+2.8 pt/an) ; le moins attractif : US aerospace and defence (+0.7 pt/an).
 
@@ -8,7 +8,7 @@
 - US value factor : 1 mois +0,7 %, 12 mois +33,9 %, -11 % du plus haut, vol 26 % ; familles trend +0.9, macro +0.3, regime +0.3 → **positive** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - US momentum factor : 1 mois +6,9 %, 12 mois +7,3 %, -21 % du plus haut, vol 39 % ; familles trend +0.2, macro +0.3, regime +0.5, value -1.0 → **positive** (accord 75 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - US equal-weight S&P 500 : 1 mois -0,1 %, 12 mois +14,1 %, -2 % du plus haut, vol 16 % ; familles trend +0.8, macro +0.3, regime +0.2, value +0.5 → **positive** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
-- US health-care sector : 1 mois -0,9 %, 12 mois +18,6 %, -4 % du plus haut, vol 20 % ; familles trend +0.8, macro -0.1, regime +0.2, value +1.0, house +0.5 → **positive** (accord 80 %) ; vues publiées +0.5 (1) ; poids +6,0 % (+6,0 % vs 60/40).
+- US health-care sector : 1 mois -1,0 %, 12 mois +18,5 %, -4 % du plus haut, vol 20 % ; familles trend +0.8, macro -0.1, regime +0.2, value +1.0, house +0.5 → **positive** (accord 80 %) ; vues publiées +0.5 (1) ; poids +6,0 % (+6,0 % vs 60/40).
 - US equities (S&P 500) : 1 mois +1,4 %, 12 mois +8,2 %, -5 % du plus haut, vol 22 % ; familles trend +0.4, macro +0.4, regime +0.1, value -0.8, house +0.5, committee -0.5 → **positive** (accord 67 %) ; vues publiées +0.5 (8) ; poids +20,8 % (-17,6 % vs 60/40).
 - US quality factor : 1 mois -0,1 %, 12 mois +9,6 %, -4 % du plus haut, vol 19 % ; familles trend +0.6, macro -0.1, regime +0.3, value -0.5, house +1.0 → **positive** (accord 60 %) ; vues publiées +1.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - US financials sector : 1 mois -1,7 %, 12 mois +2,8 %, -5 % du plus haut, vol 18 % ; familles trend +0.2, macro +0.3, regime +0.0, value +0.2 → **positive** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
@@ -23,7 +23,7 @@
 - Alphabet : 286 (+11 sur un mois, z +0.3 ; percentile 5 ans 80 %).
 - Amazon : 274 (+20 sur un mois, z +1.0 ; percentile 5 ans 99 %).
 - Meta : 722 (+94 sur un mois, z +1.3 ; percentile 5 ans 94 %).
-- VIX : 15.52 (-8.29 sur un mois, z -1.6 ; percentile 5 ans 28 %).
+- VIX : 15.55 (-8.26 sur un mois, z -1.6 ; percentile 5 ans 28 %).
 - S&P futures: leveraged funds net : -376,183 (-127,823 sur un mois, z -1.7 ; percentile 5 ans 35 %).
 - S&P futures: asset managers net : 899,685 (-31,671 sur un mois, z -0.6 ; percentile 5 ans 55 %).
 - Valeur relative candidate : long US energy sector / short US aerospace and defence — écart de vues +2.0 pt/an, corrélation 1 an -0.16, ratio à z +0.7 sur un an .
@@ -34,7 +34,7 @@
 | VLUE | US value factor | +0.7% | -7.7% | +33.9% | -10.7% | +26.5% | +2.0 | positive | +100.0% |  | 0 | +0.0% | +0.0% | +33% | -0.27 | +89% | +0.94 | +0.81 | +0.10 |
 | MTUM | US momentum factor | +6.9% | -14.6% | +7.3% | -21.4% | +38.6% | +1.8 | positive | +75.0% |  | 0 | +0.0% | +0.0% | -0% | +0.79 | +89% | +1.31 | +0.84 | +0.03 |
 | RSP | US equal-weight S&P 500 | -0.1% | +4.9% | +14.1% | -2.3% | +16.4% | +1.2 | positive | +100.0% |  | 0 | +0.0% | +0.0% | +14% | -0.39 | +97% | +0.75 | +0.86 | -0.01 |
-| XLV | US health-care sector | -0.9% | +8.3% | +18.6% | -3.8% | +19.6% | +1.1 | positive | +80.0% | +0.5 | 1 | +6.0% | +6.0% | +20% | -0.52 | +98% | +0.41 | +0.43 | -0.06 |
+| XLV | US health-care sector | -1.0% | +8.3% | +18.5% | -3.8% | +19.6% | +1.1 | positive | +80.0% | +0.5 | 1 | +6.0% | +6.0% | +20% | -0.52 | +98% | +0.41 | +0.43 | -0.06 |
 | SPY | US equities (S&P 500) | +1.4% | -3.1% | +8.2% | -5.2% | +22.1% | +1.0 | positive | +66.7% | +0.5 | 8 | +20.8% | -17.6% | +6% | -0.00 | +91% |  |  |  |
 | QUAL | US quality factor | -0.1% | -1.7% | +9.6% | -4.1% | +19.2% | +0.9 | positive | +60.0% | +1.0 | 1 | +0.0% | +0.0% | +9% | -0.40 | +93% | +0.90 | +0.97 | -0.01 |
 | XLF | US financials sector | -1.7% | +5.2% | +2.8% | -5.1% | +18.4% | +0.9 | positive | +100.0% |  | 0 | +0.0% | +0.0% | +4% | -0.76 | +95% | +0.73 | +0.71 | -0.01 |

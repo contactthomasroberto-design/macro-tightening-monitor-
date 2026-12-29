@@ -16,9 +16,9 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | BNO | 4,1 % | 0,0 % | +4,1 pts | trend 57 %, macro 21 % | — |
 | SLV | -2,9 % | 0,0 % | -2,9 pts | trend 70 %, value 30 % | — |
 | MU | 2,1 % | 0,0 % | +2,1 pts | trend 41 %, micro 32 % | — |
-| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 43 %, macro 20 % | — |
+| SAMSUNG | 1,8 % | 0,0 % | +1,8 pts | trend 43 %, macro 20 % | — |
 | NVDA | -1,7 % | 0,0 % | -1,7 pts | trend 73 %, micro 22 % | — |
-| HYNIX | 1,5 % | 0,0 % | +1,5 pts | trend 75 %, macro 11 % | — |
+| HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 75 %, macro 11 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -195,11 +195,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,77 | 29/12 | +0,4 % | +0,6 % | +2,7 % |
+| Dollar (DXY) | 106,79 | 29/12 | +0,4 % | +0,6 % | +2,7 % |
 | EUR/USD | 1,06 | 29/12 | -0,6 % | -0,5 % | -3,1 % |
-| USD/JPY | 162,73 | 29/12 | +0,5 % | +0,6 % | +2,2 % |
-| Brent | 86,88 | 29/12 | -3,6 % | -4,1 % | -9,0 % |
-| Or | 3553,00 | 29/12 | -1,4 % | -2,3 % | -2,4 % |
+| USD/JPY | 162,74 | 29/12 | +0,5 % | +0,6 % | +2,2 % |
+| Brent | 86,86 | 29/12 | -3,6 % | -4,1 % | -9,0 % |
+| Or | 3555,70 | 29/12 | -1,3 % | -2,2 % | -2,3 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

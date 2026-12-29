@@ -1,6 +1,6 @@
 # Stratégies de hedge funds (multi-stratégie, arbitrage, risk parity) (calcul GitHub)
 
-*`multi-strategy-analyst` — 29/12/2026 21:28 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`multi-strategy-analyst` — 29/12/2026 21:58 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Hedge-fund multi-strategy replication (QAI) (+0.5 pt/an) ; le moins attractif : Anti-beta market neutral (BTAL) (-0.9 pt/an).
 
@@ -14,9 +14,9 @@
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| QAI | Hedge-fund multi-strategy replication (QAI) | +0.6% | -1.8% | +5.3% | -3.8% | +8.8% | +0.5 | positive | +66.7% |  | 0 | +0.0% | +0.0% | +4% | -0.00 | +88% | +0.36 | +0.86 | +0.07 |
+| QAI | Hedge-fund multi-strategy replication (QAI) | +0.6% | -1.8% | +5.3% | -3.8% | +8.8% | +0.5 | positive | +66.7% |  | 0 | +0.0% | +0.0% | +4% | -0.01 | +88% | +0.36 | +0.86 | +0.08 |
 | TREND | Global trend (in-house CTA) | +2.7% | +2.6% | +5.7% | -0.2% | +9.5% | +0.3 | negative | +66.7% |  | 0 | +0.0% | +0.0% | +2% | +1.07 | +92% | -0.01 | -0.02 | -0.27 |
-| RPAR | Risk parity (RPAR) | -1.2% | -2.6% | -3.3% | -11.4% | +9.9% | +0.2 | positive | +33.3% |  | 0 | +0.0% | +0.0% | -2% | -0.63 | +71% | +0.39 | +0.57 | +0.00 |
+| RPAR | Risk parity (RPAR) | -1.2% | -2.5% | -3.3% | -11.4% | +9.9% | +0.2 | positive | +33.3% |  | 0 | +0.0% | +0.0% | -2% | -0.63 | +71% | +0.39 | +0.57 | +0.00 |
 | MNA | Merger arbitrage (MNA) | -0.3% | -0.2% | +2.3% | -0.6% | +4.0% | +0.1 | positive | +66.7% |  | 0 | +0.0% | +0.0% | +3% | -0.90 | +96% | +0.10 | +0.35 | -0.03 |
 | CRISIS | Downturn protection (in-house crisis offset) | -1.0% | -0.4% | -4.2% | -6.9% | +9.3% | -0.2 | negative | +100.0% |  | 0 | +0.0% | +0.0% | -3% | -0.97 | +74% | -0.09 | -0.26 | -0.15 |
 | BTAL | Anti-beta market neutral (BTAL) | -2.7% | +11.2% | -6.2% | -8.2% | +26.4% | -0.9 | negative | +100.0% |  | 0 | +0.0% | +0.0% | -3% | -0.43 | +13% | -0.88 | -0.67 | -0.07 |

@@ -1,11 +1,11 @@
 # Émergents : actions et dette (calcul GitHub)
 
-*`emerging-markets-analyst` — 29/12/2026 21:28 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`emerging-markets-analyst` — 29/12/2026 21:58 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Emerging-market equities (broad) (+1.1 pt/an) ; le moins attractif : Chinese equities (-0.2 pt/an).
 
 - Emerging-market equities (broad) : 1 mois -1,0 %, 12 mois +5,8 %, -19 % du plus haut, vol 33 % ; familles trend +0.2, macro +0.4, regime +0.2, value +0.5, house +0.2 → **positive** (accord 100 %) ; vues publiées +0.2 (5) ; poids +4,1 % (+0,1 % vs 60/40).
-- Brazilian equities : 1 mois -5,5 %, 12 mois +0,9 %, -28 % du plus haut, vol 58 % ; familles trend -0.1, macro +0.4, regime +0.3, value -1.0, house +1.0 → **positive** (accord 60 %) ; vues publiées +1.0 (1) ; poids +0,0 % (-0,4 % vs 60/40).
+- Brazilian equities : 1 mois -5,6 %, 12 mois +0,8 %, -28 % du plus haut, vol 58 % ; familles trend -0.1, macro +0.4, regime +0.3, value -1.0, house +1.0 → **positive** (accord 60 %) ; vues publiées +1.0 (1) ; poids +0,0 % (-0,4 % vs 60/40).
 - Indian equities : 1 mois -2,3 %, 12 mois -3,6 %, -6 % du plus haut, vol 15 % ; familles trend -0.2, macro +0.4, regime +0.5, value +0.8 → **positive** (accord 75 %) ; vues publiées +0.0 (3) ; poids +1,1 % (-0,1 % vs 60/40).
 - EM sovereign debt (USD) : 1 mois -0,6 %, 12 mois -2,0 %, -4 % du plus haut, vol 6 % ; familles trend -0.3, macro +0.3, regime +0.1 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - EM local-currency debt : 1 mois -1,3 %, 12 mois -2,5 %, -7 % du plus haut, vol 6 % ; familles trend -0.3, macro +0.3, regime +0.3 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
@@ -23,7 +23,7 @@
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | EEM | Emerging-market equities (broad) | -1.0% | -13.9% | +5.8% | -19.2% | +32.6% | +1.1 | positive | +100.0% | +0.2 | 5 | +4.1% | +0.1% | +7% | -0.48 | +83% | +0.95 | +0.71 | +0.20 |
-| EWZ | Brazilian equities | -5.5% | -16.0% | +0.9% | -28.1% | +57.5% | +0.4 | positive | +60.0% | +1.0 | 1 | +0.0% | -0.4% | +6% | -0.77 | +80% | +0.70 | +0.40 | -0.11 |
+| EWZ | Brazilian equities | -5.6% | -16.1% | +0.8% | -28.2% | +57.5% | +0.4 | positive | +60.0% | +1.0 | 1 | +0.0% | -0.4% | +6% | -0.77 | +80% | +0.70 | +0.40 | -0.11 |
 | INDA | Indian equities | -2.3% | +10.4% | -3.6% | -5.5% | +14.9% | +0.2 | positive | +75.0% | +0.0 | 3 | +1.1% | -0.1% | -2% | -0.68 | +66% | +0.39 | +0.42 | -0.49 |
 | EMB | EM sovereign debt (USD) | -0.6% | +0.7% | -2.0% | -4.3% | +5.8% | +0.1 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -1% | -0.69 | +79% | +0.25 | +0.60 | -0.11 |
 | EMLC | EM local-currency debt | -1.3% | -3.0% | -2.5% | -6.6% | +6.4% | -0.1 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -2% | -0.86 | +76% | +0.19 | +0.42 | +0.03 |

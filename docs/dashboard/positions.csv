@@ -1,25 +1,25 @@
 asset,name,sleeve,target,current,trade,in_house,d1,ytd,price_date
-AGG,US aggregate bonds,bond,0.28344,0.28344,-0.0,False,-0.001049,-0.00638,2026-12-29
-SPY,US equities (S&P 500),equity,0.20817,0.20817,-0.0,False,-0.003128,0.091682,2026-12-29
-UUP,US dollar index (long),fx,0.0806,0.0806,0.0,False,0.004701,0.106918,2026-12-29
-VGK,European equities,equity,0.06763,0.06763,-0.0,False,-0.00575,0.034574,2026-12-29
-XLV,US health-care sector,sector,0.05997,0.05997,-0.0,False,0.002095,0.193308,2026-12-29
-XLE,US energy sector,sector,0.05662,0.05662,-0.0,False,0.013002,0.44912,2026-12-29
-SHY,US Treasuries 1-3y,bond,0.05094,0.05094,-0.0,False,-0.000123,0.015266,2026-12-29
-EEM,Emerging-market equities (broad),equity,0.04109,0.04109,-0.0,False,-0.000705,0.056951,2026-12-29
-BNO,Brent crude oil,real,0.04075,0.04075,-0.0,False,-0.014199,1.059322,2026-12-29
-EWJ,Japanese equities,equity,0.03413,0.03413,-0.0,False,0.001788,0.121042,2026-12-29
-SLV,Silver,real,-0.02927,-0.02927,0.0,False,-0.016967,-0.424402,2026-12-29
-VNQ,US real estate (REITs),real,0.02911,0.02911,-0.0,False,-0.006525,0.14192,2026-12-29
-MU,Micron Technology,semis,0.02098,0.02098,-0.0,False,-0.04544,1.498201,2026-12-29
-SAMSUNG,Samsung Electronics,semis,0.01729,0.01729,-0.0,False,-0.025029,0.636813,2026-12-28
-NVDA,NVIDIA,semis,-0.01724,-0.01724,0.0,False,-0.012267,-0.245778,2026-12-29
-HYNIX,SK Hynix,semis,0.01527,0.01527,-0.0,False,-0.035185,0.91505,2026-12-28
-EWT,Taiwanese equities,equity,0.01313,0.01313,-0.0,False,0.009357,0.328441,2026-12-29
-INDA,Indian equities,equity,0.01131,0.01131,-0.0,False,-0.003865,-0.046438,2026-12-29
-TSM,TSMC (ADR),semis,0.00734,0.00734,-0.0,False,-0.015631,0.139751,2026-12-29
-USMV,US minimum volatility factor,style,0.00463,0.00463,-0.0,False,0.001065,0.113801,2026-12-29
+AGG,US aggregate bonds,bond,0.28327,0.28327,-0.0,False,-0.001049,-0.00638,2026-12-29
+SPY,US equities (S&P 500),equity,0.20805,0.20805,-0.0,False,-0.003128,0.091682,2026-12-29
+UUP,US dollar index (long),fx,0.08056,0.08056,0.0,False,0.004701,0.106918,2026-12-29
+VGK,European equities,equity,0.06759,0.0676,-0.0,False,-0.00575,0.034574,2026-12-29
+XLV,US health-care sector,sector,0.05993,0.05993,-0.0,False,0.001985,0.193177,2026-12-29
+XLE,US energy sector,sector,0.05659,0.05659,-0.0,False,0.013002,0.44912,2026-12-29
+SHY,US Treasuries 1-3y,bond,0.05091,0.05091,-0.0,False,-0.000123,0.015266,2026-12-29
+EEM,Emerging-market equities (broad),equity,0.04107,0.04107,-0.0,False,-0.000705,0.056951,2026-12-29
+BNO,Brent crude oil,real,0.04072,0.04072,-0.0,False,-0.014199,1.059322,2026-12-29
+EWJ,Japanese equities,equity,0.03411,0.03411,-0.0,False,0.001788,0.121042,2026-12-29
+SLV,Silver,real,-0.02925,-0.02925,0.0,False,-0.016967,-0.424402,2026-12-29
+VNQ,US real estate (REITs),real,0.0291,0.0291,-0.0,False,-0.006525,0.14192,2026-12-29
+MU,Micron Technology,semis,0.02097,0.02097,-0.0,False,-0.04544,1.498202,2026-12-29
+SAMSUNG,Samsung Electronics,semis,0.01753,0.01753,-0.0,False,0.014823,0.661076,2026-12-29
+NVDA,NVIDIA,semis,-0.01723,-0.01723,0.0,False,-0.012267,-0.245778,2026-12-29
+HYNIX,SK Hynix,semis,0.01559,0.01559,-0.0,False,0.021685,0.956577,2026-12-29
+EWT,Taiwanese equities,equity,0.01312,0.01312,-0.0,False,0.009357,0.328441,2026-12-29
+INDA,Indian equities,equity,0.0113,0.0113,-0.0,False,-0.003865,-0.046438,2026-12-29
+TSM,TSMC (ADR),semis,0.00733,0.00733,-0.0,False,-0.015631,0.139751,2026-12-29
+USMV,US minimum volatility factor,style,0.00462,0.00462,-0.0,False,0.001065,0.113801,2026-12-29
 ASML,ASML,semis,0.00458,0.00458,-0.0,False,-0.019135,0.293356,2026-12-29
 GLD,Gold,real,-0.00423,-0.00423,0.0,False,-0.014528,-0.181853,2026-12-29
-KMLM,Managed futures (KFA Mount Lucas),alt,0.00289,0.00289,0.0,False,0.002845,0.086705,2026-12-29
-EWY,Korean equities,equity,0.00087,0.00087,-0.0,False,-0.00064,0.451928,2026-12-29
+KMLM,Managed futures (KFA Mount Lucas),alt,0.00288,0.00288,0.0,False,0.002845,0.086705,2026-12-29
+EWY,Korean equities,equity,0.00087,0.00087,-0.0,False,-0.0008,0.451696,2026-12-29

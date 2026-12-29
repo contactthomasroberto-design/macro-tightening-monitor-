@@ -61,7 +61,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
 | VNM | Actions émergentes | hors univers | +0,5 % | -5,9 % | -20,3 % | -0,82 |
-| EWZ | Actions émergentes | univers | +0,5 % | -5,5 % | -0,6 % | -0,56 |
+| EWZ | Actions émergentes | univers | +0,4 % | -5,6 % | -0,7 % | -0,57 |
 | EIDO | Actions émergentes | hors univers | -0,3 % | -4,4 % | -43,8 % | -1,10 |
 | EPU | Actions émergentes | hors univers | -0,8 % | -4,4 % | +2,7 % | -0,65 |
 | VWO | Actions émergentes | hors univers | -0,1 % | -3,4 % | -2,5 % | -0,75 |
@@ -241,7 +241,7 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 | Obligations d'État | 12 | -0,1 % | -1,1 % | -1,0 % |
 | Actions émergentes | 22 | -0,3 % | -1,7 % | -4,9 % |
 | Devises | 9 | -0,3 % | -2,1 % | -4,1 % |
-| Stratégies alternatives | 15 | +0,0 % | -2,7 % | -2,2 % |
+| Stratégies alternatives | 15 | -0,0 % | -2,7 % | -2,2 % |
 | Matières premières | 18 | -2,1 % | -3,1 % | -6,0 % |
 | Crypto | 3 | +7,2 % | -19,9 % | -47,1 % |
 

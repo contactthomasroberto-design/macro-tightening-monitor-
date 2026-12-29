@@ -1,11 +1,11 @@
 # Tour d'horizon cross-asset : tous les marchés suivis (calcul GitHub)
 
-*`macro-strategist` — 29/12/2026 21:28 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`macro-strategist` — 29/12/2026 21:58 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : 23 marchés ; 0 mouvement(s) d'un mois au-delà de 2 écarts-types.
 
 - [FX] EUR/USD : 1.06 (-0.03 sur un mois, z -1.7 ; percentile 5 ans 22 %).
-- [Volatility] VIX (equity vol) : 15.52 (-8.29 sur un mois, z -1.6 ; percentile 5 ans 28 %).
+- [Volatility] VIX (equity vol) : 15.55 (-8.26 sur un mois, z -1.6 ; percentile 5 ans 28 %).
 - [Equities] Euro Stoxx 50 : 6,297 (+282 sur un mois, z +1.1 ; percentile 5 ans 96 %).
 - [Rates] US 2Y : 4.85 (+0.24 sur un mois, z +1.0 ; percentile 5 ans 90 %).
 - [Commodities] Brent (front month) : 87 (-9 sur un mois, z -1.0 ; percentile 5 ans 64 %).
@@ -15,8 +15,8 @@
 - [FX] USD/JPY : 163 (+3 sur un mois, z +0.8 ; percentile 5 ans 99 %).
 - [FX] US dollar (broad) : 125 (+1 sur un mois, z +0.7 ; percentile 5 ans 88 %).
 - [Rates] US 10Y real (TIPS) : 2.87 (+0.14 sur un mois, z +0.7 ; percentile 5 ans 98 %).
-- [Commodities] Gold (front month) : 3,553 (-87 sur un mois, z -0.6 ; percentile 5 ans 74 %).
 - [Rates] US 10Y breakeven : 2.17 (+0.05 sur un mois, z +0.6 ; percentile 5 ans 7 %).
+- [Commodities] Gold (front month) : 3,556 (-84 sur un mois, z -0.6 ; percentile 5 ans 74 %).
 - [Rates] US 2s10s slope : 0.19 (-0.05 sur un mois, z -0.6 ; percentile 5 ans 53 %).
 - [Credit] US IG OAS : 0.96 (-0.03 sur un mois, z -0.4 ; percentile 5 ans 85 %).
 - [Equities] Semiconductors (SOX) : 9,635 (+448 sur un mois, z +0.3 ; percentile 5 ans 88 %).

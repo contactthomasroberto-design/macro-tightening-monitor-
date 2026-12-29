@@ -7,12 +7,12 @@ XLE,0.002614,0.001717,0.002102,sector,US energy sector
 VGK,0.002292,-0.001182,0.001265,equity,European equities
 UUP,0.001953,0.001696,0.000351,fx,US dollar index (long)
 EWT,0.001676,-0.00023,-0.000519,equity,Taiwanese equities
-XLV,0.001425,0.000623,0.001255,sector,US health-care sector
+XLV,0.001418,0.000616,0.001248,sector,US health-care sector
 EWY,0.001386,0.00055,-6e-06,equity,Korean equities
 TSM,0.000962,-0.000539,-0.000332,semis,TSMC (ADR)
 VNQ,0.000957,0.000926,0.000585,real,US real estate (REITs)
 EWZ,0.00094,-0.00095,4.1e-05,,
-HYNIX,0.00053,0.000367,-0.000821,semis,SK Hynix
+HYNIX,0.000873,0.0007,-0.000489,semis,SK Hynix
 SOXX,0.00025,-7e-06,0.0,,
 ASML,0.000243,0.000236,-0.000306,semis,ASML
 GLD,4.9e-05,4.8e-05,4.7e-05,real,Gold
@@ -22,9 +22,9 @@ USMV,5e-06,5e-06,5e-06,style,US minimum volatility factor
 BIL,0.0,0.0,0.0,,
 KMLM,-0.000135,-0.000133,-0.000164,alt,Managed futures (KFA Mount Lucas)
 INDA,-0.000197,-0.000163,-0.000198,equity,Indian equities
+SAMSUNG,-0.000277,0.000142,0.000158,semis,Samsung Electronics
 SLV,-0.000419,-0.000405,0.000189,real,Silver
 AGG,-0.00054,-0.00079,-0.00012,bond,US aggregate bonds
-SAMSUNG,-0.000543,-0.000116,-9.9e-05,semis,Samsung Electronics
 BNO,-0.000796,-0.000712,-0.00099,real,Brent crude oil
 NVDA,-0.003397,-0.002992,0.000166,semis,NVIDIA
-TOTAL,0.037561,0.004487,0.002159,,rendement du livre papier depuis le 20/11/2026
+TOTAL,0.038164,0.00507,0.002741,,rendement du livre papier depuis le 20/11/2026
