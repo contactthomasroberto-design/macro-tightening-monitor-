@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "alerts": [
   {
    "id": "CEW",
@@ -21,7 +21,7 @@
  "analogs": [
   {
    "date": "2006-06-01",
-   "distance": 0.5815192133817974,
+   "distance": 0.5628822809329638,
    "spx_3m": 0.051684795258805094,
    "spx_6m": 0.11659589304787343,
    "spx_12m": 0.18355379733636457,
@@ -31,7 +31,7 @@
   },
   {
    "date": "1995-12-01",
-   "distance": 0.7836205904596559,
+   "distance": 0.7810251747315521,
    "spx_3m": 0.048008714749801173,
    "spx_6m": 0.08880881408193542,
    "spx_12m": 0.20263666170303285,
@@ -41,7 +41,7 @@
   },
   {
    "date": "2007-05-01",
-   "distance": 0.796899769437427,
+   "distance": 0.7843757008561101,
    "spx_3m": -0.0369980825178472,
    "spx_6m": -0.03232675688714082,
    "spx_12m": -0.08508969610344308,
@@ -51,7 +51,7 @@
   },
   {
    "date": "1997-10-01",
-   "distance": 0.8431590948775918,
+   "distance": 0.8452632042317181,
    "spx_3m": 0.07178941476265743,
    "spx_6m": 0.21553214005293508,
    "spx_12m": 0.2012311668350779,
@@ -61,7 +61,7 @@
   },
   {
    "date": "2005-12-01",
-   "distance": 0.8800217236654092,
+   "distance": 0.8727802872608951,
    "spx_3m": 0.03731501061217335,
    "spx_6m": 0.017551940193186066,
    "spx_12m": 0.136194317382607,
@@ -95,8 +95,8 @@
     "us-economist",
     "central-bank-watcher"
    ],
-   "path": "docs/research/meetings/2026-12-28/dossier-macro-et-strategie.md",
-   "synthese": "docs/research/meetings/2026-12-28/synthese-macro-et-strategie.md"
+   "path": "docs/research/meetings/2026-12-29/dossier-macro-et-strategie.md",
+   "synthese": "docs/research/meetings/2026-12-29/synthese-macro-et-strategie.md"
   },
   {
    "desk": "Actions par zone",
@@ -106,8 +106,8 @@
     "japan-asia-analyst",
     "emerging-markets-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-28/dossier-actions-par-zone.md",
-   "synthese": "docs/research/meetings/2026-12-28/synthese-actions-par-zone.md"
+   "path": "docs/research/meetings/2026-12-29/dossier-actions-par-zone.md",
+   "synthese": "docs/research/meetings/2026-12-29/synthese-actions-par-zone.md"
   },
   {
    "desk": "Secteurs",
@@ -119,8 +119,8 @@
     "financials-analyst",
     "defense-industrials-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-28/dossier-secteurs.md",
-   "synthese": "docs/research/meetings/2026-12-28/synthese-secteurs.md"
+   "path": "docs/research/meetings/2026-12-29/dossier-secteurs.md",
+   "synthese": "docs/research/meetings/2026-12-29/synthese-secteurs.md"
   },
   {
    "desk": "Taux, crédit et changes",
@@ -130,8 +130,8 @@
     "em-debt-analyst",
     "fx-strategist"
    ],
-   "path": "docs/research/meetings/2026-12-28/dossier-taux-credit-et-changes.md",
-   "synthese": "docs/research/meetings/2026-12-28/synthese-taux-credit-et-changes.md"
+   "path": "docs/research/meetings/2026-12-29/dossier-taux-credit-et-changes.md",
+   "synthese": "docs/research/meetings/2026-12-29/synthese-taux-credit-et-changes.md"
   },
   {
    "desk": "Stratégies alternatives",
@@ -140,8 +140,8 @@
     "volatility-tail-strategist",
     "multi-strategy-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-28/dossier-strategies-alternatives.md",
-   "synthese": "docs/research/meetings/2026-12-28/synthese-strategies-alternatives.md"
+   "path": "docs/research/meetings/2026-12-29/dossier-strategies-alternatives.md",
+   "synthese": "docs/research/meetings/2026-12-29/synthese-strategies-alternatives.md"
   },
   {
    "desk": "Quant et risque",
@@ -153,8 +153,8 @@
     "risk-manager",
     "stress-testing-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-28/dossier-quant-et-risque.md",
-   "synthese": "docs/research/meetings/2026-12-28/synthese-quant-et-risque.md"
+   "path": "docs/research/meetings/2026-12-29/dossier-quant-et-risque.md",
+   "synthese": "docs/research/meetings/2026-12-29/synthese-quant-et-risque.md"
   }
  ]
 }

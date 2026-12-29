@@ -1,5 +1,5 @@
 instrument,weight,position (USD m),ADV (USD m),share of ADV,days to liquidate,flag
-UUP,0.08013,8.01289,50.0,0.16026,1.60258,> 1 day to exit; > 1% of ADV
+UUP,0.08013,8.0129,50.0,0.16026,1.60258,> 1 day to exit; > 1% of ADV
 BNO,0.04128,4.1284,30.0,0.13761,1.37613,> 1 day to exit; > 1% of ADV
 KMLM,0.00287,0.2874,5.0,0.05748,0.5748,> 1% of ADV
 AGG,0.2834,28.33957,700.0,0.04049,0.40485,> 1% of ADV
