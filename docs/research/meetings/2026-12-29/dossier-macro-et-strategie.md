@@ -11,10 +11,10 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,8 % | 38,4 % | -17,6 pts | value 58 %, committee 20 % | — |
+| SPY | 20,8 % | 38,4 % | -17,6 pts | value 57 %, committee 20 % | — |
 | AGG | 28,3 % | 40,0 % | -11,7 pts | macro 80 %, value 13 % | tendance, portage |
-| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 63 %, carry 27 % | valeur |
-| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 29 % | — |
+| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 64 %, carry 27 % | valeur |
+| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 28 % | — |
 | XLE | 5,6 % | 0,0 % | +5,6 pts | macro 41 %, trend 40 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
 | BNO | 4,1 % | 0,0 % | +4,1 pts | trend 57 %, macro 21 % | — |
@@ -54,9 +54,9 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - +0,59 · Bloomberg (via Google News) · South Africa’s Rand Hits Record Correlation With Gold Prices - Bloomberg.com (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQc09vMTZULXN2UVhqOXdRejhnekdDUXNmdERqRDNjNy1MMXQzcW9SN1JKTDVkYUpiYjVhS0tGcExQUi1hQzJNcFo5MHBKdkhFM2V3TUVoNko2aWhNXzJ2MDl1VHdpcnUyVG10bUtPeUR4WjEzNFhLbFNzalA5THRlVXVXcDBDN1NXS0M0Njd5ZWM0NlFIdVA3RDdHUE5IS0oydDVicDNaeEtXNVJldEJxSA?oc=5
 - +0,87 · Bloomberg (via Google News) · Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term - Bloomberg (Rates, Emerging markets) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPLUdXYklfSGJpeDdqX3hNQndFeTMweXZCNUJHTmxyckdyb2wxSTkwRXd3NXRSbmF0V3VuSmZ4eXp2N1FxZXRzRjNNeGJSdHZUM09RRnZKaGxYeE1iWjktdzNEcmN1WFloODNwOEZ1VV9HOFpweUpiWTRwT3JIcHAyMWx1S05xUjJwRXYtRjRkbVlldG9qYnNfMjNjRzAxNHVuZVVTOGxyLW9NN3pVbkkwUUN2bTdIQQ?oc=5
 - -0,67 · Bloomberg (via Google News) · Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap - Bloomberg.com (Rates, Dollar) — https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5
-- +0,93 · Oil and commodities (Google News) · YDDL Guides FY2026 Revenue Up 12% on Copper Prices - GuruFocus (Inflation, Copper and metals) — https://news.google.com/rss/articles/CBMikgFBVV95cUxNalRfUUEyTkMxbFFlaHFsUGhseW5PUkNuYW01SkpxbmQ2ZmJYd1l2d0taQlRrb0RRQ1N4VVdHdm9pUTRUVzVDWklMODdmbUxCRkUtTXNyS0lndW9DMXRGZ2syd2t2Z2lVQVFMTXRGQXdXRHVlVG0tZDRwdVhyODdHTFNtVnpwbkgxemo3Nm9ZekllQQ?oc=5
-- -0,92 · Rates and bonds (Google News) · Dow futures fall 105 points, S&P 500 and Nasdaq 100 dip as AI worries and rising Treasury yields weigh on Wall Street | Hindustan Times - Hindustan Times (Rates, US stocks) — https://news.google.com/rss/articles/CBMilgJBVV95cUxOQ1h6X0NfMmMwc2NQR3VMRTNWRkp4VWRfYXVqUVpKY2lCcTJUS2o0UFZDTUpoOVlVV0s0RGp2N1hua2lOS3IzcDFMTVpVYTN4V0Z6ZXloWDFhOUZPVUx5X0hGYWJuTDV6NUh2Q3AxdldfWFlpQVhhWEltUE14UFZxZTMtZThySkwyWHpJcWVhQTlMWUxnWUhYbW1IN1R6WWhURV9EbGt5b0I4aG5TbGVfaWRaMzgzVWhranBvMUJVak0xODRTS1JJdzZOZXY1YVUweG1CMEtfUHl4RU8tOUxCSDhYcTcwaTgwZDd0SlJKWkllNzM1SWgtbHBKUUcwT29WVXg5SU9DWXJzWFZDY1JldWY5dEFPZ9IBmwJBVV95cUxNU3RpWVVzUFh2V2cwUGhvWmlfcllGYk9RRnpNdVRRNVR2U0pjZlg0UERyM1hEMUVSMTl0TmdYUFEzdjlCWV91UGpWYldYV1N3OTNOT21mSlFfRkR1UmpmVGRUSDdFcGwweU04TnBkMmJmN1lCT21iMzhvSkFNYW1OX2Nlb2loeGFhWHk4NEVIZFo3bXdUaU4tcXZ5THJvSFhrd2hvQUI1Q2Q0UEt0Zm90LURqY0N2aHFwRTdIMWtoLWtmTFFCOHJpNEZSYlFzSjBnQ3JLVHpsYWZQUTVyN21fRk5FTmd2M0g3bUthbTdHUTlBODM2TnA5QUcwTFM3MER1QmpmbG1MZmVfQlJ3cmQ0V1NXNWRhcjJ1OFFz?oc=5
-- -0,92 · Rates and bonds (Google News) · Treasury and European Bond Yields Climb Due to Geopolitical Concerns - WSJ (Rates, Europe) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPQWFSbjFFamhMYmY0bzBkLThIWEd1ZDBCaEtRaExOT0ZFX3haeFNFVlJ3WlZjQ0d0UkNiN2JteWZEVEozNWVxNlU4MHNrMmFrNTgxUF9VN1lyc09CNzdORXRQd2U2ZHlvbHcwQTd2WkJsUTdEM29GZzRxcm1BaFNJRjFSZVVYeEkyNm56MmRCQ3FpdGhsZXBJaXozTjVmeWQ0VS12RlNLTU9NR1pRa090N09fMFBjUQ?oc=5
+- -0,93 · Rates and bonds (Google News) · US markets trade lower amid AI chip export concerns, rising Treasury yields and geopolitical tensions - Dailyhunt (Semiconductors, Rates) — https://news.google.com/rss/articles/CBMikwJBVV95cUxPOHhzTk5tRWpCdmwxRjBSNXRHM29yN1YtczE1MGQzVzFRM0g2MHlKcHpBbDRSS0pVMEktd1A3N3pnWW5HM09hYzBHMnNxQkR0azZ6MWhJbXRhXzFndlFLenhFMGZyWFRENUh5VmFHTDVTeHp5SGJhek9NX3lFekVBMF95cG5lZVNUN21GQS11RVdWRm9Pb1RuSUVMUHBvUlYyV3pTZng5am5YSmVBS1dRT24wQTVGTVVxS0pEdUNDVGFmZl9vMW9yNFFRRmlyb3p1WFFQOGhDUnVhTG9UN1FqTUVRR3FxVnFiLVRUTE1rb3RLRjZhSEhSelZsbjFYall5ZS1LemdITk5TS2dvaU4yNHVHNA?oc=5
+- -0,93 · Rates and bonds (Google News) · Nasdaq opens lower as chip export curbs, rising Treasury yields weigh on Wall Street - Invezz (Semiconductors, Rates, US stocks) — https://news.google.com/rss/articles/CBMivwFBVV95cUxOMlZoSXB4OXRzTDl2T3FtdWlBdnNHTmtobXpQeGpMV3J0dVhPaWVUNzE0cEJ3YUJGMUxFWVFkbGFKMjN5clJ2T0FXMk8teUpWa25ub0JtU1JJUUhXMlp6VGlfdTZvUGRkLUdMamI4ZE9BdFFEZHloXzhsRWZObjdMR3ZDZlJhaVB0cWJtNHFxNk9GdmZvU0s2M3J3akRQNU9oRWJwcWJiOVltTEZfMEdmRHJib3hPZWp4eS1XZWRBNA?oc=5
+- -0,95 · Oil and commodities (Google News) · Canadian Dollar slips amid falling Oil prices and Fed-BoC policy divergence - FXStreet (Fed, Inflation, Oil and energy, Dollar) — https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1hZdmRzUjlMUF9NZHZ0b0dfN0x5anFINktVRkk0cF9qN0d5aWtnMy1fTW54eGVBMzlaSS0xQVN2bUNpNDRWaUY2RTc2b1hkLUJQQTFNa1dmbzhSbGNybkpmQTF4T2sxWk4tMDd4RXBsa2NKWm03Vl9pLXZtNDJZM3huNURlclhsV244RDF6VGktcThqZG0zX2g3RnZkS282bk5XcVJUVk00aWIwc2JVM0kwcmc3Y2xZWFE?oc=5
 
 ## Paris en cours du desk
 
@@ -199,8 +199,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 28/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,87 | 24/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,69 | 29/12/2026 | 36 | -0,5 | 9,14 / 82,69 | 2006 |
-| MOVE | 88,98 | 29/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
+| VIX | 15,52 | 29/12/2026 | 35 | -0,5 | 9,14 / 82,69 | 2006 |
+| MOVE | 89,10 | 29/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
