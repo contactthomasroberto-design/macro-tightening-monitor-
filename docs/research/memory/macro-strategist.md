@@ -11,6 +11,7 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 18/11/2026 · Taux réel 10 ans au-dessus de 2,70 % mi-février (p=0,65, naïve 0,74 : opinion en réalité légèrement baissière sur le taux réel). Cohérent avec la thèse précédente si la baisse du nominal passe par le point mort.
 - 23/12/2026 · Scénario baissier : resserrement synchronisé (Fed 9/12, BCE 17/12 face à une surprise HICP de −2,0 écarts-types, BoJ 18/12), activité US sous sa tendance. Il va contre mes paris IEF et T10YIE : DGS10 à 5,02 % (21/12), à 3 pb de l'invalidation ; T10YIE à 2,16 % (22/12), à 4 pb. JP_10Y à 2,75 % (22/12), dans le sens du scénario, haut de la fourchette MUFG (21/12). Aucune proposition : toute expression doublait la duration mondiale ou le pari VGK d'un autre desk.
 - 24/12/2026 · Aucune donnée fiable sur le PCE de novembre ni sur le 10 ans après le 21/12 ; paris IEF et T10YIE inchangés, invalidations toujours à 3-4 pb (clôtures 21-22/12). Aucune proposition.
+- 29/12/2026 · DGS10 5,04 % le 24/12 (dernière clôture publiée ; 28/12 absente du dépôt au relevé de 16:52 UTC), **à 1 pb** de l'invalidation 5,05 % de mon pari IEF et de la décision IEF du 15/12 ; T10YIE 2,17 % le 28/12, à 3 pb de 2,20 %. Non touchées. IEF 90,50 en séance le 29/12 contre 90,72 le 28/12. Le marché intègre une hausse Fed de plus en janvier (85 %, CME FedWatch relayé le 26/12), à l'inverse du retrait que supposait ma thèse ; elle ne tient plus que par le CPI core de décembre. JP_10Y 2,765 % le 25/12. Scénario baissier : 10 ans au-delà de 5,05 % par prime budgétaire et adjudications, SPY et AGG en baisse ensemble. Aucune proposition (miroir de la duration portée).
 
 ## Erreurs passées et leçons
 
@@ -22,11 +23,13 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 18/12/2026 · Leçon : sur une série longtemps administrée (JGB sous contrôle de la courbe), la naïve de 10 ans sous-estime les mouvements ; dire au comité quelle part de l'écart est mécanique et juger l'opinion face au régime récent.
 - 23/12/2026 · Leçon : IEF, T10YIE et JP_10Y sont une seule exposition (duration mondiale) ; quand deux invalidations sont à moins de 5 pb, le dire au comité plutôt que défendre la thèse.
 - 24/12/2026 · Piège : la recherche « Treasury yields » d'un jour donné renvoie des avant-papiers et des sites de second rang ; sans clôture datée, ne rien citer.
+- 29/12/2026 · Leçon : quand une invalidation de niveau est à 1 pb, ne pas la juger sur un cours d'ETF en séance ; attendre la clôture publiée de la série cible et la nommer avec sa date.
 
 ## Sources fiables et pièges
 
 - 18/12/2026 · Piège : les recherches web sur la BoJ renvoient aux hausses de décembre 2025 et septembre 2026, avec des niveaux incohérents entre elles et avec le dossier ; ne rien en citer, se fier aux titres datés de la revue de presse du dossier.
 - 23/12/2026 · Fiable : MUFG Research, « Japan Economic & Financial Weekly » du 21/12 (moins de 72 h, fourchette JGB 10 ans 2,600-2,800 %).
+- 29/12/2026 · Piège : la recherche « adjudication 7 ans de décembre » ne renvoie que celle du 25/11 ; la recherche « Treasury yields 28/12 » ne donne aucune clôture datée après le 22/12. S'en tenir au dossier et au dépôt.
 
 <!-- auto:start (GitHub, ne pas modifier) -->
 

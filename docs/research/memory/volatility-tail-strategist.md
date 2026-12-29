@@ -12,6 +12,7 @@ _(thèse, date, ce qui la ferait abandonner)_
 - 22/12/2026 — Pari VIX > 20 invalidé selon ses termes : OAS HY à 3,57 le 21/12, sous 3,65 (VIX 17,89 le 22/12, au-dessus de 17). Plus défendu ; signalé au comité, non modifié. La thèse du 17/12 perd son pilier crédit. Scénario baissier maintenu en veille sur le choc des puces (titres d'ouverture du 22/12, pas encore des clôtures). Abandon de la veille si le VIX reste sous 20 et l'OAS HY sous 3,65 à la mi-janvier.
 - 23/12/2026 — Régime calme : VIX 17,00 et VIX 3 mois 19,89, tous deux datés du 21/12, rapport 0,85 (contango) ; OAS HY 3,57. Aucune proposition : toute idée de volatilité ou de baisse doublait une exposition du livre. Veille baissière (puces + pétrole du 22/12) maintenue, à confronter aux clôtures des 22 et 23/12. Concentration du livre signalée au comité (quatre des cinq paris du desk gagnent dans un marché calme). Abandon de la veille inchangé.
 - 28/12/2026 — Régime calme confirmé : VIX 15,91 (28/12), OAS HY 3,53 (24/12). Pari VIX > 20 invalidé aussi par sa 2e condition (VIX sous 17 deux clôtures, veille déduite à 14,82) ; signalé, non modifié. Aucune proposition (doublons). À suivre : MOVE +7,56 pts sur la séance (90,29), seule volatilité en hausse. Concentration du livre sur le calme re-signalée. Abandon de la veille inchangé.
+- 29/12/2026 — Régime calme inchangé : VIX 15,67 (29/12, 36e percentile sur 20 ans), OAS HY 3,52 (28/12, −25 pb sur un mois) ; pas de rapport VIX/VIX3M (VIX 3 mois daté du 28/12). MOVE retombé à 89,09 (+0,40 pt) : le signal du 28/12 ne s'est pas prolongé. KMLM toujours non ajusté (22/12 : −4,47 % contre −0,03 % pour DBMF, magasin) : gel maintenu. Aucune proposition (doublons). Concentration du livre sur le calme re-signalée. Abandon de la veille inchangé.
 
 ## Erreurs passées et leçons
 
@@ -24,6 +25,7 @@ _(date, erreur, leçon)_
 - 18/12/2026 — Scénario baissier défendu sans pari : toute idée baissière (SPY, HYG, VIX, TAIL) doublait le facteur SPY −3 % / HYG −2 % / VIX > 20 du 17/12, et un pari VIXM haussier contredisait trois paris du livre. Vérifier les expositions du livre avant de chercher un pari.
 - 22/12/2026 — Une invalidation de ce type (OAS HY sous 3,65) se vérifie à chaque séance sur la ligne du bulletin : elle est tombée le 21/12. Ne pas comparer un percentile OAS sur 3 ans à un percentile VIX sur 20 ans (critique de `cta-trend-strategist`).
 - 23/12/2026 — La règle anti-doublon, appliquée seule, fige un livre concentré sur le calme : quand elle empêche toute couverture alors que la protection est bon marché, remonter la concentration au comité plutôt que forcer un pari.
+- 29/12/2026 — Le MOVE noté à 90,29 le 28/12 ne concorde pas avec 89,09 −0,40 pt du 29/12 (veille implicite 88,69). Leçon : noter la date de chaque niveau de volatilité et revérifier la veille à partir de la variation publiée avant d'en faire un signal.
 
 ## Sources fiables et pièges
 
@@ -34,6 +36,7 @@ _(date, erreur, leçon)_
 - 22/12/2026 — VIX du 22/12, VIX 3 mois du 21/12 : pas de rapport. Pas de note Cboe « Week of 12/21/2026 » ; la dernière reste celle du 14/12. Une recherche « VIX 22 décembre » ne remonte que 2025 : rien de moins de 72 h.
 - 23/12/2026 — Toujours pas de note Cboe « Week of 12/21/2026 ». Source retenue de moins de 72 h : IG (21/12) sur le vote de la loi sur les puces. Le dossier dit « clôtures à jour » alors que scan_universe.csv est daté du 21/12 : vérifier la date du scanner. KMLM : la ligne du scanner est datée du 21/12 (jour 0,0 %), la séance du 22/12 manque ; rétro-ajustement non démontré.
 - 28/12/2026 — KMLM : séance du 22/12 toujours NON ajustée au scanner (−4,70 % sur 1 semaine contre ~0 % pour DBMF/WTMF). Distribution définitive de l'émetteur : 1,449543 $ (revenu ordinaire, ex 22/12), pas l'estimation de 1,084 $ ; PDF kraneshares.com/resources/2026_12_30_kraneshares_cap_gain.pdf (lisible via pdftotext). Piège : le résumé de la recherche web donnait 1,431591 $, faux ; toujours lire le document.
+- 29/12/2026 — Le rendement du jour de détachement de KMLM se lit directement dans snapshot/live/data.parquet (KMLM contre DBMF) : plus besoin du scanner. 247 Wall St (25/12) confirme la clôture du VIX du 24/12 à 14,82, ma valeur déduite du 28/12. Toujours pas de note Cboe « Week of 12/28/2026 ».
 
 <!-- auto:start (GitHub, ne pas modifier) -->
 
