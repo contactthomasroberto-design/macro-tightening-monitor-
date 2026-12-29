@@ -23,14 +23,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,85 · Bloomberg (via Google News) · Gold Edges Lower as Investors Assess Rising Mideast Tensions - Bloomberg (Gold and silver) — https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRxWjU0NXdxZW9wbVlESU1ZYS1mN0tzRjVRRXVjMmtLUW5lWmVOZEFpNEN1YjVVSHhmMUVyQm5FR29PSGJoQXpMcjBFeDI0WjJuQ2hXUkdjSktmTjBPZDRvcXBhYU1ublF2Y1pkZnZWZ3dpZ1hXZEo4WDR3aWlMdTJ2R3BTb2poNmlzRUt4ZVRZdGlXRDJ1ZlM5WXVMZEhIUWR3Wmt2cWMxVkVFYjIzeQ?oc=5
+- -0,84 · Bloomberg (via Google News) · Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZhOGN3c0IxbjhpRU1NX3R3M2IwWGRMS2M2UGNTQnFFTGJLNjZyOGszSG9wYXgwUkZZbENJQVpBUmJoZXhMWDBReXE0emhqbXo4bkNqd1hxTzdtLWRvTkhqTWtKRGVmdGZwWU4zcUt4RXNDenNkM0ZMaDY1Si1VYmdpelBEWHhkSVEtOU9oTkUzQnpuM2o2UWRGZTBPQQ?oc=5
 - -0,82 · Reuters (via Google News) · Wall Street dips as China chip curbs, Cuba attack dampen risk appetite - Reuters (Semiconductors, China, US stocks) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
 - -0,96 · Reuters (via Google News) · Oil stocks in US strategic petroleum reserve fall to lowest level on record - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjRVeUpXa2ZEbzI3TkVpWnlYcUd1RlR3OUxKSEE3NE9oSE5FbFVhWGlUOV82aGoyekphcWYxVzFBdU9tMk1jdEU4UENucDJGdEhJTXlmeGZha1M5WWdheDY4ZHZMalA2ODRLQVE5WkREQmtPS3ZHZzdmM0Z4MnRRc0g5QUFFV0t5VXl0bTM1cGpyZ1VTUmxVQ0h1RlVual8zWDk0NmR4RVJpejFBZTBNaVVnS0R1aUtITXc?oc=5
+- +0,79 · Bloomberg (via Google News) · Mercuria Set to Bring First Oil Imports to Argentina Since 2018 - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQRDhkTkQ3WVV1YlVsRVFOSXhMNWk1RE5LNS1nRkszNTNaTUNTSnU3Y2JiaE1ZdmN5bWZlX21JbVVxNjhRZmFIeTNvU2FybzRkS1UtWEo0OGhxVHh1R0gxV0RwSkZtTFlOemJtRFI1Tk9wR1dGbUhfVkZRREhiSGEzN3JIWlFhNkJzWGVzbG5NNmNiVDU5ZDJOSEYtYzFzRWFqSU5zQnppbXI4Nl9tcWJfWGpBTXQ?oc=5
 - +0,87 · US stocks (Google News) · Nvidia Stock: Wall Street Sees 61% Upside from Here as Valuation Looks Attractive - Barchart.com (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMiwAFBVV95cUxNclBKTGR5WnhRcjdLaUcwck5VbDN0ZzlWNllrR1RseVpldUx3R0x5S3h1QWV5ZHc2UUNuc1JtVXJyaWtvZ2RXRzlybzVLRXVzaEZmQXhOS2tpREtnTy01M3ZnUERZUnFyVHBvNlQwd3BWeDNTT1lVa3JOdDhHLTliQ1J2X1VjUlhqc3JpQjNBWGM0dlVmUXRkTkw5M2Ixa19YeXF0V1VHdXNpelNXQWwwcExrLTd2djFsbFZrd00xajQ?oc=5
 - -0,96 · Rates and bonds (Google News) · US Markets Today: Nvidia, Intel, Broadcom shares fall up to 4% on chip concerns, Cuba strikes rattle Wall Street - Livemint (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRnlEQTQwRHo4Z1JfOVA5UTgyN1JCZ0VFX0wwN1dLcDBGSkZRR3VoZ1kxVGl2LXVNN2s4eEw1aWN0NC12Q2QtWlB1eC1lSkUxa0ZlZE1RSmRsdG4tWHVpVGlzN2tyakFrZXlrSGh2cm5TdS1oRGVLSl80WE5IX2JRekZ1Q2szdnJoRjdEQThVUi1iWGNTaHVCRDBDaGFWMEotUGowbzZrQl8tVWl4U0NQWFRZXzBIZ0JiUmpqWVdvS1VQR3R6MWU2d2FPUW9GbXFyaXFmV2ZsTVNSc21KOU43SVVnREV4eHZ6S1hLMmtLWVBwTHQzNlhJWGhZQzZDcVJpTmQ1Rzg4YznSAY4CQVVfeXFMT3JnU01ERDRIVjE5VkRBQ1VZd0RMMGlHTzdmdHc1RWl1RF9QNV9sMjBPYWxrU3Y2RklLNGVBY2tGdnVXQjdDdG9TYWR3MHB3MmFWcC1BLW82b3QxbHA5Zl9ZbzUyNmhSclZSZU9xNVh0VWtMZDBpbkczRnVkbGc2TkxmbEExNjdyd3d3TDVTS1BIS1VYOG9pY3p5RzQ4Smx3SzRvaUlNRDRNVDA0dHRRcTJkT3lHejBuc0U2SEF5aUxXMG5oRmNCZnFhbk1IUVFXb3RwdTY2cW83MWNqS3BIQmpEWXhqWS1kRVQ0bGlyTmZwU3hSdDZXMU5DSjc1ZVpPSWpTNDFnWjhzODBvV1VB?oc=5
 - -0,96 · Memory chips (Google News) · US Markets today: Nasdaq Futures down 1%; Nvidia, Anthropic, Micron fall up to 4%; can Cuba tensions spoil Santa Rally? - Livemint (Micron, NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMijgJBVV95cUxPcDZpVFF6X3VQLWxqLVA2Vm5WdWc2ekRubmlfYTdSLVc2WV85T1JqR1dRTUNHazVYd3hwUmNDajhwNi1FZGZNTFpDOUtxS29ENkJmRDQ0X0NMdmJDUnNkcmdNVm03UW1oTkpMRVR4M1FJT0l0dlB3T0lSWkdlb3pCUXRxNU1IQm5BaFYxblpfQjJLT0VUVjRtNTZ2cnlJQ3NnVlpTNnQ3RlVEd1JScGdfNWFzc0d0UzAyVEtNeGVGcGhYLVpPSXlHd1FnaXNNTG92cGFhUmtiWlZXQUE0Rmdwb1QyTjhjd0o0SFpBeVpJcjYxNUVXNXZxejJhakRHWVhGdFdqMFowTDhZN2NIdWfSAZMCQVVfeXFMTTdVM2NuY1dXcXZVdXdSTzl0eDJjSFB5MllCdVZIdVMzd1E3T01hOTJUMFBqRC1VZjdVdkN5MXRjSnpIOE85b29PYmozRUU5RlZEblY5MWFpWGtHd0tjMzluLUVadllrSENuazhaTndidk9lUVpjZ05xWGxCaHdWc1FoZnJNWnFibkVzdFgzZlpHVWtPTi02c3h2bEF5U09qQk9TVm5MS0FDME1ySTJyRlJrbTRUcG9QYnB4WmZuSDZBM2pmMjRGWTB4Y2dDQUR3eWxmczdPN0czbTU2Um15UXBNdUNoOWRUZ0pscVo5elpZa2h2T0ViUlJtbkxBdmtubDhLMW9JTE5zOGxIVlF6emR4azQ?oc=5
-- -0,87 · Reuters (via Google News) · Brent futures edge lower as hopes of US-Iran talks offset tanker attacks - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5
-- -0,95 · Financial Times markets · Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market (Gold and silver, Emerging markets) — https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1
-- -0,96 · US stocks (Google News) · Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech - Nasdaq (Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiugFBVV95cUxPdldYWWJRR3pJdkNaczVlOWR2MXUyQUdaWlhyUFdIZ05vSXZDQ3Mzck1oR21RNzJ0dUViQzlpa2I1ZjRvV2k2MVZUV3ZMWVFLSkpyX2xwRDUxcWF4RFE2M09ETmdDOFZTejF0QjdZSDhLUnpFbnRWcFN3aDR1N3JXdldxN01nQ3JyRmtBQ2lqYjVIWFZaWEhKUUxWWkxUQlh4TDJwTWpzN245WlI3MktRYzBCczgwMkN3M3c?oc=5
 
 ## Paris en cours du desk
 
@@ -44,18 +44,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | -3,5 % | -27,4 % | -34,1 % | -0,57 |
-| BITO | Crypto | hors univers | -1,9 % | -19,3 % | -46,2 % | -1,32 |
-| IBIT | Crypto | hors univers | -2,1 % | -19,2 % | -44,6 % | -1,31 |
-| VIXM | Stratégies alternatives | univers | -2,2 % | -11,8 % | -14,0 % | -0,53 |
-| ETHA | Crypto | hors univers | -1,2 % | -7,9 % | -47,8 % | -0,77 |
-| CTA | Stratégies alternatives | univers | -1,5 % | -6,5 % | -8,3 % | -1,13 |
-| QAI | Stratégies alternatives | univers | -0,2 % | +1,4 % | +5,7 % | +0,29 |
-| DBMF | Stratégies alternatives | univers | +0,3 % | +1,6 % | +15,6 % | +0,52 |
-| VNQI | Immobilier | hors univers | -0,5 % | +1,7 % | -4,8 % | +0,09 |
-| VNQ | Immobilier | détenu | +0,0 % | +3,4 % | +14,9 % | +0,94 |
-| AMLP | Stratégies alternatives | hors univers | +0,0 % | +5,0 % | +18,0 % | +0,73 |
-| MLPX | Stratégies alternatives | hors univers | -0,3 % | +6,9 % | +29,6 % | +1,25 |
+| VIXY | Stratégies alternatives | hors univers | -2,6 % | -21,4 % | -31,7 % | -0,43 |
+| BITO | Crypto | hors univers | +5,2 % | -17,0 % | -45,2 % | -1,25 |
+| IBIT | Crypto | hors univers | +5,4 % | -16,8 % | -43,4 % | -1,24 |
+| VIXM | Stratégies alternatives | univers | -1,6 % | -9,3 % | -12,1 % | -0,37 |
+| ETHA | Crypto | hors univers | +3,3 % | -6,0 % | -47,2 % | -0,73 |
+| BTAL | Stratégies alternatives | univers | +0,2 % | -5,1 % | -8,6 % | -0,06 |
+| PSP | Stratégies alternatives | hors univers | +1,6 % | +2,3 % | -9,5 % | +0,05 |
+| REM | Immobilier | hors univers | +1,4 % | +2,7 % | -20,4 % | -0,57 |
+| VNQI | Immobilier | hors univers | +0,8 % | +3,5 % | -4,3 % | +0,27 |
+| VNQ | Immobilier | détenu | +1,1 % | +4,3 % | +14,9 % | +0,99 |
+| AMLP | Stratégies alternatives | hors univers | +0,9 % | +5,2 % | +18,0 % | +0,73 |
+| MLPX | Stratégies alternatives | hors univers | +1,3 % | +8,7 % | +30,0 % | +1,38 |
 
 ## Mémoire des membres (partie rédigée)
 

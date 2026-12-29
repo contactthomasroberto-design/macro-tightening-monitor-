@@ -5,13 +5,13 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-Rien à signaler : toutes les clôtures du desk sont à jour.
+- BIL : +0,0 % le 2026-12-24 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,9 % | 38,4 % | -17,5 pts | value 57 %, committee 20 % | — |
+| SPY | 20,8 % | 38,4 % | -17,6 pts | value 57 %, committee 20 % | — |
 | AGG | 28,3 % | 40,0 % | -11,7 pts | macro 80 %, value 13 % | tendance, portage |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 62 %, carry 29 % | valeur |
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 29 % | — |
@@ -49,14 +49,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,94 · Bloomberg (via Google News) · US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment - Bloomberg (China) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFuMkUxR1dGNHNhaUVzODdCbHpid0Mwcm92Z3J5dTNReEh3S2ZERHlXRGY5VG9rUzJ5TlF1eGg0OFV1Q1FCUFk3ZDNBUlFlc1VkMEh3RmlIQ2VlR25HTGYxemlBbXFNdEd5LXYtRDBsejdOQWU0SVowUlNwTGlJdkRpbnJPcERwZ3hJN09kQkxmTUtlZnpyVFdxYktLT0ZqVVFfNnNGUlhTLWtNeS1XT1Rrdw?oc=5
+- -0,93 · Memory chips (Google News) · Nvidia's share of HBM demand set to fall below 50% in 2027 - digitimes (NVIDIA, Memory chips) — https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN29pNjEzN1VyMkdNVUVWYndvaVc1WFZGeEZrdmU3NnRnVnVlaUZLX0VBQTRGb1BEWGpvcEZCM3RpZ2QzX2hsS09FQm9ISl95WEVXOHkzM0lsbFd3UHJjTUxXamZfZFNxczRiTGRwb1FLM0RuMjVCZzBDcy1nbEZfc2JIQmMxalkw?oc=5
 - -0,78 · Reuters (via Google News) · Singapore prosecutors charge Megaspeed in case linked to Nvidia chips - Reuters (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5
+- -0,85 · Bloomberg (via Google News) · Gold Edges Lower as Investors Assess Rising Mideast Tensions - Bloomberg (Gold and silver) — https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRxWjU0NXdxZW9wbVlESU1ZYS1mN0tzRjVRRXVjMmtLUW5lWmVOZEFpNEN1YjVVSHhmMUVyQm5FR29PSGJoQXpMcjBFeDI0WjJuQ2hXUkdjSktmTjBPZDRvcXBhYU1ublF2Y1pkZnZWZ3dpZ1hXZEo4WDR3aWlMdTJ2R3BTb2poNmlzRUt4ZVRZdGlXRDJ1ZlM5WXVMZEhIUWR3Wmt2cWMxVkVFYjIzeQ?oc=5
+- -0,84 · Bloomberg (via Google News) · Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZhOGN3c0IxbjhpRU1NX3R3M2IwWGRMS2M2UGNTQnFFTGJLNjZyOGszSG9wYXgwUkZZbENJQVpBUmJoZXhMWDBReXE0emhqbXo4bkNqd1hxTzdtLWRvTkhqTWtKRGVmdGZwWU4zcUt4RXNDenNkM0ZMaDY1Si1VYmdpelBEWHhkSVEtOU9oTkUzQnpuM2o2UWRGZTBPQQ?oc=5
 - -0,91 · Memory chips (Google News) · MU Options Show Cautious Tilt as Micron Shares Fall - GuruFocus (Micron) — https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVNmbDZoVHdfVG5KeDVCNTlOSXVkSDdRbEdsajdLM2hQR1ZKMUZTcWNwWVkzTmdHOW1YU2ZaUlJrWDZxdzk5Yk84Z2RXVUllcURXaS1uWTFIVzFvVHNyYmpTN0FZYVBXb3YzeHFyVzJnZ0RSZ3F5eFRLdmlJTW84dDhLYkRfOHBTVjNxcXA3YjB2cExK?oc=5
 - -0,93 · Reuters (via Google News) · Wall St drops on China bill jitters, Cuba strikes; chipmakers fall - Reuters (Semiconductors, China) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
 - -0,89 · Reuters (via Google News) · Wall St falls as China chip bill, Cuba strikes rattle markets - Reuters (Semiconductors, China) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
-- -0,82 · Reuters (via Google News) · Wall Street dips as China chip curbs, Cuba attack dampen risk appetite - Reuters (Semiconductors, China, US stocks) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
-- -0,96 · Reuters (via Google News) · Oil stocks in US strategic petroleum reserve fall to lowest level on record - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjRVeUpXa2ZEbzI3TkVpWnlYcUd1RlR3OUxKSEE3NE9oSE5FbFVhWGlUOV82aGoyekphcWYxVzFBdU9tMk1jdEU4UENucDJGdEhJTXlmeGZha1M5WWdheDY4ZHZMalA2ODRLQVE5WkREQmtPS3ZHZzdmM0Z4MnRRc0g5QUFFV0t5VXl0bTM1cGpyZ1VTUmxVQ0h1RlVual8zWDk0NmR4RVJpejFBZTBNaVVnS0R1aUtITXc?oc=5
-- +0,91 · Memory chips (Google News) · Weekly Recap: SK hynix posts record third-quarter results and completes buyback early - TradingView (SK Hynix) — https://news.google.com/rss/articles/CBMi3wFBVV95cUxNajZQSklNako3R0NSNUJ1SWxCZTBvLTF6Q1kzY1lNcU9UNDJHdzBxd0I3RE15OEdIQXNKTUo1ZEtqRVdxbHloekRTVHd5Wm5RS2w5WEhYWlZCd2s4bmFsUjVuNWdpanNhbzczdHI0bkoyTEtMa3UzQ29udHB2V2JuR3RvU3hIc2xCcTlDNTFqTC16SDdQd0oyVWp5aW0zX1UwVWxQSEdIZjF4dDBmWEYxQ0ducUlEZU9ueVFxOF9JY1QyMGQtbHdzSGZ0Y25jVmg2VV80Q1BIajJwTW81a2hB?oc=5
-- -0,93 · Reuters (via Google News) · Wall St opens lower as China chips bill, Cuba strikes weigh - Reuters (Semiconductors, China) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
 
 ## Paris en cours du desk
 

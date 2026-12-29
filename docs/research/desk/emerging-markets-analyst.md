@@ -1,6 +1,6 @@
 # Émergents : actions et dette (calcul GitHub)
 
-*`emerging-markets-analyst` — 29/12/2026 00:06 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`emerging-markets-analyst` — 29/12/2026 01:06 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Emerging-market equities (broad) (+1.1 pt/an) ; le moins attractif : Chinese equities (-0.2 pt/an).
 
@@ -11,7 +11,7 @@
 - EM local-currency debt : 1 mois -0,1 %, 12 mois -2,1 %, -6 % du plus haut, vol 6 % ; familles trend -0.3, macro +0.3, regime +0.3 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - Chinese equities : 1 mois +2,3 %, 12 mois -21,9 %, -26 % du plus haut, vol 20 % ; familles trend -0.8, macro +0.4, regime +0.2, value +1.0, house +0.4 → **positive** (accord 80 %) ; vues publiées +0.4 (4) ; poids +0,0 % (-1,7 % vs 60/40).
 - **Marché au sens large**
-- USD/KRW : 1,338 (-5 sur un mois, z -0.2 ; percentile 5 ans 42 %).
+- USD/KRW : 1,336 (-8 sur un mois, z -0.2 ; percentile 5 ans 40 %).
 - broad dollar : 125 (+1 sur un mois, z +0.7 ; percentile 5 ans 88 %).
 - supply-chain pressure : 1.08 (-0.16 sur un mois, z -0.6 ; percentile 5 ans 70 %).
 - Valeur relative candidate : long Emerging-market equities (broad) / short Chinese equities — écart de vues +1.4 pt/an, corrélation 1 an +0.56, ratio à z +0.5 sur un an .

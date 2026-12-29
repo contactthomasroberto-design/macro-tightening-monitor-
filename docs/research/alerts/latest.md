@@ -10,5 +10,4 @@ Aucun mouvement inhabituel.
 
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
-| CEW | Devises | hors univers | -3,5 % | **-6,1** |
-| UNG | Matières premières | hors univers | -11,5 % | **-3,3** |
+| BIL | Obligations d'État | univers | +0,0 % | **+3,5** |

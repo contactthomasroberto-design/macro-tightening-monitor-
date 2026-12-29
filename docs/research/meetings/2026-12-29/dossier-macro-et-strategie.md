@@ -5,13 +5,13 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-Rien à signaler : toutes les clôtures du desk sont à jour.
+- BIL : +0,0 % le 2026-12-24 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,9 % | 38,4 % | -17,5 pts | value 57 %, committee 20 % | — |
+| SPY | 20,8 % | 38,4 % | -17,6 pts | value 57 %, committee 20 % | — |
 | AGG | 28,3 % | 40,0 % | -11,7 pts | macro 80 %, value 13 % | tendance, portage |
 | UUP | 8,0 % | 0,0 % | +8,0 pts | trend 62 %, carry 29 % | valeur |
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 29 % | — |
@@ -49,14 +49,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- +0,93 · Bloomberg (via Google News) · Policy Support, Easing Yields to Lift Japan Stocks Again in 2027 - Bloomberg (Rates, Japan) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQY0pBMEVwcUhoYWNTUzNPNE1tSUs4S3hyZ2Rudm8tSW9Kd2IwZklUS0lZYmlYbmhnNFlkb0otM21ISmxHbXYwMm85RmhUWUMybXZjMkZYX2wzaDUtV1liRzVxcVZUbTNMWkluRTQ2d2lITkx1U1FhYjJ1SGNjb2J5OE5qUlgzb0pxdF9nZzFxaUM4SkRUWTJIUXF1UEI2QS12MTB6aW0wbDJubjZHT1ZVcnc1aW0?oc=5
 - -0,95 · Oil and commodities (Google News) · Copper prices fall amid dollar strength and concerns over Chinese industrial demand - Economies.com (Inflation, Dollar, Copper and metals, China) — https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRnFvV0ttZDBCWDlQN1hwN1VqYWEyV3hldUQyNVZNQzRhbEdnbmF1QzMxTERTemRRVXlaM2NzeGpiM2pHWVNVUjMzVFdxcDhnNXhXZjNYYzRYQVBlMklWcDZfTDMxTUtzR1lmVUlmckNZYzRnNUtYZGZoWGRaazJBX1BhYkp5TkVrT1JWYWR2bTRZUllOMXlEdnZlZXdKMk9jT00zUzR0bkZBZ0R1a3d5ZVM5bWxpa2lYTzRRbTVPTDJkYkNXTmROQWdEWDBFbGxxdmpR?oc=5
 - -0,93 · Oil and commodities (Google News) · [Oil Prices] Oil Prices Fall After Early Surge on U.S. Airstrikes on Cuba - 파이낸셜뉴스 (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFbEJVbEs4ZE9pLTdmZmtyZ1pLWk5SbzhzR3lXY3FtaDNsSUNoZnR2eHBEQjdTdGdHOG1EMnFvNFVRQWMwdkdhanNGaGhSc2VjMWFsb0RudWk?oc=5
 - -0,90 · Oil and commodities (Google News) · Cuba Airstrikes Fail to Lift Oil Prices: WTI Falls for Third Straight Session Below $80, Gold Retreats in Tandem - BigGo Finance (Inflation, Oil and energy, Gold and silver) — https://news.google.com/rss/articles/CBMidkFVX3lxTE5HM2xVLW1rdTZ1elJVdTJCalR6X2x0MVZsMzJ1ZHZIZlgyMDdHd3d5Z0xzU1l2OXhxNk1adXF2V2UwUTFKQ2pNYVpiNlF3R3BySGM3ZlYyOS1TdnhUNjhWS0F0ek8xbGNVcGZTWDAyazM5dW5CTkE?oc=5
 - -0,91 · Oil and commodities (Google News) · Wall Street Unshaken by Cuba Airstrikes; Oil Prices Drop - SBS 뉴스 (Inflation, Oil and energy, US stocks) — https://news.google.com/rss/articles/CBMibkFVX3lxTE5ja0pxc0l5Y2dGbkFRQ3hhSHMyTVFSMHhUQ25uZWNDaVQ5R2FXZTJLNVdiYUF1SnR2eldCd0RoYlNuVXNrTzVxY1lJODEyYUtwUGo3dHZFT3YtTVBPckJfMVV6TGRseXdaR3BMVGpB0gFmQVVfeXFMTkl0TXExVDhCWm0tckNKbWE5ZVRycDN4OWQwTkhMTFpEMXF0Y05xYV8wcW90akI0QW1HRVRkY2hGbEJFZjhLbElzYnI2UnNFYjRha1ZfS19DZkFTS0QzLVNfa3dZMGhB?oc=5
 - -0,76 · Bloomberg (via Google News) · BOJ Flagged Concerns Over Weak Yen During December Meeting - Bloomberg.com (BoJ, Yen) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNVk0zZHRJcW5idENLcWxvR0NTMU1sRWx6NFpCRnBGZ1NkbW93eDVQYlRLejR4TENRVHlDampEVFdMam9zcDdPVGNYX1BrRzlRejFEWFVOemlDTEs5NEZCTDBwTWpWeGxnMEI3RndxUkRyaVNzcFRPSEwwdHMyMW92UGtaNXE5U0pLRkNuY2VKOW5EOC1icExlb2xoQlhzR3ZMSlJtQnFUS3hkQ043WEE?oc=5
 - -0,90 · Rates and bonds (Google News) · US Treasury Yields Rise After Weak Auction Demand - Finimize (Rates) — https://news.google.com/rss/articles/CBMihAFBVV95cUxQMmtiWEhRN3FFdWlIeVdwNGhBRGIzNU5MQUs3U2NzR0k5bVJNaTF5OTMtYzVUbjZNeHByYUh1T2xnY1p4bUt0cUt5bmpaNjZ4UFlCS2hzQXBUeHhJaTVBTlBWQTlSX2ZpXzlraHJsYWkzQl82QnViQlhma3RYZU43Q1AyLWM?oc=5
-- -0,80 · Oil and commodities (Google News) · Crude Oil Prices Decline on US-Iran Peace Hopes and Dollar Strength - Nasdaq (Inflation, Oil and energy, Dollar, US stocks) — https://news.google.com/rss/articles/CBMinAFBVV95cUxOWnZ2bGxpcURKNE54b1dhNGpmQXlFamtjM180NFdPcnRUQ3V1YXZCMUhad3lfcWlNQlZXM3FzVDdHUU81OUVQMGZzTjNkei1DNUlISi1mdHU4bGtHcHhnNGZIbVBtQnljNUxiSFpnRnlKeEFjWXlJci00SU1FeEpPVGhsSi1nYXJfN1ZIVWs5UlNwZlZ6UEVmRFZwcEY?oc=5
-- -0,92 · Gold and metals (Google News) · Gold prices fall to JD73.70 per gram in local market - Ammon News (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0WFphc0JFSGdyZ1c5dEpZTlBHMHN5UERXZzhJVzlXT1dnYW9MQ2R3VUF3b29WT042X3MyaEdOZDg3bGFEYkNZSUZ3SmhfNTA?oc=5
+- -0,77 · Gold and metals (Google News) · Gold Price Outlook Hinges on Fed Rates as Spot Slips to $3,621. - CEOWORLD magazine (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMimAFBVV95cUxOS3oxcWh3b0NtOWIwNTN1MUdjdjNiQjRYRjBmMldHZ1FKdTR2am1mX0h4RFNodmx0RFN5VEdBN21QUHJNNVA0MXc4V3NXMnBtelZndjNzM2NOb1Jwd001N2lleUlBZU1VbkVsejNQS3BXVXpvSC1hOGRadE02RkpGMzgyeFFyc0tTbG9WaThXZC1EdXpJR0JJUQ?oc=5
 
 ## Paris en cours du desk
 
@@ -171,7 +171,7 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Taux réel 10 ans (TIPS) | 2,87 | 24/12 | +1 pb | +1 pb | +8 pb |
 | Point mort d'inflation 10 ans | 2,17 | 28/12 | +0 pb | +3 pb | +5 pb |
 | Prime de terme 10 ans (ACM) | 0,66 | 24/12 | +0 pb | +1 pb | +1 pb |
-| BCE, taux de dépôt | 2,75 | 28/12 | +0 pb | +0 pb | +25 pb |
+| BCE, taux de dépôt | 2,75 | 29/12 | +0 pb | +0 pb | +25 pb |
 | Zone euro AAA 2 ans | 3,02 | 24/12 | -0 pb | +5 pb | +5 pb |
 | Zone euro AAA 10 ans | 3,30 | 24/12 | +0 pb | +9 pb | +4 pb |
 | BoJ, taux au jour le jour | 1,48 | 25/12 | -0 pb | +25 pb | +25 pb |
