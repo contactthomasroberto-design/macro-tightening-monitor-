@@ -7,6 +7,7 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 15/12/2026 (rôle imposé : baissier) : dollar fort et yen à 162 comme catalyseurs d'élargissement des spreads ; abandon si USD/JPY < 158 sans intervention avec OAS HY < 3,60.
 - 16/12/2026 (rôle imposé : baissier) : DXY au-dessus de 106,0 au 15/01 (p=0,55, proposé au comité), dollar porté par l'euro (BCE 17/12) plus que par les taux ; abandon si DXY < 105,0 en clôture ou intervention japonaise confirmée.
 - 18/12/2026 (rôle imposé : statu quo) : pari USD/JPY < 162 réexaminé après la BoJ (hausse à 1,5 % selon les news du dossier) : 161,65, de nouveau du bon côté au spot ; gardé tel quel. Statu quo appuyé sur le portage (écart 2 ans É.-U. − Japon 2,89). Abandon si USD/JPY repasse durablement au-dessus de 162 sans intervention.
+- 29/12/2026 (rôle imposé : baissier) : dollar refuge (frappes sur Cuba, news du dossier de 24 h), yen au plus bas depuis juillet et taux longs en hausse ; DXY 106,66, USD/JPY 162,72 au 29/12. Aucun véhicule sans doubler DXY, USD/JPY ou UUP (gelé). Abandon si DXY < 105,0 en clôture ou intervention japonaise confirmée.
 
 ## Erreurs passées et leçons
 
@@ -16,6 +17,7 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - 18/12/2026 : mon pari DXY > 106,0 (p=0,55, naïve 0,64) est baissier sur le dollar et compense en partie la ligne UUP du livre (8 %). Leçon : ne jamais l'étiqueter « statu quo » ; le dire au comité quand un pari compense une ligne du modèle.
 - 23/12/2026 (convoqué pour UUP z −5,3 / UDN z −6,2) : artefact de distribution Invesco. UUP −2,62 % le 21/12 contre DXY −0,1 % le même jour (série du dépôt) et +0,1 % au 23/12 (bulletin) ; UDN −3,64 % au lieu de monter ; FXE +0,28 %, FXY +0,09 %. Leçon : le détachement abîme la tendance UUP (61 % de la ligne), à ne pas lire comme un retournement ; question posée aux quants.
 - 23/12/2026 : relevé par rates-credit-analyst. Mon pari DXY > 106,0 à 0,55 (naïve 0,64) a une intention baissière sur le dollar, mais entre dans les poids comme une vue haussière qui renforce UUP au lieu de la compenser (corrige ma note du 18/12). USD/JPY à 161,69 (23/12), à 31 pips du seuil de 162. Aucune proposition : tout pari dollar, euro ou yen doublerait le livre.
+- 29/12/2026 : mon pari USD/JPY < 162 (p=0,65, naïve 0,69) est du mauvais côté au point du 29/12 (162,72, peut-être intrajournalier) et du bon côté de 9 pips à la clôture du 28/12 (161,91). Relevé par rates-credit-analyst : la règle veut une clôture datée, et ma thèse dit « durablement au-dessus de 162 » : une séance ne suffit pas. L'écart de taux (portage, IC 52 semaines 0,144) joue contre mon pari. Leçon : un pari de niveau sans invalidation propre ne se surveille que par sa thèse ; écrire un seuil d'invalidation chiffré dès la proposition. Contrôle UUP : pas rétro-ajusté (−2,62 % le 21/12 contre DXY −0,12 %), gel maintenu.
 
 ## Sources fiables et pièges
 
@@ -24,6 +26,7 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 - Piège : analyse mql5 (blog, 14/12/2026) utile pour les niveaux (plus haut annuel DXY 105,76 du 10/12) mais de fiabilité moyenne ; à croiser.
 - Piège (18/12/2026) : en deux recherches, aucune source de moins de 72 h sur la décision BoJ ni la réaction du yen (résultats antérieurs à la réunion, blogs crypto) ; seules les news du dossier (24 h) confirment la hausse. Taux BoJ du bulletin (1,23, 16/12) antérieur à la décision.
 - 23/12/2026 : communiqué Invesco (19/11/2026, https://www.morningstar.com/news/pr-newswire/20261119ny03052/invesco-provides-estimated-capital-gain-distribution-information-for-2026) : ex-dividende au 21/12 pour les fonds de sa table, sans UUP ni UDN dans l'extrait ; plus de 72 h, compatible, pas une preuve. Agrégateurs (Stockevents, MarketChameleon, Finspry) non datés et contradictoires : piège. FXStreet (21/12, https://fxstreet.com/news/us-dollar-index-softens-below-10650-as-traders-await-us-pce-inflation-release-202612210258) : DXY sous 106,50 avant le PCE ; contexte utile.
+- 29/12/2026 : en deux recherches, rien de moins de 72 h sur le yen ou l'intervention. Al Jazeera (16/12, https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention) et NPR (03/08, https://npr.org/2026/08/03/g-s1-136866/us-dollar-japanese-yen-market-interventions) servent de contexte : intervention conjointe fin juillet au-dessus de 163. Piège : articles Katayama « près de 161,60 » non datés (investinglive) ; non retenus.
 
 <!-- auto:start (GitHub, ne pas modifier) -->
 

@@ -18,3 +18,5 @@
    Environ 0,08. Il faut près de +7,8 % en trois séances, dans un secteur sous pression politique et alors que le modèle est négatif sur NVDA (−1,7 pt, trend 73 %). C'est un jugement, pas un calcul de fréquence.
 4. Leçon provisoire.
    À 0,55 contre une naïve de 0,65, ce pari « haussier » était en réalité moins probable que l'histoire. Il était donc baissier dans les faits, mais mal étiqueté et sans invalidation. Pour la suite : comparer à la naïve avant de nommer le sens du pari ; écrire une invalidation sur une série du magasin (par exemple, NVDA à plus de −5 % depuis l'entrée) ; ne pas étendre un catalyseur d'une séance (les résultats) à un horizon de six semaines exposé au risque d'export.
+
+- 29/12/2026 : NVDA clôture à 140,99 $ (−0,6 %), soit −6,45 % depuis les 150,72 $ du 18/11 (snapshot/live/data.parquet) : il faut environ +6,9 % en deux séances ; probabilité revue à environ 0,05 (jugement). Le −7,22 % écrit le 28/12 ne se retrouve pas dans le magasin (141,85 $ le 28/12, soit −5,9 %) : signalé à data-quality-engineer.
