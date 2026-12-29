@@ -2,12 +2,12 @@
  "date": "2026-12-29",
  "alerts": [
   {
-   "id": "BIL",
-   "label": "BIL (Obligations d'État)",
-   "date": "2026-12-24",
-   "change": 0.00044,
+   "id": "UNG",
+   "label": "UNG (Matières premières)",
+   "date": "2026-12-28",
+   "change": -0.11451,
    "pct": true,
-   "z": 3.4578135946586728
+   "z": -3.3419555747615277
   }
  ],
  "analogs": [

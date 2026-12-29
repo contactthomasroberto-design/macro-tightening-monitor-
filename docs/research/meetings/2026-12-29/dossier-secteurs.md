@@ -37,14 +37,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,96 · Memory chips (Google News) · SK hynix (SKHY) Down 2.4%, Now Undervalued? - GuruFocus (SK Hynix) — https://news.google.com/rss/articles/CBMiggFBVV95cUxOWk5IR05nbjZnTzZadVVpRktZNG1FalRURHdORnNLUGY3MUV0dW5XYW1xVUxUNmo3UXNPaWtNbVhTZzJ6WWpvbU5aMU5fbVFHMjJZbWVPcnBJcjdoUjNCVnRGbGJGamRvMTFDNjNzLUN3NzV4YXJLU3E3WE5EeTVQNkdB?oc=5
+- -0,96 · Memory chips (Google News) · Micron Technology (MU) Down 1.8%, Now Undervalued? - GuruFocus (Micron) — https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdzgwRGk3R1lSc0FyUVROZng5bnlTNWpaYU1vdUtWZEc5R292OWk2dloxYk9ZcjJnWmxRYk1SSUdMblc4bVotT21rOHFsT0N4bGluLUU0YUxrWmVXc3N2Z252SGxjOWQ3LXhpalNzUGZZX0drUWJEV3JPX1pHRllpOTRzTlFLYzdIbnNr?oc=5
 - -0,93 · Memory chips (Google News) · Nvidia's share of HBM demand set to fall below 50% in 2027 - digitimes (NVIDIA, Memory chips) — https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN29pNjEzN1VyMkdNVUVWYndvaVc1WFZGeEZrdmU3NnRnVnVlaUZLX0VBQTRGb1BEWGpvcEZCM3RpZ2QzX2hsS09FQm9ISl95WEVXOHkzM0lsbFd3UHJjTUxXamZfZFNxczRiTGRwb1FLM0RuMjVCZzBDcy1nbEZfc2JIQmMxalkw?oc=5
+- +0,90 · Japan and Asia markets (Google News) · KOSPI Rises Nearly 1% in Early Trading... SK hynix Up 2% [fn Opening Market Update] - 파이낸셜뉴스 (SK Hynix, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tYXpIVHJNaWtwSllZek40OVhPelRJLTBlZExPM1JZYnZZZ0dnOS1rX0hxQmN3YW10dEZkWFBTRU9XMHVrX3NTLS1weVMyWkZUTHFtRVIyT3k?oc=5
 - -0,78 · Reuters (via Google News) · Singapore prosecutors charge Megaspeed in case linked to Nvidia chips - Reuters (NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5
 - -0,85 · Bloomberg (via Google News) · Gold Edges Lower as Investors Assess Rising Mideast Tensions - Bloomberg (Gold and silver) — https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRxWjU0NXdxZW9wbVlESU1ZYS1mN0tzRjVRRXVjMmtLUW5lWmVOZEFpNEN1YjVVSHhmMUVyQm5FR29PSGJoQXpMcjBFeDI0WjJuQ2hXUkdjSktmTjBPZDRvcXBhYU1ublF2Y1pkZnZWZ3dpZ1hXZEo4WDR3aWlMdTJ2R3BTb2poNmlzRUt4ZVRZdGlXRDJ1ZlM5WXVMZEhIUWR3Wmt2cWMxVkVFYjIzeQ?oc=5
 - -0,84 · Bloomberg (via Google News) · Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZhOGN3c0IxbjhpRU1NX3R3M2IwWGRMS2M2UGNTQnFFTGJLNjZyOGszSG9wYXgwUkZZbENJQVpBUmJoZXhMWDBReXE0emhqbXo4bkNqd1hxTzdtLWRvTkhqTWtKRGVmdGZwWU4zcUt4RXNDenNkM0ZMaDY1Si1VYmdpelBEWHhkSVEtOU9oTkUzQnpuM2o2UWRGZTBPQQ?oc=5
-- -0,91 · Memory chips (Google News) · MU Options Show Cautious Tilt as Micron Shares Fall - GuruFocus (Micron) — https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVNmbDZoVHdfVG5KeDVCNTlOSXVkSDdRbEdsajdLM2hQR1ZKMUZTcWNwWVkzTmdHOW1YU2ZaUlJrWDZxdzk5Yk84Z2RXVUllcURXaS1uWTFIVzFvVHNyYmpTN0FZYVBXb3YzeHFyVzJnZ0RSZ3F5eFRLdmlJTW84dDhLYkRfOHBTVjNxcXA3YjB2cExK?oc=5
-- -0,93 · Reuters (via Google News) · Wall St drops on China bill jitters, Cuba strikes; chipmakers fall - Reuters (Semiconductors, China) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
-- -0,89 · Reuters (via Google News) · Wall St falls as China chip bill, Cuba strikes rattle markets - Reuters (Semiconductors, China) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
-- -0,82 · Reuters (via Google News) · Wall Street dips as China chip curbs, Cuba attack dampen risk appetite - Reuters (Semiconductors, China, US stocks) — https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5
+- +0,88 · Japan and Asia markets (Google News) · KOSPI and KOSDAQ rise by over 1%… Samsung Electronics and SK Hynix up despite U.S. airstrike on Cuba - 머니투데이 (SK Hynix, Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMibEFVX3lxTE9ySThkVTdjQ1JXTEp1RkZnVkQtT3RidVJRcDNiVEQ4VHA1bmpIU2VTZ2V4WGZQaW9Hbk1ldXE5VEoxZ2ZYRmxqa2V5X2tOVmdMN3JEVl9PZmluQjZ2QmdnSXVNTzlQZTZQSEgzNQ?oc=5
 
 ## Paris en cours du desk
 
@@ -63,18 +63,18 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | +0,9 % | -11,1 % | -2,6 % | -0,89 |
-| WEAT | Matières premières | hors univers | -0,5 % | -5,4 % | +1,1 % | -0,91 |
-| XHB | Secteurs US | hors univers | +0,4 % | -5,2 % | -5,9 % | -0,36 |
-| DBB | Matières premières | hors univers | -0,1 % | -4,2 % | -8,1 % | -1,06 |
-| DBC | Matières premières | univers | -0,5 % | -2,5 % | +26,6 % | -0,20 |
-| XLP | Secteurs US | hors univers | +0,7 % | -2,1 % | +18,0 % | +0,74 |
-| GDX | Thématiques | hors univers | +0,7 % | +10,1 % | -8,4 % | -0,07 |
-| URA | Thématiques | hors univers | +0,6 % | +11,3 % | -28,1 % | -0,31 |
-| ITA | Secteurs US | univers | +0,7 % | +11,5 % | +6,4 % | +0,90 |
-| TAN | Thématiques | hors univers | +0,8 % | +11,7 % | -21,6 % | -0,07 |
-| GDXJ | Thématiques | hors univers | +0,4 % | +12,4 % | -16,8 % | -0,16 |
-| XLC | Secteurs US | hors univers | +1,2 % | +13,4 % | +1,5 % | +1,09 |
+| UNG | Matières premières | hors univers | -11,5 % | -12,9 % | -26,8 % | -0,60 |
+| KRE | Secteurs US | hors univers | -0,1 % | -11,3 % | -2,7 % | -0,88 |
+| XHB | Secteurs US | hors univers | -0,1 % | -7,5 % | -6,0 % | -0,44 |
+| WEAT | Matières premières | hors univers | -2,2 % | -7,3 % | -1,2 % | -1,05 |
+| DBB | Matières premières | hors univers | -0,3 % | -4,8 % | -8,4 % | -1,07 |
+| DBC | Matières premières | univers | -0,8 % | -4,1 % | +25,5 % | -0,33 |
+| URNM | Matières premières | hors univers | -0,5 % | +7,6 % | -30,9 % | -0,35 |
+| XLK | Secteurs US | hors univers | -0,1 % | +7,6 % | +16,8 % | +0,16 |
+| TAN | Thématiques | hors univers | -0,2 % | +9,4 % | -21,7 % | -0,11 |
+| URA | Thématiques | hors univers | -0,9 % | +9,8 % | -28,8 % | -0,34 |
+| ITA | Secteurs US | univers | -0,4 % | +10,0 % | +5,9 % | +0,86 |
+| XLC | Secteurs US | hors univers | -0,9 % | +11,4 % | +0,6 % | +0,96 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -189,11 +189,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,36 | 29/12 | +0,3 % | +0,1 % | +2,6 % |
-| EUR/USD | 1,07 | 29/12 | -0,2 % | -0,0 % | -2,7 % |
+| Dollar (DXY) | 106,46 | 29/12 | +0,1 % | +0,3 % | +2,4 % |
+| EUR/USD | 1,07 | 29/12 | -0,3 % | -0,1 % | -2,8 % |
 | USD/JPY | 162,67 | 29/12 | +0,5 % | +0,6 % | +2,1 % |
-| Brent | 88,02 | 29/12 | -3,1 % | -2,2 % | -7,0 % |
-| Or | 3617,50 | 29/12 | -0,8 % | -1,6 % | +2,3 % |
+| Brent | 89,04 | 29/12 | -1,2 % | -1,7 % | -6,7 % |
+| Or | 3623,30 | 29/12 | +0,6 % | -0,3 % | -0,4 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

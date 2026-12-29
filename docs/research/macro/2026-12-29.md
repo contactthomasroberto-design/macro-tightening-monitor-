@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,36 | 29/12 | +0,3 % | +0,1 % | +2,6 % |
-| EUR/USD | 1,07 | 29/12 | -0,2 % | -0,0 % | -2,7 % |
+| Dollar (DXY) | 106,46 | 29/12 | +0,1 % | +0,3 % | +2,4 % |
+| EUR/USD | 1,07 | 29/12 | -0,3 % | -0,1 % | -2,8 % |
 | USD/JPY | 162,67 | 29/12 | +0,5 % | +0,6 % | +2,1 % |
-| Brent | 88,02 | 29/12 | -3,1 % | -2,2 % | -7,0 % |
-| Or | 3617,50 | 29/12 | -0,8 % | -1,6 % | +2,3 % |
+| Brent | 89,04 | 29/12 | -1,2 % | -1,7 % | -6,7 % |
+| Or | 3623,30 | 29/12 | +0,6 % | -0,3 % | -0,4 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -209,18 +209,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Thématiques | 9 | +0,8 % | +6,8 % | -14,2 % |
-| Immobilier | 3 | +3,1 % | +3,5 % | -4,3 % |
-| Actions émergentes | 22 | +1,5 % | +2,6 % | -4,1 % |
-| Actions monde | 18 | +3,7 % | +2,5 % | +7,6 % |
-| Actions US | 13 | +2,9 % | +2,2 % | +10,9 % |
-| Secteurs US | 17 | +3,2 % | +1,3 % | +12,0 % |
-| Matières premières | 18 | -0,3 % | +0,7 % | -5,1 % |
-| Crédit | 16 | +0,3 % | +0,4 % | -0,7 % |
-| Stratégies alternatives | 15 | +0,5 % | -0,1 % | -1,7 % |
-| Obligations d'État | 12 | -0,1 % | -0,7 % | -0,9 % |
-| Devises | 9 | +0,1 % | -1,7 % | -3,5 % |
-| Crypto | 3 | +7,6 % | -16,8 % | -45,2 % |
+| Thématiques | 9 | +0,2 % | +4,8 % | -14,5 % |
+| Actions émergentes | 22 | -0,2 % | +2,0 % | -4,7 % |
+| Actions monde | 18 | +3,1 % | +1,8 % | +6,7 % |
+| Immobilier | 3 | +2,7 % | +1,7 % | -4,8 % |
+| Actions US | 13 | +1,5 % | +1,4 % | +11,0 % |
+| Secteurs US | 17 | +2,3 % | +1,1 % | +12,3 % |
+| Crédit | 16 | +0,1 % | -0,0 % | -0,7 % |
+| Matières premières | 18 | -1,3 % | -0,8 % | -6,3 % |
+| Stratégies alternatives | 15 | +0,3 % | -0,8 % | -1,9 % |
+| Obligations d'État | 12 | -0,2 % | -1,0 % | -0,9 % |
+| Devises | 9 | +0,1 % | -2,2 % | -4,1 % |
+| Crypto | 3 | +6,5 % | -19,2 % | -46,2 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

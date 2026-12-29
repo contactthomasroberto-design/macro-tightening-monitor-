@@ -5,7 +5,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- BIL : +0,0 % le 2026-12-24 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+Rien à signaler : toutes les clôtures du desk sont à jour.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -33,14 +33,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,95 · Bloomberg (via Google News) · Yen Slides to Weakest Since July in Thin Holiday Trading - Bloomberg (Yen) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXlVdWJqRHNqNmhpaS1CZVRDU01ZX3hsVkttcURhN3pQdFFEQW0yVWdvOGpnZ0tnNUY3bXE1Zi1hVFRhN1Z4RHcxcENCdDlBRjJ4ZDhJOWFUQlhCSmVsdWxjRWoyTWJxTkstbF9KZlpKZmd0b2hlb1RReElocFY3MGs0VkpDYS0xRXA5Slc0WmJRVUVxN1c0YWhWX2JjTFlkZUJ2cEI1WkdpSGJySTBTWExfWQ?oc=5
+- +0,84 · Reuters (via Google News) · Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters (Dollar, Yen) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5
+- +0,87 · Bloomberg (via Google News) · Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term - Bloomberg (Rates, Emerging markets) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPLUdXYklfSGJpeDdqX3hNQndFeTMweXZCNUJHTmxyckdyb2wxSTkwRXd3NXRSbmF0V3VuSmZ4eXp2N1FxZXRzRjNNeGJSdHZUM09RRnZKaGxYeE1iWjktdzNEcmN1WFloODNwOEZ1VV9HOFpweUpiWTRwT3JIcHAyMWx1S05xUjJwRXYtRjRkbVlldG9qYnNfMjNjRzAxNHVuZVVTOGxyLW9NN3pVbkkwUUN2bTdIQQ?oc=5
 - -0,88 · Reuters (via Google News) · US attack on Cuba pressures world stocks, lifts dollar - Reuters (Dollar) — https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5
 - -0,91 · Reuters (via Google News) · Upbeat dollar drags rupee to one-month low, forward premiums slide - Reuters (Dollar) — https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5
-- -0,94 · Bloomberg (via Google News) · Yen Slides to Weakest Since July in Thin Holiday Trading - Bloomberg.com (Yen) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXlVdWJqRHNqNmhpaS1CZVRDU01ZX3hsVkttcURhN3pQdFFEQW0yVWdvOGpnZ0tnNUY3bXE1Zi1hVFRhN1Z4RHcxcENCdDlBRjJ4ZDhJOWFUQlhCSmVsdWxjRWoyTWJxTkstbF9KZlpKZmd0b2hlb1RReElocFY3MGs0VkpDYS0xRXA5Slc0WmJRVUVxN1c0YWhWX2JjTFlkZUJ2cEI1WkdpSGJySTBTWExfWQ?oc=5
 - +0,61 · Reuters (via Google News) · World stocks under pressure, dollar gains after US strike on Cuba - Reuters (Dollar) — https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5
 - -0,94 · Reuters (via Google News) · Stocks falter on chip worries; yen hits five-month low - Reuters (Semiconductors, Yen) — https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5
 - -0,84 · Reuters (via Google News) · Stocks falter on chip worries; US attack on Cuba lifts dollar - Reuters (Semiconductors, Dollar) — https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5
-- -0,92 · Reuters (via Google News) · Rupee hits one-month low on firm dollar, waning foreign equity inflows - Reuters (Dollar) — https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5
-- -0,77 · Bloomberg (via Google News) · US Strike on Cuba Sends Dollar Higher, Equity Futures Lower - Bloomberg (Dollar) — https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGJKNDhFR1NReEpINGF1RU5pNGpRRXJxNmFSWHlzRUhkQW5jd0MxYTY4WU5fZ3pFLTh6OWxNOXhsMDd6NzhsRzJHdkozeU50dGlFS0RsMFBjejZ3dXpYUzFmVkdwNEFfZWNGWkR2VlBraDV6VWY0cGF5YXpWcUktbkZyMHg4MVRwX2l4WktJSktvdUdOMWRGb0V4MVVRVXlLU0c3aXd1aUEzN1h6YTF3R3hn?oc=5
 
 ## Paris en cours du desk
 
@@ -54,18 +54,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| UDN | Devises | hors univers | +0,4 % | -6,0 % | -9,8 % | -2,30 |
-| EDV | Obligations d'État | hors univers | -0,4 % | -3,9 % | -8,8 % | -0,40 |
-| FXF | Devises | univers | +0,4 % | -3,2 % | -8,6 % | -1,15 |
-| FXE | Devises | univers | +0,4 % | -2,3 % | -8,1 % | -1,38 |
-| FXB | Devises | hors univers | +0,4 % | -2,2 % | -3,1 % | -0,84 |
-| FXA | Devises | hors univers | +0,2 % | -1,7 % | -1,0 % | -0,80 |
-| SRLN | Crédit | hors univers | +0,1 % | +0,8 % | +4,0 % | +1,00 |
-| BKLN | Crédit | hors univers | +0,1 % | +0,9 % | +4,1 % | +1,12 |
-| JNK | Crédit | hors univers | +0,2 % | +1,0 % | +0,7 % | +0,32 |
-| HYG | Crédit | univers | +0,2 % | +1,0 % | +0,6 % | +0,32 |
-| PFF | Crédit | hors univers | +0,4 % | +2,5 % | -5,1 % | -0,25 |
-| CWB | Crédit | hors univers | +0,3 % | +4,6 % | +5,5 % | +0,05 |
+| UDN | Devises | hors univers | -0,4 % | -6,5 % | -10,1 % | -2,41 |
+| EDV | Obligations d'État | hors univers | -0,0 % | -5,2 % | -8,8 % | -0,46 |
+| FXF | Devises | univers | -0,4 % | -4,1 % | -9,0 % | -1,29 |
+| FXE | Devises | univers | -0,4 % | -2,8 % | -8,4 % | -1,49 |
+| FXB | Devises | hors univers | -0,3 % | -2,5 % | -3,3 % | -0,91 |
+| TLT | Obligations d'État | univers | +0,0 % | -2,3 % | -4,2 % | -0,20 |
+| SRLN | Crédit | hors univers | -0,2 % | +0,7 % | +3,8 % | +0,91 |
+| HYG | Crédit | univers | -0,1 % | +0,8 % | +0,5 % | +0,28 |
+| JNK | Crédit | hors univers | -0,1 % | +0,8 % | +0,6 % | +0,30 |
+| BKLN | Crédit | hors univers | -0,2 % | +0,9 % | +3,9 % | +1,11 |
+| PFF | Crédit | hors univers | -0,3 % | +2,3 % | -5,3 % | -0,24 |
+| CWB | Crédit | hors univers | -0,3 % | +4,4 % | +5,2 % | +0,05 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -213,11 +213,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,36 | 29/12 | +0,3 % | +0,1 % | +2,6 % |
-| EUR/USD | 1,07 | 29/12 | -0,2 % | -0,0 % | -2,7 % |
+| Dollar (DXY) | 106,46 | 29/12 | +0,1 % | +0,3 % | +2,4 % |
+| EUR/USD | 1,07 | 29/12 | -0,3 % | -0,1 % | -2,8 % |
 | USD/JPY | 162,67 | 29/12 | +0,5 % | +0,6 % | +2,1 % |
-| Brent | 88,02 | 29/12 | -3,1 % | -2,2 % | -7,0 % |
-| Or | 3617,50 | 29/12 | -0,8 % | -1,6 % | +2,3 % |
+| Brent | 89,04 | 29/12 | -1,2 % | -1,7 % | -6,7 % |
+| Or | 3623,30 | 29/12 | +0,6 % | -0,3 % | -0,4 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 

@@ -10,4 +10,4 @@ Aucun mouvement inhabituel.
 
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
-| BIL | Obligations d'État | univers | +0,0 % | **+3,5** |
+| UNG | Matières premières | hors univers | -11,5 % | **-3,3** |
