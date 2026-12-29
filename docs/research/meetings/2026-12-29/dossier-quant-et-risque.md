@@ -49,14 +49,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- +0,92 · Bloomberg (via Google News) · Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUNBT0tSSEw4dzljaldSdUFRNjJmV2FNWlZ6MXFwbEY3TmxFeC13WDJvQVpaWWxLRkM5emN1ME9TSk1iME9UaW9GRWJJd3ZPWTAtTlZRTmNNdElGSXpIZVBWR1kxbUhiTGlQeS1vMXhkNTRNb2lDTXc3R01COWpMT0ZKbUhnTE9TbXROSndnQzhTdktxUW5DTzR4Rlo2Y1lkb2lIVk1tZjljU2lsNGxtOVR2dkNSdw?oc=5
+- -0,89 · Reuters (via Google News) · Dollar holds firm after US strikes on Cuba, yen near 5-month low - Reuters (Dollar, Yen) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5
+- -0,93 · Bloomberg (via Google News) · Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears - Bloomberg (Inflation, Rates) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0pBbkhqWC1rSmhUUDVyaDhjdlpuWjVnQkJ6TXZlVHZFYU1qN0o3MTEyb2RwemJnWjhaNlVCc3NsX2lrcFZuUTFna0xQZXFUOHRhNFdWR1M3ZFYxZVRWNEExd0pHMGx5S1hJWDRvalJOODZ1clB0WndMTm5JS2V3aXoyalhHeGJsaEJJWmd4MGJXc2NDRHpMZDdvYURCdmhuNURoeUg2MTJ0dnNRLV9QbjM0TQ?oc=5
+- -0,96 · Memory chips (Google News) · 6 Red Days In A Row: Micron Technology Stock Is Down 13% - Trefis (Micron) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPaUJiZTJHMnVpRWJUNEFQVjFneDdrd0NvWG1zcXd1UTRfd3EwZ3Nkck5WMkh1M2ZhV25ZTW92dm01dEd0WTdyUjViei1ESy1ScWtxT2daRG9vMkgyUE5EY1dqRFBqdVJxV182S3VCaG5zTnhRdTNRLTdoeWZQT09xNFVsdzRBdE44d1BYQTY3Mk1Pa3JQcVE5SlBPVFdfdjl4MEE0SXhuaUxVNGI5MURXV2RGSQ?oc=5
+- -0,93 · Memory chips (Google News) · Micron Stock Is Down 39% Since June. Are Cheap Chinese Chips A Reason To Sell? - Trefis (Micron, Semiconductors, China) — https://news.google.com/rss/articles/CBMizwFBVV95cUxPY3Z4NExrbndScXRteHpiazY3ZVdtZnFrYjk5NXd3NGRMTTlENzFnNjhUSkg3UDFVaGxzUjBtZGlHdnh0bHpQblF5ekNQNVBCcnhCZFI2Q0xDSnEzNmpDODFvY1AyOVYwUlA4b0lGaHIwMngtUlI1bjBoNklwM0p3aS1Jd3hsczY3bzF1NzRuY3hSOVdwVXhfUVJzSGM1TDVuVlVWMjZiQmRRRGFaQlBSbHAxWEk1U1oxbHJsRXlEM0ZCV1VPMVIyQzZwa3RaUG8?oc=5
+- +0,84 · Reuters (via Google News) · South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll - Reuters (Semiconductors, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHlrcmhyTXVzdHV5cWRiQm5jaFR1NThtdFl2M20tdjBPRFJHbThUN0R3bFFGU2g2allGSjl2MTI0RkpXODhGUmRPNFplTTQzbkdCNzVOZm9wcy1mLVFSV2c1LXlUTVBYWUFSZWhQTDlaeWVDems2NngzbVBZWFZxeHI1VWg4UGlkcjNqVWEyamdMOFFaZkF2QURZOTBGWlBrVU9MTTFsajRSOWtmRjFyTUFFazNlZkM3?oc=5
 - -0,96 · Memory chips (Google News) · Micron Stock Is Down 40% From Highs Over AI Demand Fears - Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMiygFBVV95cUxPbXVqRVlTRnhoYzR6SnRKM3U3UVhqZWJubHpxVTZuWjZ1RmhuaFd2U2QwQVRSTV9maS00REFiR05aRm9ldXB3UndUdFhwU3k4U0d4LUVhaDQ2Vks1QldSQk1yY2xNVkV1MU4yU3ViYXhfOVZsejBNMDUyTW5CVHRqZ0dKMzNoUmdXb202YUYyaHd6eEZtTFQwUVh1SVVmS2NTSDFhZmJTcmg0ZXRvVUlEQ3ZlbHZOTEFiMnI4Sm0wSjZoMEdxZWhqVjVB?oc=5
 - -0,92 · Financial Times markets · Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026 (China) — https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1
-- -0,96 · Memory chips (Google News) · Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist - Benzinga (SK Hynix, Micron, Memory chips, Semiconductors, China) — https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSmhNejVROHVkNTZoVUdpcnR2aXFfODZNWk9pOHB2eFZmdF94Wi13Q0w3Q3NqZGZGNVdMQXFpQk1lQi11VzBsX1M1eUdBdmpGYmEzLWRaSFdBLUotWDRqTWdyUlQxUjE4RG1oeGpqWklHZnRYcGVYVlQ1VGRWUE1PUEhrVWdoOHpmWVFER1JGdnhTalFHS0Ffby1iUFVldFZiQVpmbVJmYk05bFRyZUVneFdKYzlQSldnSUlKZDdGdzBHeG1oM1E0NllpbjNXOU5TdWtoNGxnbkFsMDhXcWZ0UkhTR2pxNEFJOUNDMzVNaXRlVTA?oc=5
-- -0,95 · Bloomberg (via Google News) · Yen Slides to Weakest Since July in Thin Holiday Trading - Bloomberg (Yen) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXlVdWJqRHNqNmhpaS1CZVRDU01ZX3hsVkttcURhN3pQdFFEQW0yVWdvOGpnZ0tnNUY3bXE1Zi1hVFRhN1Z4RHcxcENCdDlBRjJ4ZDhJOWFUQlhCSmVsdWxjRWoyTWJxTkstbF9KZlpKZmd0b2hlb1RReElocFY3MGs0VkpDYS0xRXA5Slc0WmJRVUVxN1c0YWhWX2JjTFlkZUJ2cEI1WkdpSGJySTBTWExfWQ?oc=5
-- +0,84 · Reuters (via Google News) · Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters (Dollar, Yen) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5
-- -0,94 · Bloomberg (via Google News) · US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment - Bloomberg (China) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFuMkUxR1dGNHNhaUVzODdCbHpid0Mwcm92Z3J5dTNReEh3S2ZERHlXRGY5VG9rUzJ5TlF1eGg0OFV1Q1FCUFk3ZDNBUlFlc1VkMEh3RmlIQ2VlR25HTGYxemlBbXFNdEd5LXYtRDBsejdOQWU0SVowUlNwTGlJdkRpbnJPcERwZ3hJN09kQkxmTUtlZnpyVFdxYktLT0ZqVVFfNnNGUlhTLWtNeS1XT1Rrdw?oc=5
-- -0,96 · Memory chips (Google News) · SK hynix (SKHY) Down 2.4%, Now Undervalued? - GuruFocus (SK Hynix) — https://news.google.com/rss/articles/CBMiggFBVV95cUxOWk5IR05nbjZnTzZadVVpRktZNG1FalRURHdORnNLUGY3MUV0dW5XYW1xVUxUNmo3UXNPaWtNbVhTZzJ6WWpvbU5aMU5fbVFHMjJZbWVPcnBJcjdoUjNCVnRGbGJGamRvMTFDNjNzLUN3NzV4YXJLU3E3WE5EeTVQNkdB?oc=5
-- -0,96 · Memory chips (Google News) · Micron Technology (MU) Down 1.8%, Now Undervalued? - GuruFocus (Micron) — https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdzgwRGk3R1lSc0FyUVROZng5bnlTNWpaYU1vdUtWZEc5R292OWk2dloxYk9ZcjJnWmxRYk1SSUdMblc4bVotT21rOHFsT0N4bGluLUU0YUxrWmVXc3N2Z252SGxjOWQ3LXhpalNzUGZZX0drUWJEV3JPX1pHRllpOTRzTlFLYzdIbnNr?oc=5
 
 ## Paris en cours du desk
 
@@ -187,7 +187,7 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 24/12 | +0 pb | -3 pb | -3 pb |
 | Spread haut rendement (OAS) | 3,53 | 24/12 | -2 pb | -18 pb | -24 pb |
-| VIX | 15,43 | 28/12 | +0,61 pt | -1,96 pt | -11,37 pt |
+| VIX | 15,95 | 29/12 | +0,52 pt | -1,05 pt | -7,86 pt |
 | VIX 3 mois | 18,71 | 24/12 | -0,45 pt | -3,30 pt | -6,76 pt |
 | MOVE (volatilité des taux) | 88,69 | 28/12 | +5,96 pt | +1,65 pt | -8,85 pt |
 | Conditions financières (Chicago Fed) | -0,44 | 18/12 | -0,01 pt | -0,01 pt | +0,09 pt |
@@ -214,7 +214,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 28/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,87 | 24/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,43 | 28/12/2026 | 34 | -0,5 | 9,14 / 82,69 | 2006 |
+| VIX | 15,95 | 29/12/2026 | 38 | -0,4 | 9,14 / 82,69 | 2006 |
 | MOVE | 88,69 | 28/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |

@@ -1,12 +1,12 @@
 # Tour d'horizon cross-asset : tous les marchés suivis (calcul GitHub)
 
-*`macro-strategist` — 29/12/2026 07:41 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`macro-strategist` — 29/12/2026 11:10 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
-**En bref** : 23 marchés ; 1 mouvement(s) d'un mois au-delà de 2 écarts-types.
+**En bref** : 23 marchés ; 0 mouvement(s) d'un mois au-delà de 2 écarts-types.
 
-- [Volatility] VIX (equity vol) : 15.43 (-11.37 sur un mois, z -2.2 ; percentile 5 ans 27 %) ⚠.
-- [Equities] Euro Stoxx 50 : 6,291 (+396 sur un mois, z +1.7 ; percentile 5 ans 96 %).
-- [FX] EUR/USD : 1.07 (-0.03 sur un mois, z -1.5 ; percentile 5 ans 23 %).
+- [Volatility] VIX (equity vol) : 15.95 (-7.86 sur un mois, z -1.6 ; percentile 5 ans 32 %).
+- [FX] EUR/USD : 1.07 (-0.03 sur un mois, z -1.4 ; percentile 5 ans 24 %).
+- [Equities] Euro Stoxx 50 : 6,292 (+277 sur un mois, z +1.1 ; percentile 5 ans 96 %).
 - [Rates] Japan 2Y : 1.89 (+0.13 sur un mois, z +1.0 ; percentile 5 ans 98 %).
 - [Equities] Semiconductors (SOX) : 9,825 (+1,050 sur un mois, z +1.0 ; percentile 5 ans 88 %).
 - [Rates] US 2Y : 4.85 (+0.22 sur un mois, z +0.9 ; percentile 5 ans 90 %).
@@ -19,15 +19,11 @@
 - [Rates] US 2s10s slope : 0.19 (-0.05 sur un mois, z -0.6 ; percentile 5 ans 53 %).
 - [Rates] US 10Y : 5.04 (+0.13 sur un mois, z +0.5 ; percentile 5 ans 98 %).
 - [Volatility] MOVE (rates vol) : 89 (-7 sur un mois, z -0.4 ; percentile 5 ans 29 %).
+- [Commodities] Gold (front month) : 3,604 (-36 sur un mois, z -0.4 ; percentile 5 ans 74 %).
 - [Rates] US 10Y real (TIPS) : 2.87 (+0.08 sur un mois, z +0.3 ; percentile 5 ans 98 %).
 - [Credit] US IG OAS : 0.96 (-0.02 sur un mois, z -0.2 ; percentile 5 ans 85 %).
 - [Rates] Euro area 2Y (AAA) : 3.02 (+0.05 sur un mois, z +0.2 ; percentile 5 ans 90 %).
-- [Commodities] Gold (front month) : 3,632 (-8 sur un mois, z -0.2 ; percentile 5 ans 74 %).
 - [Equities] Nikkei 225 : 60,756 (+400 sur un mois, z -0.1 ; percentile 5 ans 90 %).
 - [Rates] Euro area 10Y (AAA) : 3.30 (+0.04 sur un mois, z +0.1 ; percentile 5 ans 95 %).
 - [Credit] US Baa minus 10Y Treasury : 1.58 (-0.01 sur un mois, z -0.1 ; percentile 5 ans 26 %).
 - [Rates] Japan 10Y : 2.77 (+0.06 sur un mois, z +0.0 ; percentile 5 ans 92 %).
-
-**À surveiller / à débattre**
-
-- [Volatility] VIX (equity vol) : 15.43 (-11.37 sur un mois, z -2.2 ; percentile 5 ans 27 %) ⚠.

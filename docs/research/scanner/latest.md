@@ -53,7 +53,7 @@
 | FLOT | Crédit | hors univers | +0,2 % | +0,4 % | +4,1 % | +1,83 |
 | MLPX | Stratégies alternatives | hors univers | +3,3 % | +6,9 % | +29,6 % | +1,25 |
 | QAT | Actions émergentes | hors univers | -0,3 % | +6,1 % | +3,4 % | +1,22 |
-| BKLN | Crédit | hors univers | +0,0 % | +0,9 % | +3,9 % | +1,12 |
+| BKLN | Crédit | hors univers | +0,0 % | +0,9 % | +3,9 % | +1,11 |
 | SCHD | Actions US | hors univers | +2,2 % | -0,2 % | +31,5 % | +1,07 |
 | XLRE | Secteurs US | hors univers | +3,0 % | +4,0 % | +15,8 % | +1,04 |
 | XLC | Secteurs US | hors univers | +3,0 % | +11,4 % | +0,6 % | +0,96 |
@@ -69,15 +69,15 @@ Sharpe du livre seul sur la période : 1.29. Sans coûts, période choisie aprè
 
 | Code | Classe | Statut | Δ Sharpe | Δ perte max | Corrélation au livre |
 |---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | +0.265 | +2,89 % | -0,80 |
-| USO | Matières premières | hors univers | +0.129 | +0,15 % | -0,01 |
+| VIXY | Stratégies alternatives | hors univers | +0.265 | +2,88 % | -0,80 |
+| USO | Matières premières | hors univers | +0.129 | +0,12 % | -0,01 |
 | VIXM | Stratégies alternatives | univers | +0.106 | +1,39 % | -0,73 |
-| MLPX | Stratégies alternatives | hors univers | +0.071 | +0,24 % | +0,33 |
+| MLPX | Stratégies alternatives | hors univers | +0.071 | +0,21 % | +0,33 |
 | GSG | Matières premières | hors univers | +0.064 | -0,02 % | +0,10 |
 | GDX | Thématiques | hors univers | +0.057 | -0,65 % | +0,45 |
 | EWP | Actions monde | hors univers | +0.055 | +0,25 % | +0,57 |
 | IAU | Matières premières | hors univers | +0.053 | -0,33 % | +0,34 |
-| EPU | Actions émergentes | hors univers | +0.051 | -0,62 % | +0,61 |
+| EPU | Actions émergentes | hors univers | +0.052 | -0,62 % | +0,61 |
 | GDXJ | Thématiques | hors univers | +0.049 | -0,97 % | +0,46 |
 
 Source des prix : Yahoo Finance (API chart, usage personnel), clôtures ajustées, 3 ans. Portefeuille modèle sur papier, aucune recommandation.

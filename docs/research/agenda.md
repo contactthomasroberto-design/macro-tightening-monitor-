@@ -59,13 +59,13 @@ Note du desk : [docs/research/desk/financials-analyst.md](desk/financials-analys
 | `emerging-markets-analyst` | 1 | 0 | 11 | 2.6 |
 | `oil-gas-analyst` | 1 | 0 | 11 | 2.6 |
 | `metals-analyst` | 1 | 0 | 11 | 2.6 |
-| `macro-strategist` | 1 | 0 | 10 | 2.4 |
 | `energy-commodities-analyst` | 2 | 0 | 1 | 2.1 |
 | `semis-tech-analyst` | 0 | 1 | 1 | 2.1 |
-| `us-equity-analyst` | 1 | 0 | 7 | 2.0 |
 | `japan-asia-analyst` | 0 | 0 | 11 | 1.6 |
 | `defense-industrials-analyst` | 0 | 0 | 11 | 1.6 |
 | `em-debt-analyst` | 0 | 0 | 11 | 1.6 |
 | `fx-strategist` | 0 | 0 | 11 | 1.6 |
 | `cta-trend-strategist` | 0 | 0 | 11 | 1.6 |
 | `multi-strategy-analyst` | 0 | 0 | 11 | 1.6 |
+| `macro-strategist` | 0 | 0 | 10 | 1.4 |
+| `us-equity-analyst` | 0 | 0 | 7 | 1.0 |

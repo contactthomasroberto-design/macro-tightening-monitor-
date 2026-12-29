@@ -11,7 +11,7 @@ model archive (code, model cards, forecast archive, track record, changelog).
 ## 1. Executive summary
 
 <!-- SUMMARY:START -->
-_Generated 2026-12-29T07:44:16Z from data as of 2026-12-29 (git 01df736). Educational research product. May be revised or discontinued. Not an official view of any central bank and not investment advice._
+_Generated 2026-12-29T11:12:58Z from data as of 2026-12-29 (git 88dc0e9). Educational research product. May be revised or discontinued. Not an official view of any central bank and not investment advice._
 
 - FED: core PCE inflation is 3.4% (+1.4 pp vs target); the policy rate (3.88%) is 1.94 pp below a Taylor (1993) prescription with r* at the middle of the 0.00-1.50% range.
 - ECB: HICP excl. energy and food inflation is 2.4% (+0.4 pp vs target); the policy rate (2.50%) is 1.63 pp below a Taylor (1993) prescription with r* at the middle of the 0.00-1.50% range.
