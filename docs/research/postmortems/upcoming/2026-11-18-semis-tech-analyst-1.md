@@ -6,7 +6,7 @@
 - **Cible** : `NVDA` (rendement depuis le 2026-11-18), au-dessus de +0.00 %
 - **Probabilité annoncée** : 55 %
 - **Échéance** : 2026-12-31
-- **Aujourd'hui** : -6.45 % (contre le pari)
+- **Aujourd'hui** : -7.18 % (contre le pari)
 
 ## À compléter par l'auteur
 

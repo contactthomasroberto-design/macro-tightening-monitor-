@@ -4,7 +4,9 @@ Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/s
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
+| Série | Période | Lecture | Dernier | Précédent | Région |
+|---|---|---|---|---|---|
+| S&P CoreLogic Case-Shiller US national home price index (`CSUSHPISA`) | 10/2026 | sur un an | **+1,9 %** | +2,1 % | US |
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -18,7 +20,7 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Pente 10 ans - 2 ans | 0,19 | 28/12 | +0 pb | +2 pb | -5 pb |
 | Taux réel 10 ans (TIPS) | 2,87 | 24/12 | +1 pb | +1 pb | +8 pb |
 | Point mort d'inflation 10 ans | 2,17 | 28/12 | +0 pb | +3 pb | +5 pb |
-| Prime de terme 10 ans (ACM) | 0,66 | 24/12 | +0 pb | +1 pb | +1 pb |
+| Prime de terme 10 ans (ACM) | 0,67 | 28/12 | +1 pb | +4 pb | +6 pb |
 | BCE, taux de dépôt | 2,75 | 29/12 | +0 pb | +0 pb | +25 pb |
 | Zone euro AAA 2 ans | 3,00 | 28/12 | -2 pb | +4 pb | -3 pb |
 | Zone euro AAA 10 ans | 3,31 | 28/12 | +1 pb | +7 pb | +0 pb |
@@ -32,7 +34,7 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 28/12 | +0 pb | -1 pb | -3 pb |
 | Spread haut rendement (OAS) | 3,52 | 28/12 | -1 pb | -13 pb | -25 pb |
-| VIX | 15,67 | 29/12 | +0,24 pt | -1,33 pt | -8,14 pt |
+| VIX | 15,75 | 29/12 | +0,32 pt | -1,25 pt | -8,06 pt |
 | VIX 3 mois | 18,25 | 28/12 | -0,46 pt | -2,04 pt | -8,04 pt |
 | MOVE (volatilité des taux) | 89,09 | 29/12 | +0,40 pt | +2,16 pt | -6,21 pt |
 | Conditions financières (Chicago Fed) | -0,44 | 18/12 | -0,01 pt | -0,01 pt | +0,09 pt |
@@ -42,11 +44,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,66 | 29/12 | +0,2 % | +0,5 % | +2,5 % |
-| EUR/USD | 1,06 | 29/12 | -0,5 % | -0,3 % | -3,0 % |
+| Dollar (DXY) | 106,76 | 29/12 | +0,3 % | +0,6 % | +2,6 % |
+| EUR/USD | 1,06 | 29/12 | -0,6 % | -0,4 % | -3,1 % |
 | USD/JPY | 162,72 | 29/12 | +0,5 % | +0,6 % | +2,2 % |
-| Brent | 87,94 | 29/12 | -2,5 % | -2,9 % | -7,9 % |
-| Or | 3568,50 | 29/12 | -1,0 % | -1,9 % | -2,0 % |
+| Brent | 87,41 | 29/12 | -3,0 % | -3,5 % | -8,4 % |
+| Or | 3563,70 | 29/12 | -1,1 % | -2,0 % | -2,1 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -65,11 +67,11 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,52 | 28/12/2026 | 91 | +1,4 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,54 | 28/12/2026 | 30 | -0,6 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,19 | 28/12/2026 | 20 | -0,9 | -1,08 / 2,91 | 2006 |
-| Prime de terme 10 ans (ACM) | 0,66 | 24/12/2026 | 65 | +0,3 | -1,67 / 3,56 | 2006 |
+| Prime de terme 10 ans (ACM) | 0,67 | 28/12/2026 | 66 | +0,3 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 28/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,87 | 24/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,67 | 29/12/2026 | 36 | -0,5 | 9,14 / 82,69 | 2006 |
+| VIX | 15,75 | 29/12/2026 | 37 | -0,5 | 9,14 / 82,69 | 2006 |
 | MOVE | 89,09 | 29/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
@@ -209,18 +211,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | +1,8 % | +1,1 % | -4,9 % |
-| Thématiques | 9 | -0,4 % | +0,7 % | -15,0 % |
-| Secteurs US | 17 | +1,4 % | +0,1 % | +12,3 % |
-| Actions monde | 18 | +1,4 % | -0,2 % | +6,2 % |
-| Actions US | 13 | +0,6 % | -0,2 % | +10,5 % |
+| Immobilier | 3 | +1,7 % | +1,0 % | -5,0 % |
+| Thématiques | 9 | -0,9 % | +0,8 % | -15,1 % |
+| Secteurs US | 17 | +1,1 % | +0,3 % | +12,1 % |
+| Actions monde | 18 | +1,3 % | -0,3 % | +6,1 % |
+| Actions US | 13 | +0,5 % | -0,3 % | +10,4 % |
 | Crédit | 16 | -0,0 % | -0,3 % | -0,8 % |
-| Obligations d'État | 12 | -0,1 % | -1,0 % | -0,9 % |
-| Actions émergentes | 22 | -0,4 % | -1,4 % | -4,8 % |
-| Devises | 9 | -0,1 % | -2,0 % | -4,1 % |
-| Stratégies alternatives | 15 | -0,1 % | -2,4 % | -2,0 % |
-| Matières premières | 18 | -1,6 % | -2,7 % | -5,9 % |
-| Crypto | 3 | +7,5 % | -19,7 % | -46,9 % |
+| Obligations d'État | 12 | -0,1 % | -1,1 % | -1,0 % |
+| Actions émergentes | 22 | -0,4 % | -1,5 % | -4,9 % |
+| Devises | 9 | -0,3 % | -2,1 % | -4,1 % |
+| Stratégies alternatives | 15 | -0,0 % | -2,6 % | -2,0 % |
+| Matières premières | 18 | -1,9 % | -3,0 % | -5,9 % |
+| Crypto | 3 | +6,9 % | -20,2 % | -47,2 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 
@@ -252,7 +254,6 @@ Estimation à partir de la dernière période publiée et du délai habituel de 
 
 | Série | Période attendue | Vers le |
 |---|---|---|
-| S&P CoreLogic Case-Shiller US national home price index (`CSUSHPISA`) | 10/2026 | 30/12 |
 | Japan CPI all items (BIS long CPI series; replaces the discontinued OECD MEI series on FRED; BIS republishes national CPI with a ~2-month delay) (`JP_CPI`) | 10/2026 | 30/12 |
 | University of Michigan 1-year inflation expectations (`MICH`) | 12/2026 | 31/12 |
 | University of Michigan consumer sentiment (`UMCSENT`) | 12/2026 | 31/12 |

@@ -1,17 +1,17 @@
 # Volatilité, couverture et protection en baisse (calcul GitHub)
 
-*`volatility-tail-strategist` — 29/12/2026 17:10 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`volatility-tail-strategist` — 29/12/2026 18:41 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Downturn protection (in-house crisis offset) (-0.2 pt/an) ; le moins attractif : Long volatility (mid-term VIX futures, VIXM) (-2.0 pt/an). 1 désaccord(s) avec les vues publiées.
 
 - VIX 15.4 (percentile 5 ans 28 %) ; put S&P 500 à 1 mois 5 % hors de la monnaie ≈ 0.37 % du notionnel (Black-Scholes, vol implicite = VIX × 1,15, approximation).
 - Structure par terme VIX / VIX3M 0.85 (normale (contango)).
-- Sleeve de protection CRISIS : **défensif (court actions, long Treasuries, or, dollar)** ; 1 mois -1,1 %, 12 mois -4,3 %.
-- Downturn protection (in-house crisis offset) : 1 mois -1,1 %, 12 mois -4,3 %, -7 % du plus haut, vol 9 % ; familles trend -0.2, macro -0.2, regime -0.1 → **negative** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
+- Sleeve de protection CRISIS : **défensif (court actions, long Treasuries, or, dollar)** ; 1 mois -1,0 %, 12 mois -4,3 %.
+- Downturn protection (in-house crisis offset) : 1 mois -1,0 %, 12 mois -4,3 %, -7 % du plus haut, vol 9 % ; familles trend -0.2, macro -0.2, regime -0.1 → **negative** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - US Treasuries 20y+ : 1 mois -1,6 %, 12 mois -5,6 %, -9 % du plus haut, vol 11 % ; familles trend -0.3, macro -0.4, regime +0.2, carry +0.6, house -0.5 → **negative** (accord 60 %) ; vues publiées -0.5 (1) ; poids +0,0 % (+0,0 % vs 60/40).
-- Gold : 1 mois -2,7 %, 12 mois -18,3 %, -34 % du plus haut, vol 26 % ; familles trend -0.5, macro +0.0, regime -0.3, value -0.5, house +0.5 → **negative** (accord 60 %) ; vues publiées +0.5 (3) ; poids -0,4 % (-0,4 % vs 60/40).
-- Anti-beta market neutral (BTAL) : 1 mois -3,0 %, 12 mois -6,5 %, -8 % du plus haut, vol 26 % ; familles trend -0.2, macro -0.2, regime -0.0 → **negative** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
-- Tail-risk ETF (Treasuries + puts) : 1 mois -3,7 %, 12 mois -11,4 %, -16 % du plus haut, vol 22 % ; familles trend -0.5, macro -0.4, regime -0.1 → **negative** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
+- Gold : 1 mois -2,8 %, 12 mois -18,4 %, -34 % du plus haut, vol 26 % ; familles trend -0.5, macro +0.0, regime -0.3, value -0.5, house +0.5 → **negative** (accord 60 %) ; vues publiées +0.5 (3) ; poids -0,4 % (-0,4 % vs 60/40).
+- Anti-beta market neutral (BTAL) : 1 mois -2,7 %, 12 mois -6,2 %, -8 % du plus haut, vol 26 % ; familles trend -0.2, macro -0.2, regime -0.0 → **negative** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
+- Tail-risk ETF (Treasuries + puts) : 1 mois -3,6 %, 12 mois -11,3 %, -16 % du plus haut, vol 22 % ; familles trend -0.5, macro -0.4, regime -0.1 → **negative** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - Long volatility (mid-term VIX futures, VIXM) : 1 mois -8,6 %, 12 mois -12,8 %, -25 % du plus haut, vol 36 % ; familles trend -0.3, macro -0.2, regime -0.1, committee -0.1 → **negative** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
 - VIX : 15.43 (-11.37 sur un mois, z -2.3 ; percentile 5 ans 27 %) ⚠.
@@ -27,9 +27,9 @@
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| CRISIS | Downturn protection (in-house crisis offset) | -1.1% | -0.5% | -4.3% | -7.0% | +9.3% | -0.2 | negative | +100.0% |  | 0 | +0.0% | +0.0% | -3% | -1.03 | +73% | -0.09 | -0.26 | -0.15 |
-| TLT | US Treasuries 20y+ | -1.6% | +3.7% | -5.6% | -8.8% | +10.8% | -0.2 | negative | +60.0% | -0.5 | 1 | +0.0% | +0.0% | -4% | -0.49 | +8% | +0.06 | +0.08 | -0.41 |
-| GLD | Gold | -2.7% | -14.5% | -18.3% | -34.4% | +25.8% | -0.9 | negative | +60.0% | +0.5 | 3 | -0.4% | -0.4% | -20% | -0.77 | +74% | +0.32 | +0.23 | +0.27 |
-| BTAL | Anti-beta market neutral (BTAL) | -3.0% | +10.8% | -6.5% | -8.5% | +26.4% | -0.9 | negative | +100.0% |  | 0 | +0.0% | +0.0% | -3% | -0.50 | +12% | -0.88 | -0.67 | -0.07 |
-| TAIL | Tail-risk ETF (Treasuries + puts) | -3.7% | +2.1% | -11.4% | -15.7% | +22.4% | -1.2 | negative | +100.0% |  | 0 | +0.0% | +0.0% | -8% | -1.00 | +3% | -0.76 | -0.82 | -0.13 |
+| CRISIS | Downturn protection (in-house crisis offset) | -1.0% | -0.4% | -4.3% | -6.9% | +9.3% | -0.2 | negative | +100.0% |  | 0 | +0.0% | +0.0% | -3% | -1.00 | +73% | -0.09 | -0.26 | -0.15 |
+| TLT | US Treasuries 20y+ | -1.6% | +3.7% | -5.6% | -8.8% | +10.8% | -0.2 | negative | +60.0% | -0.5 | 1 | +0.0% | +0.0% | -4% | -0.50 | +8% | +0.06 | +0.08 | -0.41 |
+| GLD | Gold | -2.8% | -14.6% | -18.4% | -34.4% | +25.8% | -0.9 | negative | +60.0% | +0.5 | 3 | -0.4% | -0.4% | -20% | -0.79 | +74% | +0.32 | +0.23 | +0.27 |
+| BTAL | Anti-beta market neutral (BTAL) | -2.7% | +11.1% | -6.2% | -8.2% | +26.4% | -0.9 | negative | +100.0% |  | 0 | +0.0% | +0.0% | -3% | -0.44 | +13% | -0.88 | -0.67 | -0.07 |
+| TAIL | Tail-risk ETF (Treasuries + puts) | -3.6% | +2.3% | -11.3% | -15.6% | +22.4% | -1.2 | negative | +100.0% |  | 0 | +0.0% | +0.0% | -8% | -0.97 | +3% | -0.75 | -0.82 | -0.13 |
 | VIXM | Long volatility (mid-term VIX futures, VIXM) | -8.6% | +2.1% | -12.8% | -25.2% | +35.7% | -2.0 | negative | +100.0% |  | 0 | +0.0% | +0.0% | -5% | -1.30 | +3% | -1.41 | -0.72 | -0.13 |

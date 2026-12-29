@@ -23,14 +23,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,93 · Reuters (via Google News) · FTSE 100 ends flat as energy gains offset defensive losses in thin trading - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMingFBVV95cUxPU0xHUWtERFJKbHRjNTBGeTZFQWJmMGNaTWhNRFVYQlU0WWNTU2huTDh6OHBlRDJabmZXMDhLV1pCamhaazV6WVVkRTNjV1lJOWFKV3dWU3lKOXJXM2pPdDEtZ24tNFBhd0pVYXZQbExqVDl4eVJJODh6T2ZCS2xiVGl5ODZPRGZncHR3VWVPdHRIRmczR0RxV1ljX2tDUQ?oc=5
 - +0,92 · Bloomberg (via Google News) · Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUNBT0tSSEw4dzljaldSdUFRNjJmV2FNWlZ6MXFwbEY3TmxFeC13WDJvQVpaWWxLRkM5emN1ME9TSk1iME9UaW9GRWJJd3ZPWTAtTlZRTmNNdElGSXpIZVBWR1kxbUhiTGlQeS1vMXhkNTRNb2lDTXc3R01COWpMT0ZKbUhnTE9TbXROSndnQzhTdktxUW5DTzR4Rlo2Y1lkb2lIVk1tZjljU2lsNGxtOVR2dkNSdw?oc=5
+- -0,74 · Memory chips (Google News) · NAND Prices Could Fall 8% and Micron May Deal With It Better Than Sandisk - Micron Technology (NASDAQ:MU) - Benzinga (Micron, Memory chips, Inflation, US stocks) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2V1eVhYYXRfR0c5RGZRaEx1TDVtNzgxdTkxZVBlV2l5U1NVblFVX2dpYUpFY0hibnk0RFJjN2RDVlZBYndzMDByNmJhZ3A0d3U2WXNQaWcyNUZOaElCcWltZWpHSjRObUFPQ0FLUncxSXdIcXAtem5XZXhnN0hiaksxLUxoWDBDN3VaZGdqUVZjcUI5MkJIa1ZHRHVfaEY3dXc?oc=5
 - +0,92 · Memory chips (Google News) · Netlist (NLST.US) Surges Over 600% in 2026, Outperforming Micron and Western Digital; Returns to Nasdaq After Seven-Year Absence Amid Wall Street Bullishness - Moomoo (Micron, US stocks) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzRtZnd3TS1Iano2MlB4emxPRVoyTVVfNHZRU2pEbG1yR0l5cmdzcDhYMmktV0NXa1laMFJQRUpvWGJXcTlLa0dvQW5LbTVKSTZTTi15N1Z2UFNwWHJ5Rzd6SEVfeG02TW5jOWJVOG5EMFpZVlo0U3hRLWtyWnh1SkJJV2paTzNPdmFoc1NrbEdfSGRkakhuS1hJSElBRWVJR21GRm9TNS1ES3c?oc=5
 - -0,96 · Memory chips (Google News) · Micron Stock Is Down 40% From Highs Over AI Demand Fears - Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMiygFBVV95cUxPbXVqRVlTRnhoYzR6SnRKM3U3UVhqZWJubHpxVTZuWjZ1RmhuaFd2U2QwQVRSTV9maS00REFiR05aRm9ldXB3UndUdFhwU3k4U0d4LUVhaDQ2Vks1QldSQk1yY2xNVkV1MU4yU3ViYXhfOVZsejBNMDUyTW5CVHRqZ0dKMzNoUmdXb202YUYyaHd6eEZtTFQwUVh1SVVmS2NTSDFhZmJTcmg0ZXRvVUlEQ3ZlbHZOTEFiMnI4Sm0wSjZoMEdxZWhqVjVB?oc=5
 - -0,84 · Bloomberg (via Google News) · Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh - Bloomberg (Copper and metals) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGxMQnhRbk9xN2xrRG9hMDVXcjRGaWpURklIblA2V1pVaTFQSDBpc1BUanNpdkJLOVVGT3lmR1dRUTdUdV9iZGMzajdoSVRHZTNtQ2l6cHhPY3ZRRWtwTUxnY0ZVeEJBaVhEekgzSTFhMG9zRDcxN2QzTUlWcld0dHhGTEpEUHpfMnJ2VEhGN2NhVlotdC1uYmRlRFh3QUUzTDZRTlhiU3MwaUtUdFJoNw?oc=5
 - +0,56 · Reuters (via Google News) · Gold steady as traders eye Fed minutes; firm dollar, yields cap gains - Reuters (Fed, Rates, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5
 - +0,59 · Bloomberg (via Google News) · South Africa’s Rand Hits Record Correlation With Gold Prices - Bloomberg.com (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQc09vMTZULXN2UVhqOXdRejhnekdDUXNmdERqRDNjNy1MMXQzcW9SN1JKTDVkYUpiYjVhS0tGcExQUi1hQzJNcFo5MHBKdkhFM2V3TUVoNko2aWhNXzJ2MDl1VHdpcnUyVG10bUtPeUR4WjEzNFhLbFNzalA5THRlVXVXcDBDN1NXS0M0Njd5ZWM0NlFIdVA3RDdHUE5IS0oydDVicDNaeEtXNVJldEJxSA?oc=5
-- -0,86 · US stocks (Google News) · Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030. - The Motley Fool (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaFFFaExUSzBtQXg2WHVJeHgxY0lYNkd3N2hnNWVFRzVQcW5admpFSE5qYXVJT1M3enRmeUs3Z0UwRDJ1QmtJV3lEZVNhcDloZ1RkUWE3a1NXTmtXZDhmcGtkZzYwaGloRDhtZF9rbldERVNmc21qODJFd0pqQ2REUFFybTlzbzIwcVRTQ0hfTTJFWGlMcXRueGU4MlVzbEhaTXQzYXN3ZWR1ZmZMcnd2YjExTHgxSGJNNVdfRFBCNWlMR3N3S0FSSFVFWkc0TFExejNoSUVuWWVSdHZBWDg1TmxvVUhBQQ?oc=5
-- -0,85 · Bloomberg (via Google News) · Gold Edges Lower as Investors Assess Rising Mideast Tensions - Bloomberg (Gold and silver) — https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRxWjU0NXdxZW9wbVlESU1ZYS1mN0tzRjVRRXVjMmtLUW5lWmVOZEFpNEN1YjVVSHhmMUVyQm5FR29PSGJoQXpMcjBFeDI0WjJuQ2hXUkdjSktmTjBPZDRvcXBhYU1ublF2Y1pkZnZWZ3dpZ1hXZEo4WDR3aWlMdTJ2R3BTb2poNmlzRUt4ZVRZdGlXRDJ1ZlM5WXVMZEhIUWR3Wmt2cWMxVkVFYjIzeQ?oc=5
 
 ## Paris en cours du desk
 
@@ -44,18 +44,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | +1,2 % | -20,3 % | -33,3 % | -0,44 |
-| BITO | Crypto | hors univers | -1,2 % | -19,8 % | -46,9 % | -1,35 |
-| IBIT | Crypto | hors univers | -1,2 % | -19,7 % | -45,2 % | -1,34 |
-| VIXM | Stratégies alternatives | univers | +0,5 % | -8,5 % | -13,5 % | -0,38 |
-| ETHA | Crypto | hors univers | -1,0 % | -7,9 % | -48,3 % | -0,78 |
-| CTA | Stratégies alternatives | univers | -0,1 % | -6,7 % | -8,3 % | -1,12 |
-| QAI | Stratégies alternatives | univers | -0,1 % | +0,5 % | +5,5 % | +0,14 |
-| VNQI | Immobilier | hors univers | -0,1 % | +1,1 % | -4,9 % | +0,07 |
-| DBMF | Stratégies alternatives | univers | +0,4 % | +1,4 % | +16,0 % | +0,52 |
-| VNQ | Immobilier | détenu | -0,5 % | +2,2 % | +14,3 % | +0,81 |
-| AMLP | Stratégies alternatives | hors univers | +0,4 % | +4,5 % | +18,5 % | +0,79 |
-| MLPX | Stratégies alternatives | hors univers | +0,2 % | +6,6 % | +29,9 % | +1,29 |
+| BITO | Crypto | hors univers | -1,8 % | -20,3 % | -47,2 % | -1,37 |
+| IBIT | Crypto | hors univers | -1,8 % | -20,2 % | -45,6 % | -1,36 |
+| VIXY | Stratégies alternatives | hors univers | +2,1 % | -19,6 % | -32,7 % | -0,42 |
+| VIXM | Stratégies alternatives | univers | +0,4 % | -8,6 % | -13,6 % | -0,39 |
+| ETHA | Crypto | hors univers | -1,6 % | -8,5 % | -48,6 % | -0,79 |
+| CTA | Stratégies alternatives | univers | -0,3 % | -6,9 % | -8,6 % | -1,15 |
+| QAI | Stratégies alternatives | univers | -0,1 % | +0,6 % | +5,6 % | +0,15 |
+| VNQI | Immobilier | hors univers | -0,2 % | +1,0 % | -5,0 % | +0,05 |
+| DBMF | Stratégies alternatives | univers | +0,5 % | +1,5 % | +16,1 % | +0,54 |
+| VNQ | Immobilier | détenu | -0,7 % | +2,0 % | +14,1 % | +0,78 |
+| AMLP | Stratégies alternatives | hors univers | +0,3 % | +4,5 % | +18,4 % | +0,78 |
+| MLPX | Stratégies alternatives | hors univers | +0,3 % | +6,7 % | +30,0 % | +1,30 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -150,7 +150,7 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 28/12 | +0 pb | -1 pb | -3 pb |
 | Spread haut rendement (OAS) | 3,52 | 28/12 | -1 pb | -13 pb | -25 pb |
-| VIX | 15,67 | 29/12 | +0,24 pt | -1,33 pt | -8,14 pt |
+| VIX | 15,75 | 29/12 | +0,32 pt | -1,25 pt | -8,06 pt |
 | VIX 3 mois | 18,25 | 28/12 | -0,46 pt | -2,04 pt | -8,04 pt |
 | MOVE (volatilité des taux) | 89,09 | 29/12 | +0,40 pt | +2,16 pt | -6,21 pt |
 | Conditions financières (Chicago Fed) | -0,44 | 18/12 | -0,01 pt | -0,01 pt | +0,09 pt |
@@ -173,11 +173,11 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,52 | 28/12/2026 | 91 | +1,4 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,54 | 28/12/2026 | 30 | -0,6 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,19 | 28/12/2026 | 20 | -0,9 | -1,08 / 2,91 | 2006 |
-| Prime de terme 10 ans (ACM) | 0,66 | 24/12/2026 | 65 | +0,3 | -1,67 / 3,56 | 2006 |
+| Prime de terme 10 ans (ACM) | 0,67 | 28/12/2026 | 66 | +0,3 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 28/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,87 | 24/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,67 | 29/12/2026 | 36 | -0,5 | 9,14 / 82,69 | 2006 |
+| VIX | 15,75 | 29/12/2026 | 37 | -0,5 | 9,14 / 82,69 | 2006 |
 | MOVE | 89,09 | 29/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
