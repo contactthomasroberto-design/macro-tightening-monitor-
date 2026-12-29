@@ -13,7 +13,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 |---|---|---|---|---|---|
 | SPY | 20,8 % | 38,4 % | -17,6 pts | value 58 %, committee 20 % | — |
 | AGG | 28,3 % | 40,0 % | -11,7 pts | macro 80 %, value 13 % | tendance, portage |
-| UUP | 8,1 % | 0,0 % | +8,1 pts | trend 64 %, carry 27 % | valeur |
+| UUP | 8,1 % | 0,0 % | +8,1 pts | trend 63 %, carry 27 % | valeur |
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 28 % | — |
 | XLE | 5,7 % | 0,0 % | +5,7 pts | macro 41 %, trend 40 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
@@ -56,7 +56,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,93 · MarketWatch · How weak U.S. Treasury auctions are leading global bond markets lower (Rates) — https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories
 - -0,72 · Memory chips (Google News) · NAND Prices May Have Peaked! Samsung and SK hynix Reportedly Both Tighten Expansion Plans - WEEX (SK Hynix, Samsung, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbnh5VUlGeWwtSXBRbDFuakx5TmJuN2N4SWVtYVRKSTF1QTN1TXE5bFlaQ1Q5R1JxazNpYXJDeXNaWk44LXJ4U0R1TG5nVWYzbW9hMVRQNTNOR25QanAtd3V2dkdLVThUOGwxa2lCZXZuZzRsY3BhSnJjTERTLXh1SlpmSm5NVDJvQ2ozNEM3NFFpdWRFN2N6Q2h3RTNsWVBfOWZNc29JMFA5WTR2T3l6c2w4MVU4RWJHZlF5RWpuT21VQ0pqZWJ3SXp1OVZ6R2JmWDdRY3VIdEtjRUxfMS13?oc=5
 - +0,56 · Reuters (via Google News) · Gold steady as traders eye Fed minutes; firm dollar, yields cap gains - Reuters (Fed, Rates, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5
-- +0,59 · Bloomberg (via Google News) · South Africa’s Rand Hits Record Correlation With Gold Prices - Bloomberg.com (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQc09vMTZULXN2UVhqOXdRejhnekdDUXNmdERqRDNjNy1MMXQzcW9SN1JKTDVkYUpiYjVhS0tGcExQUi1hQzJNcFo5MHBKdkhFM2V3TUVoNko2aWhNXzJ2MDl1VHdpcnUyVG10bUtPeUR4WjEzNFhLbFNzalA5THRlVXVXcDBDN1NXS0M0Njd5ZWM0NlFIdVA3RDdHUE5IS0oydDVicDNaeEtXNVJldEJxSA?oc=5
+- -0,92 · Rates and bonds (Google News) · US markets trade lower amid AI chip export concerns, rising Treasury yields and geopolitical tensions - Big News Network.com (Semiconductors, Rates) — https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWVZvdDkwV1p1Y2F3MHBqNHNMb0ZBVXg4ZFFyaGNib0MwNnRRX1FHNE95NVVKYU1KQWhvZGt6RDRvUFBrbXNRS2JaNzRqX2JzRkJRSVEwb0h3RERyeHBGeHhueWI1SmQydWl1WXR3QnJ4czMwRzcwWEtfaklmQ1d2c2U1MkdneUk2SV9jbWFrSDBHYmNfdldVX0xmQ1Y4bWNJSllpRUU1OXZYZWNocWlhblM1RFdQRElsbWtHMHhTMHh5UXQzRFFpZ1dMVVZ3bk5rRmdiWlVpd0VjYVlOSDY4?oc=5
 
 ## Paris en cours du desk
 
@@ -82,6 +82,7 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 - 18/11/2026 · Taux réel 10 ans au-dessus de 2,70 % mi-février (p=0,65, naïve 0,74 : opinion en réalité légèrement baissière sur le taux réel). Cohérent avec la thèse précédente si la baisse du nominal passe par le point mort.
 - 23/12/2026 · Scénario baissier : resserrement synchronisé (Fed 9/12, BCE 17/12 face à une surprise HICP de −2,0 écarts-types, BoJ 18/12), activité US sous sa tendance. Il va contre mes paris IEF et T10YIE : DGS10 à 5,02 % (21/12), à 3 pb de l'invalidation ; T10YIE à 2,16 % (22/12), à 4 pb. JP_10Y à 2,75 % (22/12), dans le sens du scénario, haut de la fourchette MUFG (21/12). Aucune proposition : toute expression doublait la duration mondiale ou le pari VGK d'un autre desk.
 - 24/12/2026 · Aucune donnée fiable sur le PCE de novembre ni sur le 10 ans après le 21/12 ; paris IEF et T10YIE inchangés, invalidations toujours à 3-4 pb (clôtures 21-22/12). Aucune proposition.
+- 29/12/2026 · DGS10 5,04 % le 24/12 (dernière clôture publiée ; 28/12 absente du dépôt au relevé de 16:52 UTC), **à 1 pb** de l'invalidation 5,05 % de mon pari IEF et de la décision IEF du 15/12 ; T10YIE 2,17 % le 28/12, à 3 pb de 2,20 %. Non touchées. IEF 90,50 en séance le 29/12 contre 90,72 le 28/12. Le marché intègre une hausse Fed de plus en janvier (85 %, CME FedWatch relayé le 26/12), à l'inverse du retrait que supposait ma thèse ; elle ne tient plus que par le CPI core de décembre. JP_10Y 2,765 % le 25/12. Scénario baissier : 10 ans au-delà de 5,05 % par prime budgétaire et adjudications, SPY et AGG en baisse ensemble. Aucune proposition (miroir de la duration portée).
 
 #### Erreurs passées et leçons
 
@@ -93,11 +94,13 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 - 18/12/2026 · Leçon : sur une série longtemps administrée (JGB sous contrôle de la courbe), la naïve de 10 ans sous-estime les mouvements ; dire au comité quelle part de l'écart est mécanique et juger l'opinion face au régime récent.
 - 23/12/2026 · Leçon : IEF, T10YIE et JP_10Y sont une seule exposition (duration mondiale) ; quand deux invalidations sont à moins de 5 pb, le dire au comité plutôt que défendre la thèse.
 - 24/12/2026 · Piège : la recherche « Treasury yields » d'un jour donné renvoie des avant-papiers et des sites de second rang ; sans clôture datée, ne rien citer.
+- 29/12/2026 · Leçon : quand une invalidation de niveau est à 1 pb, ne pas la juger sur un cours d'ETF en séance ; attendre la clôture publiée de la série cible et la nommer avec sa date.
 
 #### Sources fiables et pièges
 
 - 18/12/2026 · Piège : les recherches web sur la BoJ renvoient aux hausses de décembre 2025 et septembre 2026, avec des niveaux incohérents entre elles et avec le dossier ; ne rien en citer, se fier aux titres datés de la revue de presse du dossier.
 - 23/12/2026 · Fiable : MUFG Research, « Japan Economic & Financial Weekly » du 21/12 (moins de 72 h, fourchette JGB 10 ans 2,600-2,800 %).
+- 29/12/2026 · Piège : la recherche « adjudication 7 ans de décembre » ne renvoie que celle du 25/11 ; la recherche « Treasury yields 28/12 » ne donne aucune clôture datée après le 22/12. S'en tenir au dossier et au dépôt.
 
 ### `us-economist`
 
@@ -135,6 +138,7 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 - 18/12/2026 · Hausse BoJ du 18/12 rapportée par la revue de presse du dossier (1,50 % selon PrimeXBT) ; la série JP_CALL_D s'arrête au 16/12 (1,23 %) : vérifier à l'échéance que le call rate dépasse 1,40 %. Statu quo maintenu jusqu'au 22/01 : Fed 4,25 %, BCE 2,50 %, 10 ans US 4,90 % dans la fourchette 4,75-5,00 %. Désaccord consigné avec la proposition JP_10Y au-dessus de 2,90 % de `macro-strategist` : hausse entièrement anticipée, 10 ans JGB −22 pb sur un mois, nouvelle vendue une fois connue.
 - 23/12/2026 · Alertes EA_DFR (z +11,2) et JP_CALL_D (z +9,1) : décisions réelles, pas des erreurs. BCE +25 pb le 17/12, série à 2,75 % le 23/12 (date de prise d'effet) ; BoJ 1,50 % le 18/12 (7-2, MUFG 21/12), JP_CALL_D à 1,48 % le 21/12. Pari call rate > 1,40 % du bon côté (8 pb de marge à la clôture du 21/12) ; pari Fed du bon côté (4,25 % au 22/12). Statu quo corrigé : Fed 4,25 %, BCE 2,75 % (prochaine réunion annoncée le 4/02 selon les résultats de recherche), BoJ 1,50 %. Aucune proposition (consensus ou doublon). Désaccord avec `macro-strategist` : pour lui, resserrement synchronisé et risque d'erreur BCE.
 - 28/12/2026 · Thèse statu quo du 15/12 **invalidée** : DGS10 a clôturé à 5,02 % les 21 et 22/12, hors de la fourchette 4,75-5,00 % (non relevé le 23/12). Statu quo restreint aux taux directeurs jusqu'aux réunions de janvier : Fed 4,25 % (28/12), BCE 2,75 %, BoJ 1,50 % (JP_CALL_D 1,478 % le 24/12). Fiches des deux paris du 31/12 complétées : Fed 0,99, BoJ 0,97 aujourd'hui. Candidat `us-economist` « DFEDTARU au-dessus de 4,40 % le 29/01 » (0,55) écarté : aucun prix de marché daté pour le FOMC de janvier. `proposals: []`.
+- 29/12/2026 · Paris du 31/12 sans fait nouveau (DFEDTARU 4,25 % au 29/12 ; JP_CALL_D 1,48 % au 25/12) : fiches non modifiées. Premier prix daté du FOMC de janvier : hausse de 25 pb à 85 % (CME FedWatch du 25/12 relayé par Cointribune, 26/12). Mon statu quo Fed de janvier est donc contraire au marché ; je juge la hausse moins probable que 85 % (PCE core +0,246 % m/m, surprises d'activité −0,19) mais ne donne pas plus de 0,30 au maintien : aucune expression au-dessus de 0,5 dans son propre sens. Candidat DFEDTARU > 4,40 % le 29/01 (0,55) écarté : vue sur le maintien déguisée. `proposals: []`.
 
 #### Erreurs passées et leçons
 
@@ -145,20 +149,20 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 - 23/12/2026 · Leçon : un écart z de 9 à 11 sur un taux administré est mécanique (variance quotidienne quasi nulle) ; vérifier d'abord s'il y a eu une réunion avant de soupçonner la donnée.
 - 28/12/2026 · Erreur : thèse à fourchette (10 ans 4,75-5,00 %) laissée ouverte après sa sortie en clôture. Leçon : à chaque réunion, relire chaque critère d'abandon contre la dernière clôture datée.
 - 28/12/2026 · Leçon : un pari sur une décision annoncée (Fed 9/12, BoJ 18/12) bat toujours sa naïve ; écrire le prix du marché au jour du pari dans `market` et juger l'opinion contre lui, pas contre la naïve ni le Brier.
+- 29/12/2026 · Leçon : un candidat sur un événement à probabilité de marché élevée (85 %) placé sous le prix (0,55) parie en fait sur l'inverse ; le reformuler dans son propre sens avant de le discuter, et l'écarter s'il reste sous 0,5.
 
 #### Sources fiables et pièges
 
 - 23/12/2026 · Fiable : MUFG Research, « Japan Economic & Financial Weekly » (hebdomadaire, daté, gratuit) pour la BoJ et les JGB. Piège : les titres de décision (Anadolu, Newsquawk, Al Jazeera) ont plus de 72 h dès la réunion suivante ; ne les citer que pour dater un fait.
 - 28/12/2026 · Piège : la recherche « résumé des opinions BoJ décembre » renvoie au résumé de décembre 2025 ; la page Kalshi sur le FOMC de janvier 2027 refuse la lecture (429) : ne rien en citer. Pas de FedWatch daté trouvé.
+- 29/12/2026 · Utilisable avec réserve : Cointribune (26/12/2026) relaie les probabilités CME FedWatch via Bitcoin.com News ; source secondaire, à dater et à recouper. Piège : Kalshi refuse toujours la lecture (429) ; la recherche « minutes FOMC décembre » renvoie aux minutes de janvier 2026.
 
 
 ## Extraits du bulletin macro
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-| Série | Période | Lecture | Dernier | Précédent | Région |
-|---|---|---|---|---|---|
-| S&P CoreLogic Case-Shiller US national home price index (`CSUSHPISA`) | 10/2026 | sur un an | **+1,9 %** | +2,1 % | US |
+Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -166,11 +170,11 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 |---|---|---|---|---|---|
 | Fed, borne haute | 4,25 | 29/12 | +0 pb | +0 pb | +25 pb |
 | SOFR | 4,22 | 28/12 | +0 pb | +4 pb | +27 pb |
-| Treasury 2 ans | 4,85 | 24/12 | -1 pb | +4 pb | +22 pb |
-| Treasury 10 ans | 5,04 | 24/12 | +1 pb | +5 pb | +13 pb |
-| Treasury 30 ans | 5,43 | 24/12 | +1 pb | +5 pb | +13 pb |
+| Treasury 2 ans | 4,85 | 28/12 | +0 pb | +4 pb | +24 pb |
+| Treasury 10 ans | 5,04 | 28/12 | +0 pb | +6 pb | +19 pb |
+| Treasury 30 ans | 5,44 | 28/12 | +1 pb | +7 pb | +20 pb |
 | Pente 10 ans - 2 ans | 0,19 | 28/12 | +0 pb | +2 pb | -5 pb |
-| Taux réel 10 ans (TIPS) | 2,87 | 24/12 | +1 pb | +1 pb | +8 pb |
+| Taux réel 10 ans (TIPS) | 2,87 | 28/12 | +0 pb | +3 pb | +14 pb |
 | Point mort d'inflation 10 ans | 2,17 | 28/12 | +0 pb | +3 pb | +5 pb |
 | Prime de terme 10 ans (ACM) | 0,67 | 28/12 | +1 pb | +4 pb | +6 pb |
 | BCE, taux de dépôt | 2,75 | 29/12 | +0 pb | +0 pb | +25 pb |
@@ -199,9 +203,9 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Pente 10 ans - 2 ans | 0,19 | 28/12/2026 | 20 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,67 | 28/12/2026 | 66 | +0,3 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 28/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
-| Taux réel 10 ans | 2,87 | 24/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
+| Taux réel 10 ans | 2,87 | 28/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,75 | 29/12/2026 | 37 | -0,5 | 9,14 / 82,69 | 2006 |
+| VIX | 15,52 | 29/12/2026 | 35 | -0,5 | 9,14 / 82,69 | 2006 |
 | MOVE | 89,09 | 29/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |

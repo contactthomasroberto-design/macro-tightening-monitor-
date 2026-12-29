@@ -38,13 +38,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,93 · Reuters (via Google News) · FTSE 100 ends flat as energy gains offset defensive losses in thin trading - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMingFBVV95cUxPU0xHUWtERFJKbHRjNTBGeTZFQWJmMGNaTWhNRFVYQlU0WWNTU2huTDh6OHBlRDJabmZXMDhLV1pCamhaazV6WVVkRTNjV1lJOWFKV3dWU3lKOXJXM2pPdDEtZ24tNFBhd0pVYXZQbExqVDl4eVJJODh6T2ZCS2xiVGl5ODZPRGZncHR3VWVPdHRIRmczR0RxV1ljX2tDUQ?oc=5
+- -0,94 · Memory chips (Google News) · TrendForce Sees Memory Price Gains Slowing to 3%-8%. Micron Stock Falls - GuruFocus (Micron) — https://news.google.com/rss/articles/CBMitwJBVV95cUxONTg2OHBmVGhiMGRxM2NkNUFmUWs5ZkZ1aTBkMmI5bTVPLVFCRkFxMTVWU2JXY01ybF8tNFlHSzhUblBGWGhLUHRraXhKTERiOThCQUUtUm1NeXN1SWt1Umx0TjZRUWE5eUFhajRqTGFjWGF0bERvNXg0V3RjRlVVQVdfemhlZ2dJdU1UY3NGMEF1VVpjLTh5V3BPeDRVdldPdkZnOEoyS1g5Vk5Ob3BtNlMtLTB2MG5NM1U0MVpaY1dZSGp4MmRCajdaXzJNLUtPeC1GV2RCSVVwMjBXNk5rcWt3WTA1X3I3Y3RfN212c2JDbVpmenNWSVQ2Q29pY0FUQ2QxNGh5aXJTLW5LSVN1N1JmbE5pMGFrdEdhUGhrUFZLY0djNnJCUVFPRExXUk54TmYzY0Q1VQ?oc=5
+- -0,95 · US stocks (Google News) · Most-Active S&P 500 Stocks Fall on December 29; NVIDIA Leads Volume - ChartMill (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMiugFBVV95cUxON2pIOG1LOXJ3SkZFUjBXd2RWcno1SmhYUnVFSHRoaWlhakRsV2NSQVJ6UzFKaDQtaFl3di02U2RtYzMtTnhqcVYwSmI4cmZ5RGJSQlJWdEl6VWhFT2h0NkpJaWZFU01uRGpwbEdEQ0lScjB1a2VtRjdXT0NTbFBxSDF4RndOWWNPWVFUcGRnUE5EOTlRVHdKbzZHM2prRmZIRnE1OGdGdkdoT1MzdGRtZ01DS3RFOEJOV0E?oc=5
 - -0,95 · Memory chips (Google News) · Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea — $128,000 SK hynix RAM heist, stolen battery-plant SSDs, and warehouse GPU theft detailed - Tom's Hardware (SK Hynix, Inflation, Korea and Taiwan) — https://news.google.com/rss/articles/CBMixgJBVV95cUxOeFJ5ZGNfUnZieWlVblhoSUlpaFFLekt2bEszTzdkcV9HVjdra0xxQUpHczF1RnN1ZjJvSXJQc2xycm5oQU9aVnJOcjZfc2lwVG9Lc296eWlGSkhiMWl3M1hZOFlYaEpsTlZKNUw1MDVCVWUwaGJoNGV1U01MYnNBR0FsZUNudi0tRG1lZW9rX2dENVpMMmRqNnJsdXpNNndBZ3M0OHVPUERCbEFESXlWOXNPRVRsNjNVRVBWT2JvOHNXYTlPMUhDZjF2QmhOX3RsclFBclhIajlNYkJja3hlcUdQUHBqWlZpdVRQcVdtcHdfcFp1akZMWE84bS1SczhqLWhPQUJXVVJhVWxuTmdieDJLcFJ5UnZzTFMzdVN5TzE1ZDZrVHdnVThzREl0cW5TWFNxbk84azF5dkhtTFEtV2FPVFZYUQ?oc=5
 - -0,93 · Memory chips (Google News) · Micron Slips 1.8% as the Pentagon Drops China’s Top DRAM Maker From Its Blacklist - TIKR.com (Micron, Memory chips, China) — https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLVRZQVB5UC1EXzk4elA0LUxtT25KVUtidWRVYUNROUY2OHpRdWlHY3owU0xBMzdVeVd3aG1ydExLU3BtdDJKNXZ2eW4xN3gwdnBISTBLcmdhd2NPbWt5dlREcC1QMkNueXNqRHNRd2pKcmZOeThFSjROUUg2UVJ3dDBiZ0JzLWlXWGl4NlFzNWpCYlgyWC1MVjFvLS1tSTR0czVqVzliRWg?oc=5
 - -0,95 · Memory chips (Google News) · Micron shares fall as export rules and CXMT delisting weigh - StreetInsider (Micron) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNcWFsRVMwcnVmQzRYdFFpZ3NoZTlmeTZwYkNKNUtYajJXdEpiTUtDa1JjNEIwaHpUOGZ4azB0emxwazB1VVBkWmphdmNBSTQ3R2hPQUl0QzRGQUNNNGluQnhxdEhzUEVQWlhVMDRvcGlJWEtIQ2Q4NEprUVctX0dFclFKWThEYjVTRFhQT254Zkx4NGRJaGJEbmE1aV9HckpIYWhLVUliVHJmalIzWEtKTWRRZw?oc=5
 - -0,89 · Memory chips (Google News) · Why Micron shares are down on Tuesday? - Invezz (Micron) — https://news.google.com/rss/articles/CBMiggFBVV95cUxPVVV1bFRuRTNIN0ctLTFuWVNJUEZiWnBZYWxZMVEwcjR4TC1rd2xvNml6ZW1wMWFRYXVnLU9JMUNBVFNZdTZkbFNWa0RaeHp2Ym1rYk9SUXJZanVrbGZqOHA0OW16TmlzeTVtUWJUcWdVcl94TV9iN0tudl9FX0VPM1V3?oc=5
 - -0,96 · Memory chips (Google News) · TrendForce Warns of 8% NAND Price Drop as Micron Faces Pressure - TradingView (Micron, Memory chips) — https://news.google.com/rss/articles/CBMivwFBVV95cUxORVhldDBKdDkxeUVLTzgwV1JiZElXb0RkdkhpWFMzRFhTcTNYbzczUWNMMFRIc3lHREJEOWcyamRyUkRvSzFmOUNReGs0Nzg4N3RoU1dqRjZpbzdId3JxX0tCYVJQU29obDMxWlFIck5XaHljSlVlaURKMmZZaVpad1EyRmQtdmhFWDByeVFVQVBPMk5rLTZhYzd3U3FJdW1Sdk9RdjYydm5ORElpLW5CUHNPUFB1VTZPc3NtMXdRdw?oc=5
-- -0,88 · Memory chips (Google News) · Micron Stock Faces Fresh China Threat After Pentagon Eases Up on Memory Rival CXMT - Barron's (Micron, China) — https://news.google.com/rss/articles/CBMigAFBVV95cUxOdHdXLVRJUlJqQ1hlWGpfenZfWFM1SDRCU09oaEJYcW00dnJsd2h3QWhpUmdYOUNNSDcxMlREOUxHeE03Wm9fbGF4S3c5Q2stV1oyeV9hbnNoQ284Yk1Bclg5ZEg5Vm5PTDZFeU0zMVA1aHNFS3dGVUpSWHZBaGJyUQ?oc=5
-- -0,85 · Memory chips (Google News) · Micron stock falls 2.4% as China policy moves extend six-day slide - PrimeXBT (Micron, China) — https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXBwb0NGWGxmQXRKRHVuSTBLeTFNbVpaOVRONDl2TnU4NUxkVUNzeEZrS1NuMXpaVDdiYzJ2Y1R3RFBrSi1mVU5wLVBnNlRfVG9lX2g1VDlmamdsOVdvWHhOd3ZNWGM0czd0UWJURXRkRWFoUTkyOU1CeXllOTkxeGNDakZvcEtzU3hXTFJWUU1JbndGMHQ0?oc=5
 
 ## Paris en cours du desk
 
@@ -63,18 +63,18 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | -0,7 % | -12,5 % | -3,4 % | -0,93 |
-| XHB | Secteurs US | hors univers | -1,1 % | -9,3 % | -7,0 % | -0,55 |
-| UNG | Matières premières | hors univers | +0,6 % | -8,3 % | -26,4 % | -0,48 |
-| DBB | Matières premières | hors univers | -1,0 % | -7,2 % | -9,3 % | -1,31 |
-| WEAT | Matières premières | hors univers | +1,7 % | -6,6 % | +0,5 % | -0,96 |
-| DBC | Matières premières | univers | -0,9 % | -5,9 % | +24,4 % | -0,46 |
-| PALL | Matières premières | hors univers | -0,2 % | +3,5 % | -42,5 % | -0,72 |
-| TAN | Thématiques | hors univers | -0,2 % | +3,5 % | -21,9 % | -0,30 |
-| XLK | Secteurs US | hors univers | -0,7 % | +3,9 % | +16,0 % | -0,02 |
-| PPLT | Matières premières | hors univers | +0,9 % | +4,7 % | -32,8 % | -0,58 |
-| ITA | Secteurs US | univers | -0,9 % | +6,5 % | +5,0 % | +0,65 |
-| XLC | Secteurs US | hors univers | -0,9 % | +8,2 % | -0,3 % | +0,69 |
+| KRE | Secteurs US | hors univers | -0,5 % | -12,4 % | -3,2 % | -0,91 |
+| XHB | Secteurs US | hors univers | -0,5 % | -8,7 % | -6,5 % | -0,50 |
+| UNG | Matières premières | hors univers | +1,0 % | -7,9 % | -26,1 % | -0,46 |
+| DBB | Matières premières | hors univers | -1,0 % | -7,2 % | -9,3 % | -1,32 |
+| WEAT | Matières premières | hors univers | +1,6 % | -6,7 % | +0,5 % | -0,96 |
+| DBC | Matières premières | univers | -1,0 % | -5,9 % | +24,3 % | -0,47 |
+| URA | Thématiques | hors univers | -1,0 % | +3,3 % | -29,5 % | -0,52 |
+| XLK | Secteurs US | hors univers | -0,6 % | +4,0 % | +16,1 % | -0,01 |
+| TAN | Thématiques | hors univers | +0,5 % | +4,3 % | -21,3 % | -0,27 |
+| PPLT | Matières premières | hors univers | +0,6 % | +4,3 % | -33,0 % | -0,60 |
+| ITA | Secteurs US | univers | -0,6 % | +6,8 % | +5,3 % | +0,67 |
+| XLC | Secteurs US | hors univers | -0,8 % | +8,3 % | -0,2 % | +0,70 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -85,18 +85,21 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 - 15/12/2026 (rôle statu quo imposé) : poche mémoire inchangée, modèle positif à 100 % d'accord sur HYNIX, SAMSUNG, MU ; catalyseur Micron le 17/12. Abandon si la chute EWY/EWT du 15/12 est confirmée par une source primaire ou si la guidance Micron passe sous 60 Md$. **18/12 : abandonnée (rôle baissier) : MU −7 à −10 % après les résultats du 17/12, guidance jugée décevante (News du desk).**
 - 18/12/2026 (rôle baissier imposé) : MU en rendement négatif du 18/12 au 22/01 proposé à 0,55, jugé plus probable que l'histoire, contre le modèle (MU +2,6 pts) et contre les maisons (+1 du 13/11). Abandon si MU reclôture au-dessus de sa clôture du 17/12, ou si HYNIX et SAMSUNG gagnent chacun plus de 5 % depuis le 18/12.
 - 28/12/2026 (rôle baissier imposé) : le projet de loi sur les puces destinées à la Chine (News du desk, Reuters) et l'inculpation de Megaspeed (CNBC, 27/12) menacent le long mémoire du modèle (MU +2,2, SAMSUNG +1,7, HYNIX +1,5 pt). Aucun pari : NVDA est déjà porté par le modèle (−1,7 pt), MU par mon pari, et HYNIX et SAMSUNG n'ont pas de clôture depuis le 24/12. Abandon si HYNIX et SAMSUNG, une fois leurs clôtures revenues, gagnent chacun plus de 5 % depuis le 24/12.
+- 29/12/2026 (rôle baissier imposé) : la baisse de la mémoire se lit dans les clôtures : MU 724,50 $ (−10,1 % depuis le 18/12, pari MU du bon côté, invalidation à 859,64 $ loin) ; HYNIX −3,7 % et SAMSUNG −2,7 % du 24 au 28/12, pas de clôture de Séoul au 29/12. News du desk : CXMT retiré de la liste noire, NAND −8 % annoncée par TrendForce. Pari NVDA : −6,45 % au 29/12, environ +6,9 % requis en deux séances (une ligne ajoutée à la fiche). Hypothèse non prouvée : le stress des BDC (BIZD) et celui de la mémoire viendraient du même choc sur l'IA. Aucun pari : HYNIX ou SAMSUNG doublerait MU, NVDA irait avec le modèle. Abandon inchangé : HYNIX et SAMSUNG à plus de +5 % chacun depuis le 24/12.
 
 #### Erreurs passées et leçons
 
 - 15/12/2026 : pari NVDA (au-dessus du cours du 17/11 fin décembre, p 0,55 contre 0,65 historique) à −19 %, très probablement perdu. Leçon : « résultats battus » ne protège pas contre une baisse sectorielle ; vérifier l'écart à la naïve.
 - 18/12/2026 : mon critère d'abandon « guidance Micron sous 60 Md$ » s'est révélé invérifiable en séance (aucune source ne chiffrait la guidance). Leçon : écrire les critères d'abandon sur des séries du magasin de données (clôture d'un titre, rendement), pas sur un chiffre d'entreprise que le dossier ne fournit pas.
 - 28/12/2026 (fiche postmortem du pari NVDA) : pari à −7,22 % à trois séances de l'échéance, probabilité revue à environ 0,08. À 0,55 contre une naïve de 0,65, il était baissier dans les faits, mal étiqueté et sans invalidation écrite. Leçon : nommer le sens d'un pari d'après l'écart à la naïve, toujours écrire une invalidation sur une série du magasin, et ne pas étendre un catalyseur d'une séance à six semaines exposées au risque d'export.
+- 29/12/2026 : le −7,22 % écrit le 28/12 sur la fiche NVDA ne se retrouve pas dans le magasin (−5,9 % le 28/12 sur 150,72 $ du 18/11). Leçon : calculer l'écart d'un pari à partir de la série du magasin et nommer la clôture de référence, pas recopier un chiffre de séance.
 
 #### Sources fiables et pièges
 
 - Piège : EWY −13,9 % et EWT −11,0 % le 15/12 sans confirmation par TSM ADR (−0,4 %), SOXX, MU ni le won : toujours recouper les ETF pays avec les titres et la devise. Le parquet n'a pas la séance de Séoul du 15/12.
 - 18/12/2026 : les News du desk (24 h) sont la seule source fraîche sur Micron ; la recherche web sur la guidance renvoie la guidance du T1 publiée le 30/09 et des articles du 16/11 au 10/12 (plus de 72 h). Le dossier n'a pas la séance de Séoul du 18/12.
 - 28/12/2026 : fiable, CNBC (article daté à la minute) pour Megaspeed. Piège : les recherches « Nvidia chip bill » renvoient des articles du 22/12 (plus de 72 h) et un article de thestandard.com.hk sans date (identifiant voisin d'un article du 09/11) ; ne pas les citer. L'article CNBC ne donne aucun mouvement de cours.
+- 29/12/2026 : la recherche « Nvidia shares December 29 2026 » ne remonte rien de moins de 72 h (le plus récent : 25/11) ; les clôtures du magasin (NVDA, MU) suffisent pour l'état des paris.
 
 ### `energy-commodities-analyst`
 
@@ -154,6 +157,7 @@ _(date, erreur, leçon)_
 - 18/12/2026 (statu quo défendu) : aucun nouveau pari ; KRE +1,0 % sur la journée, −12,2 % sur un mois (scanner). Sur la mémoire (rôle), opposé au pari MU baissier : trend et micro ont leurs meilleurs IC dans la poche semis (quant/models.md) ; désaccord consigné. Mêmes critères d'abandon.
 - 22/12/2026 (seul au desk, statu quo) : aucune proposition ; dossier sans série financière hors KRE (−0,5 % jour, −10,9 % sur un mois, tendance −0,92). Choc du jour : Match Act sur les semis, sans lien de crédit documenté. Le scénario baissier (contagion vers XLF) est déjà porté par le pari XLF sous −3 %. Mêmes critères d'abandon (OAS HY > 4,50 % ou stress de St Louis > 0).
 - 23/12/2026 (scénario baissier défendu, desk sur DBA/DBB) : artefact de distribution concédé ; baisse de fond plaidée (DBB tendance −1,12, métaux en recul dans les News du desk, KRE −11,7 % sur un mois). Fed du 21/12 : surcharge en capital des grandes banques maintenue au niveau 2026 jusqu'au 31/12/2027, un report et non un allègement, qui affaiblit encore mon pari XLF > +2 %. Aucun pari : la vue baissière XLF est déjà portée. Mêmes critères d'abandon.
+- 29/12/2026 (statu quo défendu, convoqué pour l'alerte BIZD z −2,9) : BIZD −3,46 % au d1 contre PSP −0,32 %, BKLN −0,07 %, SRLN −0,06 %, HYG −0,03 % : forte présomption de distribution trimestrielle non ajustée (date ex projetée au 29/12 par Market Chameleon, 0,4371 $ ; avis VanEck 2025 avec enregistrement au 29/12/2025). Aucune lecture de crédit privé sur la séance. Fond négatif en prix (−5,2 % sur un mois, −8,0 % sur un an, tendance −0,71), exagéré par les distributions. Aucun pari : BIZD n'a pas de série, et la vue baissière est portée par XLF sous −3 %. Abandon du verdict si l'avis VanEck 2026 ne montre aucun détachement le 29/12, ou si BIZD s'écarte encore de plus de 2 points de PSP et de BKLN sur une séance sans détachement.
 
 #### Erreurs passées et leçons
 
@@ -161,6 +165,7 @@ _(date, erreur, leçon)_
 - 16/12/2026 : quatre paris sur le même thème (XLF deux queues, LQD, KRE/XLF) : risque de suractivité. Le dossier ne donne ni niveau en dollars de XLF ni OAS du jour, donc mes invalidations en dollars ne sont pas vérifiables en séance. Leçon : écrire les seuils en rendement ou en séries présentes dans le dossier, et préférer un pari relatif à un pari de plus sur la même direction.
 - 17/12/2026 : le pari relatif KRE − XLF du 16/12 a été rejeté : le dépôt ne note ni paire ni série absente. Et mes deux paris XLF (> +2 % à 0,42 contre 0,49 ; < −3 % à 0,27 contre 0,20) expriment la même vue baissière deux fois. Leçon : un pari doit porter sur UNE série de l'univers (`target:`), `metric:` `level` ou `return` ; vérifier avant d'ouvrir un pari qu'il n'est pas déjà couvert par un autre pari ouvert.
 - 22/12/2026 : ne pas lire une variation sur un mois glissant (KRE −12,2 % le 18/12 → −10,9 % le 22/12) comme une stabilisation : c'est aussi un effet de fenêtre ; regarder la journée et la tendance.
+- 29/12/2026 : le scanner ne contient aucun jumeau de BIZD (ni PBDC ni BDCZ) ; PSP, de la même classe, n'est pas une BDC. Leçon : un recoupement avec un voisin imparfait donne une présomption, pas une preuve ; la compléter par le crédit à effet de levier coté (BKLN, SRLN) et par le calendrier de l'émetteur, et le dire.
 
 #### Sources fiables et pièges
 
@@ -169,6 +174,7 @@ _(date, erreur, leçon)_
 - 18/12/2026 : quatrième séance sans article bancaire de moins de 72 h (le plus récent trouvé : 23/09/2026) ; ne plus consacrer de recherche web générique aux banques, viser les communiqués Fed/FDIC datés.
 - 22/12/2026 : cinquième séance sans source bancaire primaire de moins de 72 h. La recherche Fed/FDIC ne renvoie rien après le 10/12 (cadre de capital) ; la recherche « bank stocks » ne renvoie que des agrégateurs (The Stock Observer, 20/12, écran MarketBeat) aux cours incohérents : piège à écarter.
 - 23/12/2026 : une recherche ciblée sur federalreserve.gov a enfin trouvé une source primaire de moins de 72 h (communiqué du 21/12, surcharge des grandes banques : https://federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm). Leçon : viser la page des communiqués de la Fed par date plutôt que « bank stocks ».
+- 29/12/2026 : Market Chameleon (dividendes BIZD) donne une date ex projetée, pas un avis de l'émetteur ; les avis 19(a) de VanEck (vaneck.com/us/en/resources/etf-distributions/) sont la source primaire. Piège : la revue Reuters sur le crédit privé (Kitco, 24/12) a plus de 72 h le 29/12 ; la recherche « private credit BDC redemptions » ne remonte rien de plus récent. Le dossier Secteurs ne donne ni OAS HY ni stress de St. Louis : mes critères d'abandon se lisent au dossier Taux et crédit.
 
 ### `defense-industrials-analyst`
 
@@ -189,11 +195,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,76 | 29/12 | +0,3 % | +0,6 % | +2,6 % |
-| EUR/USD | 1,06 | 29/12 | -0,6 % | -0,4 % | -3,1 % |
-| USD/JPY | 162,72 | 29/12 | +0,5 % | +0,6 % | +2,2 % |
-| Brent | 87,41 | 29/12 | -3,0 % | -3,5 % | -8,4 % |
-| Or | 3563,70 | 29/12 | -1,1 % | -2,0 % | -2,1 % |
+| Dollar (DXY) | 106,77 | 29/12 | +0,4 % | +0,6 % | +2,7 % |
+| EUR/USD | 1,06 | 29/12 | -0,6 % | -0,5 % | -3,1 % |
+| USD/JPY | 162,73 | 29/12 | +0,5 % | +0,6 % | +2,2 % |
+| Brent | 86,88 | 29/12 | -3,6 % | -4,1 % | -9,0 % |
+| Or | 3553,00 | 29/12 | -1,4 % | -2,3 % | -2,4 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

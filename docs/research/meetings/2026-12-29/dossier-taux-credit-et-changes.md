@@ -12,7 +12,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | AGG | 28,3 % | 40,0 % | -11,7 pts | macro 80 %, value 13 % | tendance, portage |
-| UUP | 8,1 % | 0,0 % | +8,1 pts | trend 64 %, carry 27 % | valeur |
+| UUP | 8,1 % | 0,0 % | +8,1 pts | trend 63 %, carry 27 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
 
 ## Maisons publiées (6 derniers mois)
@@ -40,7 +40,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,95 · Bloomberg (via Google News) · Yen Slides to Weakest Since July in Thin Holiday Trading - Bloomberg (Yen) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXlVdWJqRHNqNmhpaS1CZVRDU01ZX3hsVkttcURhN3pQdFFEQW0yVWdvOGpnZ0tnNUY3bXE1Zi1hVFRhN1Z4RHcxcENCdDlBRjJ4ZDhJOWFUQlhCSmVsdWxjRWoyTWJxTkstbF9KZlpKZmd0b2hlb1RReElocFY3MGs0VkpDYS0xRXA5Slc0WmJRVUVxN1c0YWhWX2JjTFlkZUJ2cEI1WkdpSGJySTBTWExfWQ?oc=5
 - +0,84 · Reuters (via Google News) · Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters (Dollar, Yen) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5
 - +0,56 · Reuters (via Google News) · Gold steady as traders eye Fed minutes; firm dollar, yields cap gains - Reuters (Fed, Rates, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5
-- -0,95 · Rates and bonds (Google News) · Markets decline on rising crude oil prices, elevated US Treasury yields - MillenniumPost (Inflation, Oil and energy, Rates) — https://news.google.com/rss/articles/CBMitwFBVV95cUxQRDVGOTZnQ2FBYnVjU1FtN01ySm5JMkZEVXlwbER1eDNXblZwdzcyV3l3NHhtN0J5bC1SWG9FQ2wxMTZTcG9lbUVRV3BLai1lb0V1YjcteDRKT2ZKdFhPTUdrY3VyOHJ2SWhVckdEVFN0a1dUR2dVS2h2b2pWeHFTUWZlMTVVa3NEZHEwQTlmRG5EdmdONUtCcFlQWkhYOWREZ3d1cHU0blcxOVlyYk8wVUZwVk5xN1XSAbwBQVVfeXFMTlhLWkU5WldTX254NHhKQkVkYWlBcW9PX3lHODZVR3RaSFFuQlNTOGU5NXZ1c3hfc0VMVXVNbGo3eXJsV2lBd0JUUVd6TW54eVMzRGRBM1B3bG14NGQ5Qy1FdE9RUWdPNE93ek9nOGpsNkNBN1NhTUxGZGR5NTUtOGF0Z2pDRm1EZUVLXzBZZkZCNjA3LWs2Y3huZm92RzJ1bjVwOGRzSXo4THNTUmNWUGtHWlU2NFV3X21jUXY?oc=5
+- -0,92 · Rates and bonds (Google News) · US markets trade lower amid AI chip export concerns, rising Treasury yields and geopolitical tensions - Big News Network.com (Semiconductors, Rates) — https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWVZvdDkwV1p1Y2F3MHBqNHNMb0ZBVXg4ZFFyaGNib0MwNnRRX1FHNE95NVVKYU1KQWhvZGt6RDRvUFBrbXNRS2JaNzRqX2JzRkJRSVEwb0h3RERyeHBGeHhueWI1SmQydWl1WXR3QnJ4czMwRzcwWEtfaklmQ1d2c2U1MkdneUk2SV9jbWFrSDBHYmNfdldVX0xmQ1Y4bWNJSllpRUU1OXZYZWNocWlhblM1RFdQRElsbWtHMHhTMHh5UXQzRFFpZ1dMVVZ3bk5rRmdiWlVpd0VjYVlOSDY4?oc=5
 
 ## Paris en cours du desk
 
@@ -55,17 +55,17 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
 | UDN | Devises | hors univers | -0,3 % | -6,5 % | -10,4 % | -2,43 |
-| EDV | Obligations d'État | hors univers | -0,6 % | -4,0 % | -9,4 % | -0,37 |
-| FXF | Devises | univers | -0,3 % | -3,7 % | -9,3 % | -1,25 |
-| FXE | Devises | univers | -0,3 % | -2,7 % | -8,7 % | -1,51 |
+| EDV | Obligations d'État | hors univers | -0,7 % | -4,1 % | -9,5 % | -0,38 |
+| FXF | Devises | univers | -0,4 % | -3,7 % | -9,3 % | -1,26 |
+| FXE | Devises | univers | -0,4 % | -2,8 % | -8,8 % | -1,52 |
 | FXB | Devises | hors univers | -0,3 % | -2,6 % | -3,6 % | -0,98 |
-| IGOV | Obligations d'État | hors univers | -0,6 % | -2,2 % | -6,9 % | -0,80 |
-| JNK | Crédit | hors univers | -0,1 % | +0,5 % | +0,5 % | +0,26 |
-| HYG | Crédit | univers | -0,1 % | +0,6 % | +0,4 % | +0,25 |
-| UUP | Devises | détenu | +0,4 % | +0,6 % | +10,6 % | +1,06 |
-| BKLN | Crédit | hors univers | -0,0 % | +0,7 % | +3,9 % | +1,04 |
-| PFF | Crédit | hors univers | -0,3 % | +1,4 % | -5,7 % | -0,39 |
-| CWB | Crédit | hors univers | -0,2 % | +3,4 % | +5,0 % | -0,04 |
+| IGOV | Obligations d'État | hors univers | -0,7 % | -2,3 % | -7,0 % | -0,81 |
+| JNK | Crédit | hors univers | -0,0 % | +0,6 % | +0,6 % | +0,29 |
+| HYG | Crédit | univers | -0,0 % | +0,6 % | +0,5 % | +0,29 |
+| UUP | Devises | détenu | +0,5 % | +0,7 % | +10,7 % | +1,07 |
+| BKLN | Crédit | hors univers | +0,0 % | +0,7 % | +3,9 % | +1,08 |
+| PFF | Crédit | hors univers | -0,6 % | +1,1 % | -5,9 % | -0,44 |
+| CWB | Crédit | hors univers | -0,1 % | +3,5 % | +5,1 % | -0,02 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -93,6 +93,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - 23/12/2026 (rôle imposé : statu quo) : décision IEF du 15/12 à 3 pb de son invalidation (10 ans 5,02 % à la clôture du 21/12, dernière disponible, contre 5,05 %), avant le PCE du 23/12. Relevé par high-yield-credit-analyst : mon pari « LQD négatif » à 0,43 est sous 0,5 dans son propre sens, il entre donc dans les poids comme une vue LQD positive. Leçon : le défaut de sens touche deux de mes trois paris (OAS HY et LQD) ; question étendue au comité. Aucune proposition ; règle du 17/12 tenue.
 - 23/12/2026 : alertes UUP z −5,3 / UDN z −6,2 réglées en une ligne : UUP −2,62 % le 21/12 contre DXY −0,1 % le même jour (+0,1 % au 23/12 dans le bulletin), UDN −3,64 % au lieu de monter. Détachement Invesco. Leçon : quand deux fonds opposés du même émetteur baissent ensemble, c'est une distribution.
 - 28/12/2026 (rôle imposé : statu quo, après la panne du 23 au 28/12) : décision IEF du 15/12 ouverte, non invalidée, mais la dernière clôture du 10 ans dans le dépôt reste 5,02 % au 22/12 (DGS10 et DGS2 sans 23-24/12) ; IEF −1,28 % au cours depuis le 15/12. LQD −0,75 % (du côté de l'énoncé), OAS IG 0,96 au 24/12 à 6 pb de 0,90. SHY −0,15 % contre +0,25 % visé, DGS2 4,85 à 20 pb de 5,05. Relevé par em-debt-analyst : « rien à faire » ne doit pas cacher que deux paris sont du mauvais côté au cours. Leçon : « données à jour » ne veut pas dire séries FRED à jour ; dater chaque clôture d'invalidation et dire au comité qu'un seuil a pu être touché hors du dépôt. CEW z −6,0 réglé par EMLC (−3,42 % contre −0,56 %) : distribution WisdomTree. Aucune proposition.
+- 29/12/2026 (rôle imposé : statu quo) : décision IEF à 1 pb de son invalidation (DGS10 5,04 % au 24/12, dernière clôture datée ; FRED sans 28-29/12) alors que les news de 24 h décrivent une baisse des Treasuries. SHY −0,14 % au cours depuis le 15/12 (81,23 → 81,12), DGS2 4,85 à 20 pb de 5,05 ; OAS IG 0,96 au 28/12, à 6 pb de 0,90 ; OAS HY 3,52, HY − IG 2,56. Relevé par fx-strategist : SHY et la décision IEF forment une seule vue sur la duration, et tous deux sont du mauvais côté au cours. Leçon : « non invalidé » sur une clôture de cinq jours veut dire « non mesuré » ; le dire au comité. Contrôle UUP : pas rétro-ajusté (−2,62 % le 21/12 contre DXY −0,12 %). Aucune proposition.
 
 #### Sources fiables et pièges
 
@@ -107,6 +108,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - Piège (22/12/2026) : dans la section 4 bis du dossier, la ligne HY − IG est datée du 01/12 alors que sa valeur (2,61) correspond à l'OAS du 21/12.
 - 23/12/2026 : Briefs (21/12, https://www.briefs.co/news/10-year-treasury-yield-retakes-5-ahead-of-wednesday-s-pce-re/) donne le 10 ans à 5,016 % le 21/12, de seconde main, cohérent avec le dépôt. Piège : le DXY du bulletin est daté du 23/12 et les taux du 21/12 ; pour comparer à un d1 d'ETF du 21/12, prendre la série DXY du dépôt au même jour.
 - 28/12/2026 : en deux recherches, rien de moins de 72 h. Kalkine (https://kalkine.com.au/news/economic-news/why-has-the-10-year-us-yield-held-at-502-after-an-encouraging-20-year-auction) confirme 5,02 % le 22/12, plus de 72 h. Piège : résumé Newsquawk non daté (https://www.newsquawk.com/headlines/treasury-wrap-t-note-futures-h7-settle-7-ticks-lower-at-105-31) sur un « lundi » : non retenu.
+- 29/12/2026 : en deux recherches, rien de moins de 72 h. Kalkine (24/12, https://kalkine.com/news/general-news/is-the-10-year-treasury-yield-stuck-near-503-after-a-quiet-christmas-eve) et l'aperçu de l'adjudication 2 ans du 28/12 (https://kalkine.com/news/general-news/what-does-a-usd-69-billion-2-year-treasury-auction-say-about-rate-demand) sont de seconde main et ne donnent aucun résultat. Piège : les adjudications du dossier restent arrêtées au 22/10.
 
 ### `high-yield-credit-analyst`
 
@@ -156,6 +158,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - 15/12/2026 (rôle imposé : baissier) : dollar fort et yen à 162 comme catalyseurs d'élargissement des spreads ; abandon si USD/JPY < 158 sans intervention avec OAS HY < 3,60.
 - 16/12/2026 (rôle imposé : baissier) : DXY au-dessus de 106,0 au 15/01 (p=0,55, proposé au comité), dollar porté par l'euro (BCE 17/12) plus que par les taux ; abandon si DXY < 105,0 en clôture ou intervention japonaise confirmée.
 - 18/12/2026 (rôle imposé : statu quo) : pari USD/JPY < 162 réexaminé après la BoJ (hausse à 1,5 % selon les news du dossier) : 161,65, de nouveau du bon côté au spot ; gardé tel quel. Statu quo appuyé sur le portage (écart 2 ans É.-U. − Japon 2,89). Abandon si USD/JPY repasse durablement au-dessus de 162 sans intervention.
+- 29/12/2026 (rôle imposé : baissier) : dollar refuge (frappes sur Cuba, news du dossier de 24 h), yen au plus bas depuis juillet et taux longs en hausse ; DXY 106,66, USD/JPY 162,72 au 29/12. Aucun véhicule sans doubler DXY, USD/JPY ou UUP (gelé). Abandon si DXY < 105,0 en clôture ou intervention japonaise confirmée.
 
 #### Erreurs passées et leçons
 
@@ -165,6 +168,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - 18/12/2026 : mon pari DXY > 106,0 (p=0,55, naïve 0,64) est baissier sur le dollar et compense en partie la ligne UUP du livre (8 %). Leçon : ne jamais l'étiqueter « statu quo » ; le dire au comité quand un pari compense une ligne du modèle.
 - 23/12/2026 (convoqué pour UUP z −5,3 / UDN z −6,2) : artefact de distribution Invesco. UUP −2,62 % le 21/12 contre DXY −0,1 % le même jour (série du dépôt) et +0,1 % au 23/12 (bulletin) ; UDN −3,64 % au lieu de monter ; FXE +0,28 %, FXY +0,09 %. Leçon : le détachement abîme la tendance UUP (61 % de la ligne), à ne pas lire comme un retournement ; question posée aux quants.
 - 23/12/2026 : relevé par rates-credit-analyst. Mon pari DXY > 106,0 à 0,55 (naïve 0,64) a une intention baissière sur le dollar, mais entre dans les poids comme une vue haussière qui renforce UUP au lieu de la compenser (corrige ma note du 18/12). USD/JPY à 161,69 (23/12), à 31 pips du seuil de 162. Aucune proposition : tout pari dollar, euro ou yen doublerait le livre.
+- 29/12/2026 : mon pari USD/JPY < 162 (p=0,65, naïve 0,69) est du mauvais côté au point du 29/12 (162,72, peut-être intrajournalier) et du bon côté de 9 pips à la clôture du 28/12 (161,91). Relevé par rates-credit-analyst : la règle veut une clôture datée, et ma thèse dit « durablement au-dessus de 162 » : une séance ne suffit pas. L'écart de taux (portage, IC 52 semaines 0,144) joue contre mon pari. Leçon : un pari de niveau sans invalidation propre ne se surveille que par sa thèse ; écrire un seuil d'invalidation chiffré dès la proposition. Contrôle UUP : pas rétro-ajusté (−2,62 % le 21/12 contre DXY −0,12 %), gel maintenu.
 
 #### Sources fiables et pièges
 
@@ -173,6 +177,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - Piège : analyse mql5 (blog, 14/12/2026) utile pour les niveaux (plus haut annuel DXY 105,76 du 10/12) mais de fiabilité moyenne ; à croiser.
 - Piège (18/12/2026) : en deux recherches, aucune source de moins de 72 h sur la décision BoJ ni la réaction du yen (résultats antérieurs à la réunion, blogs crypto) ; seules les news du dossier (24 h) confirment la hausse. Taux BoJ du bulletin (1,23, 16/12) antérieur à la décision.
 - 23/12/2026 : communiqué Invesco (19/11/2026, https://www.morningstar.com/news/pr-newswire/20261119ny03052/invesco-provides-estimated-capital-gain-distribution-information-for-2026) : ex-dividende au 21/12 pour les fonds de sa table, sans UUP ni UDN dans l'extrait ; plus de 72 h, compatible, pas une preuve. Agrégateurs (Stockevents, MarketChameleon, Finspry) non datés et contradictoires : piège. FXStreet (21/12, https://fxstreet.com/news/us-dollar-index-softens-below-10650-as-traders-await-us-pce-inflation-release-202612210258) : DXY sous 106,50 avant le PCE ; contexte utile.
+- 29/12/2026 : en deux recherches, rien de moins de 72 h sur le yen ou l'intervention. Al Jazeera (16/12, https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention) et NPR (03/08, https://npr.org/2026/08/03/g-s1-136866/us-dollar-japanese-yen-market-interventions) servent de contexte : intervention conjointe fin juillet au-dessus de 163. Piège : articles Katayama « près de 161,60 » non datés (investinglive) ; non retenus.
 
 
 ## Extraits du bulletin macro
@@ -183,11 +188,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 |---|---|---|---|---|---|
 | Fed, borne haute | 4,25 | 29/12 | +0 pb | +0 pb | +25 pb |
 | SOFR | 4,22 | 28/12 | +0 pb | +4 pb | +27 pb |
-| Treasury 2 ans | 4,85 | 24/12 | -1 pb | +4 pb | +22 pb |
-| Treasury 10 ans | 5,04 | 24/12 | +1 pb | +5 pb | +13 pb |
-| Treasury 30 ans | 5,43 | 24/12 | +1 pb | +5 pb | +13 pb |
+| Treasury 2 ans | 4,85 | 28/12 | +0 pb | +4 pb | +24 pb |
+| Treasury 10 ans | 5,04 | 28/12 | +0 pb | +6 pb | +19 pb |
+| Treasury 30 ans | 5,44 | 28/12 | +1 pb | +7 pb | +20 pb |
 | Pente 10 ans - 2 ans | 0,19 | 28/12 | +0 pb | +2 pb | -5 pb |
-| Taux réel 10 ans (TIPS) | 2,87 | 24/12 | +1 pb | +1 pb | +8 pb |
+| Taux réel 10 ans (TIPS) | 2,87 | 28/12 | +0 pb | +3 pb | +14 pb |
 | Point mort d'inflation 10 ans | 2,17 | 28/12 | +0 pb | +3 pb | +5 pb |
 | Prime de terme 10 ans (ACM) | 0,67 | 28/12 | +1 pb | +4 pb | +6 pb |
 | BCE, taux de dépôt | 2,75 | 29/12 | +0 pb | +0 pb | +25 pb |
@@ -203,7 +208,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 28/12 | +0 pb | -1 pb | -3 pb |
 | Spread haut rendement (OAS) | 3,52 | 28/12 | -1 pb | -13 pb | -25 pb |
-| VIX | 15,75 | 29/12 | +0,32 pt | -1,25 pt | -8,06 pt |
+| VIX | 15,52 | 29/12 | +0,09 pt | -1,48 pt | -8,29 pt |
 | VIX 3 mois | 18,25 | 28/12 | -0,46 pt | -2,04 pt | -8,04 pt |
 | MOVE (volatilité des taux) | 89,09 | 29/12 | +0,40 pt | +2,16 pt | -6,21 pt |
 | Conditions financières (Chicago Fed) | -0,44 | 18/12 | -0,01 pt | -0,01 pt | +0,09 pt |
@@ -213,11 +218,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,76 | 29/12 | +0,3 % | +0,6 % | +2,6 % |
-| EUR/USD | 1,06 | 29/12 | -0,6 % | -0,4 % | -3,1 % |
-| USD/JPY | 162,72 | 29/12 | +0,5 % | +0,6 % | +2,2 % |
-| Brent | 87,41 | 29/12 | -3,0 % | -3,5 % | -8,4 % |
-| Or | 3563,70 | 29/12 | -1,1 % | -2,0 % | -2,1 % |
+| Dollar (DXY) | 106,77 | 29/12 | +0,4 % | +0,6 % | +2,7 % |
+| EUR/USD | 1,06 | 29/12 | -0,6 % | -0,5 % | -3,1 % |
+| USD/JPY | 162,73 | 29/12 | +0,5 % | +0,6 % | +2,2 % |
+| Brent | 86,88 | 29/12 | -3,6 % | -4,1 % | -9,0 % |
+| Or | 3553,00 | 29/12 | -1,4 % | -2,3 % | -2,4 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -238,9 +243,9 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Pente 10 ans - 2 ans | 0,19 | 28/12/2026 | 20 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,67 | 28/12/2026 | 66 | +0,3 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 28/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
-| Taux réel 10 ans | 2,87 | 24/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
+| Taux réel 10 ans | 2,87 | 28/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,75 | 29/12/2026 | 37 | -0,5 | 9,14 / 82,69 | 2006 |
+| VIX | 15,52 | 29/12/2026 | 35 | -0,5 | 9,14 / 82,69 | 2006 |
 | MOVE | 89,09 | 29/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |

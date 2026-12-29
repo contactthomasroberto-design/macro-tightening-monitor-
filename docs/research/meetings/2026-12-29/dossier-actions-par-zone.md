@@ -37,14 +37,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,95 · US stocks (Google News) · Most-Active S&P 500 Stocks Fall on December 29; NVIDIA Leads Volume - ChartMill (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMiugFBVV95cUxON2pIOG1LOXJ3SkZFUjBXd2RWcno1SmhYUnVFSHRoaWlhakRsV2NSQVJ6UzFKaDQtaFl3di02U2RtYzMtTnhqcVYwSmI4cmZ5RGJSQlJWdEl6VWhFT2h0NkpJaWZFU01uRGpwbEdEQ0lScjB1a2VtRjdXT0NTbFBxSDF4RndOWWNPWVFUcGRnUE5EOTlRVHdKbzZHM2prRmZIRnE1OGdGdkdoT1MzdGRtZ01DS3RFOEJOV0E?oc=5
 - -0,95 · Memory chips (Google News) · Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea — $128,000 SK hynix RAM heist, stolen battery-plant SSDs, and warehouse GPU theft detailed - Tom's Hardware (SK Hynix, Inflation, Korea and Taiwan) — https://news.google.com/rss/articles/CBMixgJBVV95cUxOeFJ5ZGNfUnZieWlVblhoSUlpaFFLekt2bEszTzdkcV9HVjdra0xxQUpHczF1RnN1ZjJvSXJQc2xycm5oQU9aVnJOcjZfc2lwVG9Lc296eWlGSkhiMWl3M1hZOFlYaEpsTlZKNUw1MDVCVWUwaGJoNGV1U01MYnNBR0FsZUNudi0tRG1lZW9rX2dENVpMMmRqNnJsdXpNNndBZ3M0OHVPUERCbEFESXlWOXNPRVRsNjNVRVBWT2JvOHNXYTlPMUhDZjF2QmhOX3RsclFBclhIajlNYkJja3hlcUdQUHBqWlZpdVRQcVdtcHdfcFp1akZMWE84bS1SczhqLWhPQUJXVVJhVWxuTmdieDJLcFJ5UnZzTFMzdVN5TzE1ZDZrVHdnVThzREl0cW5TWFNxbk84azF5dkhtTFEtV2FPVFZYUQ?oc=5
 - -0,93 · Memory chips (Google News) · Micron Slips 1.8% as the Pentagon Drops China’s Top DRAM Maker From Its Blacklist - TIKR.com (Micron, Memory chips, China) — https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLVRZQVB5UC1EXzk4elA0LUxtT25KVUtidWRVYUNROUY2OHpRdWlHY3owU0xBMzdVeVd3aG1ydExLU3BtdDJKNXZ2eW4xN3gwdnBISTBLcmdhd2NPbWt5dlREcC1QMkNueXNqRHNRd2pKcmZOeThFSjROUUg2UVJ3dDBiZ0JzLWlXWGl4NlFzNWpCYlgyWC1MVjFvLS1tSTR0czVqVzliRWg?oc=5
 - +0,77 · Bloomberg (via Google News) · China to Subsidize New Electric Cars and Pickups to Boost Sales - Bloomberg.com (China) — https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVFZNi1CbGwwb2dGZ1NsdC02U1RuZThwWlFyaHhfMVcycmRHdFlFN1FwdlRYWjJsZlNqZU1ZV29DeXZsbmJFa21naVM4NFRRdDhFNXA4UG1vbFNMZnRuSXBiUnpmWWRLbFlrUTJObGR4QVlrUUFpUDhyVkw4Zk9idHBCYnRtaDNXMjNWRXlscUlycXVwNHpQWmhTdUhRbWw5NlpwZkl1bWlSYWw1aXJtWm9QZ3k?oc=5
 - -0,88 · Memory chips (Google News) · Micron Stock Faces Fresh China Threat After Pentagon Eases Up on Memory Rival CXMT - Barron's (Micron, China) — https://news.google.com/rss/articles/CBMigAFBVV95cUxOdHdXLVRJUlJqQ1hlWGpfenZfWFM1SDRCU09oaEJYcW00dnJsd2h3QWhpUmdYOUNNSDcxMlREOUxHeE03Wm9fbGF4S3c5Q2stV1oyeV9hbnNoQ284Yk1Bclg5ZEg5Vm5PTDZFeU0zMVA1aHNFS3dGVUpSWHZBaGJyUQ?oc=5
 - -0,85 · Memory chips (Google News) · Micron stock falls 2.4% as China policy moves extend six-day slide - PrimeXBT (Micron, China) — https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXBwb0NGWGxmQXRKRHVuSTBLeTFNbVpaOVRONDl2TnU4NUxkVUNzeEZrS1NuMXpaVDdiYzJ2Y1R3RFBrSi1mVU5wLVBnNlRfVG9lX2g1VDlmamdsOVdvWHhOd3ZNWGM0czd0UWJURXRkRWFoUTkyOU1CeXllOTkxeGNDakZvcEtzU3hXTFJWUU1JbndGMHQ0?oc=5
 - -0,86 · Bloomberg (via Google News) · China’s Economic Support to Cuba Faces Test After US Strikes - Bloomberg (China) — https://news.google.com/rss/articles/CBMisAFBVV95cUxOM2NWRnEzLXFDYVpFbE5xTEh5a01MZU5xcDNvNmVIMV9aLW96eHluMWlRZVJ0NVU2RDZZbExyd29meElnSjQ5MHUyaUtKQkdkZHVmelljZkZuTVRHRDBrT0s0bTREWXY5SEFRbFE1by10TnlIM0txa29KRWYtVXB1UVE0clBiTEFZSDlaOWhqalJhSlBTRzdUVkhmcFBPb3FjSXJkUDZTOHhyVmRRSjlYSw?oc=5
-- -0,86 · Memory chips (Google News) · Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation - Yahoo Finance (Micron, Memory chips, China) — https://news.google.com/rss/articles/CBMinAFBVV95cUxPNXZad1UxTUozWkFRNXFwd09NY0xzSFM1bjlDdXgyNFNyalZZeFI2OXpzcVdZRXBtWlRrVV9DdkpDUlBoTktTMjNPMWVqSk5XWWEwejliQ1pqdWpzRUpNMk02MFR1QmNqamJjeDNqdWk4Y3ZSTUhNd1doYy1nOVpZcXlkQjVSVkZIbUMxTENYcUNVUTlzeVFMamVlUms?oc=5
-- -0,95 · Memory chips (Google News) · Micron and SK Hynix shares fall as the Pentagon takes China's top RAM maker off blacklist - TechSpot (SK Hynix, Micron, China) — https://news.google.com/rss/articles/CBMilAFBVV95cUxNc2dTZVh2YUJudGk2QUprMURPeUlrVmdmZHMtX18wbmM1WHJmZEdxeWZEZ19BQ0NvQ3phVk5GYjlhX0V0VHM5UzRxMjZ3SDZCTVpsZzNaYUhnbFlfUUI3SXBoeHRhYkFqZk9CQkkwTThNd3lHYzBfYTlSZHZ4NjhRSFpYOXZwNk1TMjNWdVUyVnh0bHlt?oc=5
+- +0,65 · Bloomberg (via Google News) · Soybeans Climb After China Scoops Up Cargoes to Near US Pledge - Bloomberg.com (China) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPVWZydThCbmdwWUFDaXpCYTAxdWViUFo0a2V5SDJvN0E5RGtlcjlmSkRVcml4b2JHN04yYzM3SWRlbXQxcFZEYUNFOFJlTlBrend2WmNYcTVUdzQ3ZVNSRjhKU05ib1hUazZ0b3dsdmlwQ29rOXE4MnpxdE9WZ0toYXI5Vmxiak91NnpBYWt5N096bUFaS3pOQ0dPR1ZKaTN2ZG9lR1ZyV21GUUdiWERZUzV0WQ?oc=5
 
 ## Paris en cours du desk
 
@@ -61,16 +61,16 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
 | VNM | Actions émergentes | hors univers | +0,5 % | -5,9 % | -20,3 % | -0,82 |
-| EWZ | Actions émergentes | univers | +0,7 % | -5,3 % | -0,3 % | -0,55 |
-| EIDO | Actions émergentes | hors univers | -0,5 % | -4,6 % | -43,9 % | -1,11 |
-| EPU | Actions émergentes | hors univers | -0,6 % | -4,2 % | +2,9 % | -0,63 |
+| EWZ | Actions émergentes | univers | +0,5 % | -5,5 % | -0,6 % | -0,56 |
+| EIDO | Actions émergentes | hors univers | -0,3 % | -4,4 % | -43,8 % | -1,10 |
+| EPU | Actions émergentes | hors univers | -0,8 % | -4,4 % | +2,7 % | -0,65 |
 | VWO | Actions émergentes | hors univers | -0,1 % | -3,4 % | -2,5 % | -0,75 |
-| EWS | Actions monde | hors univers | +0,6 % | -2,9 % | +2,5 % | -0,83 |
-| IWF | Actions US | hors univers | -0,8 % | +3,4 % | -4,3 % | -0,21 |
+| EWS | Actions monde | hors univers | +0,7 % | -2,8 % | +2,6 % | -0,82 |
+| IWF | Actions US | hors univers | -0,7 % | +3,5 % | -4,2 % | -0,20 |
 | QQQ | Actions US | hors univers | -0,6 % | +3,8 % | +10,4 % | +0,08 |
-| EWY | Actions émergentes | détenu | +0,1 % | +4,1 % | +45,4 % | +0,10 |
+| EWY | Actions émergentes | détenu | -0,1 % | +3,9 % | +45,2 % | +0,09 |
 | ARGT | Actions émergentes | hors univers | -0,3 % | +4,6 % | -19,8 % | -0,36 |
-| QAT | Actions émergentes | hors univers | +0,4 % | +6,2 % | +3,8 % | +1,35 |
+| QAT | Actions émergentes | hors univers | +0,6 % | +6,4 % | +4,0 % | +1,39 |
 | MTUM | Actions US | univers | -0,0 % | +6,9 % | +8,7 % | +0,02 |
 
 ## Mémoire des membres (partie rédigée)
@@ -111,6 +111,7 @@ _(thèse, date, ce qui la ferait abandonner)_
 - 17/12/2026 : la queue gauche de VGK est plus épaisse que l'historique, pour trois raisons : une BCE qui monte ses taux face à une surprise d'inflation de −2,0 écarts-types (HICP de novembre), un écart OAT-Bund au percentile 100 sur 5 ans et un euro sans soutien. La thèse est proposée comme pari : VGK en baisse de plus de 6 % au 28/01/2027, à p = 0,20. Le pari du 18/11 (VGK positif au 17/02, p = 0,55) est maintenu tel quel. Abandon si l'Euro Stoxx 50 clôture au-dessus de 6 154, si l'EUR/USD repasse au-dessus de 1,10, ou si la BCE annonce explicitement la fin de son cycle de hausses.
 - 17/12/2026 : sur un mois, environ la moitié de la baisse de VGK (−4,4 %) vient de l'EUR/USD (−0,03, à 1,07), puisque l'Euro Stoxx 50 ne perd que 103 points. C'est une observation, non pariable sur une seule série. À revoir si l'euro se reprend.
 - 23/12/2026 : aucune proposition, statu quo retenu. L'invalidation du pari de queue du 17/12 paraît franchie : la note calculée du 23/12 (07:38 UTC) met l'Euro Stoxx 50 à 6 160, au-dessus de 6 154, mais ne date pas la clôture. Le point est transmis au comité, qui tranche. VGK fait −1,2 % sur un mois pendant que l'Euro Stoxx 50 gagne 218 points : l'écart vient de l'EUR/USD (1,07). Toute nouvelle ligne VGK ou Euro Stoxx 50 doublerait les paris du 18/11 et du 17/12. Abandon du statu quo si la BCE publie une décision datée ou si l'EUR/USD dépasse 1,10.
+- 29/12/2026 (seul au desk) : invalidation du pari de queue du 17/12 confirmée et datée. L'Euro Stoxx 50 clôture à 6 160,26 le 21/12, au-dessus de 6 154 (série `SX5E` de snapshot/live/data.parquet), puis ne repasse jamais dessous : 6 296,88 le 29/12. Signalé au comité, pari non modifié. Thèse de queue close de mon côté. Reste le pari du 18/11 (VGK positif au 17/02, p = 0,55 contre une naïve de 0,69, donc baissier dans les faits). Aucune proposition : l'écart indice-ETF vient de l'euro (EUR/USD 1,06), pari qui relève du desk des changes et serait consensuel. Abandon du statu quo si l'EUR/USD dépasse 1,10 ou si la BCE publie une décision datée de fin de cycle.
 
 #### Erreurs passées et leçons
 
@@ -119,6 +120,7 @@ _(date, erreur, leçon)_
 - 17/12/2026 : je n'ai trouvé ni la décision de la BCE du jour ni de tarification OIS, et la plupart des résultats de recherche dataient de plus de 72 h ou de décembre 2025. Leçon : vérifier la date de chaque article avant de le citer, et lancer la recherche sur la BCE après la conférence de presse (14 h 45, heure de Francfort).
 - 17/12/2026 : la sous-pondération de VGK par le modèle repose à 85 % sur value, famille dont l'IC est négatif sur actions (−0,022). Leçon : ne jamais citer cette sous-pondération comme un appui.
 - 23/12/2026 : le pari de queue du 17/12 (p = 0,20 contre une naïve de 0,08) reposait en partie sur une « BCE qui monte » jamais confirmée. Le dossier du 23/12 ne donne ni le niveau ni la date du taux de dépôt. La note calculée affiche 2,75 (+0,25 sur un mois, z +2,3), sans date de décision et loin du z 11,2 de l'alerte. Leçon : ne pas poser un pari sur une prémisse de politique monétaire sans une décision datée et sourcée, et ne pas citer un z dont on ignore la fenêtre.
+- 29/12/2026 : le pari de queue du 17/12 a été invalidé en quatre séances (clôture du 21/12). Le p = 0,20 contre une naïve de 0,08 surestimait la queue, sur une prémisse BCE non vérifiée. Leçon : pour un pari de queue, exiger un catalyseur daté et sourcé, et noter à la création l'écart entre le seuil d'invalidation et la clôture du jour (ici +1,7 %, soit une marge très mince).
 
 #### Sources fiables et pièges
 
@@ -129,6 +131,7 @@ _(date, erreur, leçon)_
 - Preuve mince : le panier « Activité, zone euro » des surprises du bulletin ne compte que des publications de chômage (3 au 17/12/2026).
 - Piège : le 23/12/2026, les recherches « STOXX 600 close December 22 2026 » et « ASML Match Act December 2026 » n'ont rien remonté de daté de moins de 72 h. Les titres des news du desk dans le dossier (MarketWatch, Reuters) restent la seule source fraîche.
 - `docs/research/desk/europe-analyst.md` donne le niveau de l'Euro Stoxx 50, de l'EUR/USD et du taux de dépôt, mais pas la date de la dernière clôture.
+- 29/12/2026 : pour dater une clôture de l'Euro Stoxx 50, lire la série `SX5E` (source yahoo) dans snapshot/live/data.parquet ; pas de séance le 24/12 dans le magasin. Piège : la recherche « European stocks close STOXX 600 December 29 2026 » ne remonte rien de moins de 72 h (le plus récent : Trading Economics, 15/10/2026).
 
 ### `japan-asia-analyst`
 
@@ -229,18 +232,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | +1,7 % | +1,0 % | -5,0 % |
-| Thématiques | 9 | -0,9 % | +0,8 % | -15,1 % |
-| Secteurs US | 17 | +1,1 % | +0,3 % | +12,1 % |
-| Actions monde | 18 | +1,3 % | -0,3 % | +6,1 % |
-| Actions US | 13 | +0,5 % | -0,3 % | +10,4 % |
+| Immobilier | 3 | +1,8 % | +1,0 % | -4,9 % |
+| Thématiques | 9 | -0,4 % | +1,0 % | -15,2 % |
+| Secteurs US | 17 | +1,4 % | +0,4 % | +12,5 % |
+| Actions US | 13 | +0,7 % | -0,1 % | +10,4 % |
+| Actions monde | 18 | +1,5 % | -0,2 % | +6,3 % |
 | Crédit | 16 | -0,0 % | -0,3 % | -0,8 % |
 | Obligations d'État | 12 | -0,1 % | -1,1 % | -1,0 % |
-| Actions émergentes | 22 | -0,4 % | -1,5 % | -4,9 % |
+| Actions émergentes | 22 | -0,3 % | -1,7 % | -4,9 % |
 | Devises | 9 | -0,3 % | -2,1 % | -4,1 % |
-| Stratégies alternatives | 15 | -0,0 % | -2,6 % | -2,0 % |
-| Matières premières | 18 | -1,9 % | -3,0 % | -5,9 % |
-| Crypto | 3 | +6,9 % | -20,2 % | -47,2 % |
+| Stratégies alternatives | 15 | +0,0 % | -2,7 % | -2,2 % |
+| Matières premières | 18 | -2,1 % | -3,1 % | -6,0 % |
+| Crypto | 3 | +7,2 % | -19,9 % | -47,1 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

@@ -24,13 +24,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,93 · Reuters (via Google News) · FTSE 100 ends flat as energy gains offset defensive losses in thin trading - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMingFBVV95cUxPU0xHUWtERFJKbHRjNTBGeTZFQWJmMGNaTWhNRFVYQlU0WWNTU2huTDh6OHBlRDJabmZXMDhLV1pCamhaazV6WVVkRTNjV1lJOWFKV3dWU3lKOXJXM2pPdDEtZ24tNFBhd0pVYXZQbExqVDl4eVJJODh6T2ZCS2xiVGl5ODZPRGZncHR3VWVPdHRIRmczR0RxV1ljX2tDUQ?oc=5
+- -0,95 · US stocks (Google News) · Most-Active S&P 500 Stocks Fall on December 29; NVIDIA Leads Volume - ChartMill (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMiugFBVV95cUxON2pIOG1LOXJ3SkZFUjBXd2RWcno1SmhYUnVFSHRoaWlhakRsV2NSQVJ6UzFKaDQtaFl3di02U2RtYzMtTnhqcVYwSmI4cmZ5RGJSQlJWdEl6VWhFT2h0NkpJaWZFU01uRGpwbEdEQ0lScjB1a2VtRjdXT0NTbFBxSDF4RndOWWNPWVFUcGRnUE5EOTlRVHdKbzZHM2prRmZIRnE1OGdGdkdoT1MzdGRtZ01DS3RFOEJOV0E?oc=5
 - +0,92 · Bloomberg (via Google News) · Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUNBT0tSSEw4dzljaldSdUFRNjJmV2FNWlZ6MXFwbEY3TmxFeC13WDJvQVpaWWxLRkM5emN1ME9TSk1iME9UaW9GRWJJd3ZPWTAtTlZRTmNNdElGSXpIZVBWR1kxbUhiTGlQeS1vMXhkNTRNb2lDTXc3R01COWpMT0ZKbUhnTE9TbXROSndnQzhTdktxUW5DTzR4Rlo2Y1lkb2lIVk1tZjljU2lsNGxtOVR2dkNSdw?oc=5
 - -0,74 · Memory chips (Google News) · NAND Prices Could Fall 8% and Micron May Deal With It Better Than Sandisk - Micron Technology (NASDAQ:MU) - Benzinga (Micron, Memory chips, Inflation, US stocks) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2V1eVhYYXRfR0c5RGZRaEx1TDVtNzgxdTkxZVBlV2l5U1NVblFVX2dpYUpFY0hibnk0RFJjN2RDVlZBYndzMDByNmJhZ3A0d3U2WXNQaWcyNUZOaElCcWltZWpHSjRObUFPQ0FLUncxSXdIcXAtem5XZXhnN0hiaksxLUxoWDBDN3VaZGdqUVZjcUI5MkJIa1ZHRHVfaEY3dXc?oc=5
 - +0,92 · Memory chips (Google News) · Netlist (NLST.US) Surges Over 600% in 2026, Outperforming Micron and Western Digital; Returns to Nasdaq After Seven-Year Absence Amid Wall Street Bullishness - Moomoo (Micron, US stocks) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNzRtZnd3TS1Iano2MlB4emxPRVoyTVVfNHZRU2pEbG1yR0l5cmdzcDhYMmktV0NXa1laMFJQRUpvWGJXcTlLa0dvQW5LbTVKSTZTTi15N1Z2UFNwWHJ5Rzd6SEVfeG02TW5jOWJVOG5EMFpZVlo0U3hRLWtyWnh1SkJJV2paTzNPdmFoc1NrbEdfSGRkakhuS1hJSElBRWVJR21GRm9TNS1ES3c?oc=5
 - -0,96 · Memory chips (Google News) · Micron Stock Is Down 40% From Highs Over AI Demand Fears - Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMiygFBVV95cUxPbXVqRVlTRnhoYzR6SnRKM3U3UVhqZWJubHpxVTZuWjZ1RmhuaFd2U2QwQVRSTV9maS00REFiR05aRm9ldXB3UndUdFhwU3k4U0d4LUVhaDQ2Vks1QldSQk1yY2xNVkV1MU4yU3ViYXhfOVZsejBNMDUyTW5CVHRqZ0dKMzNoUmdXb202YUYyaHd6eEZtTFQwUVh1SVVmS2NTSDFhZmJTcmg0ZXRvVUlEQ3ZlbHZOTEFiMnI4Sm0wSjZoMEdxZWhqVjVB?oc=5
 - -0,84 · Bloomberg (via Google News) · Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh - Bloomberg (Copper and metals) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGxMQnhRbk9xN2xrRG9hMDVXcjRGaWpURklIblA2V1pVaTFQSDBpc1BUanNpdkJLOVVGT3lmR1dRUTdUdV9iZGMzajdoSVRHZTNtQ2l6cHhPY3ZRRWtwTUxnY0ZVeEJBaVhEekgzSTFhMG9zRDcxN2QzTUlWcld0dHhGTEpEUHpfMnJ2VEhGN2NhVlotdC1uYmRlRFh3QUUzTDZRTlhiU3MwaUtUdFJoNw?oc=5
 - +0,56 · Reuters (via Google News) · Gold steady as traders eye Fed minutes; firm dollar, yields cap gains - Reuters (Fed, Rates, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5
-- +0,59 · Bloomberg (via Google News) · South Africa’s Rand Hits Record Correlation With Gold Prices - Bloomberg.com (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQc09vMTZULXN2UVhqOXdRejhnekdDUXNmdERqRDNjNy1MMXQzcW9SN1JKTDVkYUpiYjVhS0tGcExQUi1hQzJNcFo5MHBKdkhFM2V3TUVoNko2aWhNXzJ2MDl1VHdpcnUyVG10bUtPeUR4WjEzNFhLbFNzalA5THRlVXVXcDBDN1NXS0M0Njd5ZWM0NlFIdVA3RDdHUE5IS0oydDVicDNaeEtXNVJldEJxSA?oc=5
 
 ## Paris en cours du desk
 
@@ -44,18 +44,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| BITO | Crypto | hors univers | -1,8 % | -20,3 % | -47,2 % | -1,37 |
-| IBIT | Crypto | hors univers | -1,8 % | -20,2 % | -45,6 % | -1,36 |
-| VIXY | Stratégies alternatives | hors univers | +2,1 % | -19,6 % | -32,7 % | -0,42 |
-| VIXM | Stratégies alternatives | univers | +0,4 % | -8,6 % | -13,6 % | -0,39 |
-| ETHA | Crypto | hors univers | -1,6 % | -8,5 % | -48,6 % | -0,79 |
-| CTA | Stratégies alternatives | univers | -0,3 % | -6,9 % | -8,6 % | -1,15 |
-| QAI | Stratégies alternatives | univers | -0,1 % | +0,6 % | +5,6 % | +0,15 |
-| VNQI | Immobilier | hors univers | -0,2 % | +1,0 % | -5,0 % | +0,05 |
-| DBMF | Stratégies alternatives | univers | +0,5 % | +1,5 % | +16,1 % | +0,54 |
-| VNQ | Immobilier | détenu | -0,7 % | +2,0 % | +14,1 % | +0,78 |
-| AMLP | Stratégies alternatives | hors univers | +0,3 % | +4,5 % | +18,4 % | +0,78 |
-| MLPX | Stratégies alternatives | hors univers | +0,3 % | +6,7 % | +30,0 % | +1,30 |
+| VIXY | Stratégies alternatives | hors univers | +1,2 % | -20,4 % | -33,3 % | -0,44 |
+| BITO | Crypto | hors univers | -1,6 % | -20,1 % | -47,1 % | -1,36 |
+| IBIT | Crypto | hors univers | -1,5 % | -19,9 % | -45,4 % | -1,35 |
+| VIXM | Stratégies alternatives | univers | +0,3 % | -8,7 % | -13,7 % | -0,40 |
+| ETHA | Crypto | hors univers | -1,4 % | -8,2 % | -48,5 % | -0,79 |
+| CTA | Stratégies alternatives | univers | -0,6 % | -7,1 % | -8,8 % | -1,17 |
+| QAI | Stratégies alternatives | univers | -0,1 % | +0,6 % | +5,6 % | +0,16 |
+| VNQI | Immobilier | hors univers | -0,1 % | +1,0 % | -4,9 % | +0,06 |
+| DBMF | Stratégies alternatives | univers | +0,5 % | +1,5 % | +16,1 % | +0,55 |
+| VNQ | Immobilier | détenu | -0,7 % | +2,1 % | +14,2 % | +0,80 |
+| AMLP | Stratégies alternatives | hors univers | +0,7 % | +4,9 % | +18,9 % | +0,83 |
+| MLPX | Stratégies alternatives | hors univers | +0,6 % | +7,1 % | +30,4 % | +1,34 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -95,6 +95,7 @@ _(thèse, date, ce qui la ferait abandonner)_
 - 22/12/2026 — Pari VIX > 20 invalidé selon ses termes : OAS HY à 3,57 le 21/12, sous 3,65 (VIX 17,89 le 22/12, au-dessus de 17). Plus défendu ; signalé au comité, non modifié. La thèse du 17/12 perd son pilier crédit. Scénario baissier maintenu en veille sur le choc des puces (titres d'ouverture du 22/12, pas encore des clôtures). Abandon de la veille si le VIX reste sous 20 et l'OAS HY sous 3,65 à la mi-janvier.
 - 23/12/2026 — Régime calme : VIX 17,00 et VIX 3 mois 19,89, tous deux datés du 21/12, rapport 0,85 (contango) ; OAS HY 3,57. Aucune proposition : toute idée de volatilité ou de baisse doublait une exposition du livre. Veille baissière (puces + pétrole du 22/12) maintenue, à confronter aux clôtures des 22 et 23/12. Concentration du livre signalée au comité (quatre des cinq paris du desk gagnent dans un marché calme). Abandon de la veille inchangé.
 - 28/12/2026 — Régime calme confirmé : VIX 15,91 (28/12), OAS HY 3,53 (24/12). Pari VIX > 20 invalidé aussi par sa 2e condition (VIX sous 17 deux clôtures, veille déduite à 14,82) ; signalé, non modifié. Aucune proposition (doublons). À suivre : MOVE +7,56 pts sur la séance (90,29), seule volatilité en hausse. Concentration du livre sur le calme re-signalée. Abandon de la veille inchangé.
+- 29/12/2026 — Régime calme inchangé : VIX 15,67 (29/12, 36e percentile sur 20 ans), OAS HY 3,52 (28/12, −25 pb sur un mois) ; pas de rapport VIX/VIX3M (VIX 3 mois daté du 28/12). MOVE retombé à 89,09 (+0,40 pt) : le signal du 28/12 ne s'est pas prolongé. KMLM toujours non ajusté (22/12 : −4,47 % contre −0,03 % pour DBMF, magasin) : gel maintenu. Aucune proposition (doublons). Concentration du livre sur le calme re-signalée. Abandon de la veille inchangé.
 
 #### Erreurs passées et leçons
 
@@ -107,6 +108,7 @@ _(date, erreur, leçon)_
 - 18/12/2026 — Scénario baissier défendu sans pari : toute idée baissière (SPY, HYG, VIX, TAIL) doublait le facteur SPY −3 % / HYG −2 % / VIX > 20 du 17/12, et un pari VIXM haussier contredisait trois paris du livre. Vérifier les expositions du livre avant de chercher un pari.
 - 22/12/2026 — Une invalidation de ce type (OAS HY sous 3,65) se vérifie à chaque séance sur la ligne du bulletin : elle est tombée le 21/12. Ne pas comparer un percentile OAS sur 3 ans à un percentile VIX sur 20 ans (critique de `cta-trend-strategist`).
 - 23/12/2026 — La règle anti-doublon, appliquée seule, fige un livre concentré sur le calme : quand elle empêche toute couverture alors que la protection est bon marché, remonter la concentration au comité plutôt que forcer un pari.
+- 29/12/2026 — Le MOVE noté à 90,29 le 28/12 ne concorde pas avec 89,09 −0,40 pt du 29/12 (veille implicite 88,69). Leçon : noter la date de chaque niveau de volatilité et revérifier la veille à partir de la variation publiée avant d'en faire un signal.
 
 #### Sources fiables et pièges
 
@@ -117,6 +119,7 @@ _(date, erreur, leçon)_
 - 22/12/2026 — VIX du 22/12, VIX 3 mois du 21/12 : pas de rapport. Pas de note Cboe « Week of 12/21/2026 » ; la dernière reste celle du 14/12. Une recherche « VIX 22 décembre » ne remonte que 2025 : rien de moins de 72 h.
 - 23/12/2026 — Toujours pas de note Cboe « Week of 12/21/2026 ». Source retenue de moins de 72 h : IG (21/12) sur le vote de la loi sur les puces. Le dossier dit « clôtures à jour » alors que scan_universe.csv est daté du 21/12 : vérifier la date du scanner. KMLM : la ligne du scanner est datée du 21/12 (jour 0,0 %), la séance du 22/12 manque ; rétro-ajustement non démontré.
 - 28/12/2026 — KMLM : séance du 22/12 toujours NON ajustée au scanner (−4,70 % sur 1 semaine contre ~0 % pour DBMF/WTMF). Distribution définitive de l'émetteur : 1,449543 $ (revenu ordinaire, ex 22/12), pas l'estimation de 1,084 $ ; PDF kraneshares.com/resources/2026_12_30_kraneshares_cap_gain.pdf (lisible via pdftotext). Piège : le résumé de la recherche web donnait 1,431591 $, faux ; toujours lire le document.
+- 29/12/2026 — Le rendement du jour de détachement de KMLM se lit directement dans snapshot/live/data.parquet (KMLM contre DBMF) : plus besoin du scanner. 247 Wall St (25/12) confirme la clôture du VIX du 24/12 à 14,82, ma valeur déduite du 28/12. Toujours pas de note Cboe « Week of 12/28/2026 ».
 
 ### `multi-strategy-analyst`
 
@@ -150,7 +153,7 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 28/12 | +0 pb | -1 pb | -3 pb |
 | Spread haut rendement (OAS) | 3,52 | 28/12 | -1 pb | -13 pb | -25 pb |
-| VIX | 15,75 | 29/12 | +0,32 pt | -1,25 pt | -8,06 pt |
+| VIX | 15,52 | 29/12 | +0,09 pt | -1,48 pt | -8,29 pt |
 | VIX 3 mois | 18,25 | 28/12 | -0,46 pt | -2,04 pt | -8,04 pt |
 | MOVE (volatilité des taux) | 89,09 | 29/12 | +0,40 pt | +2,16 pt | -6,21 pt |
 | Conditions financières (Chicago Fed) | -0,44 | 18/12 | -0,01 pt | -0,01 pt | +0,09 pt |
@@ -175,9 +178,9 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Pente 10 ans - 2 ans | 0,19 | 28/12/2026 | 20 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,67 | 28/12/2026 | 66 | +0,3 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 28/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
-| Taux réel 10 ans | 2,87 | 24/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
+| Taux réel 10 ans | 2,87 | 28/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,75 | 29/12/2026 | 37 | -0,5 | 9,14 / 82,69 | 2006 |
+| VIX | 15,52 | 29/12/2026 | 35 | -0,5 | 9,14 / 82,69 | 2006 |
 | MOVE | 89,09 | 29/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
