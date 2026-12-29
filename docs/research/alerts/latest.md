@@ -10,4 +10,4 @@ Aucun mouvement inhabituel.
 
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
-| BIZD | Stratégies alternatives | hors univers | -3,3 % | **-2,8** |
+| BIZD | Stratégies alternatives | hors univers | -3,5 % | **-2,9** |

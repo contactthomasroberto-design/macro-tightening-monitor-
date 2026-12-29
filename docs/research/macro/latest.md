@@ -30,11 +30,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Spread crédit IG (OAS) | 0,96 | 24/12 | +0 pb | -3 pb | -3 pb |
-| Spread haut rendement (OAS) | 3,53 | 24/12 | -2 pb | -18 pb | -24 pb |
-| VIX | 15,52 | 29/12 | +0,09 pt | -1,48 pt | -8,29 pt |
+| Spread crédit IG (OAS) | 0,96 | 28/12 | +0 pb | -1 pb | -3 pb |
+| Spread haut rendement (OAS) | 3,52 | 28/12 | -1 pb | -13 pb | -25 pb |
+| VIX | 15,67 | 29/12 | +0,24 pt | -1,33 pt | -8,14 pt |
 | VIX 3 mois | 18,25 | 28/12 | -0,46 pt | -2,04 pt | -8,04 pt |
-| MOVE (volatilité des taux) | 89,10 | 29/12 | +0,41 pt | +2,17 pt | -6,20 pt |
+| MOVE (volatilité des taux) | 89,09 | 29/12 | +0,40 pt | +2,16 pt | -6,21 pt |
 | Conditions financières (Chicago Fed) | -0,44 | 18/12 | -0,01 pt | -0,01 pt | +0,09 pt |
 | Stress financier (St. Louis Fed) | -0,24 | 18/12 | -0,01 pt | +0,63 pt | +0,59 pt |
 
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,42 | 29/12 | +0,0 % | +0,2 % | +2,3 % |
-| EUR/USD | 1,07 | 29/12 | -0,3 % | -0,1 % | -2,8 % |
-| USD/JPY | 162,64 | 29/12 | +0,5 % | +0,6 % | +2,1 % |
-| Brent | 88,35 | 29/12 | -2,0 % | -2,5 % | -7,4 % |
-| Or | 3574,20 | 29/12 | -0,8 % | -1,7 % | -1,8 % |
+| Dollar (DXY) | 106,66 | 29/12 | +0,2 % | +0,5 % | +2,5 % |
+| EUR/USD | 1,06 | 29/12 | -0,5 % | -0,3 % | -3,0 % |
+| USD/JPY | 162,72 | 29/12 | +0,5 % | +0,6 % | +2,2 % |
+| Brent | 87,94 | 29/12 | -2,5 % | -2,9 % | -7,9 % |
+| Or | 3568,50 | 29/12 | -1,0 % | -1,9 % | -2,0 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -61,22 +61,22 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
 | Baa moins Treasury 10 ans | 1,58 | 23/12/2026 | 7 | -1,1 | 1,36 / 6,16 | 2006 |
-| Spread IG (OAS ICE BofA) | 0,96 | 24/12/2026 | 85 | +1,0 | 0,73 / 1,21 | 2023 |
-| Spread haut rendement (OAS ICE BofA) | 3,53 | 24/12/2026 | 92 | +1,4 | 2,59 / 4,61 | 2023 |
+| Spread IG (OAS ICE BofA) | 0,96 | 28/12/2026 | 85 | +1,0 | 0,73 / 1,21 | 2023 |
+| Spread haut rendement (OAS ICE BofA) | 3,52 | 28/12/2026 | 91 | +1,4 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,54 | 28/12/2026 | 30 | -0,6 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,19 | 28/12/2026 | 20 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,66 | 24/12/2026 | 65 | +0,3 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 28/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,87 | 24/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,52 | 29/12/2026 | 35 | -0,5 | 9,14 / 82,69 | 2006 |
-| MOVE | 89,10 | 29/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
+| VIX | 15,67 | 29/12/2026 | 36 | -0,5 | 9,14 / 82,69 | 2006 |
+| MOVE | 89,09 | 29/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
 | États-Unis - Japon 10 ans | 2,27 | 01/12/2026 | 62 | +0,2 | 0,53 / 3,93 | 2006 |
-| Haut rendement - IG (OAS) | 2,57 | 01/12/2026 | 92 | +1,5 | 1,83 / 2,85 | 2023 |
+| Haut rendement - IG (OAS) | 2,56 | 01/12/2026 | 89 | +1,5 | 1,83 / 2,85 | 2023 |
 
 ## 5. Croissance et inflation en un coup d'œil
 
@@ -209,18 +209,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | +1,9 % | +1,1 % | -4,8 % |
-| Thématiques | 9 | -0,4 % | +0,8 % | -14,9 % |
-| Actions monde | 18 | +1,6 % | -0,0 % | +6,6 % |
-| Secteurs US | 17 | +1,2 % | -0,0 % | +12,3 % |
-| Actions US | 13 | +0,7 % | -0,1 % | +10,6 % |
+| Immobilier | 3 | +1,8 % | +1,1 % | -4,9 % |
+| Thématiques | 9 | -0,4 % | +0,7 % | -15,0 % |
+| Secteurs US | 17 | +1,4 % | +0,1 % | +12,3 % |
+| Actions monde | 18 | +1,4 % | -0,2 % | +6,2 % |
+| Actions US | 13 | +0,6 % | -0,2 % | +10,5 % |
 | Crédit | 16 | -0,0 % | -0,3 % | -0,8 % |
 | Obligations d'État | 12 | -0,1 % | -1,0 % | -0,9 % |
-| Actions émergentes | 22 | -0,1 % | -1,4 % | -4,9 % |
-| Devises | 9 | -0,0 % | -2,0 % | -4,0 % |
-| Stratégies alternatives | 15 | -0,0 % | -2,4 % | -2,0 % |
-| Matières premières | 18 | -1,2 % | -2,5 % | -5,6 % |
-| Crypto | 3 | +7,6 % | -19,7 % | -46,9 % |
+| Actions émergentes | 22 | -0,4 % | -1,4 % | -4,8 % |
+| Devises | 9 | -0,1 % | -2,0 % | -4,1 % |
+| Stratégies alternatives | 15 | -0,1 % | -2,4 % | -2,0 % |
+| Matières premières | 18 | -1,6 % | -2,7 % | -5,9 % |
+| Crypto | 3 | +7,5 % | -19,7 % | -46,9 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 
@@ -232,6 +232,19 @@ Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest
 | Wed 30/12 | Fed (communiqué du FOMC) |
 | Thu 31/12 | Fed (communiqué du FOMC) |
 | Thu 31/12 | Inscriptions au chômage |
+| Fri 01/01 | Fed (communiqué du FOMC) |
+| Sat 02/01 | Fed (communiqué du FOMC) |
+| Sun 03/01 | Fed (communiqué du FOMC) |
+| Mon 04/01 | Fed (communiqué du FOMC) |
+| Tue 05/01 | Fed (communiqué du FOMC) |
+| Wed 06/01 | Fed (communiqué du FOMC) |
+| Thu 07/01 | Fed (communiqué du FOMC) |
+| Thu 07/01 | Inscriptions au chômage |
+| Fri 08/01 | Fed (communiqué du FOMC) |
+| Sat 09/01 | Fed (communiqué du FOMC) |
+| Sun 10/01 | Fed (communiqué du FOMC) |
+| Mon 11/01 | Fed (communiqué du FOMC) |
+| Tue 12/01 | Fed (communiqué du FOMC) |
 
 ## 8. Prochaines publications estimées (10 jours)
 
