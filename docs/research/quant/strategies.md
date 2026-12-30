@@ -6,13 +6,13 @@
 
 - **H57** (TREND protège et rapporte) : **rejetée** — Sharpe 0.03, corrélation au 60/40 -0.17, rendement moyen dans les 10 % pires semaines du 60/40 +0.17 %.
 - **H58** (CRISIS paie dans les baisses) : **rejetée** — positif dans 7 baisses sur 7, rendement annuel 0.6 % contre 3.3 % pour le cash.
-- **H59** (le livre avec les stratégies) : **confirmée** — drawdown maximal +1.3 pt, Sharpe +0.041 ; 2022 : -2.3 % contre -4.2 %.
+- **H59** (le livre avec les stratégies) : **confirmée** — drawdown maximal +1.3 pt, Sharpe +0.041 ; 2022 : -2.4 % contre -4.2 %.
 
 ## 1. Chaque stratégie et véhicule seul (hebdomadaire)
 
 | index | from | annual return | volatility | Sharpe | max drawdown | corr 60/40 | mean in worst 60/40 weeks |
 |---|---|---|---|---|---|---|---|
-| TREND | 1994-02 | 0.023 | 0.099 | 0.030 | -0.321 | -0.174 | 0.002 |
+| TREND | 1994-02 | 0.023 | 0.099 | 0.034 | -0.321 | -0.174 | 0.002 |
 | CRISIS | 1994-02 | 0.006 | 0.063 | -0.258 | -0.391 | -0.462 | 0.008 |
 | DBMF | 2019-05 | 0.092 | 0.114 | 0.598 | -0.199 | 0.142 | -0.004 |
 | KMLM | 2020-12 | 0.052 | 0.139 | 0.212 | -0.310 | -0.263 | 0.011 |
@@ -53,7 +53,7 @@ Case vide : le véhicule n'existait pas encore.
 | worst 52 weeks | -0.152 | -0.173 | -0.330 |
 | Calmar | 0.504 | 0.440 | 0.170 |
 | tracking error | 0.064 | 0.061 | nan |
-| information ratio | 0.301 | 0.231 | nan |
+| information ratio | 0.301 | 0.230 | nan |
 | beta to benchmark | 0.696 | 0.697 | nan |
 
-Poids moyens tenus par le modèle : TREND 1.8 %, CRISIS 0.7 %, BTAL 0.7 %, VIXM 0.5 %, CTA 0.3 %.
+Poids moyens tenus par le modèle : TREND 1.9 %, CRISIS 0.8 %, BTAL 0.7 %, VIXM 0.5 %, CTA 0.3 %.
