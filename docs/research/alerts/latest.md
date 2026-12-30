@@ -12,4 +12,5 @@ Aucun mouvement inhabituel.
 |---|---|---|---|---|
 | DBMF | Stratégies alternatives | univers | -5,1 % | **-5,3** |
 | QAI | Stratégies alternatives | univers | -2,5 % | **-3,9** |
-| BTAL | Stratégies alternatives | univers | -5,1 % | **-2,8** |
+| BTAL | Stratégies alternatives | univers | -5,0 % | **-2,8** |
+| RPAR | Stratégies alternatives | univers | -1,6 % | **-2,5** |

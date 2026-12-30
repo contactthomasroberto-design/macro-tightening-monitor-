@@ -1,6 +1,6 @@
 # Robustesse du modèle et tests pré-enregistrés (calcul GitHub)
 
-*`quant-researcher` — 30/12/2026 21:02 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`quant-researcher` — 30/12/2026 21:54 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Deflated Sharpe 0.03 sur 10 configurations (< 0,95 : pas de preuve d'alpha au-delà de la chance).
 
@@ -8,8 +8,8 @@
 - Deflated Sharpe 0.03 sur 10 configurations (< 0,95 : pas de preuve d'alpha au-delà de la chance).
 - H29 memory cycle : IC +0.11, t = +0.4, n = 18.
 - Variante long only (H35) : Sharpe 0.72, drawdown -16,3 %.
-- Variante no tail hedge (H34) : Sharpe 0.83, drawdown -16,1 %.
-- Variante no drawdown overlay : Sharpe 0.78, drawdown -18,1 %.
+- Variante no tail hedge (H34) : Sharpe 0.84, drawdown -16,1 %.
+- Variante no drawdown overlay : Sharpe 0.78, drawdown -18,2 %.
 - Variante no views, no overlay (core) : Sharpe 0.59, drawdown -34,1 %.
 - Variante v0.2 style: long only, monthly, trend/macro/micro : Sharpe 0.79, drawdown -17,2 %.
 

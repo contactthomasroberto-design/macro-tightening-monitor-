@@ -1,10 +1,10 @@
 metric,model,benchmark
-annual return,0.0879,0.0649
-volatility,0.0957,0.1133
-Sharpe,0.7508,0.4621
-max drawdown,-0.1745,-0.3818
-worst 52 weeks,-0.1523,-0.3301
-Calmar,0.5035,0.17
+annual return,0.0876,0.0649
+volatility,0.0956,0.1133
+Sharpe,0.7481,0.4619
+max drawdown,-0.1748,-0.3818
+worst 52 weeks,-0.1521,-0.3301
+Calmar,0.501,0.1699
 tracking error,0.0641,
-information ratio,0.304,
-beta to benchmark,0.6966,
+information ratio,0.2994,
+beta to benchmark,0.696,

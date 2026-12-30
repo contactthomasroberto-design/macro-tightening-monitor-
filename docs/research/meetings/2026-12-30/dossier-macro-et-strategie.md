@@ -13,13 +13,13 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | SPY | 20,7 % | 38,4 % | -17,7 pts | value 58 %, committee 20 % | — |
-| AGG | 28,4 % | 40,0 % | -11,6 pts | macro 80 %, value 13 % | tendance, portage |
+| AGG | 28,5 % | 40,0 % | -11,5 pts | macro 80 %, value 13 % | tendance, portage |
 | UUP | 8,1 % | 0,0 % | +8,1 pts | trend 64 %, carry 27 % | valeur |
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 28 % | — |
 | XLE | 5,6 % | 0,0 % | +5,6 pts | trend 41 %, macro 39 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
-| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 56 %, macro 22 % | — |
-| VNQ | 2,9 % | 0,0 % | +2,9 pts | trend 99 % | régime |
+| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 57 %, macro 22 % | — |
+| SLV | -2,9 % | 0,0 % | -2,9 pts | trend 70 %, value 30 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -54,9 +54,9 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,95 · Bloomberg (via Google News) · BMO Bond Market Share Hits 20-Year Low as It Misses AI Debt Boom - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHl2SDdGa09LTUR2YkVTMzVvQUlFdll3YV82eDhTVDk5SjBkQlpoamU5em51TU11czhzX2FsYlZnMlY1dFN6ZmtSbXd2NGRraFQ5S0V6MmpBNER2LVI1VDlXdlBWcFBHMFlkdTRGNEJvaTF5QXdVczA1dUFXb29KdENIWlBsVUQ3elByMWhvZmczR3JxakpNUDRDQjhNakYxb0VMQVZJTkowbmIyM1FyeGJsMA?oc=5
 - -0,81 · Reuters (via Google News) · Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters (Fed, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5
 - -0,91 · Bloomberg (via Google News) · Asian Equities Poised to Drop, Treasuries Decline: Markets Wrap - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5
+- -0,95 · Oil and commodities (Google News) · Dutch industrial producer prices fall for first time since June as oil prices ease - NL Times (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa0FkalM4YnhHaXphMFlhdk9wU0RJMTlldHY2WEx4NWl4V3pxdnRtYXo4Q1R5RmNDQkcwdlJYWnBjYWdNS1RGRmJkalFqc295WFI4U1BUR082QUVnaEFrTzVMUGZPY0NhZzl0RjhNNW0xR2xxc0lLS2Q1eE1Vcy12VVFtVWpaMW5Ub1FRa3VKWk5Fc0FGX00xX3VCWDd2VURzbGdiYU9OclA?oc=5
 - +0,63 · Reuters (via Google News) · Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms - Reuters (Fed, Dollar, Yen) — https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5
 - -0,96 · Oil and commodities (Google News) · Sugar Prices Fall on Weakness in the Brazilian Real and Crude Oil - Barchart.com (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMirgFBVV95cUxQRTgtX2VzSENKdVVwcWIwZXBhT25VRF96SUMzaGl1b0lUVWtidFNIVnlwVzN6cjFnSW9kS3QzWVNUaHEwaHp2WGx2a3dHYXd1cTB5Znd6b0YxaDNZNGdVYzNsUmIwMkhMV0dnRVAzTkNwVVZqNUFVOENIaThHNWNCN2JDellSSzhURDR6MjkyV0JCUVdrLXZDZ25lYkV6dDBKTFpETmdsVmJ2MmJlakE?oc=5
-- -0,90 · Reuters (via Google News) · S&P 500, Nasdaq end lower as AI worries, rising yields stir caution - Reuters (Rates, US stocks) — https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5
 - -0,95 · Rates and bonds (Google News) · Golub Capital BDC (NASDAQ:GBDC) Stock Falls Today as Treasury Yields Stay High Before Fed Minutes - kalkine.com (Fed, Rates, US stocks) — https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLTJBdEM2NGpKaWgyYmVoQmo4RHM2VHhHTE5zTUFJMlNCc1ZjRWpBM0pkNzNOcDc1ZXRUemlJZEJJVWZ6b3JILTUxaGkxZURpbWhYQlhyWE9qZjNZTzBKUDljelkwYXUtLXB1SWF4NEhOMV9GNTdkYi11S0pwZGhjcHdRRlpyVTkzTDhmeEF4Q0dNMTl4M1V3ODNhU2Z1Z3plQzRGMlZQbHpRV3dDek5IOWMzdDNlSE9sTHBhNnF0eFJyTzg2WUtpMA?oc=5
 
 ## Paris en cours du desk
@@ -171,11 +171,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 |---|---|---|---|---|---|
 | Fed, borne haute | 4,25 | 30/12 | +0 pb | +0 pb | +25 pb |
 | SOFR | 4,21 | 29/12 | -1 pb | +4 pb | +23 pb |
-| Treasury 2 ans | 4,85 | 28/12 | +0 pb | +4 pb | +24 pb |
-| Treasury 10 ans | 5,04 | 28/12 | +0 pb | +6 pb | +19 pb |
-| Treasury 30 ans | 5,44 | 28/12 | +1 pb | +7 pb | +20 pb |
+| Treasury 2 ans | 4,85 | 29/12 | +0 pb | -1 pb | +16 pb |
+| Treasury 10 ans | 5,07 | 29/12 | +3 pb | +5 pb | +13 pb |
+| Treasury 30 ans | 5,46 | 29/12 | +2 pb | +5 pb | +13 pb |
 | Pente 10 ans - 2 ans | 0,22 | 29/12 | +3 pb | +6 pb | -3 pb |
-| Taux réel 10 ans (TIPS) | 2,87 | 28/12 | +0 pb | +3 pb | +14 pb |
+| Taux réel 10 ans (TIPS) | 2,89 | 29/12 | +2 pb | +2 pb | +10 pb |
 | Point mort d'inflation 10 ans | 2,18 | 29/12 | +1 pb | +3 pb | +3 pb |
 | Prime de terme 10 ans (ACM) | 0,70 | 29/12 | +3 pb | +5 pb | +3 pb |
 | BCE, taux de dépôt | 2,75 | 30/12 | +0 pb | +0 pb | +25 pb |
@@ -204,15 +204,15 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Pente 10 ans - 2 ans | 0,22 | 29/12/2026 | 22 | -0,9 | -1,08 / 2,91 | 2006 |
 | Prime de terme 10 ans (ACM) | 0,70 | 29/12/2026 | 68 | +0,3 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,20 | 29/12/2026 | 42 | -0,1 | 0,43 / 3,05 | 2006 |
-| Taux réel 10 ans | 2,87 | 28/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
+| Taux réel 10 ans | 2,89 | 29/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 16,90 | 30/12/2026 | 46 | -0,3 | 9,14 / 82,69 | 2007 |
-| MOVE | 89,71 | 30/12/2026 | 62 | +0,1 | 36,62 / 264,60 | 2007 |
+| VIX | 16,82 | 30/12/2026 | 46 | -0,3 | 9,14 / 82,69 | 2007 |
+| MOVE | 88,64 | 30/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
-| États-Unis - Japon 10 ans | 2,27 | 01/12/2026 | 62 | +0,2 | 0,53 / 3,93 | 2006 |
+| États-Unis - Japon 10 ans | 2,31 | 01/12/2026 | 64 | +0,2 | 0,53 / 3,93 | 2006 |
 | Haut rendement - IG (OAS) | 2,55 | 01/12/2026 | 89 | +1,5 | 1,83 / 2,85 | 2023 |
 
 ## 5. Croissance et inflation en un coup d'œil

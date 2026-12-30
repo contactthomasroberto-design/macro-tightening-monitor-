@@ -13,12 +13,12 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 |---|---|---|---|---|---|
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 28 % | — |
 | XLE | 5,6 % | 0,0 % | +5,6 pts | trend 41 %, macro 39 % | valeur |
-| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 56 %, macro 22 % | — |
+| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 57 %, macro 22 % | — |
 | SLV | -2,9 % | 0,0 % | -2,9 pts | trend 70 %, value 30 % | — |
 | MU | 2,1 % | 0,0 % | +2,1 pts | trend 41 %, micro 32 % | — |
-| SAMSUNG | 1,8 % | 0,0 % | +1,8 pts | trend 43 %, macro 20 % | — |
+| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 43 %, macro 20 % | — |
 | NVDA | -1,7 % | 0,0 % | -1,7 pts | trend 73 %, micro 22 % | — |
-| HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 74 %, macro 11 % | — |
+| HYNIX | 1,5 % | 0,0 % | +1,5 pts | trend 74 %, macro 11 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -65,12 +65,12 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 |---|---|---|---|---|---|---|
 | KRE | Secteurs US | hors univers | -1,8 % | -12,8 % | -4,9 % | -0,97 |
 | XHB | Secteurs US | hors univers | -1,8 % | -8,8 % | -8,1 % | -0,54 |
-| DBB | Matières premières | hors univers | -0,3 % | -7,4 % | -9,6 % | -1,28 |
+| DBB | Matières premières | hors univers | -0,2 % | -7,4 % | -9,5 % | -1,28 |
 | DBC | Matières premières | univers | -1,0 % | -6,3 % | +23,0 % | -0,56 |
-| SLV | Matières premières | détenu | -1,8 % | -6,2 % | -43,5 % | -0,99 |
-| COPX | Thématiques | hors univers | -1,9 % | -6,1 % | -18,0 % | -0,83 |
-| TAN | Thématiques | hors univers | -1,6 % | +2,2 % | -22,6 % | -0,37 |
-| XLK | Secteurs US | hors univers | -0,7 % | +2,2 % | +15,3 % | -0,11 |
+| COPX | Thématiques | hors univers | -2,0 % | -6,1 % | -18,1 % | -0,83 |
+| SLV | Matières premières | détenu | -1,8 % | -6,1 % | -43,5 % | -0,99 |
+| TAN | Thématiques | hors univers | -1,6 % | +2,1 % | -22,6 % | -0,37 |
+| XLK | Secteurs US | hors univers | -0,6 % | +2,3 % | +15,4 % | -0,11 |
 | XLRE | Secteurs US | hors univers | -1,3 % | +2,4 % | +13,5 % | +0,82 |
 | PPLT | Matières premières | hors univers | -0,6 % | +4,7 % | -33,4 % | -0,52 |
 | XLC | Secteurs US | hors univers | -1,3 % | +5,1 % | -1,5 % | +0,44 |
@@ -200,10 +200,10 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,98 | 30/12 | +0,2 % | +0,8 % | +2,5 % |
+| Dollar (DXY) | 106,99 | 30/12 | +0,2 % | +0,8 % | +2,5 % |
 | EUR/USD | 1,06 | 30/12 | -0,7 % | -1,0 % | -3,0 % |
-| USD/JPY | 162,36 | 30/12 | -0,1 % | +0,4 % | +1,8 % |
-| Brent | 84,39 | 30/12 | -5,6 % | -10,1 % | -11,8 % |
+| USD/JPY | 162,40 | 30/12 | -0,1 % | +0,4 % | +1,8 % |
+| Brent | 85,10 | 30/12 | -4,8 % | -9,4 % | -11,0 % |
 | Or | 3532,40 | 30/12 | -0,9 % | -2,1 % | -3,6 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
