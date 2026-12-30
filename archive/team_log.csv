@@ -199,3 +199,6 @@ date,agent,status,task,summary,link
 2026-12-30,multi-strategy-analyst,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-30/synthese-strategies-alternatives.md
 2026-12-30,volatility-tail-strategist,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-30/synthese-strategies-alternatives.md
 2026-12-30,cta-trend-strategist,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-30/synthese-strategies-alternatives.md
+2026-12-30,chief-investment-officer,terminé,"Comité du 30/12 : erratum H64, IEF invalidée, aucune proposition","10 ans à 5,07 % le 29/12 ; décision SPY invalidée pèse toujours",docs/research/daily/2026-12-30.md
+2026-12-30,high-yield-credit-analyst,terminé,Comité du 30/12 : avocat du diable sur le raisonnement du comité,H64 ignorée depuis le 16/12 ; invalidations non surveillées,docs/research/committee/2026-12-30/avocat-du-diable.md
+2026-12-30,risk-manager,terminé,Comité du 30/12 : actions en vigueur,Derisk et gels maintenus,archive/committee_actions.csv

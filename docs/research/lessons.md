@@ -97,3 +97,17 @@ Le comité la relit au début de chaque séance et y ajoute au plus 3 leçons pa
   plusieurs fois avec son jumeau d'un autre émetteur, le comité la gèle (`freeze`) jusqu'à la correction de la série,
   avec une levée écrite sur le rendement du jour de détachement. Source : action du 28/12 sur UUP et KMLM, avocat du
   diable du 28/12.
+
+## 2026-12-30 (séance du soir)
+- **Correction de la leçon du 15/12 : depuis la version 0.4.2 du 16/12 (H64), la famille « comité » lit une
+  décision comme `direction × 2 × (p − naïve)`.** Une vue baissière à 0,48 contre une naïve de 0,38 entre donc
+  correctement comme une vue négative ; il n'est plus nécessaire de la reformuler au-dessus de 0,5. Le seul critère
+  est l'écart à la naïve (5 points au moins). Les notes des 17 au 28/12 ont raisonné sur l'ancienne règle et ont
+  rejeté EWJ (18/12) en partie à tort. Règle : avant de citer le comportement du modèle, le comité relit le code ou
+  docs/MODEL_CHANGELOG.md, pas une leçon. Source : src/macro/portfolio.py (`committee_scores`), avocat du diable du
+  30/12.
+- **Une invalidation écrite en texte libre n'est surveillée par personne.** L'invalidation du pari XLF, touchée le
+  23/12, a été relevée le 30/12 ; celle de la décision SPY du 15/12 était touchée le jour même et la décision pèse
+  toujours dans les poids. Tant que l'invalidation n'est pas lisible par la machine, chaque desk vérifie à chaque
+  séance les invalidations de ses paris ouverts contre la dernière clôture datée. Source : synthèse secteurs du
+  30/12, avocat du diable du 30/12.
