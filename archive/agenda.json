@@ -3,10 +3,10 @@
  "mode": "séance courte",
  "analysts": [
   "rates-credit-analyst",
-  "volatility-tail-strategist",
   "central-bank-watcher",
   "high-yield-credit-analyst",
-  "us-economist"
+  "us-economist",
+  "volatility-tail-strategist"
  ],
  "always": [
   "chief-investment-officer",

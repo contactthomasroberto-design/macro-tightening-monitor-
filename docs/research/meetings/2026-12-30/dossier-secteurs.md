@@ -12,13 +12,13 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 28 % | — |
-| XLE | 5,7 % | 0,0 % | +5,7 pts | macro 41 %, trend 40 % | valeur |
-| BNO | 4,1 % | 0,0 % | +4,1 pts | trend 57 %, macro 21 % | — |
+| XLE | 5,6 % | 0,0 % | +5,6 pts | trend 42 %, macro 39 % | valeur |
+| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 56 %, macro 22 % | — |
 | SLV | -2,9 % | 0,0 % | -2,9 pts | trend 70 %, value 30 % | — |
 | MU | 2,1 % | 0,0 % | +2,1 pts | trend 41 %, micro 32 % | — |
-| NVDA | -1,7 % | 0,0 % | -1,7 pts | trend 73 %, micro 22 % | — |
 | SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 43 %, macro 20 % | — |
-| HYNIX | 1,5 % | 0,0 % | +1,5 pts | trend 75 %, macro 11 % | — |
+| NVDA | -1,7 % | 0,0 % | -1,7 pts | trend 73 %, micro 22 % | — |
+| HYNIX | 1,6 % | 0,0 % | +1,6 pts | trend 74 %, macro 11 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -40,11 +40,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,91 · Bloomberg (via Google News) · Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts - Bloomberg.com (Samsung) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNamwyMnhkZW9CYTJkZkJua1RqVm0waWowdDRQTFN0WWtxNmNOT1EwUFBzOXdPVHJtMVpjNUxHM1VWQmVMd1FJZkZYaUQ2dFNBSWJnTGJ6TkptbFFqUm9tYmRobHluRXhmcUpHRDN2Yi1tdU1DMFI4NHBfSVRfYy02WDJqWGh5YlY5Wm9FTnlBenkwcUh4MVJOWldwWVZUWWdSOG50QXRZaHVaQ2RhOU01WDVTcWRTQQ?oc=5
 - -0,97 · Reuters (via Google News) · Russia's January oil exports from western ports seen down 10%, sources say - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiugFBVV95cUxObDdadlZPcmpMazNsZnFXeEJCcFRaM1dIaDIzTXVZdmcyWEJuYk9VUlBla3VTM0tXdTlxbzAtbzBVRWVial9uWFlWNUNoODc2SWRmY1ZXWW94Ni1tczZmc19vQjAzVVNCZVJDcFRFaUg3RTFMcjFfN2tKdXdMbHNJUHhoTGR2TC1TNHFuMXBBeERKRzVMaXp3ajlDYVU2MjNNbzZwa0ZwMFVHbVNZN0t1OWpBcWt1d0R5V2c?oc=5
 - -0,94 · Reuters (via Google News) · Financials drag Indian shares down as cybersecurity concerns outweigh easing oil - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRaQWRCUWY1UUNHTU5HeUt1VV9MMldId1V5RFFKa2dhdlRQeFFxVUFFQmE4S2Fzb2JJMnEwQ1dadXBiaXdXbU9GRi02RUE1UmJqV3JUSWo5QnFNeGxxdjZXWFFRblM1bW9LOUNMMEZIVlZZN1hQWU9CWEpoV256clotaVd0R1pwREdyc1lpbjg4RGV3Z3VnaEJB?oc=5
+- -0,97 · Memory chips (Google News) · Micron Director MaryAnn Wright Sold Nearly $4 Million of Stock Last Week. Now the Memory Giant Has Fallen 7% in a Week as a China Chip Deadline Looms - 24/7 Wall St. (Micron, Semiconductors, China) — https://news.google.com/rss/articles/CBMimgJBVV95cUxPRVhHUDlZYW9iOWo3ZkFNeVE3N19RLThieG5CX2FuRHhpaEc4SGV5UVhialU2TUFZUlZzUXZqOVJpZXpqMS1EeXNubDNnQ3RDU1VoMTBkeWUydjdKQVJobXpUQV9nMVJibUlycmR3WE1CRjF0ZVc1VDlUN3dYN2dsdlBYQS1iUmdyRU94TWNxSkx2Z0ljcUN3WWUwVGdFMDgyQUNhakxGNUVpeEhiVXdXaTdtS3RXOUUtUV9QZ0g3Y2NjOU5sejVLdFFPU1BVR2wtXzFpbVluT2d1U0RMWFc1Z3pRdWpXMkNGNm9yNmFZYmM1ekVoRjdCeEVxMGpIME9ud09UQnViM3h3dEtfSGgxb29XemdybGRGZGc?oc=5
+- +0,92 · Memory chips (Google News) · ASML secures €6.5 billion order from South Korean chipmaker SK Hynix - NL Times (SK Hynix, ASML, Semiconductors, Korea and Taiwan) — https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmZRUE9YWjhpc3FwMGxhd19VdXlnME1OdEROX2UtT1djazNPOHVPcjB3TnpOMENqeklrZ1JTUmFpdFg3bXhwNWU2Q0M2ejhIcDRGZWx3VUZBNzd0aTlRTURoMGptRklLUlNVN2hiSU53dTZYOTRLY0RkSGx2STJFQnZTd3pwdTJXbFVyTjZFUmJVWUhpN3VLMF9B?oc=5
 - -0,96 · US stocks (Google News) · Micron falls 4.5% as memory and storage stocks decline - Opening Bell Daily (Micron) — https://news.google.com/rss/articles/CBMie0FVX3lxTE9QTGI2bnJDZDJrNmhmN204UGRNZ05ZVTlIdUM2alhmR2lxSDFNYzMyY0lFY3NES0FFSDJVaUtDN0c4a3p3Zy0xYVAyWHhZeE1lczV4Q1lPTVo0Wk9IX2xoSG8yWWlzWHZOQVJOdllQVHJsMzFBckx0aGlIUQ?oc=5
 - -0,89 · Memory chips (Google News) · Why Is Micron Stock Down? A Slower DRAM Forecast and CXMT - FinanceFeeds (Micron, Memory chips) — https://news.google.com/rss/articles/CBMid0FVX3lxTFBWaUlNMEVfYWE1SlpQT2hOVWhOa19qdTlDNW90aG1KMzNDMGJOMzNBcEVFSF9UZkdaOHBQQVBxemFLLXhsZC1aWlA1UWc5RzhHc2RJZjdXaHlzMDNvN25qbnJQc2M3ZTRhNXY3UGJUaVQtaUxFakVB?oc=5
 - +0,92 · Memory chips (Google News) · SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity - Invezz (SK Hynix, ASML) — https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdks2em16bm0wVDdvWE4ySDlldEJXWG1YTXQtNjJETXpGcldyUE5tZDRoSkdpcEF2T2w2djAzQ0E5Tzl2My04T2hnYmw0VjZta0FjbW1qVFpna01pVkJtNVM1QWtZT2tXRjRYeE9jR091QUpueFA5aXFfLTMtWVlHb19Bd3FKLVk1U2I1QzQwQ3F0MGFuMGxEQlFWOWhNb3FSOUM3My14TGxhOFcxX0VwS2c5Q1pZM3lCSWs0?oc=5
-- +0,92 · Memory chips (Google News) · ASML Secures €6.53B DUV Scanner Deal With SK hynix - GuruFocus (SK Hynix, ASML) — https://news.google.com/rss/articles/CBMikAFBVV95cUxQaVd6a3U1THMtYmxDTjZsUmpFaVlnYXlEa0hQM2V5OFYzck1nakpyc2k4RUZMVEl3cENuVlNmLUQtYkg5TFZLM2oyVmVuUWdtbzlhNnBWcHpNLWloR09pcmVPemVuUVo2WWRUWHZEQzRaelRkUFQyWnh6bDlGTGNKbkl4T0lHVUpvWldIbFVITWs?oc=5
-- -0,97 · Memory chips (Google News) · Samsung Electronics, SK Hynix Shed $38 Billion in Value on Final Trading Day as 2028 Estimates Are Cut - bloomingbit (SK Hynix, Samsung) — https://news.google.com/rss/articles/CBMiVEFVX3lxTE43R3Q4ano2RVczRnh0YU05TWdzcGJSQjA1dER6MnJVb3ZqeFZqTHJPMHlUMk84Q2lQQ2llN3BuQmE2QWdKekJjaE9TdzVIZmtuWHNjNQ?oc=5
 
 ## Paris en cours du desk
 
@@ -63,18 +63,18 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | -0,6 % | -11,7 % | -3,8 % | -0,88 |
-| XHB | Secteurs US | hors univers | -0,3 % | -7,5 % | -6,8 % | -0,43 |
-| DBB | Matières premières | hors univers | +0,4 % | -6,8 % | -9,0 % | -1,21 |
-| DBC | Matières premières | univers | -0,8 % | -6,1 % | +23,3 % | -0,54 |
-| WEAT | Matières premières | hors univers | +0,2 % | -6,0 % | +0,7 % | -0,86 |
-| USO | Matières premières | hors univers | -2,5 % | -5,6 % | +87,6 % | +0,39 |
-| XLK | Secteurs US | hors univers | +0,3 % | +3,2 % | +16,4 % | -0,04 |
-| XLRE | Secteurs US | hors univers | -0,0 % | +3,7 % | +14,9 % | +1,00 |
-| TAN | Thématiques | hors univers | +0,6 % | +4,5 % | -20,8 % | -0,26 |
-| PPLT | Matières premières | hors univers | +0,3 % | +5,6 % | -32,8 % | -0,47 |
-| ITA | Secteurs US | univers | +0,2 % | +5,7 % | +5,5 % | +0,67 |
-| XLC | Secteurs US | hors univers | -0,6 % | +5,9 % | -0,8 % | +0,53 |
+| KRE | Secteurs US | hors univers | -1,0 % | -12,1 % | -4,2 % | -0,92 |
+| XHB | Secteurs US | hors univers | -0,9 % | -8,0 % | -7,4 % | -0,48 |
+| DBB | Matières premières | hors univers | +0,1 % | -7,1 % | -9,2 % | -1,24 |
+| UNG | Matières premières | hors univers | -1,7 % | -6,5 % | -27,4 % | -0,47 |
+| DBC | Matières premières | univers | -0,9 % | -6,2 % | +23,2 % | -0,55 |
+| WEAT | Matières premières | hors univers | +0,0 % | -6,2 % | +0,5 % | -0,88 |
+| TAN | Thématiques | hors univers | -1,1 % | +2,7 % | -22,2 % | -0,35 |
+| XLRE | Secteurs US | hors univers | -0,5 % | +3,1 % | +14,4 % | +0,93 |
+| XLK | Secteurs US | hors univers | +0,3 % | +3,2 % | +16,5 % | -0,04 |
+| ITA | Secteurs US | univers | -0,2 % | +5,4 % | +5,1 % | +0,63 |
+| PPLT | Matières premières | hors univers | +0,2 % | +5,6 % | -32,8 % | -0,48 |
+| XLC | Secteurs US | hors univers | -0,7 % | +5,8 % | -0,9 % | +0,52 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -195,11 +195,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,88 | 30/12 | +0,1 % | +0,7 % | +2,4 % |
+| Dollar (DXY) | 106,85 | 30/12 | +0,0 % | +0,7 % | +2,4 % |
 | EUR/USD | 1,06 | 30/12 | -0,6 % | -0,9 % | -2,9 % |
-| USD/JPY | 162,43 | 30/12 | -0,1 % | +0,5 % | +1,8 % |
-| Brent | 85,42 | 30/12 | -4,4 % | -9,0 % | -10,7 % |
-| Or | 3558,30 | 30/12 | -0,2 % | -1,4 % | -2,9 % |
+| USD/JPY | 162,35 | 30/12 | -0,1 % | +0,4 % | +1,7 % |
+| Brent | 84,91 | 30/12 | -5,0 % | -9,6 % | -11,2 % |
+| Or | 3560,00 | 30/12 | -0,1 % | -1,3 % | -2,9 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

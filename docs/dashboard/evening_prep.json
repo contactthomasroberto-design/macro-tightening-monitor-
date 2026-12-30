@@ -5,17 +5,25 @@
    "id": "DBMF",
    "label": "DBMF (Stratégies alternatives)",
    "date": "2026-12-30",
-   "change": -0.05459,
+   "change": -0.05397,
    "pct": true,
-   "z": -5.449904939476108
+   "z": -5.416965032555233
+  },
+  {
+   "id": "QAI",
+   "label": "QAI (Stratégies alternatives)",
+   "date": "2026-12-30",
+   "change": -0.02289,
+   "pct": true,
+   "z": -3.6618712593128175
   },
   {
    "id": "BTAL",
    "label": "BTAL (Stratégies alternatives)",
    "date": "2026-12-30",
-   "change": -0.05022,
+   "change": -0.04798,
    "pct": true,
-   "z": -2.807599172565531
+   "z": -2.6977610860669228
   }
  ],
  "analogs": [
