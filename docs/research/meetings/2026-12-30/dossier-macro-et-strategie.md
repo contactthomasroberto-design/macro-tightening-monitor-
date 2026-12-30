@@ -11,14 +11,14 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,9 % | 38,4 % | -17,5 pts | value 58 %, committee 20 % | — |
+| SPY | 20,8 % | 38,4 % | -17,6 pts | value 58 %, committee 20 % | — |
 | AGG | 28,4 % | 40,0 % | -11,6 pts | macro 80 %, value 13 % | tendance, portage |
-| UUP | 8,0 % | 0,0 % | +8,0 pts | trend 63 %, carry 27 % | valeur |
-| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 29 % | — |
-| XLE | 5,6 % | 0,0 % | +5,6 pts | macro 41 %, trend 40 % | valeur |
+| UUP | 8,1 % | 0,0 % | +8,1 pts | trend 63 %, carry 27 % | valeur |
+| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 28 % | — |
+| XLE | 5,7 % | 0,0 % | +5,7 pts | macro 41 %, trend 40 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
 | BNO | 4,1 % | 0,0 % | +4,1 pts | trend 57 %, macro 21 % | — |
-| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 70 %, value 30 % | — |
+| SLV | -2,9 % | 0,0 % | -2,9 pts | trend 70 %, value 30 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -54,9 +54,9 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,87 · Reuters (via Google News) · Equities end lower as AI worries, rising yields stir caution - Reuters (Rates) — https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5
 - -0,95 · Rates and bonds (Google News) · Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise - The Motley Fool (Micron, Rates, US stocks) — https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5
 - -0,89 · Reuters (via Google News) · Dollar slips in thin trading as Fed minutes loom - Reuters (Fed, Dollar) — https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5
+- -0,63 · Reuters (via Google News) · Gold hovers near more than one-month low ahead of Fed minutes - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5
 - -0,95 · Memory chips (Google News) · Soaring PC hardware prices fuel workplace GPU, RAM, and SSD hardware theft in South Korea — $128,000 SK hynix RAM heist, stolen battery-plant SSDs, and warehouse GPU theft detailed - Tom's Hardware (SK Hynix, Inflation, Korea and Taiwan) — https://news.google.com/rss/articles/CBMixgJBVV95cUxOeFJ5ZGNfUnZieWlVblhoSUlpaFFLekt2bEszTzdkcV9HVjdra0xxQUpHczF1RnN1ZjJvSXJQc2xycm5oQU9aVnJOcjZfc2lwVG9Lc296eWlGSkhiMWl3M1hZOFlYaEpsTlZKNUw1MDVCVWUwaGJoNGV1U01MYnNBR0FsZUNudi0tRG1lZW9rX2dENVpMMmRqNnJsdXpNNndBZ3M0OHVPUERCbEFESXlWOXNPRVRsNjNVRVBWT2JvOHNXYTlPMUhDZjF2QmhOX3RsclFBclhIajlNYkJja3hlcUdQUHBqWlZpdVRQcVdtcHdfcFp1akZMWE84bS1SczhqLWhPQUJXVVJhVWxuTmdieDJLcFJ5UnZzTFMzdVN5TzE1ZDZrVHdnVThzREl0cW5TWFNxbk84azF5dkhtTFEtV2FPVFZYUQ?oc=5
-- +0,73 · Bloomberg (via Google News) · Treasury Options See Heavy Buying of Bullish Wagers for January - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMitAFBVV95cUxPaTkwZGRCbDBOMVFna292eFBMWWN3TXgydk1ndXc2ekRfNmZXVzJUQmdkVmYwQ2ZTRXVDRkEwMjZSdnVHbzA5X0J2ekg0SGUzZnduQ3hiQ05GVGRLUkN1ZlFuOTZjNWlZNjJsWnJNVUhnSkRFMWI5UXI4Z1JPS0thS3N6cG9jaU9LeHdvdlREZW5NUTFSLWNZTjZFMXJ0Z3RoTUlTc0s0WFZEbHI4elBlaDVkOFI?oc=5
-- -0,84 · Bloomberg (via Google News) · Oil’s Slide Pushes Some Russian Crude Prices Below $50 a Barrel - Bloomberg (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQMDdCc210X2F3V0JuOENoNUJoa09wYXh3T2lob2FIRUdFRk0xa2lrUjJzV1BjQ1ZTdkZQZlZOQ003Um9SYks2TEpMTXFTb1U0a0FRYWhaWkxrNGxkYXRxdm5BTkF2ZzNIc3ZqcVJlSllfd25hR2JlSGN4OGNqMHZoVTgwX1RhbDduYnJyaUVuUG81UTJtUWhlQnNGaTlRV2ZQUXo5SGNBbVlnR05EUURfVDRTdw?oc=5
+- -0,96 · Gold and metals (Google News) · Syrian gold prices fall as global bullion faces annual decline - سانا (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMiTEFVX3lxTE0tX0FTZy1xb3V0UmJpc09vQ2lGazBuY2xjV3VmaG5LZzBzT0dkUXVFSnktTXpiT2QxNU41QTVVSi1IOS1aa2gtR1ZtdHA?oc=5
 
 ## Paris en cours du desk
 
@@ -205,7 +205,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,20 | 29/12/2026 | 42 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,87 | 28/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,55 | 29/12/2026 | 35 | -0,5 | 9,14 / 82,69 | 2006 |
+| VIX | 15,73 | 30/12/2026 | 37 | -0,5 | 9,14 / 82,69 | 2007 |
 | MOVE | 89,14 | 29/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
@@ -277,7 +277,7 @@ Sources : BNS (data.snb.ch), Banque d'Angleterre (base IADB).
 | Banque | Taux | Au | Taux précédent | Dernier jour à ce taux précédent |
 |---|---|---|---|---|
 | BNS, taux directeur | 0,00 | 01/11/2026 | 0,25 | 01/05/2025 |
-| Banque d'Angleterre, taux directeur | 4,00 | 24/12/2026 | 3,75 | 04/11/2026 |
+| Banque d'Angleterre, taux directeur | 4,00 | 29/12/2026 | 3,75 | 04/11/2026 |
 
 ## 5 quater. Indicateurs avancés de l'OCDE (CLI, amplitude ajustée)
 

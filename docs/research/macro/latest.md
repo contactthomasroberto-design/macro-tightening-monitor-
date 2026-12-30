@@ -32,7 +32,7 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 28/12 | +0 pb | -1 pb | -3 pb |
 | Spread haut rendement (OAS) | 3,52 | 28/12 | -1 pb | -13 pb | -25 pb |
-| VIX | 15,55 | 29/12 | +0,12 pt | -1,45 pt | -8,26 pt |
+| VIX | 15,73 | 30/12 | +0,18 pt | -1,62 pt | -6,23 pt |
 | VIX 3 mois | 18,25 | 28/12 | -0,46 pt | -2,04 pt | -8,04 pt |
 | MOVE (volatilité des taux) | 89,14 | 29/12 | +0,45 pt | +2,21 pt | -6,16 pt |
 | Conditions financières (Chicago Fed) | -0,44 | 18/12 | -0,01 pt | -0,01 pt | +0,09 pt |
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,78 | 30/12 | +0,4 % | +0,6 % | +2,7 % |
-| EUR/USD | 1,06 | 30/12 | -0,4 % | -0,7 % | -2,8 % |
-| USD/JPY | 162,70 | 30/12 | +0,1 % | +0,6 % | +2,0 % |
-| Brent | 86,32 | 30/12 | -3,4 % | -8,1 % | -9,8 % |
-| Or | 3558,80 | 30/12 | -0,2 % | -1,3 % | -2,9 % |
+| Dollar (DXY) | 106,92 | 30/12 | +0,1 % | +0,8 % | +2,4 % |
+| EUR/USD | 1,06 | 30/12 | -0,6 % | -0,9 % | -2,9 % |
+| USD/JPY | 162,46 | 30/12 | -0,1 % | +0,5 % | +1,8 % |
+| Brent | 85,48 | 30/12 | -4,4 % | -9,0 % | -10,6 % |
+| Or | 3560,40 | 30/12 | -0,1 % | -1,3 % | -2,9 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -69,7 +69,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,20 | 29/12/2026 | 42 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,87 | 28/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,55 | 29/12/2026 | 35 | -0,5 | 9,14 / 82,69 | 2006 |
+| VIX | 15,73 | 30/12/2026 | 37 | -0,5 | 9,14 / 82,69 | 2007 |
 | MOVE | 89,14 | 29/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
@@ -141,7 +141,7 @@ Sources : BNS (data.snb.ch), Banque d'Angleterre (base IADB).
 | Banque | Taux | Au | Taux précédent | Dernier jour à ce taux précédent |
 |---|---|---|---|---|
 | BNS, taux directeur | 0,00 | 01/11/2026 | 0,25 | 01/05/2025 |
-| Banque d'Angleterre, taux directeur | 4,00 | 24/12/2026 | 3,75 | 04/11/2026 |
+| Banque d'Angleterre, taux directeur | 4,00 | 29/12/2026 | 3,75 | 04/11/2026 |
 
 ## 5 quater. Indicateurs avancés de l'OCDE (CLI, amplitude ajustée)
 
@@ -209,18 +209,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Thématiques | 9 | +0,2 % | +4,8 % | -14,5 % |
-| Actions émergentes | 22 | -0,2 % | +2,0 % | -4,7 % |
-| Actions monde | 18 | +3,1 % | +1,8 % | +6,7 % |
-| Immobilier | 3 | +2,7 % | +1,7 % | -4,8 % |
-| Actions US | 13 | +1,5 % | +1,4 % | +11,0 % |
-| Secteurs US | 17 | +2,3 % | +1,1 % | +12,3 % |
-| Crédit | 16 | +0,1 % | -0,0 % | -0,7 % |
-| Matières premières | 18 | -1,3 % | -0,8 % | -6,3 % |
-| Stratégies alternatives | 15 | +0,3 % | -0,8 % | -1,9 % |
-| Obligations d'État | 12 | -0,2 % | -1,0 % | -0,9 % |
-| Devises | 9 | +0,1 % | -2,2 % | -4,1 % |
-| Crypto | 3 | +6,5 % | -19,2 % | -46,2 % |
+| Immobilier | 3 | +1,8 % | +1,0 % | -4,9 % |
+| Thématiques | 9 | -0,4 % | +1,0 % | -15,2 % |
+| Secteurs US | 17 | +1,4 % | +0,4 % | +12,5 % |
+| Actions US | 13 | +0,7 % | -0,1 % | +10,4 % |
+| Actions monde | 18 | +1,5 % | -0,2 % | +6,3 % |
+| Crédit | 16 | -0,0 % | -0,3 % | -0,8 % |
+| Obligations d'État | 12 | -0,1 % | -1,1 % | -1,0 % |
+| Actions émergentes | 22 | -0,3 % | -1,7 % | -4,9 % |
+| Devises | 9 | -0,3 % | -2,1 % | -4,1 % |
+| Stratégies alternatives | 15 | +0,1 % | -2,2 % | -2,2 % |
+| Matières premières | 18 | -2,1 % | -3,1 % | -6,0 % |
+| Crypto | 3 | +7,2 % | -19,9 % | -47,1 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

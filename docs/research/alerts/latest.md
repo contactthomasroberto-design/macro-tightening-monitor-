@@ -8,6 +8,4 @@ Aucun mouvement inhabituel.
 
 ## Instruments du scanner (|z| ≥ 2,5 sur le jour, volatilité 3 mois)
 
-| Instrument | Classe | Statut | Jour | z |
-|---|---|---|---|---|
-| UNG | Matières premières | hors univers | -11,5 % | **-3,3** |
+Aucun.

@@ -1,15 +1,6 @@
 {
  "date": "2026-12-30",
- "alerts": [
-  {
-   "id": "UNG",
-   "label": "UNG (Matières premières)",
-   "date": "2026-12-28",
-   "change": -0.11451,
-   "pct": true,
-   "z": -3.3419555747615277
-  }
- ],
+ "alerts": [],
  "analogs": [
   {
    "date": "2006-06-01",
