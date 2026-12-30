@@ -39,8 +39,8 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,88 · Bloomberg (via Google News) · Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys - Bloomberg (Dollar) — https://news.google.com/rss/articles/CBMitAFBVV95cUxPaGc1NnZGQW1ld2RqSFo0ODdLRWl2Vk13djROeGczZWZsSGlGek5MRVMtWENPaWZyZHJRa284UVNZaWRwaG55OFhvQXBuZFltUlp3ckxUWFBRZGhQRFZYWGlfY1daSTc3b0hzODM3M29DVWxlUndxOU5VNkJFNzVuYmJmUHZ6UkRZd2RiWl9YMDR4RXJIRVBwQjg2U2dmWS1NaXpZcEx2TXNjMFZRdmhoZU5YUC0?oc=5
 - +0,70 · Bloomberg (via Google News) · Dollar Caps Best Year Since 2024 as Investors Bet on More Gains - Bloomberg (Dollar) — https://news.google.com/rss/articles/CBMitAFBVV95cUxNc0psQWF1Q3ZEZThqeVJ6enZmOC11a1NSUi1LV2V6Q0hybV93OUVwVWFjNU1PZGNyNWR3dXhBSzhGLTg5ZDNzUEdTTzFIMm51QVdvZHAzSXFHQlVLX09OUXNnZEt6LWFOcGxTbk5UOVdHQk9lZXl2ckdMMTBTYy1Ca1BLN29oQk00Q3lUMVdkdWFtRV96RFF6Qm5od3BUT0dkTHMxRDY4WVhwaDd4Qkp1OWZUMlA?oc=5
 - -0,91 · Bloomberg (via Google News) · Asian Equities Poised to Drop, Treasuries Decline: Markets Wrap - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5
+- -0,93 · Rates and bonds (Google News) · Treasury Yields Slip as Fed Minutes Signal Tightening - Briefs Finance (Fed, Rates) — https://news.google.com/rss/articles/CBMikgFBVV95cUxOb2x3cUg3Uy10UXhzTF9keENhWXM2ZHNtbGFSYzFuaFBpMHFaYVJCN0hHanU5eGdiZUtWLS11ZUZ5bUhEbV9KbE1LNDdyUGlQMXhPOGptbHkyS1NkTHRVT0trYmpud3o2ZlhmWDE3NTlfaWItYmFYMUZwV2ZiZ2RldE9kd2dSMGNvNktEMnBnUWcwQQ?oc=5
 - +0,63 · Reuters (via Google News) · Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms - Reuters (Fed, Dollar, Yen) — https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5
-- -0,94 · Currencies (Google News) · Dollar Ends 2026 Nearly 10% Weaker in Costa Rica Despite Late Recovery - The Tico Times (Dollar) — https://news.google.com/rss/articles/CBMiigFBVV95cUxNSXFkaFh4QmVMYUVvNy1vaFJYVVBhWklIZU1vcnZUUm92V0w3aWJCOHNXM1JYM1c0Z1BPY3pldFJlU1FWa2l1WXRkc2dLNjdiZXNGMGROZ2VxNGRuQWJJSEptNGtVQm9pSHZFQURSR1dVSmRoSlZHOHZSbmFYRnh0QW1WVmxGenlTYWc?oc=5
 
 ## Paris en cours du desk
 
@@ -195,9 +195,9 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 | Treasury 2 ans | 4,85 | 29/12 | +0 pb | -1 pb | +16 pb |
 | Treasury 10 ans | 5,07 | 29/12 | +3 pb | +5 pb | +13 pb |
 | Treasury 30 ans | 5,46 | 29/12 | +2 pb | +5 pb | +13 pb |
-| Pente 10 ans - 2 ans | 0,22 | 29/12 | +3 pb | +6 pb | -3 pb |
+| Pente 10 ans - 2 ans | 0,23 | 30/12 | +1 pb | +6 pb | +4 pb |
 | Taux réel 10 ans (TIPS) | 2,89 | 29/12 | +2 pb | +2 pb | +10 pb |
-| Point mort d'inflation 10 ans | 2,18 | 29/12 | +1 pb | +3 pb | +3 pb |
+| Point mort d'inflation 10 ans | 2,16 | 30/12 | -2 pb | +0 pb | +1 pb |
 | Prime de terme 10 ans (ACM) | 0,70 | 29/12 | +3 pb | +5 pb | +3 pb |
 | BCE, taux de dépôt | 2,75 | 30/12 | +0 pb | +0 pb | +25 pb |
 | Zone euro AAA 2 ans | 3,03 | 29/12 | +2 pb | +5 pb | +1 pb |
@@ -222,11 +222,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,99 | 30/12 | +0,2 % | +0,8 % | +2,5 % |
+| Dollar (DXY) | 106,95 | 30/12 | +0,1 % | +0,8 % | +2,4 % |
 | EUR/USD | 1,06 | 30/12 | -0,7 % | -1,0 % | -3,0 % |
-| USD/JPY | 162,40 | 30/12 | -0,1 % | +0,4 % | +1,8 % |
-| Brent | 85,10 | 30/12 | -4,8 % | -9,4 % | -11,0 % |
-| Or | 3532,40 | 30/12 | -0,9 % | -2,1 % | -3,6 % |
+| USD/JPY | 162,35 | 30/12 | -0,1 % | +0,4 % | +1,7 % |
+| Brent | 85,44 | 30/12 | -4,4 % | -9,0 % | -10,7 % |
+| Or | 3537,00 | 30/12 | -0,8 % | -1,9 % | -3,5 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -240,13 +240,13 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
-| Baa moins Treasury 10 ans | 1,57 | 24/12/2026 | 7 | -1,1 | 1,36 / 6,16 | 2006 |
+| Baa moins Treasury 10 ans | 1,57 | 29/12/2026 | 7 | -1,1 | 1,36 / 6,16 | 2006 |
 | Spread IG (OAS ICE BofA) | 0,96 | 29/12/2026 | 85 | +1,0 | 0,73 / 1,21 | 2023 |
 | Spread haut rendement (OAS ICE BofA) | 3,51 | 29/12/2026 | 91 | +1,4 | 2,59 / 4,61 | 2023 |
-| Pente 10 ans - 3 mois | 0,60 | 29/12/2026 | 32 | -0,5 | -1,89 / 3,83 | 2006 |
-| Pente 10 ans - 2 ans | 0,22 | 29/12/2026 | 22 | -0,9 | -1,08 / 2,91 | 2006 |
+| Pente 10 ans - 3 mois | 0,60 | 30/12/2026 | 32 | -0,5 | -1,89 / 3,83 | 2007 |
+| Pente 10 ans - 2 ans | 0,23 | 30/12/2026 | 22 | -0,8 | -1,08 / 2,91 | 2007 |
 | Prime de terme 10 ans (ACM) | 0,70 | 29/12/2026 | 68 | +0,3 | -1,67 / 3,56 | 2006 |
-| Inflation anticipée 5 ans dans 5 ans | 2,20 | 29/12/2026 | 42 | -0,1 | 0,43 / 3,05 | 2006 |
+| Inflation anticipée 5 ans dans 5 ans | 2,17 | 30/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2007 |
 | Taux réel 10 ans | 2,89 | 29/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
 | VIX | 16,82 | 30/12/2026 | 46 | -0,3 | 9,14 / 82,69 | 2007 |

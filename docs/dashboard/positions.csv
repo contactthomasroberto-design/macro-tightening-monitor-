@@ -1,5 +1,5 @@
 asset,name,sleeve,target,current,trade,in_house,d1,ytd,price_date
-AGG,US aggregate bonds,bond,0.28467,0.28468,-0.0,False,-0.000315,-0.006693,2026-12-30
+AGG,US aggregate bonds,bond,0.28467,0.28467,-0.0,False,-0.000315,-0.006693,2026-12-30
 SPY,US equities (S&P 500),equity,0.20725,0.20725,-0.0,False,-0.009046,0.081807,2026-12-30
 UUP,US dollar index (long),fx,0.08109,0.08109,0.0,False,0.001337,0.108398,2026-12-30
 VGK,European equities,equity,0.06757,0.06757,-0.0,False,-0.005547,0.028835,2026-12-30
@@ -12,9 +12,9 @@ EWJ,Japanese equities,equity,0.03434,0.03434,-0.0,False,0.001338,0.122542,2026-1
 SLV,Silver,real,-0.02888,-0.02888,0.0,False,-0.017799,-0.434648,2026-12-30
 VNQ,US real estate (REITs),real,0.02885,0.02885,-0.0,False,-0.013752,0.126216,2026-12-30
 MU,Micron Technology,semis,0.02066,0.02066,-0.0,False,-0.019836,1.448648,2026-12-30
-SAMSUNG,Samsung Electronics,semis,0.01709,0.01709,-0.0,False,-0.026189,0.610654,2026-12-30
+SAMSUNG,Samsung Electronics,semis,0.0171,0.0171,-0.0,False,-0.025948,0.611053,2026-12-30
 NVDA,NVIDIA,semis,-0.0169,-0.0169,0.0,False,-0.024552,-0.264296,2026-12-30
-HYNIX,SK Hynix,semis,0.01518,0.01518,-0.0,False,-0.027103,0.895404,2026-12-30
+HYNIX,SK Hynix,semis,0.01519,0.01519,-0.0,False,-0.026863,0.895873,2026-12-30
 EWT,Taiwanese equities,equity,0.01303,0.01303,-0.0,False,-0.012273,0.312137,2026-12-30
 INDA,Indian equities,equity,0.01127,0.01127,-0.0,False,-0.007955,-0.054024,2026-12-30
 TSM,TSMC (ADR),semis,0.00735,0.00735,-0.0,False,-0.003532,0.135726,2026-12-30

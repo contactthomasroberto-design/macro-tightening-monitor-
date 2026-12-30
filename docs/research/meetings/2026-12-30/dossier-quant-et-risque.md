@@ -52,12 +52,12 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 - -0,94 · Bloomberg (via Google News) · Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts - Bloomberg (Samsung) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNamwyMnhkZW9CYTJkZkJua1RqVm0waWowdDRQTFN0WWtxNmNOT1EwUFBzOXdPVHJtMVpjNUxHM1VWQmVMd1FJZkZYaUQ2dFNBSWJnTGJ6TkptbFFqUm9tYmRobHluRXhmcUpHRDN2Yi1tdU1DMFI4NHBfSVRfYy02WDJqWGh5YlY5Wm9FTnlBenkwcUh4MVJOWldwWVZUWWdSOG50QXRZaHVaQ2RhOU01WDVTcWRTQQ?oc=5
 - -0,93 · Reuters (via Google News) · World shares stay down after Fed minutes, oil drops as US inventories rise - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5
+- -0,96 · Memory chips (Google News) · Samsung, SK Hynix Stocks Sink 34% and 37% in Fourth Quarter as Analysts Forecast Memory Price Peak - Tech Times (SK Hynix, Samsung) — https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYkIwSE5NQXVveVp6RjVJTnVFa3JsMERxRjRjRmp0cmdIdlpCTmgwZC10SGNORGFCQXVSVHZRX0pTYVdtS0E4NjV1dkRyaXhTZlRvd0d5bmZkWE4wWUlqTzU0QUFzRVpNS3hKTFN2d3R0VGVzN2FPRmloQWpxQ3RaQ054a0VpSEFhT1hiQ1oxOTFqWnNZbnE4amRMWGlqMGFzWnRKenhJaFVoV0h6ME1KZHJHWWk1a0hXblhNMEN0dzBiNW1Pb2RSejdRTGFGX3VXOHBpdkFKbw?oc=5
+- -0,94 · Memory chips (Google News) · Micron continued losses for eighth consecutive session (MU) - Seeking Alpha (Micron) — https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDY1NklUUTlEODVONnJ6WDdmLTJtd0poODJDeU15VGtwSmRfNlVOSUkwM1BHTjlzUHpRNEpGSzJLQmN5LXpZNEZjN2pvdGx3Z0hNM2x3cWN3bTlqb3NhRDFrLWdxLXk2aXZ2UDNLWkRCclJ3TVY1Y2lmc3BMbjdsTm5URUszclhFdmwzVF9VN3dRVEh1UVA4dzVNSlpfVS1tVzBJcjNsMmpLZlExS19Jbkd1RHc?oc=5
 - -0,95 · Memory chips (Google News) · SK Hynix in spotlight as BofA cuts estimates on weak China demand (SKHY) - Seeking Alpha (SK Hynix, China) — https://news.google.com/rss/articles/CBMipgFBVV95cUxNVjFMdVdTUlg0bEFBcWhiSWdFN0x0UkhUMkJlV0pOeUgtb0toQm5lWFc0R0djRXpsVEtlZHBUbFBGTUxzV3EwTXlOaFZsTVQ2d212czl4QU9TdXZ4WV9oOTNnamFLelJhRmtSV3pSamdlTFpVODZTb2VpMTUxU1RtaVRmRWRieVRQNUIyTzAwVGxXcXhDMVpqMEVKUUFjZjVwb210Sk1n?oc=5
 - -0,95 · Bloomberg (via Google News) · BMO Bond Market Share Hits 20-Year Low as It Misses AI Debt Boom - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHl2SDdGa09LTUR2YkVTMzVvQUlFdll3YV82eDhTVDk5SjBkQlpoamU5em51TU11czhzX2FsYlZnMlY1dFN6ZmtSbXd2NGRraFQ5S0V6MmpBNER2LVI1VDlXdlBWcFBHMFlkdTRGNEJvaTF5QXdVczA1dUFXb29KdENIWlBsVUQ3elByMWhvZmczR3JxakpNUDRDQjhNakYxb0VMQVZJTkowbmIyM1FyeGJsMA?oc=5
 - -0,95 · Bloomberg (via Google News) · Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters - Bloomberg (Copper and metals) — https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWlTdDN5T1hMaVBla0FlZXJzdnpobEIyemN4X2NYV1J2emM0MmFDUVUwdDJSZVFuanJsN3hYMGVxLUhLU3pCbndhQUU5eEdZRWxOb2NucEh3M0ItaDJxVmY5YW9WbDNNa01nYTlibjU1VmNLTEdDOWZMc2QtbHZzNHZyOGVWTUtaZ0RYaWR1OEplendYa1g4T0kxNVpDR25XdDViZnFvZ2lPRHJGckRiMUFQTEg?oc=5
-- -0,88 · Bloomberg (via Google News) · Codelco’s Latest Output Drop Puts Reduced Copper Target in Doubt - Bloomberg (Copper and metals) — https://news.google.com/rss/articles/CBMitgFBVV95cUxOSG1EVXkzMWFJYVVLbWdpbF94bnN3WXFpWTlxQXI0b2oyc1RNOUthd25TMEVSaEdtemh2QzYwUC1paGlkSy14YTBpb3RhMzZGcTlBMGRkN0h4OHZCTGt0T0ZtNnpOSDh3elBwaVdBZ0JxUV9Ja0F6REpjOXFMOVNib0plT2trbFJfcXpxRXZCRV9vaVdoYnVMQjhNWDRaVTV0WF9RRkZWZ0xCMTdNMUJQWmEzTnZXZw?oc=5
-- -0,87 · Memory chips (Google News) · Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other - 24/7 Wall St. (Micron) — https://news.google.com/rss/articles/CBMiygFBVV95cUxOSlMxRVVTdTBNYUc4bHphM05yTzZudk1GRG9fbXV4cml3bnJfMnVxcnA5WUVPUGwxVlZBRXpqQnVOOUw1NHV0NUdlUFB6X1RSOVBIb3BDdDF1cVVoa2dyTUIxaE5PbV9EdGluZVdUeHVqRFFDY1ZMczZaaGliYThBeVVsQ0tDWjMyVHNJNmNpQjJsOExoNVpTb2pEWjNfQTZTLXFhc3BVRG1NbThRM2pHSHAtTUcxbHdSUW9pUXpDUDlmWDdzeFczRzVR?oc=5
-- -0,88 · Memory chips (Google News) · Micron Stock Slips for 8th Straight Day: What's Going On? - Benzinga (Micron) — https://news.google.com/rss/articles/CBMitgFBVV95cUxQa0lLRFF6V2s4cU1sdkd0VHBkcEN4TFV1YU1jUDVBcXdqZGYtZDVoWTJwZUdKRGp0aDdsOXoyQWtXMWJOYXdnNHlsbXBMcEpCMnJqSm15QTg3akh1WXZYNmNjYmpHeFpVSDFIQk16N2c3T19nZFU0Yjdwb1RpT1FBbGh6Yk9MUHhFdTVNMTJGNHVZeXFPRzhCWFFJcjdDN0V3ODJzd3Vncnc2RzNseFJWc3RncE94dw?oc=5
+- -0,90 · Memory chips (Google News) · “I Snapped Up Samsung Electronics and SK Hynix—What Should I Do?”; NAND Prices Forecast to Fall in Q1 Next Year - 매일경제 (SK Hynix, Samsung, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JaEFLOWFGUnF6ZFUtYmFfckxYYWVoQU0tTElOcnh0eVBGZWkwTFIybUd1UDB1VHd3UHNVNURiVjFDd21rVlRaRVF0dVBnT3hKLWU4?oc=5
 
 ## Paris en cours du desk
 
@@ -206,13 +206,13 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
-| Baa moins Treasury 10 ans | 1,57 | 24/12/2026 | 7 | -1,1 | 1,36 / 6,16 | 2006 |
+| Baa moins Treasury 10 ans | 1,57 | 29/12/2026 | 7 | -1,1 | 1,36 / 6,16 | 2006 |
 | Spread IG (OAS ICE BofA) | 0,96 | 29/12/2026 | 85 | +1,0 | 0,73 / 1,21 | 2023 |
 | Spread haut rendement (OAS ICE BofA) | 3,51 | 29/12/2026 | 91 | +1,4 | 2,59 / 4,61 | 2023 |
-| Pente 10 ans - 3 mois | 0,60 | 29/12/2026 | 32 | -0,5 | -1,89 / 3,83 | 2006 |
-| Pente 10 ans - 2 ans | 0,22 | 29/12/2026 | 22 | -0,9 | -1,08 / 2,91 | 2006 |
+| Pente 10 ans - 3 mois | 0,60 | 30/12/2026 | 32 | -0,5 | -1,89 / 3,83 | 2007 |
+| Pente 10 ans - 2 ans | 0,23 | 30/12/2026 | 22 | -0,8 | -1,08 / 2,91 | 2007 |
 | Prime de terme 10 ans (ACM) | 0,70 | 29/12/2026 | 68 | +0,3 | -1,67 / 3,56 | 2006 |
-| Inflation anticipée 5 ans dans 5 ans | 2,20 | 29/12/2026 | 42 | -0,1 | 0,43 / 3,05 | 2006 |
+| Inflation anticipée 5 ans dans 5 ans | 2,17 | 30/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2007 |
 | Taux réel 10 ans | 2,89 | 29/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
 | VIX | 16,82 | 30/12/2026 | 46 | -0,3 | 9,14 / 82,69 | 2007 |

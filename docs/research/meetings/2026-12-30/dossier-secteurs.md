@@ -39,12 +39,12 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 - -0,94 · Bloomberg (via Google News) · Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts - Bloomberg (Samsung) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNamwyMnhkZW9CYTJkZkJua1RqVm0waWowdDRQTFN0WWtxNmNOT1EwUFBzOXdPVHJtMVpjNUxHM1VWQmVMd1FJZkZYaUQ2dFNBSWJnTGJ6TkptbFFqUm9tYmRobHluRXhmcUpHRDN2Yi1tdU1DMFI4NHBfSVRfYy02WDJqWGh5YlY5Wm9FTnlBenkwcUh4MVJOWldwWVZUWWdSOG50QXRZaHVaQ2RhOU01WDVTcWRTQQ?oc=5
 - -0,93 · Reuters (via Google News) · World shares stay down after Fed minutes, oil drops as US inventories rise - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5
+- -0,96 · Memory chips (Google News) · Samsung, SK Hynix Stocks Sink 34% and 37% in Fourth Quarter as Analysts Forecast Memory Price Peak - Tech Times (SK Hynix, Samsung) — https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYkIwSE5NQXVveVp6RjVJTnVFa3JsMERxRjRjRmp0cmdIdlpCTmgwZC10SGNORGFCQXVSVHZRX0pTYVdtS0E4NjV1dkRyaXhTZlRvd0d5bmZkWE4wWUlqTzU0QUFzRVpNS3hKTFN2d3R0VGVzN2FPRmloQWpxQ3RaQ054a0VpSEFhT1hiQ1oxOTFqWnNZbnE4amRMWGlqMGFzWnRKenhJaFVoV0h6ME1KZHJHWWk1a0hXblhNMEN0dzBiNW1Pb2RSejdRTGFGX3VXOHBpdkFKbw?oc=5
+- -0,94 · Memory chips (Google News) · Micron continued losses for eighth consecutive session (MU) - Seeking Alpha (Micron) — https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDY1NklUUTlEODVONnJ6WDdmLTJtd0poODJDeU15VGtwSmRfNlVOSUkwM1BHTjlzUHpRNEpGSzJLQmN5LXpZNEZjN2pvdGx3Z0hNM2x3cWN3bTlqb3NhRDFrLWdxLXk2aXZ2UDNLWkRCclJ3TVY1Y2lmc3BMbjdsTm5URUszclhFdmwzVF9VN3dRVEh1UVA4dzVNSlpfVS1tVzBJcjNsMmpLZlExS19Jbkd1RHc?oc=5
 - -0,95 · Memory chips (Google News) · SK Hynix in spotlight as BofA cuts estimates on weak China demand (SKHY) - Seeking Alpha (SK Hynix, China) — https://news.google.com/rss/articles/CBMipgFBVV95cUxNVjFMdVdTUlg0bEFBcWhiSWdFN0x0UkhUMkJlV0pOeUgtb0toQm5lWFc0R0djRXpsVEtlZHBUbFBGTUxzV3EwTXlOaFZsTVQ2d212czl4QU9TdXZ4WV9oOTNnamFLelJhRmtSV3pSamdlTFpVODZTb2VpMTUxU1RtaVRmRWRieVRQNUIyTzAwVGxXcXhDMVpqMEVKUUFjZjVwb210Sk1n?oc=5
 - -0,95 · Bloomberg (via Google News) · Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters - Bloomberg (Copper and metals) — https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWlTdDN5T1hMaVBla0FlZXJzdnpobEIyemN4X2NYV1J2emM0MmFDUVUwdDJSZVFuanJsN3hYMGVxLUhLU3pCbndhQUU5eEdZRWxOb2NucEh3M0ItaDJxVmY5YW9WbDNNa01nYTlibjU1VmNLTEdDOWZMc2QtbHZzNHZyOGVWTUtaZ0RYaWR1OEplendYa1g4T0kxNVpDR25XdDViZnFvZ2lPRHJGckRiMUFQTEg?oc=5
+- -0,90 · Memory chips (Google News) · “I Snapped Up Samsung Electronics and SK Hynix—What Should I Do?”; NAND Prices Forecast to Fall in Q1 Next Year - 매일경제 (SK Hynix, Samsung, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JaEFLOWFGUnF6ZFUtYmFfckxYYWVoQU0tTElOcnh0eVBGZWkwTFIybUd1UDB1VHd3UHNVNURiVjFDd21rVlRaRVF0dVBnT3hKLWU4?oc=5
 - -0,88 · Bloomberg (via Google News) · Codelco’s Latest Output Drop Puts Reduced Copper Target in Doubt - Bloomberg (Copper and metals) — https://news.google.com/rss/articles/CBMitgFBVV95cUxOSG1EVXkzMWFJYVVLbWdpbF94bnN3WXFpWTlxQXI0b2oyc1RNOUthd25TMEVSaEdtemh2QzYwUC1paGlkSy14YTBpb3RhMzZGcTlBMGRkN0h4OHZCTGt0T0ZtNnpOSDh3elBwaVdBZ0JxUV9Ja0F6REpjOXFMOVNib0plT2trbFJfcXpxRXZCRV9vaVdoYnVMQjhNWDRaVTV0WF9RRkZWZ0xCMTdNMUJQWmEzTnZXZw?oc=5
-- -0,87 · Memory chips (Google News) · Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other - 24/7 Wall St. (Micron) — https://news.google.com/rss/articles/CBMiygFBVV95cUxOSlMxRVVTdTBNYUc4bHphM05yTzZudk1GRG9fbXV4cml3bnJfMnVxcnA5WUVPUGwxVlZBRXpqQnVOOUw1NHV0NUdlUFB6X1RSOVBIb3BDdDF1cVVoa2dyTUIxaE5PbV9EdGluZVdUeHVqRFFDY1ZMczZaaGliYThBeVVsQ0tDWjMyVHNJNmNpQjJsOExoNVpTb2pEWjNfQTZTLXFhc3BVRG1NbThRM2pHSHAtTUcxbHdSUW9pUXpDUDlmWDdzeFczRzVR?oc=5
-- -0,88 · Memory chips (Google News) · Micron Stock Slips for 8th Straight Day: What's Going On? - Benzinga (Micron) — https://news.google.com/rss/articles/CBMitgFBVV95cUxQa0lLRFF6V2s4cU1sdkd0VHBkcEN4TFV1YU1jUDVBcXdqZGYtZDVoWTJwZUdKRGp0aDdsOXoyQWtXMWJOYXdnNHlsbXBMcEpCMnJqSm15QTg3akh1WXZYNmNjYmpHeFpVSDFIQk16N2c3T19nZFU0Yjdwb1RpT1FBbGh6Yk9MUHhFdTVNMTJGNHVZeXFPRzhCWFFJcjdDN0V3ODJzd3Vncnc2RzNseFJWc3RncE94dw?oc=5
-- -0,94 · Memory chips (Google News) · Micron set for eighth consecutive session of losses as shares extend decline (MU) - Seeking Alpha (Micron) — https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDY1NklUUTlEODVONnJ6WDdmLTJtd0poODJDeU15VGtwSmRfNlVOSUkwM1BHTjlzUHpRNEpGSzJLQmN5LXpZNEZjN2pvdGx3Z0hNM2x3cWN3bTlqb3NhRDFrLWdxLXk2aXZ2UDNLWkRCclJ3TVY1Y2lmc3BMbjdsTm5URUszclhFdmwzVF9VN3dRVEh1UVA4dzVNSlpfVS1tVzBJcjNsMmpLZlExS19Jbkd1RHc?oc=5
 
 ## Paris en cours du desk
 
@@ -200,11 +200,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,99 | 30/12 | +0,2 % | +0,8 % | +2,5 % |
+| Dollar (DXY) | 106,95 | 30/12 | +0,1 % | +0,8 % | +2,4 % |
 | EUR/USD | 1,06 | 30/12 | -0,7 % | -1,0 % | -3,0 % |
-| USD/JPY | 162,40 | 30/12 | -0,1 % | +0,4 % | +1,8 % |
-| Brent | 85,10 | 30/12 | -4,8 % | -9,4 % | -11,0 % |
-| Or | 3532,40 | 30/12 | -0,9 % | -2,1 % | -3,6 % |
+| USD/JPY | 162,35 | 30/12 | -0,1 % | +0,4 % | +1,7 % |
+| Brent | 85,44 | 30/12 | -4,4 % | -9,0 % | -10,7 % |
+| Or | 3537,00 | 30/12 | -0,8 % | -1,9 % | -3,5 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 
