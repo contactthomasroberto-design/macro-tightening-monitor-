@@ -1,6 +1,6 @@
 # Mouvements inhabituels du jour
 
-*Calculé par GitHub le 29/12/2026 : variation du dernier jour contre l'écart-type des variations quotidiennes de l'année précédente ; |z| ≥ 2 (environ 1 jour sur 20 par hasard). À traiter en priorité par le desk concerné.*
+*Calculé par GitHub le 30/12/2026 : variation du dernier jour contre l'écart-type des variations quotidiennes de l'année précédente ; |z| ≥ 2 (environ 1 jour sur 20 par hasard). À traiter en priorité par le desk concerné.*
 
 ## Séries macro et marchés
 
@@ -10,4 +10,4 @@ Aucun mouvement inhabituel.
 
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
-| BIZD | Stratégies alternatives | hors univers | -3,5 % | **-2,9** |
+| UNG | Matières premières | hors univers | -11,5 % | **-3,3** |

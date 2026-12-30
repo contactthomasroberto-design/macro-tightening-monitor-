@@ -1,4 +1,4 @@
-# Bulletin macro — 29/12/2026
+# Bulletin macro — 30/12/2026
 
 Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/series.yaml : FRED, BCE, BoJ, NY Fed, Yahoo…). Des faits et leurs sources : aucune prévision, aucune opinion. Portefeuille modèle sur papier.
 
@@ -19,10 +19,10 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Taux réel 10 ans (TIPS) | 2,87 | 28/12 | +0 pb | +3 pb | +14 pb |
 | Point mort d'inflation 10 ans | 2,18 | 29/12 | +1 pb | +3 pb | +3 pb |
 | Prime de terme 10 ans (ACM) | 0,67 | 28/12 | +1 pb | +4 pb | +6 pb |
-| BCE, taux de dépôt | 2,75 | 29/12 | +0 pb | +0 pb | +25 pb |
+| BCE, taux de dépôt | 2,75 | 30/12 | +0 pb | +0 pb | +25 pb |
 | Zone euro AAA 2 ans | 3,00 | 28/12 | -2 pb | +4 pb | -3 pb |
 | Zone euro AAA 10 ans | 3,31 | 28/12 | +1 pb | +7 pb | +0 pb |
-| BoJ, taux au jour le jour | 1,48 | 25/12 | -0 pb | +25 pb | +25 pb |
+| BoJ, taux au jour le jour | 1,48 | 28/12 | +0 pb | +0 pb | +25 pb |
 | JGB 2 ans | 1,89 | 25/12 | +0 pb | +2 pb | +14 pb |
 | JGB 10 ans | 2,77 | 25/12 | -1 pb | +3 pb | +6 pb |
 
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,78 | 29/12 | +0,4 % | +0,6 % | +2,7 % |
-| EUR/USD | 1,06 | 29/12 | -0,7 % | -0,5 % | -3,1 % |
-| USD/JPY | 162,65 | 29/12 | +0,5 % | +0,6 % | +2,1 % |
-| Brent | 86,92 | 29/12 | -3,6 % | -4,1 % | -8,9 % |
-| Or | 3556,20 | 29/12 | -1,3 % | -2,2 % | -2,3 % |
+| Dollar (DXY) | 106,78 | 30/12 | +0,4 % | +0,6 % | +2,7 % |
+| EUR/USD | 1,06 | 30/12 | -0,4 % | -0,7 % | -2,8 % |
+| USD/JPY | 162,70 | 30/12 | +0,1 % | +0,6 % | +2,0 % |
+| Brent | 86,32 | 30/12 | -3,4 % | -8,1 % | -9,8 % |
+| Or | 3558,80 | 30/12 | -0,2 % | -1,3 % | -2,9 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -103,8 +103,8 @@ Chaque publication mensuelle est comparée à la moyenne de ses 6 variations pr�
 
 | Panier | Aujourd'hui | Il y a 1 mois | Il y a 3 mois | Publications |
 |---|---|---|---|---|
-| Activité, États-Unis | **-0,19** | -0,09 | -0,09 | 30 |
-| Inflation, États-Unis | **+0,18** | +0,68 | -0,56 | 36 |
+| Activité, États-Unis | **-0,14** | -0,24 | -0,17 | 27 |
+| Inflation, États-Unis | **+0,06** | +0,66 | -0,45 | 36 |
 | Activité, zone euro | **-0,16** | -0,48 | -0,04 | 3 |
 | Inflation, zone euro | **-0,50** | +0,28 | -0,32 | 18 |
 
@@ -112,18 +112,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Panier | Série | Période | Publié | Tendance | Surprise |
 |---|---|---|---|---|---|
+| Activité, États-Unis | Real personal consumption expenditures | 11/2026 | +0,34 | +0,25 | +0,3 |
 | Activité, États-Unis | Housing starts | 11/2026 | -7,10 | -0,90 | -0,7 |
 | Activité, États-Unis | Industrial production | 11/2026 | -0,12 | +0,13 | -0,4 |
 | Activité, États-Unis | Advance retail sales | 11/2026 | +0,01 | +0,56 | -0,5 |
 | Activité, États-Unis | Unemployment rate | 11/2026 | -0,10 | -0,03 | +0,4 |
 | Activité, États-Unis | Nonfarm payrolls | 11/2026 | -6,00 | +69,50 | -0,6 |
-| Activité, États-Unis | Exports of goods and services | 10/2026 | +2,81 | +0,08 | +1,4 |
-| Inflation, États-Unis | PPI final demand | 11/2026 | -0,13 | +0,41 | -1,7 |
+| Inflation, États-Unis | Core PCE price index | 11/2026 | +0,25 | +0,25 | -0,1 |
+| Inflation, États-Unis | PCE price index | 11/2026 | +0,06 | +0,27 | -1,4 |
 | Inflation, États-Unis | CPI energy SA | 11/2026 | -4,56 | +0,78 | -2,5 |
-| Inflation, États-Unis | Cleveland Fed 16% trimmed-mean CPI | 11/2026 | -1,50 | -0,12 | -1,2 |
+| Inflation, États-Unis | Cleveland Fed median CPI | 11/2026 | -0,18 | -0,21 | +0,0 |
 | Inflation, États-Unis | CPI commodities less food and energy (core goods) SA | 11/2026 | -0,11 | +0,09 | -0,9 |
 | Inflation, États-Unis | CPI services SA | 11/2026 | +0,33 | +0,25 | +0,8 |
-| Inflation, États-Unis | CPI food SA | 11/2026 | +0,52 | +0,18 | +1,9 |
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 10/2026 | +0,00 | +0,02 | +0,2 |
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 09/2026 | +0,10 | +0,00 | -1,0 |
 | Activité, zone euro | Euro area unemployment rate (country group code may change with enlargement) | 08/2026 | +0,00 | +0,02 | +0,2 |
@@ -209,18 +209,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | +1,8 % | +1,0 % | -4,9 % |
-| Thématiques | 9 | -0,4 % | +1,0 % | -15,2 % |
-| Secteurs US | 17 | +1,4 % | +0,4 % | +12,5 % |
-| Actions US | 13 | +0,7 % | -0,1 % | +10,4 % |
-| Actions monde | 18 | +1,5 % | -0,2 % | +6,3 % |
-| Crédit | 16 | -0,0 % | -0,3 % | -0,8 % |
-| Obligations d'État | 12 | -0,1 % | -1,1 % | -1,0 % |
-| Actions émergentes | 22 | -0,3 % | -1,7 % | -4,9 % |
-| Devises | 9 | -0,3 % | -2,1 % | -4,1 % |
-| Stratégies alternatives | 15 | -0,0 % | -2,7 % | -2,2 % |
-| Matières premières | 18 | -2,1 % | -3,1 % | -6,0 % |
-| Crypto | 3 | +7,2 % | -19,9 % | -47,1 % |
+| Thématiques | 9 | +0,2 % | +4,8 % | -14,5 % |
+| Actions émergentes | 22 | -0,2 % | +2,0 % | -4,7 % |
+| Actions monde | 18 | +3,1 % | +1,8 % | +6,7 % |
+| Immobilier | 3 | +2,7 % | +1,7 % | -4,8 % |
+| Actions US | 13 | +1,5 % | +1,4 % | +11,0 % |
+| Secteurs US | 17 | +2,3 % | +1,1 % | +12,3 % |
+| Crédit | 16 | +0,1 % | -0,0 % | -0,7 % |
+| Matières premières | 18 | -1,3 % | -0,8 % | -6,3 % |
+| Stratégies alternatives | 15 | +0,3 % | -0,8 % | -1,9 % |
+| Obligations d'État | 12 | -0,2 % | -1,0 % | -0,9 % |
+| Devises | 9 | +0,1 % | -2,2 % | -4,1 % |
+| Crypto | 3 | +6,5 % | -19,2 % | -46,2 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 
@@ -228,7 +228,6 @@ Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest
 
 | Date | Publication |
 |---|---|
-| Tue 29/12 | Fed (communiqué du FOMC) |
 | Wed 30/12 | Fed (communiqué du FOMC) |
 | Thu 31/12 | Fed (communiqué du FOMC) |
 | Thu 31/12 | Inscriptions au chômage |
@@ -245,6 +244,7 @@ Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest
 | Sun 10/01 | Fed (communiqué du FOMC) |
 | Mon 11/01 | Fed (communiqué du FOMC) |
 | Tue 12/01 | Fed (communiqué du FOMC) |
+| Wed 13/01 | Fed (communiqué du FOMC) |
 
 ## 8. Prochaines publications estimées (10 jours)
 

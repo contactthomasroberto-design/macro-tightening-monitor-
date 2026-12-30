@@ -1,6 +1,6 @@
 # Risque du livre (calcul GitHub)
 
-*`risk-manager` — 29/12/2026 22:46 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`risk-manager` — 30/12/2026 02:27 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Volatilité ex ante +8,0 % (60/40 +8,9 %), tracking error +4,5 %.
 
