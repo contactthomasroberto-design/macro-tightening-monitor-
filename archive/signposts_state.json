@@ -1,7 +1,7 @@
 {
   "core_cpi_low": false,
   "core_cpi_high": true,
-  "brent_low": false,
+  "brent_low": true,
   "brent_high": false,
   "sahm": false,
   "oat_bund": true,

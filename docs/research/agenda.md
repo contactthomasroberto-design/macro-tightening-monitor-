@@ -62,6 +62,7 @@ Note du desk : [docs/research/desk/volatility-tail-strategist.md](desk/volatilit
 | `semis-tech-analyst` | 0 | 1 | 2 | 2.3 |
 | `europe-analyst` | 2 | 0 | 1 | 2.1 |
 | `volatility-tail-strategist` | 2 | 0 | 1 | 2.1 |
+| `us-equity-analyst` | 1 | 0 | 8 | 2.1 |
 | `japan-asia-analyst` | 0 | 0 | 12 | 1.7 |
 | `defense-industrials-analyst` | 0 | 0 | 12 | 1.7 |
 | `em-debt-analyst` | 0 | 0 | 12 | 1.7 |
@@ -69,4 +70,3 @@ Note du desk : [docs/research/desk/volatility-tail-strategist.md](desk/volatilit
 | `cta-trend-strategist` | 0 | 0 | 12 | 1.7 |
 | `multi-strategy-analyst` | 0 | 0 | 12 | 1.7 |
 | `macro-strategist` | 0 | 0 | 11 | 1.6 |
-| `us-equity-analyst` | 0 | 0 | 8 | 1.1 |

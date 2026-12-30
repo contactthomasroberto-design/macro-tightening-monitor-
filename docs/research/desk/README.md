@@ -1,4 +1,4 @@
-# Desk GitHub — 30/12/2026 18:23 UTC
+# Desk GitHub — 30/12/2026 21:02 UTC
 
 Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des familles de signaux sur tout l'univers, scans de tous les marchés suivis. Le comité du soir les débat.
 
@@ -14,8 +14,8 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-14,1 %) ; 0 hors limite. |
 | `execution-trading-analyst` | [Ordres et coûts (calcul GitHub)](execution-trading-analyst.md) | 60 ordres papier, rotation +0,0 % ; coût estimé 0.00 % de la VL (0 pb). |
 | `data-quality-engineer` | [Fraîcheur et anomalies des données (calcul GitHub)](data-quality-engineer.md) | Dernière date de prix : 30/12/2026 ; instruments en retard de plus de 3 jours : aucun. |
-| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 4848 titres notés (FinBERT) sur 3 jours. |
-| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 1588 publications relevées sur 3 jours, 45 institutions. |
+| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 4977 titres notés (FinBERT) sur 3 jours. |
+| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 1579 publications relevées sur 3 jours, 47 institutions. |
 | `us-equity-analyst` | [Actions US : indices, styles, secteurs (calcul GitHub)](us-equity-analyst.md) | Préféré : US energy sector (+2.8 pt/an) ; le moins attractif : US aerospace and defence (+0.7 pt/an). |
 | `europe-analyst` | [Europe : actions, euro, franc, obligations (calcul GitHub)](europe-analyst.md) | Préféré : European equities (+0.5 pt/an) ; le moins attractif : Swiss franc (-0.6 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `japan-asia-analyst` | [Japon et Asie développée (calcul GitHub)](japan-asia-analyst.md) | Préféré : Korean equities (+2.5 pt/an) ; le moins attractif : Japanese yen (-0.4 pt/an). |
@@ -34,13 +34,14 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `volatility-tail-strategist` | [Volatilité, couverture et protection en baisse (calcul GitHub)](volatility-tail-strategist.md) | Préféré : Downturn protection (in-house crisis offset) (-0.2 pt/an) ; le moins attractif : Long volatility (mid-term VIX futures, VIXM) (-2.0 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `multi-strategy-analyst` | [Stratégies de hedge funds (multi-stratégie, arbitrage, risk parity) (calcul GitHub)](multi-strategy-analyst.md) | Préféré : Hedge-fund multi-strategy replication (QAI) (+0.5 pt/an) ; le moins attractif : Anti-beta market neutral (BTAL) (-0.9 pt/an). |
 | `macro-strategist` | [Tour d'horizon cross-asset : tous les marchés suivis (calcul GitHub)](macro-strategist-2.md) | 23 marchés ; 0 mouvement(s) d'un mois au-delà de 2 écarts-types. |
-| `chief-investment-officer` | [Synthèse du desk GitHub (calcul GitHub)](chief-investment-officer.md) | 25 point(s) à arbitrer au comité de ce soir. |
+| `chief-investment-officer` | [Synthèse du desk GitHub (calcul GitHub)](chief-investment-officer.md) | 26 point(s) à arbitrer au comité de ce soir. |
 
-## Points à débattre (25)
+## Points à débattre (26)
 
 - `us-economist` : CPI core réaccélère (3 mois +3,6 % > 12 mois +2,9 %).
 - `quant-researcher` : Deflated Sharpe sous 0,5 : rester prudent sur les tailles.
 - `data-quality-engineer` : Vérifier les prix : DBMF.
+- `us-equity-analyst` : Mouvement anormal : S&P futures: leveraged funds net : -435,924 (-207,046 sur un mois, z -2.6 ; percentile 5 ans 17 %) ⚠.
 - `europe-analyst` : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - `europe-analyst` : Mouvement anormal : ECB deposit rate : 2.75 (+0.25 sur un mois, z +2.3 ; percentile 5 ans 62 %) ⚠.
 - `emerging-markets-analyst` : Indian equities : corrélation au S&P 500 en rupture (-0.48 sur 3 mois).

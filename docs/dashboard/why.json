@@ -10,10 +10,10 @@
   "trend": 0.3903,
   "value": 0.2247,
   "macro": 0.1752,
-  "regime": 0.0794,
+  "regime": 0.0795,
   "committee": 0.0611,
   "carry": 0.0387,
-  "micro": 0.0305
+  "micro": 0.0306
  },
  "confidence": {
   "trend": 0.3,
