@@ -5,7 +5,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-Rien à signaler : toutes les clôtures du desk sont à jour.
+- DBMF : -5,5 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -50,13 +50,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,91 · Bloomberg (via Google News) · Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts - Bloomberg.com (Samsung) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNamwyMnhkZW9CYTJkZkJua1RqVm0waWowdDRQTFN0WWtxNmNOT1EwUFBzOXdPVHJtMVpjNUxHM1VWQmVMd1FJZkZYaUQ2dFNBSWJnTGJ6TkptbFFqUm9tYmRobHluRXhmcUpHRDN2Yi1tdU1DMFI4NHBfSVRfYy02WDJqWGh5YlY5Wm9FTnlBenkwcUh4MVJOWldwWVZUWWdSOG50QXRZaHVaQ2RhOU01WDVTcWRTQQ?oc=5
-- -0,97 · Memory chips (Google News) · Samsung Electronics, SK Hynix Shed $38 Billion in Value on Final Trading Day as 2028 Estimates Are Cut - bloomingbit (SK Hynix, Samsung) — https://news.google.com/rss/articles/CBMiVEFVX3lxTE43R3Q4ano2RVczRnh0YU05TWdzcGJSQjA1dER6MnJVb3ZqeFZqTHJPMHlUMk84Q2lQQ2llN3BuQmE2QWdKekJjaE9TdzVIZmtuWHNjNQ?oc=5
-- -0,89 · Reuters (via Google News) · China's factory sector expected to extend declines in December: Reuters poll - Reuters (China) — https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzEtbEFzS0tydlQ1ZkZKMzhWMkJOb0hSWnItX0psQV9oYTlJbm9sYW4wekpXeVV0dkRmU1ZpbUdxM1ZMUWpqaWlLOW1fLWhBVEljVkVrUlp5bUV4dWRtd2dGR1B3TWhyeEIyazVyaHROZURwSFlVVThSc0E3eHI0aXhGa3lJOVZMdER5YUM5QWNFWGZQNmxrU2JOakpHbUJNTDdTeHY3aw?oc=5
-- -0,89 · Financial Times markets · Wild swings in metals markets leave traders bracing for turbulence ahead (Copper and metals) — https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee?syn-25a6b1a6=1
-- -0,89 · Bloomberg (via Google News) · Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters - Bloomberg.com (Copper and metals) — https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWlTdDN5T1hMaVBla0FlZXJzdnpobEIyemN4X2NYV1J2emM0MmFDUVUwdDJSZVFuanJsN3hYMGVxLUhLU3pCbndhQUU5eEdZRWxOb2NucEh3M0ItaDJxVmY5YW9WbDNNa01nYTlibjU1VmNLTEdDOWZMc2QtbHZzNHZyOGVWTUtaZ0RYaWR1OEplendYa1g4T0kxNVpDR25XdDViZnFvZ2lPRHJGckRiMUFQTEg?oc=5
-- +0,91 · Memory chips (Google News) · SK Hynix to spend $7B on ASML equipment to boost AI chip output (SKHY) - Seeking Alpha (SK Hynix, ASML, Semiconductors) — https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ0ZmeWpGaldpTlZ5YVBOYU1RV2V2U0NabWZodnM2bGRyWnFfREJNRDBYWEI2UFJKRGdYTnE1R3BseEt2YUZSZUxtRzBENEU2aHlQOUFKbzFHcldNVF80cmgyWWs4MU10dFNDclFmcTRlUXpvczV5ZENja1pDeEZzS1VfejN3NEQ4TlFkV1JRMHJSbUVyNmlySTlGZzdxV1gyWkE?oc=5
-- -0,96 · Memory chips (Google News) · Growing concerns over the AI outlook drove Samsung Electronics’ stock down 34% in the fourth quarter, marking its worst quarterly performance since 2000. - 富途牛牛 (Samsung) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPdFd2bGgzczM2RkhSQl94Y2F4czJMQWhhWUotV25UTHZpOEFfMW55d0pMVmNSd2xiYmUxc3dvMnRVM2lrX2w0VjhfS29SeEt4emt2S0hyalVLRURvZkM1dzFpS2txYWlsd3FCV1pERFZzRWMzVFl4SEZ5ekdrRUZ1V2FMQnlzSzd0WS1TNm9STV9wZ0hlR2h0M2VyMnlISlN6YlpuSVJWbjVWaS1sMlhDSQ?oc=5
-- -0,92 · Memory chips (Google News) · SK hynix (KOSE:A000660) Stock Dropped, What Is Behind The Latest Attention? - Yahoo Finance Singapore (SK Hynix) — https://news.google.com/rss/articles/CBMiggFBVV95cUxNWFVEd3l1WlJvQXNyWU10SG5Sa2RzTG04bXpvVVZ3bnFpaGFNT2dObXVUVXU3RWI0cEVmbVVFZEpYdHNSRkF6YWtHZ3lSX0wyMmVrSUt4eFplRkdJS1d0bm43d2JsMFY4azA3UjhtSlE4QjFQa3Fsel8tb25JbjFVaDhB?oc=5
+- -0,97 · Reuters (via Google News) · Russia's January oil exports from western ports seen down 10%, sources say - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiugFBVV95cUxObDdadlZPcmpMazNsZnFXeEJCcFRaM1dIaDIzTXVZdmcyWEJuYk9VUlBla3VTM0tXdTlxbzAtbzBVRWVial9uWFlWNUNoODc2SWRmY1ZXWW94Ni1tczZmc19vQjAzVVNCZVJDcFRFaUg3RTFMcjFfN2tKdXdMbHNJUHhoTGR2TC1TNHFuMXBBeERKRzVMaXp3ajlDYVU2MjNNbzZwa0ZwMFVHbVNZN0t1OWpBcWt1d0R5V2c?oc=5
+- -0,94 · Reuters (via Google News) · Financials drag Indian shares down as cybersecurity concerns outweigh easing oil - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRaQWRCUWY1UUNHTU5HeUt1VV9MMldId1V5RFFKa2dhdlRQeFFxVUFFQmE4S2Fzb2JJMnEwQ1dadXBiaXdXbU9GRi02RUE1UmJqV3JUSWo5QnFNeGxxdjZXWFFRblM1bW9LOUNMMEZIVlZZN1hQWU9CWEpoV256clotaVd0R1pwREdyc1lpbjg4RGV3Z3VnaEJB?oc=5
+- -0,96 · US stocks (Google News) · Micron falls 4.5% as memory and storage stocks decline - Opening Bell Daily (Micron) — https://news.google.com/rss/articles/CBMie0FVX3lxTE9QTGI2bnJDZDJrNmhmN204UGRNZ05ZVTlIdUM2alhmR2lxSDFNYzMyY0lFY3NES0FFSDJVaUtDN0c4a3p3Zy0xYVAyWHhZeE1lczV4Q1lPTVo0Wk9IX2xoSG8yWWlzWHZOQVJOdllQVHJsMzFBckx0aGlIUQ?oc=5
+- -0,88 · Bloomberg (via Google News) · Hong Kong’s New Yuan Facility Sees Muted Demand in Second Tender - Bloomberg.com (China) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNclhJb2pOTmN3XzN5c2lVcElQWDd5Q3lWblZYWlZDRmhHWE5md1JmRTJfblVqNjR3RUpWNWpRTzNLbzdRV2VTTWl4S0ZqcjN2NkVkZklmM3NCUGF3Q3dvaGhjbkpGeGttdWFZbFJUdDZOVU1iQ1hjYWNNTndjU1lPTHQyY2RYTXcydm9zM0JBZ1hvRWlqTTJVb2RnTHBzcm9OTDYxWFdMOUNYLUpGM1l0RVR3bnQtdw?oc=5
+- -0,89 · Memory chips (Google News) · Why Is Micron Stock Down? A Slower DRAM Forecast and CXMT - FinanceFeeds (Micron, Memory chips) — https://news.google.com/rss/articles/CBMid0FVX3lxTFBWaUlNMEVfYWE1SlpQT2hOVWhOa19qdTlDNW90aG1KMzNDMGJOMzNBcEVFSF9UZkdaOHBQQVBxemFLLXhsZC1aWlA1UWc5RzhHc2RJZjdXaHlzMDNvN25qbnJQc2M3ZTRhNXY3UGJUaVQtaUxFakVB?oc=5
+- +0,92 · Memory chips (Google News) · SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity - Invezz (SK Hynix, ASML) — https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdks2em16bm0wVDdvWE4ySDlldEJXWG1YTXQtNjJETXpGcldyUE5tZDRoSkdpcEF2T2w2djAzQ0E5Tzl2My04T2hnYmw0VjZta0FjbW1qVFpna01pVkJtNVM1QWtZT2tXRjRYeE9jR091QUpueFA5aXFfLTMtWVlHb19Bd3FKLVk1U2I1QzQwQ3F0MGFuMGxEQlFWOWhNb3FSOUM3My14TGxhOFcxX0VwS2c5Q1pZM3lCSWs0?oc=5
+- +0,92 · Memory chips (Google News) · ASML Secures €6.53B DUV Scanner Deal With SK hynix - GuruFocus (SK Hynix, ASML) — https://news.google.com/rss/articles/CBMikAFBVV95cUxQaVd6a3U1THMtYmxDTjZsUmpFaVlnYXlEa0hQM2V5OFYzck1nakpyc2k4RUZMVEl3cENuVlNmLUQtYkg5TFZLM2oyVmVuUWdtbzlhNnBWcHpNLWloR09pcmVPemVuUVo2WWRUWHZEQzRaelRkUFQyWnh6bDlGTGNKbkl4T0lHVUpvWldIbFVITWs?oc=5
 
 ## Paris en cours du desk
 
@@ -187,10 +187,10 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 28/12 | +0 pb | -1 pb | -3 pb |
 | Spread haut rendement (OAS) | 3,52 | 28/12 | -1 pb | -13 pb | -25 pb |
-| VIX | 15,73 | 30/12 | +0,18 pt | -1,62 pt | -6,23 pt |
+| VIX | 15,60 | 30/12 | +0,05 pt | -1,75 pt | -6,36 pt |
 | VIX 3 mois | 18,25 | 28/12 | -0,46 pt | -2,04 pt | -8,04 pt |
-| MOVE (volatilité des taux) | 89,14 | 29/12 | +0,45 pt | +2,21 pt | -6,16 pt |
-| Conditions financières (Chicago Fed) | -0,44 | 18/12 | -0,01 pt | -0,01 pt | +0,09 pt |
+| MOVE (volatilité des taux) | 88,92 | 30/12 | -0,22 pt | +2,03 pt | -5,45 pt |
+| Conditions financières (Chicago Fed) | -0,46 | 25/12 | -0,01 pt | -0,03 pt | +0,08 pt |
 | Stress financier (St. Louis Fed) | -0,24 | 18/12 | -0,01 pt | +0,63 pt | +0,59 pt |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
@@ -199,7 +199,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 
 | Indicateur | Dernier | Date | Percentile | Écart z | Min. / max. | Depuis |
 |---|---|---|---|---|---|---|
-| Conditions financières (Chicago Fed, NFCI) | -0,44 | 18/12/2026 | 55 | -0,2 | -0,79 / 3,09 | 2006 |
+| Conditions financières (Chicago Fed, NFCI) | -0,46 | 25/12/2026 | 53 | -0,3 | -0,79 / 3,08 | 2006 |
 | Stress financier (St. Louis Fed) | -0,24 | 18/12/2026 | 54 | -0,2 | -1,13 / 9,69 | 2006 |
 | Impulsion des conditions financières sur la croissance (Fed, FCI-G 1 an) | 0,16 | 01/11/2026 | 81 | +0,6 | -1,61 / 2,08 | 2006 |
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
@@ -214,8 +214,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,20 | 29/12/2026 | 42 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,87 | 28/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,73 | 30/12/2026 | 37 | -0,5 | 9,14 / 82,69 | 2007 |
-| MOVE | 89,14 | 29/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2006 |
+| VIX | 15,60 | 30/12/2026 | 36 | -0,5 | 9,14 / 82,69 | 2007 |
+| MOVE | 88,92 | 30/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

@@ -37,14 +37,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,88 · Bloomberg (via Google News) · Hong Kong’s New Yuan Facility Sees Muted Demand in Second Tender - Bloomberg.com (China) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNclhJb2pOTmN3XzN5c2lVcElQWDd5Q3lWblZYWlZDRmhHWE5md1JmRTJfblVqNjR3RUpWNWpRTzNLbzdRV2VTTWl4S0ZqcjN2NkVkZklmM3NCUGF3Q3dvaGhjbkpGeGttdWFZbFJUdDZOVU1iQ1hjYWNNTndjU1lPTHQyY2RYTXcydm9zM0JBZ1hvRWlqTTJVb2RnTHBzcm9OTDYxWFdMOUNYLUpGM1l0RVR3bnQtdw?oc=5
+- +0,89 · Memory chips (Google News) · Wall Street Sees 81% Upside for Micron Despite 17% Slide - TradingView (Micron, US stocks) — https://news.google.com/rss/articles/CBMitAFBVV95cUxPazFzd2UxWG5oMjFONl9mX0RwS0FHYTBtbXN2bmZEUkd3R0k5aTNaWk9BUWdvckNLci1IVHMyRVBmX29UVUpUX3hUUmtfTHRHN2V3MVlmdW8tN1ZrOW94VzlZQThJXzZKcC04QlNJZm04WWJxWnRjUHprRHVYMVllSXVYVmtIVzBmaFgxaGx1ZE41dzRrdkwzOG1BMGQ2cE1rWVVHU3A0VDZYVlhTV2ZjZHFKa0s?oc=5
 - -0,89 · Reuters (via Google News) · China's factory sector expected to extend declines in December: Reuters poll - Reuters (China) — https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzEtbEFzS0tydlQ1ZkZKMzhWMkJOb0hSWnItX0psQV9oYTlJbm9sYW4wekpXeVV0dkRmU1ZpbUdxM1ZMUWpqaWlLOW1fLWhBVEljVkVrUlp5bUV4dWRtd2dGR1B3TWhyeEIyazVyaHROZURwSFlVVThSc0E3eHI0aXhGa3lJOVZMdER5YUM5QWNFWGZQNmxrU2JOakpHbUJNTDdTeHY3aw?oc=5
+- -0,83 · Memory chips (Google News) · Samsung Electronics, SK Hynix Face $46.6 Billion Bonus Payout Amid Yellow Envelope Act, U.S.-China Pressure - BigGo Finance (SK Hynix, Samsung, China) — https://news.google.com/rss/articles/CBMidkFVX3lxTFAxU1d4dVMzYVhZXzRqRDRSN3M1SVY0Ri1WeFZJeXQ4RWVjYk1SZG5XdndYb1licFhyV0QwZEhURHB3UE1FWnJpSzZfdGxyV0F5MXUxRjNBQWk2VDg0MEJBZHIzMHFDa25XbWxoOEhkWElRdEVzQUE?oc=5
 - -0,94 · Memory chips (Google News) · South Korea's Samsung Electronics Heads for Worst Quarter in 26 Years as AI Doubts Slam Memory Chip Stocks - BigGo Finance (Samsung, Memory chips, Semiconductors, Korea and Taiwan) — https://news.google.com/rss/articles/CBMidkFVX3lxTE9DV1ZoY1ZUMElrUjQ0NmFrcF9rV1BzNU5rSXhFMUc2aVZXM3F3SC0yenRrVDBqRUtvc0d3RjJROWMweDNsNVlMQXliR1YxTl9rWk1oTWxwQ2lyM29iYm1xQnlqX3VVUU9kc3JmTFZ3ZnFzdF9CUlE?oc=5
 - +0,90 · Memory chips (Google News) · Samsung Tipped to Overtake Rivals as World's Biggest HBM Supplier in 2027 - Mashable India (Samsung, Memory chips, Emerging markets) — https://news.google.com/rss/articles/CBMirAFBVV95cUxQWW1PcWN5Ql9KOVlYdDVMMVhaNFFCMDlCeDJNVzh3UDloWWFYNzUwb1d2c0hVTk5VcWNOVm8xOE52WTRkQ3loRy1JVGp4eDY2Rmd6bXJEb29EZHJJT1hqQU1va1FBU05oeUJrdXdnYkxoNjBQMV9nWVZJVEdRY0F4d0tZM043eWtzS1BncVRKV1BOUTZaSjlnRDBxeEloSTh6bzdtVWc3Z2hYRmtf?oc=5
 - -0,90 · Reuters (via Google News) · S&P 500, Nasdaq end lower as AI worries, rising yields stir caution - Reuters (Rates, US stocks) — https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5
 - -0,96 · Memory chips (Google News) · South Korea's Samsung Electronics Plunges 51.6% From Peak as Brokerages Slash Price Targets - finance.biggo.com (Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMidkFVX3lxTE9kZHg4amZrdTRQU2E0T2FkM3JsMTVuaWw5VzNqTVQ2SDczWUdNSjBCalpWaWZHdmRRN3hSN0JtV3dfZUNpaGdFYVlKQUVpSVJiU1lVUUpJQ1pOQjZUcWx6cGFEdXV0Z0R5Q0VnU3FlLUtUc2p3YWc?oc=5
-- -0,77 · Japan and Asia markets (Google News) · Kospi Drops Over 1%, SK Hynix and Samsung Fall Over 2%; Kioxia Jumps 4% - NewsBreak: Local News & Alerts (SK Hynix, Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMixgFBVV95cUxQeGNWZ1V1WVZndUxQYUxub2o1YmJTQlRQRTBDY0tFaWthLUQwc1o2aFY0TTBYNFJGSVJzY0l4MlhFVUt1VDhJRElFclpwcnBtczBSdEF0TDdULXA5Q0Y2QUtPd2JhN3ZfRVltNnFMd1VzQjFZbXhOVjUzUXgzTlZ0MFVjTWVpSlo0SVN3cW4zTGNpV2ZUQ3ZSNWRlbWJVQ05FX0ozdWRGSGtKQTY2STE1TFh2TXoyODY5T2NRcV94NmVJNTBiUlE?oc=5
-- -0,91 · Japan and Asia markets (Google News) · Kospi Sinks 1.76% on Final Trading Day as SK Hynix Drops Over 3%, Samsung and Kioxia Both Fall Over 2% - NewsBreak: Local News & Alerts (SK Hynix, Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRjNGXzd6bzZyLVFWS29aMm9FUmxFYndyYTVIQTh3anh3dl82bXdTeUE3LWtlNm4zelptLTVUQ0M5SXUwemREeDNITTFuZjlmVldKT19JWTZHdG5HQ3ZOZDNmOURGSVBEcXVNS0VWdXhBWG5CSEI3TUlxZ0lkUTVYcTU0NktkV3BrbmhFUm1qeEJSQk5IRDhqbTJHUFBHSU9rYjZRNDBzQjRSYlhxMU9SR1RFYmpEOC1vRnhSV3NLUG1PaEJZZWtBYTZTYm9vN3ZzUXl1eERUQ1ZkZUJWanZYM0N6VVdWWlpaVkxKZ19fYjQ?oc=5
-- -0,94 · Japan and Asia markets (Google News) · Wall Street Death Cross, 10-Year Yield Breaches 5.1%: KOSPI Retreats to 5,140 as Samsung Electronics, SK Hynix Plunge 3% - BigGo Finance (SK Hynix, Samsung, Korea and Taiwan, US stocks) — https://news.google.com/rss/articles/CBMidkFVX3lxTE9ibXQxdUFPeGNJaTZTMVJzejNJZ1FwWm93RVRoT1BTRHVocVd1Yy1nZmtESUItVzZEbjBueUhtcUdvRWItY2tBYVUyd2VObGdYVVJQSEUyOUNaNlkyU2xNeGxSaHNZTndQLVE5NmUwUnhtMnpveVE?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| VNM | Actions émergentes | hors univers | +0,5 % | -5,9 % | -20,3 % | -0,82 |
-| EWZ | Actions émergentes | univers | +0,4 % | -5,6 % | -0,7 % | -0,57 |
-| EIDO | Actions émergentes | hors univers | -0,3 % | -4,4 % | -43,8 % | -1,10 |
+| EWT | Actions émergentes | détenu | +0,2 % | -7,0 % | +33,1 % | -0,42 |
+| VNM | Actions émergentes | hors univers | +0,0 % | -6,1 % | -20,3 % | -0,83 |
+| EWZ | Actions émergentes | univers | +0,2 % | -5,8 % | -0,4 % | -0,60 |
+| VWO | Actions émergentes | hors univers | +0,3 % | -4,8 % | -2,3 % | -0,80 |
+| EIDO | Actions émergentes | hors univers | +0,5 % | -4,4 % | -43,5 % | -1,07 |
 | EPU | Actions émergentes | hors univers | -0,8 % | -4,4 % | +2,7 % | -0,65 |
-| VWO | Actions émergentes | hors univers | -0,1 % | -3,4 % | -2,5 % | -0,75 |
-| EWS | Actions monde | hors univers | +0,7 % | -2,8 % | +2,6 % | -0,82 |
-| IWF | Actions US | hors univers | -0,7 % | +3,5 % | -4,2 % | -0,20 |
-| QQQ | Actions US | hors univers | -0,6 % | +3,8 % | +10,4 % | +0,08 |
-| EWY | Actions émergentes | détenu | -0,1 % | +3,9 % | +45,2 % | +0,09 |
-| ARGT | Actions émergentes | hors univers | -0,3 % | +4,6 % | -19,8 % | -0,36 |
-| QAT | Actions émergentes | hors univers | +0,6 % | +6,4 % | +4,0 % | +1,39 |
-| MTUM | Actions US | univers | -0,0 % | +6,9 % | +8,7 % | +0,02 |
+| USMV | Actions US | détenu | +0,2 % | +1,8 % | +11,6 % | +0,94 |
+| EWG | Actions monde | hors univers | +0,4 % | +1,8 % | -1,7 % | +0,05 |
+| QQQ | Actions US | hors univers | +0,2 % | +2,9 % | +10,6 % | +0,04 |
+| QAT | Actions émergentes | hors univers | -1,5 % | +3,3 % | +2,5 % | +1,03 |
+| TUR | Actions émergentes | hors univers | -0,1 % | +3,7 % | -10,6 % | -0,23 |
+| MTUM | Actions US | univers | +0,7 % | +4,9 % | +9,5 % | -0,04 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -232,18 +232,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | +1,8 % | +1,0 % | -4,9 % |
-| Thématiques | 9 | -0,4 % | +1,0 % | -15,2 % |
-| Secteurs US | 17 | +1,4 % | +0,4 % | +12,5 % |
-| Actions US | 13 | +0,7 % | -0,1 % | +10,4 % |
-| Actions monde | 18 | +1,5 % | -0,2 % | +6,3 % |
-| Crédit | 16 | -0,0 % | -0,3 % | -0,8 % |
-| Obligations d'État | 12 | -0,1 % | -1,1 % | -1,0 % |
-| Actions émergentes | 22 | -0,3 % | -1,7 % | -4,9 % |
-| Devises | 9 | -0,3 % | -2,1 % | -4,1 % |
-| Stratégies alternatives | 15 | +0,1 % | -2,2 % | -2,2 % |
-| Matières premières | 18 | -2,1 % | -3,1 % | -6,0 % |
-| Crypto | 3 | +7,2 % | -19,9 % | -47,1 % |
+| Immobilier | 3 | +0,7 % | +2,0 % | -5,1 % |
+| Secteurs US | 17 | +1,2 % | +0,2 % | +12,4 % |
+| Actions US | 13 | +1,2 % | +0,2 % | +10,5 % |
+| Thématiques | 9 | +0,1 % | -0,0 % | -13,9 % |
+| Actions monde | 18 | +0,9 % | -0,2 % | +6,5 % |
+| Crédit | 16 | +0,0 % | -0,2 % | -0,8 % |
+| Obligations d'État | 12 | -0,1 % | -1,1 % | -0,9 % |
+| Actions émergentes | 22 | +0,4 % | -1,8 % | -5,1 % |
+| Devises | 9 | -0,3 % | -2,0 % | -3,8 % |
+| Stratégies alternatives | 15 | -0,3 % | -2,7 % | -2,2 % |
+| Matières premières | 18 | -1,6 % | -3,7 % | -5,2 % |
+| Crypto | 3 | +4,0 % | -16,0 % | -46,0 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

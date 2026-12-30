@@ -1,6 +1,6 @@
 # Banques centrales : prix de marché vs taux (calcul GitHub)
 
-*`central-bank-watcher` — 30/12/2026 11:10 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`central-bank-watcher` — 30/12/2026 14:36 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Fed funds effectif : 4.14 %.
 
@@ -9,5 +9,5 @@
 - Repricing sur un mois : +19 pb.
 - BCE dépôt : 2.75 % au 30/12.
 - BoJ (taux directeur) : 1.23 % au 01/11.
-- SOFR : 4.22 % au 28/12.
+- SOFR : 4.21 % au 29/12.
 - €STR : 2.70 % au 29/12.

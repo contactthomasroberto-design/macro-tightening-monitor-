@@ -12,7 +12,7 @@ EWY,0.001386,-8e-06,1.4e-05,equity,Korean equities
 TSM,0.000962,-0.00104,-9.5e-05,semis,TSMC (ADR)
 VNQ,0.000957,0.000918,0.0004,real,US real estate (REITs)
 EWZ,0.00094,-0.001002,8.2e-05,,
-HYNIX,0.000387,-0.001582,-0.000244,semis,SK Hynix
+HYNIX,0.000392,-0.001578,-0.00024,semis,SK Hynix
 SOXX,0.00025,-9.6e-05,0.0,,
 ASML,0.000243,0.000234,-0.000108,semis,ASML
 GLD,4.9e-05,4.7e-05,2.6e-05,real,Gold
@@ -25,6 +25,6 @@ INDA,-0.000197,-0.000305,-0.000121,equity,Indian equities
 SLV,-0.000419,-0.000402,-0.000191,real,Silver
 AGG,-0.00054,-0.000665,-0.00012,bond,US aggregate bonds
 BNO,-0.000796,-0.001018,-0.00228,real,Brent crude oil
-SAMSUNG,-0.000807,-0.001487,0.000137,semis,Samsung Electronics
+SAMSUNG,-0.000802,-0.001483,0.000142,semis,Samsung Electronics
 NVDA,-0.003397,-0.002941,-0.000643,semis,NVIDIA
-TOTAL,0.037148,-0.004886,0.002302,,rendement du livre papier depuis le 20/11/2026
+TOTAL,0.037158,-0.004877,0.002311,,rendement du livre papier depuis le 20/11/2026

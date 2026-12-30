@@ -1,6 +1,6 @@
 # Financières et immobilier (calcul GitHub)
 
-*`financials-analyst` — 30/12/2026 11:10 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`financials-analyst` — 30/12/2026 14:36 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US real estate (REITs) (+1.0 pt/an) ; le moins attractif : US investment-grade credit (+0.0 pt/an). 1 désaccord(s) avec les vues publiées.
 
@@ -8,7 +8,7 @@
 - US financials sector : 1 mois -1,7 %, 12 mois +2,8 %, -5 % du plus haut, vol 18 % ; familles trend +0.2, macro +0.3, regime +0.0, value +0.2 → **positive** (accord 100 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - US investment-grade credit : 1 mois -0,3 %, 12 mois -2,7 %, -4 % du plus haut, vol 5 % ; familles trend -0.4, macro +0.3, regime +0.4, carry +0.1, house -0.2 → **positive** (accord 60 %) ; vues publiées -0.2 (2) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
-- Chicago Fed NFCI : -0.44 (-0.01 sur un mois, z -0.3 ; percentile 5 ans 43 %).
+- Chicago Fed NFCI : -0.46 (-0.03 sur un mois, z -1.1 ; percentile 5 ans 38 %).
 - St Louis financial stress : -0.24 (-0.17 sur un mois, z -0.7 ; percentile 5 ans 81 %).
 - 30Y mortgage rate : 7.21 (+0.00 sur un mois, z -0.0 ; percentile 5 ans 93 %).
 - Case-Shiller house prices : +1,9 % sur un an (précédent +2,1 %, au 10/2026).

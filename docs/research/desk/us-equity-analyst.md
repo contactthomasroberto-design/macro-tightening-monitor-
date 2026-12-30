@@ -1,6 +1,6 @@
 # Actions US : indices, styles, secteurs (calcul GitHub)
 
-*`us-equity-analyst` — 30/12/2026 11:10 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`us-equity-analyst` — 30/12/2026 14:36 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US energy sector (+2.8 pt/an) ; le moins attractif : US aerospace and defence (+0.7 pt/an).
 
@@ -23,7 +23,7 @@
 - Alphabet : 286 (+11 sur un mois, z +0.3 ; percentile 5 ans 80 %).
 - Amazon : 274 (+20 sur un mois, z +1.0 ; percentile 5 ans 99 %).
 - Meta : 722 (+94 sur un mois, z +1.3 ; percentile 5 ans 94 %).
-- VIX : 15.73 (-6.23 sur un mois, z -1.2 ; percentile 5 ans 29 %).
+- VIX : 15.60 (-6.36 sur un mois, z -1.3 ; percentile 5 ans 28 %).
 - S&P futures: leveraged funds net : -376,183 (-127,823 sur un mois, z -1.7 ; percentile 5 ans 35 %).
 - S&P futures: asset managers net : 899,685 (-31,671 sur un mois, z -0.6 ; percentile 5 ans 55 %).
 - Valeur relative candidate : long US energy sector / short US aerospace and defence — écart de vues +2.0 pt/an, corrélation 1 an -0.16, ratio à z +0.7 sur un an .

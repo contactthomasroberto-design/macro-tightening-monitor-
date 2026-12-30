@@ -4,7 +4,7 @@ SPY,US equities (S&P 500),equity,0.20825,0.20825,-0.0,False,-0.003128,0.091682,2
 UUP,US dollar index (long),fx,0.08063,0.08063,0.0,False,0.004701,0.106918,2026-12-29
 VGK,European equities,equity,0.06766,0.06766,-0.0,False,-0.00575,0.034574,2026-12-29
 XLV,US health-care sector,sector,0.05999,0.05999,-0.0,False,0.001985,0.193177,2026-12-29
-XLE,US energy sector,sector,0.05665,0.05665,-0.0,False,0.013002,0.44912,2026-12-29
+XLE,US energy sector,sector,0.05664,0.05664,-0.0,False,0.013002,0.44912,2026-12-29
 SHY,US Treasuries 1-3y,bond,0.05096,0.05096,-0.0,False,-0.000123,0.015266,2026-12-29
 EEM,Emerging-market equities (broad),equity,0.04111,0.04111,-0.0,False,-0.000705,0.056951,2026-12-29
 BNO,Brent crude oil,real,0.04076,0.04076,-0.0,False,-0.014199,1.059322,2026-12-29
@@ -13,8 +13,8 @@ SLV,Silver,real,-0.02928,-0.02928,0.0,False,-0.016967,-0.424402,2026-12-29
 VNQ,US real estate (REITs),real,0.02913,0.02913,-0.0,False,-0.006525,0.14192,2026-12-29
 MU,Micron Technology,semis,0.02099,0.02099,-0.0,False,-0.04544,1.498202,2026-12-29
 NVDA,NVIDIA,semis,-0.01725,-0.01725,0.0,False,-0.012267,-0.245778,2026-12-29
-SAMSUNG,Samsung Electronics,semis,0.01704,0.01704,-0.0,False,-0.024925,0.612744,2026-12-30
-HYNIX,SK Hynix,semis,0.01514,0.01514,-0.0,False,-0.025841,0.897863,2026-12-30
+SAMSUNG,Samsung Electronics,semis,0.01705,0.01705,-0.0,False,-0.024655,0.613192,2026-12-30
+HYNIX,SK Hynix,semis,0.01514,0.01514,-0.0,False,-0.025571,0.89839,2026-12-30
 EWT,Taiwanese equities,equity,0.01313,0.01313,-0.0,False,0.009357,0.328441,2026-12-29
 INDA,Indian equities,equity,0.01131,0.01131,-0.0,False,-0.003865,-0.046438,2026-12-29
 TSM,TSMC (ADR),semis,0.00734,0.00734,-0.0,False,-0.015631,0.139751,2026-12-29
