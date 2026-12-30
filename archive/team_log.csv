@@ -190,3 +190,12 @@ date,agent,status,task,summary,link
 2026-12-29,chief-investment-officer,terminé,"Comité du 29/12 : derisk maintenu (condition de levée non remplie), aucune proposition","Stress crédit −16,1 % sans action, −14,2 % avec",docs/research/daily/2026-12-29.md
 2026-12-29,financials-analyst,terminé,Comité du 29/12 : avocat du diable pour la levée du derisk,"Recalcul : condition non remplie, recommande de maintenir",docs/research/committee/2026-12-29/avocat-du-diable.md
 2026-12-29,risk-manager,terminé,Comité du 29/12 : réponse sur la limite de stress,"Limite de 15 % tenue seulement à ×0,90",docs/research/committee/2026-12-29/avocat-du-diable.md
+2026-12-30,central-bank-watcher,terminé,Réunion du desk Macro et stratégie (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-30/synthese-macro-et-strategie.md
+2026-12-30,us-economist,terminé,Réunion du desk Macro et stratégie (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-30/synthese-macro-et-strategie.md
+2026-12-30,rates-credit-analyst,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-30/synthese-taux-credit-et-changes.md
+2026-12-30,high-yield-credit-analyst,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-30/synthese-taux-credit-et-changes.md
+2026-12-30,financials-analyst,terminé,Réunion du desk Secteurs (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-30/synthese-secteurs.md
+2026-12-30,semis-tech-analyst,terminé,Réunion du desk Secteurs (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-30/synthese-secteurs.md
+2026-12-30,multi-strategy-analyst,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-30/synthese-strategies-alternatives.md
+2026-12-30,volatility-tail-strategist,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-30/synthese-strategies-alternatives.md
+2026-12-30,cta-trend-strategist,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-30/synthese-strategies-alternatives.md
