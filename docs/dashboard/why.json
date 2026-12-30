@@ -7,13 +7,13 @@
   "US dollar index (long) (UUP) : acheté hors indice de 8,1 pts contre le 60/40 (8,1 % contre 0,0 %). Porté par : tendance 64 %, portage 27 %. Freiné par : valeur."
  ],
  "family_shares": {
-  "trend": 0.3902,
+  "trend": 0.3903,
   "value": 0.2247,
-  "macro": 0.1753,
-  "regime": 0.0793,
+  "macro": 0.1752,
+  "regime": 0.0794,
   "committee": 0.0611,
   "carry": 0.0387,
-  "micro": 0.0306
+  "micro": 0.0305
  },
  "confidence": {
   "trend": 0.3,

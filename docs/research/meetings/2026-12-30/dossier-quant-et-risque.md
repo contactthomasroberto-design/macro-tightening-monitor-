@@ -6,7 +6,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 ## Qualité des données (à lire d'abord)
 
 - DBMF : -5,3 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
-- QAI : -2,5 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- QAI : -2,6 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -16,7 +16,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 | AGG | 28,4 % | 40,0 % | -11,6 pts | macro 80 %, value 13 % | tendance, portage |
 | UUP | 8,1 % | 0,0 % | +8,1 pts | trend 64 %, carry 27 % | valeur |
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 28 % | — |
-| XLE | 5,6 % | 0,0 % | +5,6 pts | trend 42 %, macro 39 % | valeur |
+| XLE | 5,6 % | 0,0 % | +5,6 pts | trend 41 %, macro 39 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
 | BNO | 4,0 % | 0,0 % | +4,0 pts | trend 56 %, macro 22 % | — |
 | VNQ | 2,9 % | 0,0 % | +2,9 pts | trend 99 % | régime |
@@ -51,13 +51,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,91 · Bloomberg (via Google News) · Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts - Bloomberg.com (Samsung) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNamwyMnhkZW9CYTJkZkJua1RqVm0waWowdDRQTFN0WWtxNmNOT1EwUFBzOXdPVHJtMVpjNUxHM1VWQmVMd1FJZkZYaUQ2dFNBSWJnTGJ6TkptbFFqUm9tYmRobHluRXhmcUpHRDN2Yi1tdU1DMFI4NHBfSVRfYy02WDJqWGh5YlY5Wm9FTnlBenkwcUh4MVJOWldwWVZUWWdSOG50QXRZaHVaQ2RhOU01WDVTcWRTQQ?oc=5
+- -0,94 · Memory chips (Google News) · Micron set for eighth consecutive session of losses as shares extend decline (MU) - Seeking Alpha (Micron) — https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDY1NklUUTlEODVONnJ6WDdmLTJtd0poODJDeU15VGtwSmRfNlVOSUkwM1BHTjlzUHpRNEpGSzJLQmN5LXpZNEZjN2pvdGx3Z0hNM2x3cWN3bTlqb3NhRDFrLWdxLXk2aXZ2UDNLWkRCclJ3TVY1Y2lmc3BMbjdsTm5URUszclhFdmwzVF9VN3dRVEh1UVA4dzVNSlpfVS1tVzBJcjNsMmpLZlExS19Jbkd1RHc?oc=5
 - -0,88 · Bloomberg (via Google News) · BMO Bond Market Share Hits 20-Year Low as It Misses AI Debt Boom - Bloomberg.com (Rates) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHl2SDdGa09LTUR2YkVTMzVvQUlFdll3YV82eDhTVDk5SjBkQlpoamU5em51TU11czhzX2FsYlZnMlY1dFN6ZmtSbXd2NGRraFQ5S0V6MmpBNER2LVI1VDlXdlBWcFBHMFlkdTRGNEJvaTF5QXdVczA1dUFXb29KdENIWlBsVUQ3elByMWhvZmczR3JxakpNUDRDQjhNakYxb0VMQVZJTkowbmIyM1FyeGJsMA?oc=5
 - -0,97 · Reuters (via Google News) · Russia's January oil exports from western ports seen down 10%, sources say - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiugFBVV95cUxObDdadlZPcmpMazNsZnFXeEJCcFRaM1dIaDIzTXVZdmcyWEJuYk9VUlBla3VTM0tXdTlxbzAtbzBVRWVial9uWFlWNUNoODc2SWRmY1ZXWW94Ni1tczZmc19vQjAzVVNCZVJDcFRFaUg3RTFMcjFfN2tKdXdMbHNJUHhoTGR2TC1TNHFuMXBBeERKRzVMaXp3ajlDYVU2MjNNbzZwa0ZwMFVHbVNZN0t1OWpBcWt1d0R5V2c?oc=5
 - -0,81 · Reuters (via Google News) · Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters (Fed, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5
+- -0,94 · Memory chips (Google News) · Samsung and SK Hynix Shares Tumble as Investors Expect AI Buildout Slowdown - PYMNTS.com (SK Hynix, Samsung) — https://news.google.com/rss/articles/CBMizgFBVV95cUxNV2xsXzVOWWtObXhLR1FhbTV1WjRyRzhTb0hJQmxTMXR5QnN6Q3pGZ3pMemstZm9OdnZxeV9mYUlySEpMSGROQzRQWTdLdGNoeVd4azd4MjVENTRrZmFQbFJIbjRRNE9RV092RzV2Y3paeFFXX0hsWFkyUHZabFNqM3Y5MXJzVm11c28wSnZ6c3p5VEw2SHI0SzFHTEg3TDhNMWpLQzF1dENIaldRTnNDbFVfYnZPWlRMZHQ3OE40Y3A0bXF2Y3gzR3Z3R2ljUQ?oc=5
 - -0,94 · Reuters (via Google News) · Financials drag Indian shares down as cybersecurity concerns outweigh easing oil - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRaQWRCUWY1UUNHTU5HeUt1VV9MMldId1V5RFFKa2dhdlRQeFFxVUFFQmE4S2Fzb2JJMnEwQ1dadXBiaXdXbU9GRi02RUE1UmJqV3JUSWo5QnFNeGxxdjZXWFFRblM1bW9LOUNMMEZIVlZZN1hQWU9CWEpoV256clotaVd0R1pwREdyc1lpbjg4RGV3Z3VnaEJB?oc=5
 - -0,96 · Memory chips (Google News) · 'Its Shares Could Rebound the Most in the Sector,' Says Shinhan's Kim Hyung-tae. SK Hynix Has Fallen 30% Since July. Here's What It Means for a 60-Year-Old With $150,000 in SK Hynix - 24/7 Wall St. (SK Hynix) — https://news.google.com/rss/articles/CBMiuwJBVV95cUxQWXkwTXpCX3pZUVJlMExNcXlSUHpUY3phRUdhbEFmOHE3VUdzdE9FTWs0ZDZQUHlqdHFpTURVQ01jczZrVjZsRENWUnpVcldoLTF2X0t6YUk0ZTE5MlI1eVVzejNVaW5XUUF3RHRyVHYxWE04ZDh0Y2IwQWdLaGRPQ3pWOGNlbGhZS19ubkJaOEhsdElqckh3M2dfaFVaNVlvNzQ0Z1pibzFpQURmdVIzWV9QYTZKTzNxVFpYVUpweEFnNzhRUjIwVzJPRVNzNnY1UFphb3owUlJXMUdKYV9XMTJPN2JhSjhpS2VZSGdXalpFVVdnTWNnWHE2VEMxcWYyVHlDbzVjRlI2NFNNMldRbVBMb1VvM241Q1Y2MWprVk1MN1FvdjNGV3hObVM1U3hYRzdzTHN4T1M1UW8?oc=5
-- -0,97 · Memory chips (Google News) · Micron Director MaryAnn Wright Sold Nearly $4 Million of Stock Last Week. Now the Memory Giant Has Fallen 7% in a Week as a China Chip Deadline Looms - 24/7 Wall St. (Micron, Semiconductors, China) — https://news.google.com/rss/articles/CBMimgJBVV95cUxPRVhHUDlZYW9iOWo3ZkFNeVE3N19RLThieG5CX2FuRHhpaEc4SGV5UVhialU2TUFZUlZzUXZqOVJpZXpqMS1EeXNubDNnQ3RDU1VoMTBkeWUydjdKQVJobXpUQV9nMVJibUlycmR3WE1CRjF0ZVc1VDlUN3dYN2dsdlBYQS1iUmdyRU94TWNxSkx2Z0ljcUN3WWUwVGdFMDgyQUNhakxGNUVpeEhiVXdXaTdtS3RXOUUtUV9QZ0g3Y2NjOU5sejVLdFFPU1BVR2wtXzFpbVluT2d1U0RMWFc1Z3pRdWpXMkNGNm9yNmFZYmM1ekVoRjdCeEVxMGpIME9ud09UQnViM3h3dEtfSGgxb29XemdybGRGZGc?oc=5
-- -0,93 · Memory chips (Google News) · Micron Slides 7% in a Week as Insider Sale and China Permit Deadline Weigh on Memory Stocks - BigGo Finance (Micron, China) — https://news.google.com/rss/articles/CBMidkFVX3lxTE80V3ltVzFoYnBheE9MLVQtd3RSdXM3NEdRWDQxcTFjcWNTUmtibkpFcS13bDlBYTZOWmhjZTdZaDJrQ3p5NVFWYlFSQm1RNjVDVnZGMnRmdExiRGRoekswbUt6djdFMHBCRTBqcDlzM05BNTAzSmc?oc=5
 
 ## Paris en cours du desk
 
@@ -188,7 +188,7 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 29/12 | +0 pb | +0 pb | -1 pb |
 | Spread haut rendement (OAS) | 3,51 | 29/12 | -1 pb | -6 pb | -17 pb |
-| VIX | 16,30 | 30/12 | +0,75 pt | -1,05 pt | -5,66 pt |
+| VIX | 16,78 | 30/12 | +1,23 pt | -0,57 pt | -5,18 pt |
 | VIX 3 mois | 18,45 | 29/12 | +0,20 pt | -1,44 pt | -5,37 pt |
 | MOVE (volatilité des taux) | 89,67 | 30/12 | +0,53 pt | +2,78 pt | -4,70 pt |
 | Conditions financières (Chicago Fed) | -0,46 | 25/12 | -0,01 pt | -0,03 pt | +0,08 pt |
@@ -211,11 +211,11 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,51 | 29/12/2026 | 91 | +1,4 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,60 | 29/12/2026 | 32 | -0,5 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,22 | 29/12/2026 | 22 | -0,9 | -1,08 / 2,91 | 2006 |
-| Prime de terme 10 ans (ACM) | 0,67 | 28/12/2026 | 66 | +0,3 | -1,67 / 3,56 | 2006 |
+| Prime de terme 10 ans (ACM) | 0,70 | 29/12/2026 | 68 | +0,3 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,20 | 29/12/2026 | 42 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,87 | 28/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 16,30 | 30/12/2026 | 41 | -0,4 | 9,14 / 82,69 | 2007 |
+| VIX | 16,78 | 30/12/2026 | 45 | -0,3 | 9,14 / 82,69 | 2007 |
 | MOVE | 89,67 | 30/12/2026 | 62 | +0,1 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |

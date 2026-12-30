@@ -11,5 +11,6 @@ Aucun mouvement inhabituel.
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
 | DBMF | Stratégies alternatives | univers | -5,3 % | **-5,3** |
-| QAI | Stratégies alternatives | univers | -2,5 % | **-3,9** |
+| QAI | Stratégies alternatives | univers | -2,6 % | **-4,0** |
+| RPAR | Stratégies alternatives | univers | -1,7 % | **-2,6** |
 | BTAL | Stratégies alternatives | univers | -4,6 % | **-2,6** |

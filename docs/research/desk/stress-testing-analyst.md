@@ -1,6 +1,6 @@
 # Stress tests prospectifs et crises rejouées (calcul GitHub)
 
-*`stress-testing-analyst` — 30/12/2026 17:05 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`stress-testing-analyst` — 30/12/2026 18:23 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-14,1 %) ; 0 hors limite.
 
@@ -13,5 +13,5 @@
 - Envolée du dollar (2014-15, DXY +12 %) : livre -4,0 % (dont couverture +0,5 %), 60/40 -8,8 % ; pertes : SPY -1.8%, VGK -1.4%, AGG -1.0%.
 - Débouclage du carry yen (août 2024, ×1,5) : livre -3,9 % (dont couverture +0,4 %), 60/40 -3,9 % ; pertes : SPY -1.7%, EWJ -0.6%, MU -0.6%.
 - Retournement du cycle mémoire (2018-19 ; DRAM −50 %) : livre -3,7 % (dont couverture +0,0 %), 60/40 -2,5 % ; pertes : SPY -0.9%, MU -0.8%, HYNIX -0.6%.
-- Choc pétrolier (Brent +50 %, 2022) : livre -2,3 % (dont couverture +0,7 %), 60/40 -7,9 % ; pertes : SPY -2.1%, AGG -1.2%, VGK -0.7%.
+- Choc pétrolier (Brent +50 %, 2022) : livre -2,2 % (dont couverture +0,7 %), 60/40 -7,9 % ; pertes : SPY -2.1%, AGG -1.2%, VGK -0.7%.
 - Crises passées rejouées : le livre actuel fait pire que le 60/40 dans 5 sur 8 (2015 renminbi devaluation, 2018 Q4 sell-off, 2020 Covid crash, 2023 regional banks, 2024 yen carry unwind).

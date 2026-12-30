@@ -1,4 +1,4 @@
-# Desk GitHub — 30/12/2026 17:05 UTC
+# Desk GitHub — 30/12/2026 18:23 UTC
 
 Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des familles de signaux sur tout l'univers, scans de tous les marchés suivis. Le comité du soir les débat.
 
@@ -9,13 +9,13 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `central-bank-watcher` | [Banques centrales : prix de marché vs taux (calcul GitHub)](central-bank-watcher.md) | Fed funds effectif : 4.14 %. |
 | `quant-researcher` | [Robustesse du modèle et tests pré-enregistrés (calcul GitHub)](quant-researcher.md) | Deflated Sharpe 0.03 sur 10 configurations (< 0,95 : pas de preuve d'alpha au-delà de la chance). |
 | `signals-researcher` | [Contribution et cohérence des familles de signaux (calcul GitHub)](signals-researcher.md) | Poids de chaque famille dans les rendements attendus (somme des /contributions/, pt/an) : trend 39.9, macro 8.8, value 7.5, regime 7.0, carry 2.2, micro 1.4, committee 0.4, house 0.0, news 0.0. |
-| `portfolio-construction-quant` | [Construction : contraintes, brut, rotation (calcul GitHub)](portfolio-construction-quant.md) | Statut de l'optimiseur : optimal. Brut +110 % (plafond +160 %), actions nettes +55 %, 24 lignes, 3 shorts. |
+| `portfolio-construction-quant` | [Construction : contraintes, brut, rotation (calcul GitHub)](portfolio-construction-quant.md) | Statut de l'optimiseur : optimal. Brut +110 % (plafond +160 %), actions nettes +54 %, 24 lignes, 3 shorts. |
 | `risk-manager` | [Risque du livre (calcul GitHub)](risk-manager.md) | Volatilité ex ante +8,0 % (60/40 +8,9 %), tracking error +4,5 %. |
 | `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-14,1 %) ; 0 hors limite. |
 | `execution-trading-analyst` | [Ordres et coûts (calcul GitHub)](execution-trading-analyst.md) | 60 ordres papier, rotation +0,0 % ; coût estimé 0.00 % de la VL (0 pb). |
 | `data-quality-engineer` | [Fraîcheur et anomalies des données (calcul GitHub)](data-quality-engineer.md) | Dernière date de prix : 30/12/2026 ; instruments en retard de plus de 3 jours : aucun. |
-| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 4818 titres notés (FinBERT) sur 3 jours. |
-| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 1587 publications relevées sur 3 jours, 45 institutions. |
+| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 4848 titres notés (FinBERT) sur 3 jours. |
+| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 1588 publications relevées sur 3 jours, 45 institutions. |
 | `us-equity-analyst` | [Actions US : indices, styles, secteurs (calcul GitHub)](us-equity-analyst.md) | Préféré : US energy sector (+2.8 pt/an) ; le moins attractif : US aerospace and defence (+0.7 pt/an). |
 | `europe-analyst` | [Europe : actions, euro, franc, obligations (calcul GitHub)](europe-analyst.md) | Préféré : European equities (+0.5 pt/an) ; le moins attractif : Swiss franc (-0.6 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `japan-asia-analyst` | [Japon et Asie développée (calcul GitHub)](japan-asia-analyst.md) | Préféré : Korean equities (+2.5 pt/an) ; le moins attractif : Japanese yen (-0.4 pt/an). |
@@ -28,7 +28,7 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `defense-industrials-analyst` | [Défense et infrastructures (calcul GitHub)](defense-industrials-analyst.md) | Préféré : Global infrastructure (+0.8 pt/an) ; le moins attractif : Copper (+0.2 pt/an). |
 | `rates-credit-analyst` | [Taux et crédit (calcul GitHub)](rates-credit-analyst.md) | Préféré : US high yield (+0.2 pt/an) ; le moins attractif : International government bonds (unhedged) (-0.4 pt/an). 2 désaccord(s) avec les vues publiées. |
 | `high-yield-credit-analyst` | [Haut rendement (calcul GitHub)](high-yield-credit-analyst.md) | Préféré : US high yield (+0.2 pt/an) ; le moins attractif : US investment-grade credit (+0.0 pt/an). 1 désaccord(s) avec les vues publiées. |
-| `em-debt-analyst` | [Dette émergente (calcul GitHub)](em-debt-analyst.md) | Préféré : EM sovereign debt (USD) (+0.1 pt/an) ; le moins attractif : EM local-currency debt (-0.1 pt/an). |
+| `em-debt-analyst` | [Dette émergente (calcul GitHub)](em-debt-analyst.md) | Préféré : EM sovereign debt (USD) (+0.1 pt/an) ; le moins attractif : EM local-currency debt (-0.2 pt/an). |
 | `fx-strategist` | [Changes (calcul GitHub)](fx-strategist.md) | Préféré : US dollar index (long) (+0.4 pt/an) ; le moins attractif : Swiss franc (-0.6 pt/an). |
 | `cta-trend-strategist` | [Global trend et managed futures (calcul GitHub)](cta-trend-strategist.md) | Préféré : Managed futures (trend replication) (+0.7 pt/an) ; le moins attractif : Global trend (in-house CTA) (+0.3 pt/an). |
 | `volatility-tail-strategist` | [Volatilité, couverture et protection en baisse (calcul GitHub)](volatility-tail-strategist.md) | Préféré : Downturn protection (in-house crisis offset) (-0.2 pt/an) ; le moins attractif : Long volatility (mid-term VIX futures, VIXM) (-2.0 pt/an). 1 désaccord(s) avec les vues publiées. |

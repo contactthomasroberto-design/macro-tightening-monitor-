@@ -6,7 +6,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 ## Qualité des données (à lire d'abord)
 
 - DBMF : -5,3 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
-- QAI : -2,5 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- QAI : -2,6 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -16,7 +16,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 | AGG | 28,4 % | 40,0 % | -11,6 pts | macro 80 %, value 13 % | tendance, portage |
 | UUP | 8,1 % | 0,0 % | +8,1 pts | trend 64 %, carry 27 % | valeur |
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 28 % | — |
-| XLE | 5,6 % | 0,0 % | +5,6 pts | trend 42 %, macro 39 % | valeur |
+| XLE | 5,6 % | 0,0 % | +5,6 pts | trend 41 %, macro 39 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
 | BNO | 4,0 % | 0,0 % | +4,0 pts | trend 56 %, macro 22 % | — |
 | VNQ | 2,9 % | 0,0 % | +2,9 pts | trend 99 % | régime |
@@ -56,8 +56,8 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - +0,63 · Reuters (via Google News) · Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms - Reuters (Fed, Dollar, Yen) — https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5
 - -0,90 · Reuters (via Google News) · S&P 500, Nasdaq end lower as AI worries, rising yields stir caution - Reuters (Rates, US stocks) — https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5
 - -0,87 · Reuters (via Google News) · Equities end lower as AI worries, rising yields stir caution - Reuters (Rates) — https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5
+- -0,96 · Oil and commodities (Google News) · Oil down more than 2% as US inventories rise, prices still up sharply for year - The Lufkin Daily News (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMihwJBVV95cUxORWpKMkVGOVJHQWVMU1ZRb0ZfbGZnRFQ1VXJ6WWRkWFBIOUc2NDhDMmtSMmlFQjlpY3JPR2k2eG5UbjZHaWpjcnlpMDVqbm41eHRtazBXUEFURVRFLWxxTVUtT0gxTFFwdDAyVlRfcWpNNjAtQXBUSm84elcxZU5SRTJ0MnhKbjNnODlTQlIya3U0aVRzTjh1VzV0ZS1wOVRqclNmWWliZlRGNzFpWUZHSElwT215RExNMFBraXVYdndmLXpIR0wzbjNUT1JRZVZjUUh6SHBHZHpHdmxGd1lyQUdKUl9XWEFYSE5yRFoxNlYycGFJQnhFODhmeFVzb2tvWmlTc0FYYw?oc=5
 - -0,95 · Rates and bonds (Google News) · Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise - The Motley Fool (Micron, Rates, US stocks) — https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1dIeTZvekNxbXJZTnJZNU1fODViZEloLU94d0FSMW1vcE9oVzRaMWdjU095WHpUY2lPdWJwdzV5OG55V1JPa3FqVzN4WUZZLWwwVUhWY3A3VzBpYS1iOHp2NVQxZUg5b1o1Mm5KWFl6NXNuVTllMmVPY2NpOUVtWVFSbmZBRW9XQ1l6RDQ5b2JDYWtfaFp6d0hkYkZyaGhodlhBVDRiOC1WTFFYNDFWZ09VdlF0QlRhZ1ZZalE5MFk0ZXhMdHN4Y2E0NFZWdVNUQnAwZEJFRUc5NVZJZ25Ca1BQY0xiUzAwVkFv?oc=5
-- -0,96 · Oil and commodities (Google News) · US oil prices fall below $77/barrel, down 10% in 5 days - Crypto Briefing (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMihgFBVV95cUxQbktUV2I0UXprbnhCLWZRYlNOTFJ5VFBlT3drX1RiMmlwWXFFSU9FOFRKaVRRbkVnYjMyMENfQlFQdDJaTHE4TWRWQjlBSUk1aXBSZ1p4dVV6cklXb1NIOE40RE1aYVU1dVhUczZXODRVQWFtQXVNNHhQUnJaUEV1MVZVMGh6QQ?oc=5
 
 ## Paris en cours du desk
 
@@ -163,9 +163,7 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-| Série | Période | Lecture | Dernier | Précédent | Région |
-|---|---|---|---|---|---|
-| St. Louis Fed Financial Stress Index (`STLFSI4`) | 25/12/2026 | sur un an | **+27,2 %** | -28,2 % | US |
+Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -179,7 +177,7 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 | Pente 10 ans - 2 ans | 0,22 | 29/12 | +3 pb | +6 pb | -3 pb |
 | Taux réel 10 ans (TIPS) | 2,87 | 28/12 | +0 pb | +3 pb | +14 pb |
 | Point mort d'inflation 10 ans | 2,18 | 29/12 | +1 pb | +3 pb | +3 pb |
-| Prime de terme 10 ans (ACM) | 0,67 | 28/12 | +1 pb | +4 pb | +6 pb |
+| Prime de terme 10 ans (ACM) | 0,70 | 29/12 | +3 pb | +5 pb | +3 pb |
 | BCE, taux de dépôt | 2,75 | 30/12 | +0 pb | +0 pb | +25 pb |
 | Zone euro AAA 2 ans | 3,03 | 29/12 | +2 pb | +5 pb | +1 pb |
 | Zone euro AAA 10 ans | 3,34 | 29/12 | +3 pb | +8 pb | +3 pb |
@@ -204,11 +202,11 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,51 | 29/12/2026 | 91 | +1,4 | 2,59 / 4,61 | 2023 |
 | Pente 10 ans - 3 mois | 0,60 | 29/12/2026 | 32 | -0,5 | -1,89 / 3,83 | 2006 |
 | Pente 10 ans - 2 ans | 0,22 | 29/12/2026 | 22 | -0,9 | -1,08 / 2,91 | 2006 |
-| Prime de terme 10 ans (ACM) | 0,67 | 28/12/2026 | 66 | +0,3 | -1,67 / 3,56 | 2006 |
+| Prime de terme 10 ans (ACM) | 0,70 | 29/12/2026 | 68 | +0,3 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,20 | 29/12/2026 | 42 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,87 | 28/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 16,30 | 30/12/2026 | 41 | -0,4 | 9,14 / 82,69 | 2007 |
+| VIX | 16,78 | 30/12/2026 | 45 | -0,3 | 9,14 / 82,69 | 2007 |
 | MOVE | 89,67 | 30/12/2026 | 62 | +0,1 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
