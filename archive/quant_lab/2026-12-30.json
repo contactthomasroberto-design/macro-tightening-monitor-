@@ -1,0 +1,345 @@
+{
+ "date": "2026-12-30",
+ "signal_audit": [
+  {
+   "family": "carry",
+   "horizon (weeks)": 4,
+   "IC": 0.0565,
+   "t (dates)": 0.9663,
+   "obs": 1697
+  },
+  {
+   "family": "carry",
+   "horizon (weeks)": 13,
+   "IC": 0.1143,
+   "t (dates)": 1.1262,
+   "obs": 561
+  },
+  {
+   "family": "earnings",
+   "horizon (weeks)": 4,
+   "IC": -0.0115,
+   "t (dates)": -0.088,
+   "obs": 59
+  },
+  {
+   "family": "macro",
+   "horizon (weeks)": 4,
+   "IC": 0.0244,
+   "t (dates)": 0.5487,
+   "obs": 14849
+  },
+  {
+   "family": "macro",
+   "horizon (weeks)": 13,
+   "IC": 0.0279,
+   "t (dates)": 0.3617,
+   "obs": 4928
+  },
+  {
+   "family": "micro",
+   "horizon (weeks)": 4,
+   "IC": -0.0029,
+   "t (dates)": -0.0651,
+   "obs": 2138
+  },
+  {
+   "family": "micro",
+   "horizon (weeks)": 13,
+   "IC": -0.0131,
+   "t (dates)": -0.1698,
+   "obs": 710
+  },
+  {
+   "family": "positioning",
+   "horizon (weeks)": 4,
+   "IC": -0.0043,
+   "t (dates)": -0.064,
+   "obs": 1568
+  },
+  {
+   "family": "positioning",
+   "horizon (weeks)": 13,
+   "IC": -0.009,
+   "t (dates)": -0.0775,
+   "obs": 518
+  },
+  {
+   "family": "regime",
+   "horizon (weeks)": 4,
+   "IC": 0.0315,
+   "t (dates)": 0.6938,
+   "obs": 13032
+  },
+  {
+   "family": "regime",
+   "horizon (weeks)": 13,
+   "IC": 0.0949,
+   "t (dates)": 1.2085,
+   "obs": 4330
+  },
+  {
+   "family": "trend",
+   "horizon (weeks)": 4,
+   "IC": 0.035,
+   "t (dates)": 0.7867,
+   "obs": 15353
+  },
+  {
+   "family": "trend",
+   "horizon (weeks)": 13,
+   "IC": 0.0206,
+   "t (dates)": 0.2667,
+   "obs": 5096
+  },
+  {
+   "family": "valuation",
+   "horizon (weeks)": 4,
+   "IC": 0.0029,
+   "t (dates)": 0.0469,
+   "obs": 2030
+  },
+  {
+   "family": "valuation",
+   "horizon (weeks)": 13,
+   "IC": -0.001,
+   "t (dates)": -0.0095,
+   "obs": 675
+  },
+  {
+   "family": "value",
+   "horizon (weeks)": 4,
+   "IC": -0.0058,
+   "t (dates)": -0.0989,
+   "obs": 5876
+  },
+  {
+   "family": "value",
+   "horizon (weeks)": 13,
+   "IC": -0.0297,
+   "t (dates)": -0.2939,
+   "obs": 1952
+  }
+ ],
+ "variants": {
+  "v0.3": {
+   "annual return": 0.0879,
+   "volatility": 0.0956,
+   "Sharpe": 0.751,
+   "max drawdown": -0.1743,
+   "worst 52 weeks": -0.1522,
+   "Calmar": 0.5041,
+   "tracking error": 0.0641,
+   "information ratio": 0.3012,
+   "beta to benchmark": 0.6965
+  },
+  "EWMA vol (H36)": {
+   "annual return": 0.084,
+   "volatility": 0.0933,
+   "Sharpe": 0.7286,
+   "max drawdown": -0.1975,
+   "worst 52 weeks": -0.1767,
+   "Calmar": 0.4252,
+   "tracking error": 0.0599,
+   "information ratio": 0.2587,
+   "beta to benchmark": 0.6998
+  },
+  "multi-horizon trend (H37)": {
+   "annual return": 0.08,
+   "volatility": 0.0889,
+   "Sharpe": 0.7188,
+   "max drawdown": -0.199,
+   "worst 52 weeks": -0.1837,
+   "Calmar": 0.4019,
+   "tracking error": 0.0677,
+   "information ratio": 0.1682,
+   "beta to benchmark": 0.6295
+  },
+  "no trend": {
+   "annual return": 0.0742,
+   "volatility": 0.0884,
+   "Sharpe": 0.6617,
+   "max drawdown": -0.1921,
+   "worst 52 weeks": -0.187,
+   "Calmar": 0.3863,
+   "tracking error": 0.0489,
+   "information ratio": 0.1223,
+   "beta to benchmark": 0.7113
+  },
+  "correlated omega (H38)": {
+   "annual return": 0.077,
+   "volatility": 0.0917,
+   "Sharpe": 0.6693,
+   "max drawdown": -0.2251,
+   "worst 52 weeks": -0.1974,
+   "Calmar": 0.342,
+   "tracking error": 0.0612,
+   "information ratio": 0.1448,
+   "beta to benchmark": 0.6818
+  },
+  "survivorship-free (H39)": {
+   "annual return": 0.0692,
+   "volatility": 0.0942,
+   "Sharpe": 0.5774,
+   "max drawdown": -0.1891,
+   "worst 52 weeks": -0.1573,
+   "Calmar": 0.3661,
+   "tracking error": 0.0613,
+   "information ratio": 0.0307,
+   "beta to benchmark": 0.6995
+  },
+  "semis floor 0 (H41)": {
+   "annual return": 0.0838,
+   "volatility": 0.0954,
+   "Sharpe": 0.713,
+   "max drawdown": -0.1729,
+   "worst 52 weeks": -0.1525,
+   "Calmar": 0.4845,
+   "tracking error": 0.0646,
+   "information ratio": 0.2398,
+   "beta to benchmark": 0.6919
+  },
+  "SOX put hedge (H42)": {
+   "annual return": 0.0925,
+   "volatility": 0.0952,
+   "Sharpe": 0.7986,
+   "max drawdown": -0.1612,
+   "worst 52 weeks": -0.14,
+   "Calmar": 0.5734,
+   "tracking error": 0.0635,
+   "information ratio": 0.3699,
+   "beta to benchmark": 0.6959
+  },
+  "forced cash (H44)": {
+   "annual return": 0.0879,
+   "volatility": 0.0956,
+   "Sharpe": 0.751,
+   "max drawdown": -0.1743,
+   "worst 52 weeks": -0.1522,
+   "Calmar": 0.5041,
+   "tracking error": 0.0641,
+   "information ratio": 0.3012,
+   "beta to benchmark": 0.6965
+  },
+  "resampled weights (H47)": {
+   "annual return": 0.0612,
+   "volatility": 0.0813,
+   "Sharpe": 0.5623,
+   "max drawdown": -0.218,
+   "worst 52 weeks": -0.1907,
+   "Calmar": 0.2808,
+   "tracking error": 0.0551,
+   "information ratio": -0.1235,
+   "beta to benchmark": 0.6392
+  },
+  "valuation (H48)": {
+   "annual return": 0.0888,
+   "volatility": 0.0954,
+   "Sharpe": 0.761,
+   "max drawdown": -0.1789,
+   "worst 52 weeks": -0.1584,
+   "Calmar": 0.496,
+   "tracking error": 0.0637,
+   "information ratio": 0.3155,
+   "beta to benchmark": 0.6968
+  },
+  "positioning (H49)": {
+   "annual return": 0.0858,
+   "volatility": 0.095,
+   "Sharpe": 0.7358,
+   "max drawdown": -0.1752,
+   "worst 52 weeks": -0.153,
+   "Calmar": 0.49,
+   "tracking error": 0.0641,
+   "information ratio": 0.2708,
+   "beta to benchmark": 0.6914
+  },
+  "earnings (H50)": {
+   "annual return": 0.088,
+   "volatility": 0.0956,
+   "Sharpe": 0.7521,
+   "max drawdown": -0.1743,
+   "worst 52 weeks": -0.1522,
+   "Calmar": 0.5049,
+   "tracking error": 0.0641,
+   "information ratio": 0.3029,
+   "beta to benchmark": 0.6964
+  },
+  "event de-risk (H51)": {
+   "annual return": 0.0826,
+   "volatility": 0.089,
+   "Sharpe": 0.7461,
+   "max drawdown": -0.1572,
+   "worst 52 weeks": -0.1442,
+   "Calmar": 0.5257,
+   "tracking error": 0.0654,
+   "information ratio": 0.2118,
+   "beta to benchmark": 0.6416
+  },
+  "benchmark 60/40": {
+   "annual return": 0.0651,
+   "volatility": 0.1132,
+   "Sharpe": 0.4637,
+   "max drawdown": -0.3818,
+   "worst 52 weeks": -0.3301,
+   "Calmar": 0.1705,
+   "tracking error": NaN,
+   "information ratio": NaN,
+   "beta to benchmark": NaN
+  }
+ },
+ "H46": {
+  "alpha (annual)": 0.024733625741147385,
+  "alpha t": 1.8112705099751687,
+  "R2": 0.2786986592961992,
+  "loadings": {
+   "market": -0.096,
+   "value": 0.075,
+   "momentum": 0.197,
+   "quality": -0.06,
+   "size (equal weight)": -0.24,
+   "min vol": 0.096
+  }
+ },
+ "verdicts": {
+  "H36": "False",
+  "H37": "False",
+  "H38": false,
+  "H39": "True",
+  "H41": "False",
+  "H44": "False",
+  "H46": false,
+  "H47": false,
+  "H48": false,
+  "H49": false,
+  "H50": false,
+  "H51": true
+ },
+ "H40": {
+  "DSR (model variants)": 0.635628804213411,
+  "PBO": 0.3292152292152292,
+  "beta": 0.6964620210068531,
+  "MinTRL weeks": 248.6523610443018
+ },
+ "relaxed share": {
+  "v0.3": 0.018308631211857017,
+  "EWMA vol (H36)": 0.04795117698343505,
+  "multi-horizon trend (H37)": 0.023539668700959023,
+  "no trend": 0.023539668700959023,
+  "correlated omega (H38)": 0.05231037489102005,
+  "survivorship-free (H39)": 0.018308631211857017,
+  "semis floor 0 (H41)": 0.01918047079337402,
+  "SOX put hedge (H42)": 0.01918047079337402,
+  "forced cash (H44)": 0.018308631211857017,
+  "resampled weights (H47)": 1.0,
+  "valuation (H48)": 0.01918047079337402,
+  "positioning (H49)": 0.018308631211857017,
+  "earnings (H50)": 0.018308631211857017,
+  "event de-risk (H51)": 0.026155187445510025
+ },
+ "stock_bond": {
+  "hot": NaN,
+  "calm": -0.3867695960619749,
+  "now": -0.5199753373952826
+ }
+}
