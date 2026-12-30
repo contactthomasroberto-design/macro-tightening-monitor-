@@ -4,8 +4,8 @@
  "analysts": [
   "rates-credit-analyst",
   "central-bank-watcher",
+  "financials-analyst",
   "high-yield-credit-analyst",
-  "us-economist",
   "volatility-tail-strategist"
  ],
  "always": [

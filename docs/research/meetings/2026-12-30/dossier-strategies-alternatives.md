@@ -5,8 +5,8 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- DBMF : -5,4 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
-- QAI : -2,3 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- DBMF : -5,3 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- QAI : -2,5 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -25,13 +25,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,97 · Reuters (via Google News) · Russia's January oil exports from western ports seen down 10%, sources say - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiugFBVV95cUxObDdadlZPcmpMazNsZnFXeEJCcFRaM1dIaDIzTXVZdmcyWEJuYk9VUlBla3VTM0tXdTlxbzAtbzBVRWVial9uWFlWNUNoODc2SWRmY1ZXWW94Ni1tczZmc19vQjAzVVNCZVJDcFRFaUg3RTFMcjFfN2tKdXdMbHNJUHhoTGR2TC1TNHFuMXBBeERKRzVMaXp3ajlDYVU2MjNNbzZwa0ZwMFVHbVNZN0t1OWpBcWt1d0R5V2c?oc=5
+- -0,81 · Reuters (via Google News) · Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters (Fed, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5
 - -0,94 · Reuters (via Google News) · Financials drag Indian shares down as cybersecurity concerns outweigh easing oil - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRaQWRCUWY1UUNHTU5HeUt1VV9MMldId1V5RFFKa2dhdlRQeFFxVUFFQmE4S2Fzb2JJMnEwQ1dadXBiaXdXbU9GRi02RUE1UmJqV3JUSWo5QnFNeGxxdjZXWFFRblM1bW9LOUNMMEZIVlZZN1hQWU9CWEpoV256clotaVd0R1pwREdyc1lpbjg4RGV3Z3VnaEJB?oc=5
 - +0,89 · Memory chips (Google News) · Wall Street Sees 81% Upside for Micron Despite 17% Slide - TradingView (Micron, US stocks) — https://news.google.com/rss/articles/CBMitAFBVV95cUxPazFzd2UxWG5oMjFONl9mX0RwS0FHYTBtbXN2bmZEUkd3R0k5aTNaWk9BUWdvckNLci1IVHMyRVBmX29UVUpUX3hUUmtfTHRHN2V3MVlmdW8tN1ZrOW94VzlZQThJXzZKcC04QlNJZm04WWJxWnRjUHprRHVYMVllSXVYVmtIVzBmaFgxaGx1ZE41dzRrdkwzOG1BMGQ2cE1rWVVHU3A0VDZYVlhTV2ZjZHFKa0s?oc=5
 - -0,89 · Financial Times markets · Wild swings in metals markets leave traders bracing for turbulence ahead (Copper and metals) — https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee?syn-25a6b1a6=1
 - -0,89 · Bloomberg (via Google News) · Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters - Bloomberg.com (Copper and metals) — https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWlTdDN5T1hMaVBla0FlZXJzdnpobEIyemN4X2NYV1J2emM0MmFDUVUwdDJSZVFuanJsN3hYMGVxLUhLU3pCbndhQUU5eEdZRWxOb2NucEh3M0ItaDJxVmY5YW9WbDNNa01nYTlibjU1VmNLTEdDOWZMc2QtbHZzNHZyOGVWTUtaZ0RYaWR1OEplendYa1g4T0kxNVpDR25XdDViZnFvZ2lPRHJGckRiMUFQTEg?oc=5
+- -0,66 · Memory chips (Google News) · Micron Faces Apple Threat After Pentagon's CXMT Move - Apple (NASDAQ:AAPL), Micron Technology (NASDAQ:MU) - Benzinga (Micron, US stocks) — https://news.google.com/rss/articles/CBMilgFBVV95cUxPR0hpM3htVDEwdEFCQ0hOUklmSmVEV283RHhRajJSOWRELWpNU25CY2ZzTGlzWW5tR3hxM0xjanVvX1pqRXB0cG9tM3JVV3puS0x3alB5cV9zQm5FLUxMblhLNFdVVUhvYjRQUTdlNjRPZDZCdFFWWVBTSHVHWktYVXlNV2RsNGhCaXNGdnNRakVMTmt3cmc?oc=5
 - -0,90 · Reuters (via Google News) · S&P 500, Nasdaq end lower as AI worries, rising yields stir caution - Reuters (Rates, US stocks) — https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5
-- +0,66 · US stocks (Google News) · Better Quantum Computing Stock: Nvidia vs. Alphabet - Nasdaq (NVIDIA, US stocks) — https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZlZsdGQtVkpvZ2lEeU1qU0w2UXdwamg4eTBGNEFIWkFrUkVvNHF6eklOYzV4VlAyTDhLZXNwQzItQ3h0SDQ0NGhhQ1F2ZS1GU190NWd1U1llV3ZwN0dHZjZJWTFacjBTd3pVMmFKQkZrRUdSZTBaMVV2empWRkVSZUIzNEIzenpO?oc=5
-- -0,94 · Japan and Asia markets (Google News) · Wall Street Death Cross, 10-Year Yield Breaches 5.1%: KOSPI Retreats to 5,140 as Samsung Electronics, SK Hynix Plunge 3% - BigGo Finance (SK Hynix, Samsung, Korea and Taiwan, US stocks) — https://news.google.com/rss/articles/CBMidkFVX3lxTE9ibXQxdUFPeGNJaTZTMVJzejNJZ1FwWm93RVRoT1BTRHVocVd1Yy1nZmtESUItVzZEbjBueUhtcUdvRWItY2tBYVUyd2VObGdYVVJQSEUyOUNaNlkyU2xNeGxSaHNZTndQLVE5NmUwUnhtMnpveVE?oc=5
 
 ## Paris en cours du desk
 
@@ -45,18 +45,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| BITO | Crypto | hors univers | +1,6 % | -16,4 % | -46,2 % | -1,26 |
-| IBIT | Crypto | hors univers | +1,6 % | -16,4 % | -44,5 % | -1,25 |
-| VIXY | Stratégies alternatives | hors univers | +0,2 % | -15,3 % | -33,2 % | -0,37 |
-| CTA | Stratégies alternatives | univers | -1,3 % | -8,2 % | -10,0 % | -1,31 |
-| VIXM | Stratégies alternatives | univers | -0,0 % | -7,6 % | -13,8 % | -0,37 |
-| BTAL | Stratégies alternatives | univers | -4,8 % | -5,7 % | -11,7 % | -0,29 |
-| WTMF | Stratégies alternatives | univers | +0,7 % | -0,5 % | +8,9 % | +0,10 |
-| VNQI | Immobilier | hors univers | -0,2 % | +1,4 % | -5,1 % | +0,09 |
-| REM | Immobilier | hors univers | -0,9 % | +1,5 % | -21,6 % | -0,59 |
-| VNQ | Immobilier | détenu | -0,6 % | +2,7 % | +13,5 % | +0,84 |
-| AMLP | Stratégies alternatives | hors univers | -0,1 % | +4,6 % | +18,7 % | +0,84 |
-| MLPX | Stratégies alternatives | hors univers | -0,3 % | +6,0 % | +30,1 % | +1,27 |
+| BITO | Crypto | hors univers | +1,4 % | -16,6 % | -46,3 % | -1,27 |
+| IBIT | Crypto | hors univers | +1,4 % | -16,5 % | -44,6 % | -1,25 |
+| VIXY | Stratégies alternatives | hors univers | +1,1 % | -14,5 % | -32,6 % | -0,35 |
+| CTA | Stratégies alternatives | univers | -1,3 % | -8,2 % | -9,9 % | -1,31 |
+| VIXM | Stratégies alternatives | univers | +0,4 % | -7,1 % | -13,3 % | -0,34 |
+| BTAL | Stratégies alternatives | univers | -4,6 % | -5,5 % | -11,6 % | -0,27 |
+| MNA | Stratégies alternatives | univers | -0,3 % | -0,5 % | +2,5 % | -0,06 |
+| REM | Immobilier | hors univers | -1,3 % | +1,0 % | -22,0 % | -0,64 |
+| VNQI | Immobilier | hors univers | -0,6 % | +1,1 % | -5,5 % | +0,04 |
+| VNQ | Immobilier | détenu | -0,9 % | +2,3 % | +13,2 % | +0,79 |
+| AMLP | Stratégies alternatives | hors univers | -0,4 % | +4,3 % | +18,3 % | +0,80 |
+| MLPX | Stratégies alternatives | hors univers | -0,8 % | +5,4 % | +29,4 % | +1,21 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -154,11 +154,11 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 29/12 | +0 pb | +0 pb | -1 pb |
 | Spread haut rendement (OAS) | 3,51 | 29/12 | -1 pb | -6 pb | -17 pb |
-| VIX | 15,49 | 30/12 | -0,06 pt | -1,86 pt | -6,47 pt |
+| VIX | 16,30 | 30/12 | +0,75 pt | -1,05 pt | -5,66 pt |
 | VIX 3 mois | 18,45 | 29/12 | +0,20 pt | -1,44 pt | -5,37 pt |
-| MOVE (volatilité des taux) | 89,71 | 30/12 | +0,57 pt | +2,82 pt | -4,66 pt |
+| MOVE (volatilité des taux) | 89,67 | 30/12 | +0,53 pt | +2,78 pt | -4,70 pt |
 | Conditions financières (Chicago Fed) | -0,46 | 25/12 | -0,01 pt | -0,03 pt | +0,08 pt |
-| Stress financier (St. Louis Fed) | -0,24 | 18/12 | -0,01 pt | +0,63 pt | +0,59 pt |
+| Stress financier (St. Louis Fed) | -0,72 | 25/12 | -0,49 pt | -0,66 pt | -0,22 pt |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -167,7 +167,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Indicateur | Dernier | Date | Percentile | Écart z | Min. / max. | Depuis |
 |---|---|---|---|---|---|---|
 | Conditions financières (Chicago Fed, NFCI) | -0,46 | 25/12/2026 | 53 | -0,3 | -0,79 / 3,08 | 2006 |
-| Stress financier (St. Louis Fed) | -0,24 | 18/12/2026 | 54 | -0,2 | -1,13 / 9,69 | 2006 |
+| Stress financier (St. Louis Fed) | -0,72 | 25/12/2026 | 11 | -0,6 | -1,13 / 9,69 | 2006 |
 | Impulsion des conditions financières sur la croissance (Fed, FCI-G 1 an) | 0,16 | 01/11/2026 | 81 | +0,6 | -1,61 / 2,08 | 2006 |
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
@@ -181,8 +181,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,20 | 29/12/2026 | 42 | -0,1 | 0,43 / 3,05 | 2006 |
 | Taux réel 10 ans | 2,87 | 28/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 15,49 | 30/12/2026 | 35 | -0,5 | 9,14 / 82,69 | 2007 |
-| MOVE | 89,71 | 30/12/2026 | 62 | +0,1 | 36,62 / 264,60 | 2007 |
+| VIX | 16,30 | 30/12/2026 | 41 | -0,4 | 9,14 / 82,69 | 2007 |
+| MOVE | 89,67 | 30/12/2026 | 62 | +0,1 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
