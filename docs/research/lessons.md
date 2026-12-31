@@ -111,3 +111,10 @@ Le comité la relit au début de chaque séance et y ajoute au plus 3 leçons pa
   toujours dans les poids. Tant que l'invalidation n'est pas lisible par la machine, chaque desk vérifie à chaque
   séance les invalidations de ses paris ouverts contre la dernière clôture datée. Source : synthèse secteurs du
   30/12, avocat du diable du 30/12.
+
+## 2026-12-31 (séance du soir)
+- **Un pari gagné pour une autre raison que la thèse est juste au Brier et faux au post-mortem.** Le pari CPER de
+  `metals-analyst` (« rebond après z −2,3 ») gagne parce qu'un droit de douane de 15 % sur le cuivre importé aux
+  États-Unis a fait monter CPER de 10,4 % le 31/12 (synthèse secteurs) ; le pari Fed de `central-bank-watcher` a
+  gagné sur une hausse déjà annoncée. Le score se compte tel quel, mais le post-mortem écrit « bonne réponse,
+  mauvaise raison », et le comité ne lit pas ces succès comme du talent. Source : post-mortems des paris du 31/12.
