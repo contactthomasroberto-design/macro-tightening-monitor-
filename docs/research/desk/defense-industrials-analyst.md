@@ -1,6 +1,6 @@
 # Défense et infrastructures (calcul GitHub)
 
-*`defense-industrials-analyst` — 31/12/2026 07:37 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`defense-industrials-analyst` — 31/12/2026 11:01 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Global infrastructure (+0.8 pt/an) ; le moins attractif : Copper (+0.2 pt/an).
 

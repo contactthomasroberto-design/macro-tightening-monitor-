@@ -37,14 +37,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,86 · Reuters (via Google News) · Fed tightening sets gold for worst year since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
 - -0,90 · Reuters (via Google News) · Indian rupee set for worst month since March as dollar, oil harden - Reuters (Oil and energy, Dollar) — https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5
+- +0,93 · Memory chips (Google News) · Key facts: Micron sequential revenue rose 17%; 2027 HBM sold out; SSD sales neared $13B - TradingView (Micron, Memory chips) — https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUHJfSGw5a2VNSVMyZzcxM1UzRFVmVFI4QW1WY1p3ZU5IVXlTQ3hWakpMYk9tWDBiNUdjQURkSGFMNGprWC1MLUFVM1EwNVJxdV9RWlQ1NlA2Wm51OWpMVFA4OG82ekkxWnFUeEk0YVpxNmVOLWJmUFVuU0VUZ0ZqUVhnT2hMSHZBNHhzeVdSaHhlbFhUNF9sanA2YXlmbmZaR0ViN1BqZ0xYSjhjQldWZm1IcUJxNkRsNlVNWXJTZWpWNUxBZXNrcUVTS0tvYXlyUWFfYlJ3MWxTQ1lW?oc=5
+- +0,93 · Memory chips (Google News) · Key facts: Apple revenue up 15%; Samsung DRAM bill up about 30%; iPhone Duo demand beat supply - TradingView (Samsung, Memory chips) — https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX2pQbVZBclg0U0JXQVJINUxWcmd1RFRVVU0tQXZQNzJBNXNleVhvblNEaXRvRGlyTTNXQVR1Z090bU5Pb18zSmZYaVltc2d2dHUzcXJrR0ZnQ2VkUFFsRUd1NEdLdEJoZHlCZ2J0UUZ1UzA5dVVGdHp4QmlYZnU2c054bVRfMzdEQVlhOWVoS1lfUnBHWWJ1a3FqY2xqSFVONjlwRDhaeklUSXJfMHF6T3dUcmNHdXNHaWJ6WkRObEpiZV91ZExIT2E5V1VfdTJOYkg0d2lWckQ5cTRwczVXZnJoQTV5dw?oc=5
+- -0,96 · BBC Business · Household energy bills forecast to fall in spring - but by just 1% (Oil and energy) — https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss
+- +0,89 · Memory chips (Google News) · Samsung Electronics' operating profit to jump ninefold in a year, eyeing 600 trillion won next year - 머니투데이 (Samsung) — https://news.google.com/rss/articles/CBMicEFVX3lxTE40Wm4tN25wTjhlczgzb3d6SW5Rdmlxckw4dFl0ZF9PWXlGeUNxVU1wRWlGekprdUZBZWRqRFJ6UWpHSFJDSWc4RWprZE9JeGxjSnJqU2pONGhhRlZRMEF1WWxLb1kycW5lRkFfM09McDM?oc=5
 - -0,94 · Bloomberg (via Google News) · Copper to Cap Turbulent Year With First Annual Drop Since 2022 - Bloomberg.com (Copper and metals) — https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEl5VkFaYnhrNjZPRkxOckxlQU9qUVVjTTlPcmo3dmJfbTJlSUFvNGZVNC0tVWlRTUJXSVpyLTN1aWxDMkNsTzEydmRXODVFNEhqb0dsa29VLVAzeVB4dzJEZ2lGQXBiV3dwLTc4NnBibjdEdjNZaHdHT1JMZkRuVjMxazNqM1R0X0hhWGZiYnFKWVFxTEhDdUIxYVJhd3lIbGxVVFVYMVNSU1lXMEhsaWJyTQ?oc=5
 - -0,94 · Bloomberg (via Google News) · Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts - Bloomberg (Samsung) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNamwyMnhkZW9CYTJkZkJua1RqVm0waWowdDRQTFN0WWtxNmNOT1EwUFBzOXdPVHJtMVpjNUxHM1VWQmVMd1FJZkZYaUQ2dFNBSWJnTGJ6TkptbFFqUm9tYmRobHluRXhmcUpHRDN2Yi1tdU1DMFI4NHBfSVRfYy02WDJqWGh5YlY5Wm9FTnlBenkwcUh4MVJOWldwWVZUWWdSOG50QXRZaHVaQ2RhOU01WDVTcWRTQQ?oc=5
-- -0,93 · Reuters (via Google News) · World shares stay down after hawkish Fed minutes, oil drops - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5
-- +0,90 · Memory chips (Google News) · ASML Secures Around $7B Worth of Orders From SK Hynix - Electronics For You BUSINESS (SK Hynix, ASML) — https://news.google.com/rss/articles/CBMiowFBVV95cUxPeFJLdlExY1l0QUYzVm5iaGVQazgxcmdod3U3aHFhREU3YVZ1WURDVFJ1NXFoU2I5ZmdoLV9XOFpLeFJOLU9JUnNpU1dVUldxemdTRFdzS1J5Y0NoazFoenlFc0s1ZkV1RmVicEg5SFkzTFNPMEwwbk43NzJxQ0c3cTZDZ3BLeXpGeUJJTjE1MmlqSW5wVWt6bzhGa0xrelJKTTM0?oc=5
-- -0,94 · Memory chips (Google News) · Micron Falls for Eighth Straight Session as SK Hynix's ₩10 Trillion Equipment Investment Stokes Memory Oversupply Fears - BigGo Finance (SK Hynix, Micron) — https://news.google.com/rss/articles/CBMidkFVX3lxTE5VT19uUzJtVXdxT3hUSzdWMXRSaEVSZldkM0lFLUx5RWIyNjlwTDRENi03SmV3clc4ZmhYVXd0SHZKVm5OdkUycEVEd2xZWlNOX3JxeURsLUFNcnpLZkpkeUo2ZHRNTjc5VzVpY1o5SVJsdHJsaEE?oc=5
-- -0,82 · Memory chips (Google News) · Samsung and SK Hynix Face Delays in U.S. Permit Renewal for China - 조선일보 (SK Hynix, Samsung, China) — https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbTBTeVBMaGZPWThtVXctdnZLT21HRWtEMkxDOG9xQVIwa3AyZmhaOHVaLUh0blI4YlpxRDlwcTZBQTN2Ym02QXdSai1lQWJKNmg3c2ptUmhEakxvVFlSUzFwWnRyakJoQkJYdUNNTmhwRlc2M01JWWJPLU5LQ2FPY3VhOHNSZzU0?oc=5
-- -0,93 · Reuters (via Google News) · World shares stay down after Fed minutes, oil drops as US inventories rise - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5
 
 ## Paris en cours du desk
 
@@ -200,11 +200,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 107,05 | 31/12 | +0,0 % | +0,6 % | +2,2 % |
-| EUR/USD | 1,06 | 31/12 | -0,4 % | -1,1 % | -2,7 % |
-| USD/JPY | 162,45 | 31/12 | -0,2 % | +0,5 % | +1,8 % |
-| Brent | 87,86 | 31/12 | +1,0 % | -3,1 % | -7,3 % |
-| Or | 3581,40 | 31/12 | +1,4 % | -1,0 % | -1,3 % |
+| Dollar (DXY) | 106,97 | 31/12 | -0,0 % | +0,6 % | +2,1 % |
+| EUR/USD | 1,06 | 31/12 | -0,3 % | -1,0 % | -2,6 % |
+| USD/JPY | 162,53 | 31/12 | -0,1 % | +0,6 % | +1,8 % |
+| Brent | 88,90 | 31/12 | +2,1 % | -1,9 % | -6,2 % |
+| Or | 3574,90 | 31/12 | +1,2 % | -1,2 % | -1,5 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 
