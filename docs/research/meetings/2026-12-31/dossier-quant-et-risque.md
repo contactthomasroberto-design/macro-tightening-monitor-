@@ -6,20 +6,19 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 ## Qualité des données (à lire d'abord)
 
 - BIL : +0,0 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
-- LQD : -1,1 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 - CPER : +10,1 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,6 % | 38,4 % | -17,8 pts | value 57 %, committee 20 % | — |
+| SPY | 20,6 % | 38,4 % | -17,8 pts | value 58 %, committee 20 % | — |
 | AGG | 28,4 % | 40,0 % | -11,6 pts | macro 80 %, value 13 % | tendance, portage |
 | UUP | 8,2 % | 0,0 % | +8,2 pts | trend 63 %, carry 26 % | valeur |
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 70 %, value 28 % | — |
-| XLE | 5,7 % | 0,0 % | +5,7 pts | macro 40 %, trend 40 % | valeur |
+| XLE | 5,7 % | 0,0 % | +5,7 pts | macro 41 %, trend 40 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
-| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 57 %, macro 21 % | — |
+| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 56 %, macro 21 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 70 %, value 30 % | — |
 
 ## Maisons publiées (6 derniers mois)
@@ -189,7 +188,7 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 30/12 | +0 pb | -1 pb | +0 pb |
 | Spread haut rendement (OAS) | 3,56 | 30/12 | +5 pb | -2 pb | -4 pb |
-| VIX | 17,89 | 31/12 | +1,07 pt | +2,21 pt | -1,37 pt |
+| VIX | 17,69 | 31/12 | +0,87 pt | +2,01 pt | -1,57 pt |
 | VIX 3 mois | 19,12 | 30/12 | +0,67 pt | -1,01 pt | -3,51 pt |
 | MOVE (volatilité des taux) | 100,29 | 31/12 | +11,65 pt | +15,24 pt | +9,74 pt |
 | Conditions financières (Chicago Fed) | -0,46 | 25/12 | -0,01 pt | -0,03 pt | +0,08 pt |
@@ -214,14 +213,14 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Pente 10 ans - 2 ans | 0,23 | 30/12/2026 | 22 | -0,8 | -1,08 / 2,91 | 2007 |
 | Prime de terme 10 ans (ACM) | 0,71 | 30/12/2026 | 68 | +0,3 | -1,67 / 3,56 | 2007 |
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 30/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2007 |
-| Taux réel 10 ans | 2,89 | 29/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
+| Taux réel 10 ans | 2,90 | 30/12/2026 | 99 | +2,1 | -1,19 / 3,15 | 2007 |
 | Taux hypothécaire 30 ans | 7,25 | 31/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2007 |
-| VIX | 17,89 | 31/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2007 |
+| VIX | 17,69 | 31/12/2026 | 52 | -0,2 | 9,14 / 82,69 | 2007 |
 | MOVE | 100,29 | 31/12/2026 | 72 | +0,4 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
-| États-Unis - Japon 10 ans | 2,31 | 01/12/2026 | 64 | +0,2 | 0,53 / 3,93 | 2006 |
+| États-Unis - Japon 10 ans | 2,29 | 01/12/2026 | 62 | +0,2 | 0,53 / 3,93 | 2006 |
 | Haut rendement - IG (OAS) | 2,60 | 01/12/2026 | 94 | +1,7 | 1,83 / 2,85 | 2024 |
 

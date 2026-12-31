@@ -12,13 +12,13 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 70 %, value 28 % | — |
-| XLE | 5,7 % | 0,0 % | +5,7 pts | macro 40 %, trend 40 % | valeur |
-| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 57 %, macro 21 % | — |
+| XLE | 5,7 % | 0,0 % | +5,7 pts | macro 41 %, trend 40 % | valeur |
+| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 56 %, macro 21 % | — |
 | SLV | -3,0 % | 0,0 % | -3,0 pts | trend 70 %, value 30 % | — |
 | MU | 2,0 % | 0,0 % | +2,0 pts | trend 41 %, micro 31 % | — |
-| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 43 %, macro 20 % | — |
+| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 44 %, macro 20 % | — |
 | NVDA | -1,7 % | 0,0 % | -1,7 pts | trend 73 %, micro 22 % | — |
-| HYNIX | 1,5 % | 0,0 % | +1,5 pts | trend 74 %, macro 11 % | — |
+| HYNIX | 1,5 % | 0,0 % | +1,5 pts | trend 75 %, macro 11 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | -0,4 % | -12,4 % | -5,3 % | -0,97 |
-| UNG | Matières premières | hors univers | -2,5 % | -11,1 % | -28,5 % | -0,56 |
-| XHB | Secteurs US | hors univers | -1,6 % | -9,7 % | -9,6 % | -0,64 |
+| KRE | Secteurs US | hors univers | -0,4 % | -12,4 % | -5,3 % | -0,98 |
+| UNG | Matières premières | hors univers | -2,6 % | -11,2 % | -28,5 % | -0,57 |
+| XHB | Secteurs US | hors univers | -1,6 % | -9,7 % | -9,6 % | -0,65 |
 | SMH | Secteurs US | hors univers | -1,4 % | -7,4 % | +20,1 % | -0,54 |
-| WEAT | Matières premières | hors univers | -0,6 % | -6,8 % | +0,4 % | -0,92 |
+| WEAT | Matières premières | hors univers | -0,7 % | -6,9 % | +0,2 % | -0,93 |
 | DBC | Matières premières | univers | +2,5 % | -5,8 % | +26,1 % | -0,45 |
-| XLRE | Secteurs US | hors univers | -1,4 % | +1,3 % | +11,9 % | +0,67 |
-| ITA | Secteurs US | univers | -1,8 % | +2,0 % | +3,0 % | +0,34 |
-| XLC | Secteurs US | hors univers | -0,4 % | +3,1 % | -2,0 % | +0,31 |
-| PALL | Matières premières | hors univers | +5,2 % | +5,1 % | -41,1 % | -0,52 |
+| XLRE | Secteurs US | hors univers | -1,3 % | +1,3 % | +12,0 % | +0,67 |
+| ITA | Secteurs US | univers | -1,9 % | +1,9 % | +3,0 % | +0,33 |
+| XLC | Secteurs US | hors univers | -0,5 % | +3,1 % | -2,0 % | +0,30 |
+| PALL | Matières premières | hors univers | +5,2 % | +5,2 % | -41,1 % | -0,52 |
 | CPER | Matières premières | univers | +10,1 % | +8,1 % | +2,5 % | +0,13 |
-| PPLT | Matières premières | hors univers | +5,2 % | +10,2 % | -29,9 % | -0,27 |
+| PPLT | Matières premières | hors univers | +5,1 % | +10,0 % | -30,0 % | -0,28 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -206,11 +206,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 107,46 | 31/12 | +0,4 % | +1,0 % | +2,6 % |
+| Dollar (DXY) | 107,48 | 31/12 | +0,4 % | +1,0 % | +2,6 % |
 | EUR/USD | 1,05 | 31/12 | -0,8 % | -1,5 % | -3,1 % |
-| USD/JPY | 162,97 | 31/12 | +0,1 % | +0,8 % | +2,1 % |
+| USD/JPY | 162,94 | 31/12 | +0,1 % | +0,8 % | +2,1 % |
 | Brent | 90,16 | 31/12 | +3,6 % | -0,5 % | -4,9 % |
-| Or | 3587,80 | 31/12 | +1,5 % | -0,9 % | -1,1 % |
+| Or | 3584,80 | 31/12 | +1,4 % | -0,9 % | -1,2 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

@@ -1,21 +1,21 @@
 # Énergie et matières premières (calcul GitHub)
 
-*`energy-commodities-analyst` — 31/12/2026 21:12 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`energy-commodities-analyst` — 31/12/2026 21:57 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Brent crude oil (+3.6 pt/an) ; le moins attractif : Gold (-0.9 pt/an). 2 désaccord(s) avec les vues publiées.
 
-- Brent crude oil : 1 mois -2,4 %, 12 mois +113,5 %, -15 % du plus haut, vol 43 % ; familles trend +1.0, macro +0.4, regime +0.3, value +0.5, house -0.5 → **positive** (accord 80 %) ; vues publiées -0.5 (2) ; poids +4,0 % (+4,0 % vs 60/40).
+- Brent crude oil : 1 mois -2,2 %, 12 mois +113,9 %, -15 % du plus haut, vol 43 % ; familles trend +1.0, macro +0.4, regime +0.3, value +0.5, house -0.5 → **positive** (accord 80 %) ; vues publiées -0.5 (2) ; poids +4,0 % (+4,0 % vs 60/40).
 - US energy sector : 1 mois +0,1 %, 12 mois +44,1 %, -10 % du plus haut, vol 27 % ; familles trend +0.9, macro +0.4, regime +0.2, value -0.2 → **positive** (accord 75 %) ; poids +5,7 % (+5,7 % vs 60/40).
 - Commodities (diversified) : 1 mois -5,8 %, 12 mois +26,1 %, -17 % du plus haut, vol 18 % ; familles trend +0.9, macro +0.4, regime -0.0, value +1.0 → **positive** (accord 75 %) ; vues publiées +0.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
-- Copper : 1 mois +8,0 %, 12 mois +2,4 %, -14 % du plus haut, vol 33 % ; familles trend -0.2, macro +0.2, regime +0.1 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
-- Gold : 1 mois -1,2 %, 12 mois -17,5 %, -34 % du plus haut, vol 26 % ; familles trend -0.5, macro +0.0, regime -0.3, value -0.5, house +0.5 → **negative** (accord 60 %) ; vues publiées +0.5 (3) ; poids -0,4 % (-0,4 % vs 60/40).
+- Copper : 1 mois +8,1 %, 12 mois +2,5 %, -13 % du plus haut, vol 33 % ; familles trend -0.2, macro +0.2, regime +0.1 → **positive** (accord 67 %) ; poids +0,0 % (+0,0 % vs 60/40).
+- Gold : 1 mois -1,1 %, 12 mois -17,5 %, -34 % du plus haut, vol 26 % ; familles trend -0.5, macro +0.0, regime -0.3, value -0.5, house +0.5 → **negative** (accord 60 %) ; vues publiées +0.5 (3) ; poids -0,4 % (-0,4 % vs 60/40).
 - **Marché au sens large**
 - Brent future : 90 (-5 sur un mois, z -0.6 ; percentile 5 ans 71 %).
 - Brent spot : 88 (-11 sur un mois, z -1.0 ; percentile 5 ans 65 %).
-- gold future : 3,588 (-40 sur un mois, z -0.4 ; percentile 5 ans 74 %).
+- gold future : 3,585 (-43 sur un mois, z -0.4 ; percentile 5 ans 74 %).
 - US CPI energy : +14,1 % sur un an (précédent +21,2 %, au 11/2026).
 - supply-chain pressure : 1.08 (-0.16 sur un mois, z -0.6 ; percentile 5 ans 70 %).
-- Valeur relative candidate : long Brent crude oil / short Gold — écart de vues +4.4 pt/an, corrélation 1 an -0.16, ratio à z +1.3 sur un an .
+- Valeur relative candidate : long Brent crude oil / short Gold — écart de vues +4.5 pt/an, corrélation 1 an -0.16, ratio à z +1.3 sur un an .
 
 **À surveiller / à débattre**
 
@@ -24,8 +24,8 @@
 
 |  | name | 1 month | 3 months | 12 months | from 1y high | vol 3m | model tilt (pp/yr) | stance | agreement | house views | n views | weight | vs benchmark | 12-1 momentum | 1m z | 5y percentile | beta SPY | corr SPY | corr change 3m |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BNO | Brent crude oil | -2.4% | -4.2% | +113.5% | -15.3% | +43.2% | +3.6 | positive | +80.0% | -0.5 | 2 | +4.0% | +4.0% | +117% | -0.45 | +97% | -0.15 | -0.07 | -0.15 |
-| XLE | US energy sector | +0.1% | +0.6% | +44.1% | -9.8% | +26.6% | +2.8 | positive | +75.0% |  | 0 | +5.7% | +5.7% | +43% | -0.23 | +96% | +0.42 | +0.30 | -0.10 |
-| DBC | Commodities (diversified) | -5.8% | -13.4% | +26.1% | -17.3% | +18.4% | +1.4 | positive | +75.0% | +0.0 | 1 | +0.0% | +0.0% | +32% | -1.31 | +86% | +0.09 | +0.08 | -0.05 |
-| CPER | Copper | +8.0% | -9.4% | +2.4% | -13.6% | +32.9% | +0.3 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -6% | +0.95 | +85% | +0.72 | +0.39 | +0.05 |
-| GLD | Gold | -1.2% | -14.0% | -17.5% | -34.1% | +26.0% | -0.9 | negative | +60.0% | +0.5 | 3 | -0.4% | -0.4% | -17% | -0.51 | +74% | +0.32 | +0.23 | +0.25 |
+| BNO | Brent crude oil | -2.2% | -4.0% | +113.9% | -15.1% | +43.3% | +3.6 | positive | +80.0% | -0.5 | 2 | +4.0% | +4.0% | +117% | -0.43 | +97% | -0.15 | -0.07 | -0.15 |
+| XLE | US energy sector | +0.1% | +0.5% | +44.1% | -9.8% | +26.6% | +2.8 | positive | +75.0% |  | 0 | +5.7% | +5.7% | +43% | -0.23 | +96% | +0.42 | +0.30 | -0.10 |
+| DBC | Commodities (diversified) | -5.8% | -13.4% | +26.1% | -17.3% | +18.3% | +1.4 | positive | +75.0% | +0.0 | 1 | +0.0% | +0.0% | +32% | -1.31 | +86% | +0.09 | +0.08 | -0.05 |
+| CPER | Copper | +8.1% | -9.3% | +2.5% | -13.5% | +33.0% | +0.3 | positive | +66.7% |  | 0 | +0.0% | +0.0% | -6% | +0.97 | +85% | +0.72 | +0.40 | +0.06 |
+| GLD | Gold | -1.1% | -14.0% | -17.5% | -34.1% | +26.0% | -0.9 | negative | +60.0% | +0.5 | 3 | -0.4% | -0.4% | -17% | -0.50 | +74% | +0.32 | +0.23 | +0.26 |

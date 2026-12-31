@@ -1,6 +1,6 @@
 # Semi-conducteurs : noms et cycle (calcul GitHub)
 
-*`semis-tech-analyst` — 31/12/2026 21:12 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`semis-tech-analyst` — 31/12/2026 21:57 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Micron Technology (+6.9 pt/an) ; le moins attractif : NVIDIA (+0.6 pt/an).
 
@@ -9,7 +9,7 @@
 - Samsung Electronics : 1 mois -8,1 %, 12 mois +85,9 %, -43 % du plus haut, vol 65 % ; familles trend +0.8, macro +0.4, regime +0.3, micro +0.3, house +1.0 → **positive** (accord 100 %) ; vues publiées +1.0 (2) ; poids +1,7 % (+1,7 % vs 60/40).
 - Semiconductor index (hedge for the names) : 1 mois -6,2 %, 12 mois +35,6 %, -38 % du plus haut, vol 72 % ; familles trend +0.6, macro +0.3, regime +0.1, value -0.6 → **positive** (accord 75 %) ; poids +0,0 % (+0,0 % vs 60/40).
 - ASML : 1 mois +1,6 %, 12 mois +27,4 %, -32 % du plus haut, vol 54 % ; familles trend +0.3, macro +0.4, regime -0.2, micro +0.2 → **positive** (accord 75 %) ; poids +0,5 % (+0,5 % vs 60/40).
-- TSMC (ADR) : 1 mois -10,0 %, 12 mois +12,9 %, -30 % du plus haut, vol 61 % ; familles trend +0.3, macro +0.4, regime -0.3, micro +0.2 → **positive** (accord 75 %) ; poids +0,7 % (+0,7 % vs 60/40).
+- TSMC (ADR) : 1 mois -10,1 %, 12 mois +12,8 %, -30 % du plus haut, vol 61 % ; familles trend +0.3, macro +0.4, regime -0.3, micro +0.2 → **positive** (accord 75 %) ; poids +0,7 % (+0,7 % vs 60/40).
 - NVIDIA : 1 mois -13,8 %, 12 mois -27,4 %, -44 % du plus haut, vol 88 % ; familles trend -0.5, macro +0.4, regime +0.0, micro -0.4 → **negative** (accord 50 %) ; vues publiées +0.0 (1) ; poids -1,7 % (-1,7 % vs 60/40).
 - **Marché au sens large**
 - Philadelphia semis : 9,340 (-543 sur un mois, z -0.8 ; percentile 5 ans 87 %).
@@ -26,5 +26,5 @@
 | SAMSUNG | Samsung Electronics | -8.1% | -33.1% | +85.9% | -43.3% | +65.4% | +4.0 | positive | +100.0% | +1.0 | 2 | +1.7% | +1.7% | +101% | -0.83 | +86% | +0.45 | +0.13 | +0.12 |
 | SOXX | Semiconductor index (hedge for the names) | -6.2% | -30.8% | +35.6% | -37.7% | +71.6% | +3.2 | positive | +75.0% |  | 0 | +0.0% | +0.0% | +43% | -0.82 | +87% | +2.15 | +0.79 | +0.06 |
 | ASML | ASML | +1.6% | -27.4% | +27.4% | -31.7% | +54.3% | +2.5 | positive | +75.0% |  | 0 | +0.5% | +0.5% | +25% | -0.07 | +84% | +1.78 | +0.64 | +0.13 |
-| TSM | TSMC (ADR) | -10.0% | -28.0% | +12.9% | -29.9% | +61.1% | +2.1 | positive | +75.0% |  | 0 | +0.7% | +0.7% | +27% | -1.39 | +84% | +1.81 | +0.68 | +0.18 |
-| NVDA | NVIDIA | -13.8% | -42.3% | -27.4% | -43.6% | +87.9% | +0.6 | negative | +50.0% | +0.0 | 1 | -1.7% | -1.7% | -16% | -1.28 | +64% | +2.23 | +0.69 | +0.10 |
+| TSM | TSMC (ADR) | -10.1% | -28.1% | +12.8% | -30.0% | +61.1% | +2.1 | positive | +75.0% |  | 0 | +0.7% | +0.7% | +27% | -1.40 | +84% | +1.81 | +0.68 | +0.18 |
+| NVDA | NVIDIA | -13.8% | -42.3% | -27.4% | -43.5% | +87.9% | +0.6 | negative | +50.0% | +0.0 | 1 | -1.7% | -1.7% | -16% | -1.28 | +64% | +2.23 | +0.69 | +0.10 |

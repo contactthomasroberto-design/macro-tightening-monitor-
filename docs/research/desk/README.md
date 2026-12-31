@@ -1,4 +1,4 @@
-# Desk GitHub — 31/12/2026 21:12 UTC
+# Desk GitHub — 31/12/2026 21:57 UTC
 
 Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des familles de signaux sur tout l'univers, scans de tous les marchés suivis. Le comité du soir les débat.
 
@@ -8,14 +8,14 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 | `us-economist` | [Activité, emploi et inflation US (calcul GitHub)](us-economist.md) | Nowcast du PIB (2026Q4) : 2.7 % annualisé (68 % : 0.8 à 4.6). |
 | `central-bank-watcher` | [Banques centrales : prix de marché vs taux (calcul GitHub)](central-bank-watcher.md) | Fed funds effectif : 4.14 %. |
 | `quant-researcher` | [Robustesse du modèle et tests pré-enregistrés (calcul GitHub)](quant-researcher.md) | Deflated Sharpe 0.03 sur 10 configurations (< 0,95 : pas de preuve d'alpha au-delà de la chance). |
-| `signals-researcher` | [Contribution et cohérence des familles de signaux (calcul GitHub)](signals-researcher.md) | Poids de chaque famille dans les rendements attendus (somme des /contributions/, pt/an) : trend 39.8, macro 8.9, value 7.4, regime 7.0, carry 2.2, micro 1.4, committee 0.4, house 0.0, news 0.0. |
-| `portfolio-construction-quant` | [Construction : contraintes, brut, rotation (calcul GitHub)](portfolio-construction-quant.md) | Statut de l'optimiseur : optimal. Brut +110 % (plafond +160 %), actions nettes +55 %, 26 lignes, 3 shorts. |
+| `signals-researcher` | [Contribution et cohérence des familles de signaux (calcul GitHub)](signals-researcher.md) | Poids de chaque famille dans les rendements attendus (somme des /contributions/, pt/an) : trend 39.8, macro 8.8, value 7.4, regime 7.0, carry 2.2, micro 1.4, committee 0.4, house 0.0, news 0.0. |
+| `portfolio-construction-quant` | [Construction : contraintes, brut, rotation (calcul GitHub)](portfolio-construction-quant.md) | Statut de l'optimiseur : optimal. Brut +110 % (plafond +160 %), actions nettes +54 %, 25 lignes, 3 shorts. |
 | `risk-manager` | [Risque du livre (calcul GitHub)](risk-manager.md) | Volatilité ex ante +8,0 % (60/40 +9,0 %), tracking error +4,5 %. |
-| `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-14,1 %) ; 0 hors limite. |
+| `stress-testing-analyst` | [Stress tests prospectifs et crises rejouées (calcul GitHub)](stress-testing-analyst.md) | Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-14,0 %) ; 0 hors limite. |
 | `execution-trading-analyst` | [Ordres et coûts (calcul GitHub)](execution-trading-analyst.md) | 60 ordres papier, rotation +0,3 % ; coût estimé 0.00 % de la VL (0 pb). |
 | `data-quality-engineer` | [Fraîcheur et anomalies des données (calcul GitHub)](data-quality-engineer.md) | Dernière date de prix : 31/12/2026 ; instruments en retard de plus de 3 jours : aucun. |
-| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 4985 titres notés (FinBERT) sur 3 jours. |
-| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 1528 publications relevées sur 3 jours, 45 institutions. |
+| `news-desk-analyst` | [News notées : pression par actif (calcul GitHub)](news-desk-analyst.md) | 4983 titres notés (FinBERT) sur 3 jours. |
+| `research-librarian` | [Veille des publications (calcul GitHub)](research-librarian.md) | 1534 publications relevées sur 3 jours, 45 institutions. |
 | `us-equity-analyst` | [Actions US : indices, styles, secteurs (calcul GitHub)](us-equity-analyst.md) | Préféré : US energy sector (+2.8 pt/an) ; le moins attractif : US aerospace and defence (+0.7 pt/an). |
 | `europe-analyst` | [Europe : actions, euro, franc, obligations (calcul GitHub)](europe-analyst.md) | Préféré : European equities (+0.5 pt/an) ; le moins attractif : Swiss franc (-0.6 pt/an). 1 désaccord(s) avec les vues publiées. |
 | `japan-asia-analyst` | [Japon et Asie développée (calcul GitHub)](japan-asia-analyst.md) | Préféré : Korean equities (+2.5 pt/an) ; le moins attractif : Japanese yen (-0.4 pt/an). |
@@ -56,8 +56,8 @@ Notes calculées à chaque rafraîchissement, sans IA : chiffres, scores des fam
 - `rates-credit-analyst` : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.43 sur 3 mois).
 - `rates-credit-analyst` : US Treasuries 7-10y : corrélation au S&P 500 en rupture (-0.40 sur 3 mois).
 - `rates-credit-analyst` : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.37 sur 3 mois).
-- `rates-credit-analyst` : US inflation-linked Treasuries : corrélation au S&P 500 en rupture (-0.54 sur 3 mois).
-- `rates-credit-analyst` : US aggregate bonds : corrélation au S&P 500 en rupture (-0.41 sur 3 mois).
+- `rates-credit-analyst` : US inflation-linked Treasuries : corrélation au S&P 500 en rupture (-0.55 sur 3 mois).
+- `rates-credit-analyst` : US aggregate bonds : corrélation au S&P 500 en rupture (-0.42 sur 3 mois).
 - `rates-credit-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.38 sur 3 mois).
 - `high-yield-credit-analyst` : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - `high-yield-credit-analyst` : US investment-grade credit : corrélation au S&P 500 en rupture (-0.38 sur 3 mois).

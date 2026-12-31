@@ -1,6 +1,6 @@
 # Synthèse du desk GitHub (calcul GitHub)
 
-*`chief-investment-officer` — 31/12/2026 21:12 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`chief-investment-officer` — 31/12/2026 21:57 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : 27 point(s) à arbitrer au comité de ce soir.
 
@@ -27,8 +27,8 @@
 - rates-credit-analyst : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.43 sur 3 mois).
 - rates-credit-analyst : US Treasuries 7-10y : corrélation au S&P 500 en rupture (-0.40 sur 3 mois).
 - rates-credit-analyst : US Treasuries 20y+ : corrélation au S&P 500 en rupture (-0.37 sur 3 mois).
-- rates-credit-analyst : US inflation-linked Treasuries : corrélation au S&P 500 en rupture (-0.54 sur 3 mois).
-- rates-credit-analyst : US aggregate bonds : corrélation au S&P 500 en rupture (-0.41 sur 3 mois).
+- rates-credit-analyst : US inflation-linked Treasuries : corrélation au S&P 500 en rupture (-0.55 sur 3 mois).
+- rates-credit-analyst : US aggregate bonds : corrélation au S&P 500 en rupture (-0.42 sur 3 mois).
 - rates-credit-analyst : US investment-grade credit : corrélation au S&P 500 en rupture (-0.38 sur 3 mois).
 - high-yield-credit-analyst : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - high-yield-credit-analyst : US investment-grade credit : corrélation au S&P 500 en rupture (-0.38 sur 3 mois).
