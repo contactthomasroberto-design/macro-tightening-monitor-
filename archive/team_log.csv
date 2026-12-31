@@ -211,3 +211,6 @@ date,agent,status,task,summary,link
 2026-12-31,fx-strategist,terminé,"Réunion du desk Taux, crédit et changes (19h)","Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-31/synthese-taux-credit-et-changes.md
 2026-12-31,emerging-markets-analyst,terminé,Réunion du desk Actions par zone (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-31/synthese-actions-par-zone.md
 2026-12-31,cta-trend-strategist,terminé,Réunion du desk Stratégies alternatives (19h),"Position, critique, synthèse pour le CIO",docs/research/meetings/2026-12-31/synthese-strategies-alternatives.md
+2026-12-31,chief-investment-officer,terminé,"Comité du 31/12 : aucune décision, post-mortems Fed et NVDA validés",Vue périmée du comité chiffrée ; cuivre +10 % (droit de douane),docs/research/daily/2026-12-31.md
+2026-12-31,us-economist,terminé,Comité du 31/12 : avocat du diable contre l'inaction,Aucune décision de circonstance ; vue périmée transmise au propriétaire,docs/research/committee/2026-12-31/avocat-du-diable.md
+2026-12-31,risk-manager,terminé,Comité du 31/12 : actions en vigueur,"Derisk jusqu'au 07/01, gels jusqu'au 11/01",archive/committee_actions.csv
