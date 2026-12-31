@@ -5,7 +5,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- CPER : +10,4 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- CPER : +10,8 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -14,7 +14,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 70 %, value 28 % | — |
 | XLE | 5,7 % | 0,0 % | +5,7 pts | macro 40 %, trend 40 % | valeur |
 | BNO | 4,0 % | 0,0 % | +4,0 pts | trend 57 %, macro 21 % | — |
-| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 70 %, value 30 % | — |
+| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 70 %, value 30 % | — |
 | MU | 2,0 % | 0,0 % | +2,0 pts | trend 41 %, micro 31 % | — |
 | SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 43 %, macro 20 % | — |
 | NVDA | -1,7 % | 0,0 % | -1,7 pts | trend 73 %, micro 22 % | — |
@@ -40,11 +40,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - +0,92 · MarketWatch · After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 (Micron, US stocks) — https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories
 - -0,92 · Reuters (via Google News) · Fed rate hike fears drag gold towards worst annual loss since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
 - -0,93 · Bloomberg (via Google News) · US Futures Slump as Surging Copper, Oil Reignite Inflation Fears - Bloomberg (Inflation, Oil and energy, Copper and metals) — https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5
+- -0,93 · Reuters (via Google News) · Indian bonds suffer worst year since 2022 on oil shock, rate hikes - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk85ejZhY3dkTXZMazlTS1VIT3hiS0NJZ3BrLTNmQkxFX0VCcjNIVjg5aEk4YTc0emVINjExVzlvZWhWVnVqQlZGUG92eDdnWk1sd29uY0JXdFhOWWtBUmVaVV9LYXdVZUNNMWpQdGhPTENhVGRlRGdTZkF6QjFjYl9EMWRScE92YkJEaFhhek53NVM1YlpBcFp5bXJ3d01lekZqRmJHbm9uTnJfbmh4UTJtUTNqQ193bFlPLTE0a3M?oc=5
 - -0,96 · Memory chips (Google News) · Micron (NASDAQ:MU) Stock Falls 42% From Its Peak, but Wall Street Sees 91% Potential Upside in 2027 - Stocks Down Under (Micron, US stocks) — https://news.google.com/rss/articles/CBMif0FVX3lxTE1ndXRSamdEd2NCbzc1NlNWdHQzNEl3MlBaaUhIeGowR3Q0R0NqM3BtY3FYMGZRSFpLaXcwQ3dHa1lGSTMyMENPUkY1OVo0aFVqbVNJMnRhTV9KdkYyX2NVbjdUSDh4Y0d5ZlU5ZjBoRjNhQVQwNDYwck5RLTZobEE?oc=5
 - -0,96 · Memory chips (Google News) · Chamath Palihapitiya Says Micron CEO Sanjay Mehrotra Made Investors Almost $600 Billion. Shares Are Down 11% in a Week as TrendForce Warns of Weaker Gadget Demand - The Globe and Mail (Micron) — https://news.google.com/rss/articles/CBMi3wJBVV95cUxNQzQ1UnZiamIydFNvSDNkRHNFZ1Ayc0xhZGExVkgxeTFsZHRFU2RzR3JnVnFQXzZZdWI5OEYzay1FNG5ZZE5lbGNnOENSU1NFVGVLTmZLT1J1V0dPNzZaQ0ZObk1ZUHV6cUFTSXpNcWxfUVFyTk5fRkRoT0hQZEZHRzNJc3pJckFxVFBBcWh2QVNaaENXc1hsZnFYYWdrOEppNFNPYW9pMnpkbDhlRFpoRW9fbmtEdmpJM0I5ekx6TzhjM2I0ZWpNNC1BbVNCbk1OdWVQUHdhUEdPbnEtbEV4TDdOT09SYlhHVzRNcTZYVlZNeW1uUDFzdXdkNXA1RUhkSTF2Wnd5Z0JsSkVpXzZjOG9jZk4zXzN1Z2tmOEltUVgxNzVKZXFNSDE5SkR2SlUxZ0dBaDBIb2UtTXJFQ21hUmZ3YVNNMnJVNUV6YWx2Z0tXa3g2UGluTkw5OXh1ZHc?oc=5
 - -0,89 · Reuters (via Google News) · Indian rupee falls for ninth year as oil, outflows test RBI defences - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5
 - +0,87 · Bloomberg (via Google News) · Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0V6WEFuQ3Y0SkNhcUhGbHp6M20zd2Z5Q29YeUk0WGhVTlhQRzQ2UWxkXzBOZEhpVEVxNXhSRFdGSEdNTmQ2VmFaQkk1aFE5Ym54RFhfeTFGcmU5TC1FQnNORE9fSnRYSzliOTBoZnpmdEZNUFVPbnh2Sld0UjFiWGxQX1NfZm5iZkhGUVRycWFLaGNJbklTY1ZSdlhYZ3ZCbnlWdDhYMll6akk0cmFjTTdGV3hyUQ?oc=5
-- -0,89 · Bloomberg (via Google News) · US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHpJMmZ5V3JwSURPb3EzaEhYa0xsck0xeE5IbUdlTUJ4eUgyZEZQTmVjeTh4YlZSU09pcUMyQVQwRm4yWGE5bHJDb3VsajBONF9lN2V0alRMaFBGbVlwS25zNm1MU2Jud0JQNU1GaXVHY2JiY09FS3NndnNTQnZZeWVxRE9VX29oTG9YWnkwMG1MOHcyWjMyd1B2X2h5THpKQ1dVZkQtZ05FRHVHYXByZ2tKazY0dw?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | -0,8 % | -12,8 % | -5,7 % | -1,01 |
-| UNG | Matières premières | hors univers | -3,4 % | -11,9 % | -29,2 % | -0,59 |
-| XHB | Secteurs US | hors univers | -1,9 % | -9,9 % | -9,9 % | -0,67 |
-| SMH | Secteurs US | hors univers | -1,6 % | -7,6 % | +19,8 % | -0,55 |
-| WEAT | Matières premières | hors univers | -1,3 % | -7,5 % | -0,3 % | -0,98 |
-| DBC | Matières premières | univers | +2,6 % | -5,6 % | +26,3 % | -0,43 |
-| XLRE | Secteurs US | hors univers | -1,1 % | +1,6 % | +12,3 % | +0,71 |
-| ITA | Secteurs US | univers | -2,2 % | +1,6 % | +2,6 % | +0,30 |
+| KRE | Secteurs US | hors univers | -0,9 % | -12,8 % | -5,7 % | -1,01 |
+| UNG | Matières premières | hors univers | -3,2 % | -11,8 % | -29,0 % | -0,59 |
+| XHB | Secteurs US | hors univers | -2,1 % | -10,1 % | -10,1 % | -0,68 |
+| SMH | Secteurs US | hors univers | -1,7 % | -7,7 % | +19,7 % | -0,56 |
+| WEAT | Matières premières | hors univers | -1,0 % | -7,2 % | +0,0 % | -0,95 |
+| DBC | Matières premières | univers | +2,8 % | -5,5 % | +26,4 % | -0,41 |
+| ITA | Secteurs US | univers | -2,4 % | +1,4 % | +2,4 % | +0,27 |
+| XLRE | Secteurs US | hors univers | -1,2 % | +1,4 % | +12,1 % | +0,69 |
 | XLC | Secteurs US | hors univers | -1,1 % | +2,5 % | -2,6 % | +0,23 |
-| PALL | Matières premières | hors univers | +5,7 % | +5,7 % | -40,8 % | -0,49 |
-| CPER | Matières premières | univers | +10,4 % | +8,4 % | +2,8 % | +0,15 |
-| PPLT | Matières premières | hors univers | +6,1 % | +11,1 % | -29,3 % | -0,23 |
+| PALL | Matières premières | hors univers | +5,9 % | +5,9 % | -40,7 % | -0,48 |
+| CPER | Matières premières | univers | +10,8 % | +8,8 % | +3,1 % | +0,17 |
+| PPLT | Matières premières | hors univers | +6,1 % | +11,1 % | -29,3 % | -0,22 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -197,11 +197,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 107,38 | 31/12 | +0,4 % | +0,9 % | +2,5 % |
-| EUR/USD | 1,06 | 31/12 | -0,7 % | -1,4 % | -3,0 % |
-| USD/JPY | 162,87 | 31/12 | +0,1 % | +0,8 % | +2,0 % |
-| Brent | 89,95 | 31/12 | +3,4 % | -0,8 % | -5,1 % |
-| Or | 3581,80 | 31/12 | +1,4 % | -1,0 % | -1,3 % |
+| Dollar (DXY) | 107,42 | 31/12 | +0,4 % | +1,0 % | +2,6 % |
+| EUR/USD | 1,05 | 31/12 | -0,8 % | -1,4 % | -3,1 % |
+| USD/JPY | 162,86 | 31/12 | +0,1 % | +0,8 % | +2,0 % |
+| Brent | 89,49 | 31/12 | +2,8 % | -1,3 % | -5,6 % |
+| Or | 3590,80 | 31/12 | +1,6 % | -0,8 % | -1,0 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

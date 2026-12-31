@@ -5,7 +5,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- CPER : +10,4 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- CPER : +10,8 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -18,7 +18,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 | XLE | 5,7 % | 0,0 % | +5,7 pts | macro 40 %, trend 40 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
 | BNO | 4,0 % | 0,0 % | +4,0 pts | trend 57 %, macro 21 % | — |
-| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 70 %, value 30 % | — |
+| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 70 %, value 30 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -53,10 +53,10 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,92 · Reuters (via Google News) · Fed rate hike fears drag gold towards worst annual loss since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
 - -0,93 · Bloomberg (via Google News) · US Futures Slump as Surging Copper, Oil Reignite Inflation Fears - Bloomberg (Inflation, Oil and energy, Copper and metals) — https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5
 - -0,96 · Bloomberg (via Google News) · China Growth Slows to 4.6% as Xi Projects Confidence for 2027 - Bloomberg (China) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQeVRmQ1JqMkJzblBfcnlpcVFJdWhTdW1pT2hnZFptelZtTEpyaV9YWFp4TkU1LUdHQjhVVHFvbW5fZm42ZnpmRmlWS1pCbE1aMng3Mk1sRk1KLUNRLU9EQWJWVFZLUHhHcnY5YXE1Q2FCSHNYdEhyODNnQWlpMDZxaktfcUVRY3ZiS01xSzRjQkF2OGVOU053dkZyb0lSYnp5ZlJUT2FpaWtFcmtGeUk2TA?oc=5
+- -0,93 · Reuters (via Google News) · Indian bonds suffer worst year since 2022 on oil shock, rate hikes - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk85ejZhY3dkTXZMazlTS1VIT3hiS0NJZ3BrLTNmQkxFX0VCcjNIVjg5aEk4YTc0emVINjExVzlvZWhWVnVqQlZGUG92eDdnWk1sd29uY0JXdFhOWWtBUmVaVV9LYXdVZUNNMWpQdGhPTENhVGRlRGdTZkF6QjFjYl9EMWRScE92YkJEaFhhek53NVM1YlpBcFp5bXJ3d01lekZqRmJHbm9uTnJfbmh4UTJtUTNqQ193bFlPLTE0a3M?oc=5
 - -0,94 · Reuters (via Google News) · BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters (China) — https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHB5T0FRTm4zYXJpdHY4d3FZcGh1N2E0SC1FV2FCZXk3N0VHYkNVWmlGS0taVWNTWUx5WmxmZGlWemwwbVZyYjdBNTN1cnZHeFRZRVB2SkloVi1BaFBUUFM4NFNHTzdJOVFTVm51bUdBb3JNUWkySld6OEwtbFJHaW16V0xZcGd1ZWxub3AxcHNnRnNGLVpQRVpjLS1vaXY2eVowak1Mc1lxWi04clowdTNyeDJiTTM4YlM2RTh1NWFMZjF0MXNuek5wSF9Vdw?oc=5
 - -0,96 · Memory chips (Google News) · Micron (NASDAQ:MU) Stock Falls 42% From Its Peak, but Wall Street Sees 91% Potential Upside in 2027 - Stocks Down Under (Micron, US stocks) — https://news.google.com/rss/articles/CBMif0FVX3lxTE1ndXRSamdEd2NCbzc1NlNWdHQzNEl3MlBaaUhIeGowR3Q0R0NqM3BtY3FYMGZRSFpLaXcwQ3dHa1lGSTMyMENPUkY1OVo0aFVqbVNJMnRhTV9KdkYyX2NVbjdUSDh4Y0d5ZlU5ZjBoRjNhQVQwNDYwck5RLTZobEE?oc=5
 - -0,96 · Memory chips (Google News) · Chamath Palihapitiya Says Micron CEO Sanjay Mehrotra Made Investors Almost $600 Billion. Shares Are Down 11% in a Week as TrendForce Warns of Weaker Gadget Demand - The Globe and Mail (Micron) — https://news.google.com/rss/articles/CBMi3wJBVV95cUxNQzQ1UnZiamIydFNvSDNkRHNFZ1Ayc0xhZGExVkgxeTFsZHRFU2RzR3JnVnFQXzZZdWI5OEYzay1FNG5ZZE5lbGNnOENSU1NFVGVLTmZLT1J1V0dPNzZaQ0ZObk1ZUHV6cUFTSXpNcWxfUVFyTk5fRkRoT0hQZEZHRzNJc3pJckFxVFBBcWh2QVNaaENXc1hsZnFYYWdrOEppNFNPYW9pMnpkbDhlRFpoRW9fbmtEdmpJM0I5ekx6TzhjM2I0ZWpNNC1BbVNCbk1OdWVQUHdhUEdPbnEtbEV4TDdOT09SYlhHVzRNcTZYVlZNeW1uUDFzdXdkNXA1RUhkSTF2Wnd5Z0JsSkVpXzZjOG9jZk4zXzN1Z2tmOEltUVgxNzVKZXFNSDE5SkR2SlUxZ0dBaDBIb2UtTXJFQ21hUmZ3YVNNMnJVNUV6YWx2Z0tXa3g2UGluTkw5OXh1ZHc?oc=5
-- -0,89 · Reuters (via Google News) · Indian rupee falls for ninth year as oil, outflows test RBI defences - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5
 
 ## Paris en cours du desk
 
@@ -187,9 +187,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 30/12 | +0 pb | -1 pb | +0 pb |
 | Spread haut rendement (OAS) | 3,56 | 30/12 | +5 pb | -2 pb | -4 pb |
-| VIX | 18,68 | 31/12 | +1,86 pt | +3,00 pt | -0,58 pt |
+| VIX | 19,12 | 31/12 | +2,30 pt | +3,44 pt | -0,14 pt |
 | VIX 3 mois | 19,12 | 30/12 | +0,67 pt | -1,01 pt | -3,51 pt |
-| MOVE (volatilité des taux) | 96,05 | 31/12 | +7,41 pt | +11,00 pt | +5,50 pt |
+| MOVE (volatilité des taux) | 97,88 | 31/12 | +9,24 pt | +12,83 pt | +7,33 pt |
 | Conditions financières (Chicago Fed) | -0,46 | 25/12 | -0,01 pt | -0,03 pt | +0,08 pt |
 | Stress financier (St. Louis Fed) | -0,72 | 25/12 | -0,49 pt | -0,66 pt | -0,22 pt |
 
@@ -210,12 +210,12 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,56 | 30/12/2026 | 93 | +1,5 | 2,59 / 4,61 | 2024 |
 | Pente 10 ans - 3 mois | 0,60 | 30/12/2026 | 32 | -0,5 | -1,89 / 3,83 | 2007 |
 | Pente 10 ans - 2 ans | 0,23 | 30/12/2026 | 22 | -0,8 | -1,08 / 2,91 | 2007 |
-| Prime de terme 10 ans (ACM) | 0,70 | 29/12/2026 | 68 | +0,3 | -1,67 / 3,56 | 2006 |
+| Prime de terme 10 ans (ACM) | 0,71 | 30/12/2026 | 68 | +0,3 | -1,67 / 3,56 | 2007 |
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 30/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2007 |
 | Taux réel 10 ans | 2,89 | 29/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
-| Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 18,68 | 31/12/2026 | 58 | -0,1 | 9,14 / 82,69 | 2007 |
-| MOVE | 96,05 | 31/12/2026 | 68 | +0,3 | 36,62 / 264,60 | 2007 |
+| Taux hypothécaire 30 ans | 7,25 | 31/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2007 |
+| VIX | 19,12 | 31/12/2026 | 60 | -0,1 | 9,14 / 82,69 | 2007 |
+| MOVE | 97,88 | 31/12/2026 | 70 | +0,4 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

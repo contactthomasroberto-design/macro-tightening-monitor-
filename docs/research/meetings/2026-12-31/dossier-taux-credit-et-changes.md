@@ -54,18 +54,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| UDN | Devises | hors univers | -0,2 % | -6,2 % | -10,9 % | -2,40 |
-| EDV | Obligations d'État | hors univers | -1,9 % | -4,6 % | -11,7 % | -0,51 |
-| FXF | Devises | univers | -0,5 % | -3,2 % | -9,8 % | -1,27 |
-| FXE | Devises | univers | -0,4 % | -2,7 % | -9,4 % | -1,52 |
-| IGOV | Obligations d'État | hors univers | -0,7 % | -2,6 % | -7,9 % | -0,92 |
-| FXB | Devises | hors univers | -0,2 % | -2,5 % | -4,0 % | -0,98 |
+| UDN | Devises | hors univers | -0,3 % | -6,3 % | -10,9 % | -2,42 |
+| EDV | Obligations d'État | hors univers | -2,3 % | -5,0 % | -12,1 % | -0,56 |
+| FXF | Devises | univers | -0,5 % | -3,3 % | -9,9 % | -1,29 |
+| FXE | Devises | univers | -0,4 % | -2,8 % | -9,4 % | -1,54 |
+| IGOV | Obligations d'État | hors univers | -0,9 % | -2,7 % | -8,1 % | -0,96 |
+| FXB | Devises | hors univers | -0,2 % | -2,5 % | -4,1 % | -1,00 |
 | SRLN | Crédit | hors univers | -0,0 % | +0,1 % | +3,7 % | +0,67 |
-| SHY | Obligations d'État | détenu | -0,1 % | +0,2 % | +1,4 % | +0,84 |
+| SHY | Obligations d'État | détenu | -0,2 % | +0,2 % | +1,4 % | +0,80 |
 | BKLN | Crédit | hors univers | -0,1 % | +0,3 % | +3,8 % | +0,88 |
-| FLOT | Crédit | hors univers | +0,1 % | +0,4 % | +4,2 % | +1,84 |
+| FLOT | Crédit | hors univers | +0,0 % | +0,3 % | +4,2 % | +1,83 |
 | BIL | Obligations d'État | univers | +0,0 % | +0,4 % | +3,7 % | +10,54 |
-| UUP | Devises | détenu | +0,4 % | +0,6 % | +11,3 % | +1,05 |
+| UUP | Devises | détenu | +0,5 % | +0,6 % | +11,3 % | +1,07 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -198,7 +198,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 | Pente 10 ans - 2 ans | 0,23 | 30/12 | +1 pb | +6 pb | +4 pb |
 | Taux réel 10 ans (TIPS) | 2,89 | 29/12 | +2 pb | +2 pb | +10 pb |
 | Point mort d'inflation 10 ans | 2,16 | 30/12 | -2 pb | +0 pb | +1 pb |
-| Prime de terme 10 ans (ACM) | 0,70 | 29/12 | +3 pb | +5 pb | +3 pb |
+| Prime de terme 10 ans (ACM) | 0,71 | 30/12 | +1 pb | +5 pb | +8 pb |
 | BCE, taux de dépôt | 2,75 | 31/12 | +0 pb | +0 pb | +25 pb |
 | Zone euro AAA 2 ans | 3,03 | 29/12 | +2 pb | +5 pb | +1 pb |
 | Zone euro AAA 10 ans | 3,34 | 29/12 | +3 pb | +8 pb | +3 pb |
@@ -212,9 +212,9 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 30/12 | +0 pb | -1 pb | +0 pb |
 | Spread haut rendement (OAS) | 3,56 | 30/12 | +5 pb | -2 pb | -4 pb |
-| VIX | 18,68 | 31/12 | +1,86 pt | +3,00 pt | -0,58 pt |
+| VIX | 19,12 | 31/12 | +2,30 pt | +3,44 pt | -0,14 pt |
 | VIX 3 mois | 19,12 | 30/12 | +0,67 pt | -1,01 pt | -3,51 pt |
-| MOVE (volatilité des taux) | 96,05 | 31/12 | +7,41 pt | +11,00 pt | +5,50 pt |
+| MOVE (volatilité des taux) | 97,88 | 31/12 | +9,24 pt | +12,83 pt | +7,33 pt |
 | Conditions financières (Chicago Fed) | -0,46 | 25/12 | -0,01 pt | -0,03 pt | +0,08 pt |
 | Stress financier (St. Louis Fed) | -0,72 | 25/12 | -0,49 pt | -0,66 pt | -0,22 pt |
 
@@ -222,11 +222,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 107,38 | 31/12 | +0,4 % | +0,9 % | +2,5 % |
-| EUR/USD | 1,06 | 31/12 | -0,7 % | -1,4 % | -3,0 % |
-| USD/JPY | 162,87 | 31/12 | +0,1 % | +0,8 % | +2,0 % |
-| Brent | 89,95 | 31/12 | +3,4 % | -0,8 % | -5,1 % |
-| Or | 3581,80 | 31/12 | +1,4 % | -1,0 % | -1,3 % |
+| Dollar (DXY) | 107,42 | 31/12 | +0,4 % | +1,0 % | +2,6 % |
+| EUR/USD | 1,05 | 31/12 | -0,8 % | -1,4 % | -3,1 % |
+| USD/JPY | 162,86 | 31/12 | +0,1 % | +0,8 % | +2,0 % |
+| Brent | 89,49 | 31/12 | +2,8 % | -1,3 % | -5,6 % |
+| Or | 3590,80 | 31/12 | +1,6 % | -0,8 % | -1,0 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -245,12 +245,12 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,56 | 30/12/2026 | 93 | +1,5 | 2,59 / 4,61 | 2024 |
 | Pente 10 ans - 3 mois | 0,60 | 30/12/2026 | 32 | -0,5 | -1,89 / 3,83 | 2007 |
 | Pente 10 ans - 2 ans | 0,23 | 30/12/2026 | 22 | -0,8 | -1,08 / 2,91 | 2007 |
-| Prime de terme 10 ans (ACM) | 0,70 | 29/12/2026 | 68 | +0,3 | -1,67 / 3,56 | 2006 |
+| Prime de terme 10 ans (ACM) | 0,71 | 30/12/2026 | 68 | +0,3 | -1,67 / 3,56 | 2007 |
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 30/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2007 |
 | Taux réel 10 ans | 2,89 | 29/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
-| Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 18,68 | 31/12/2026 | 58 | -0,1 | 9,14 / 82,69 | 2007 |
-| MOVE | 96,05 | 31/12/2026 | 68 | +0,3 | 36,62 / 264,60 | 2007 |
+| Taux hypothécaire 30 ans | 7,25 | 31/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2007 |
+| VIX | 19,12 | 31/12/2026 | 60 | -0,1 | 9,14 / 82,69 | 2007 |
+| MOVE | 97,88 | 31/12/2026 | 70 | +0,4 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

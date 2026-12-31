@@ -10,7 +10,13 @@ Aucun mouvement inhabituel.
 
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
-| CPER | Matières premières | univers | +10,4 % | **+5,0** |
+| CPER | Matières premières | univers | +10,8 % | **+5,1** |
+| LQD | Crédit | univers | -1,0 % | **-2,8** |
+| VCIT | Crédit | hors univers | -0,9 % | **-2,8** |
+| DBB | Matières premières | hors univers | +3,8 % | **+2,8** |
 | BIL | Obligations d'État | univers | +0,0 % | **+2,7** |
-| DBB | Matières premières | hors univers | +3,5 % | **+2,6** |
-| COPX | Thématiques | hors univers | +7,8 % | **+2,5** |
+| MBB | Crédit | hors univers | -1,0 % | **-2,7** |
+| PCY | Crédit | hors univers | -1,3 % | **-2,6** |
+| AGG | Crédit | détenu | -0,8 % | **-2,5** |
+| COPX | Thématiques | hors univers | +7,9 % | **+2,5** |
+| BND | Crédit | hors univers | -0,8 % | **-2,5** |

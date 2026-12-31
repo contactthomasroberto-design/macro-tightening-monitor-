@@ -13,8 +13,8 @@ Note du desk : [docs/research/desk/rates-credit-analyst.md](desk/rates-credit-an
 
 - desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - desk : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- desk : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.46 sur 3 mois).
-- desk : US Treasuries 7-10y : corrélation au S&P 500 en rupture (-0.41 sur 3 mois).
+- desk : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.45 sur 3 mois).
+- desk : US Treasuries 7-10y : corrélation au S&P 500 en rupture (-0.40 sur 3 mois).
 
 ### `financials-analyst` — score 3.1
 
@@ -22,7 +22,7 @@ Note du desk : [docs/research/desk/financials-analyst.md](desk/financials-analys
 
 - desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - desk : Mouvement anormal : St Louis financial stress : -0.72 (-0.58 sur un mois, z -2.2 ; percentile 5 ans 23 %) ⚠.
-- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.38 sur 3 mois).
+- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.37 sur 3 mois).
 
 ### `us-economist` — score 2.9
 
@@ -35,7 +35,7 @@ Note du desk : [docs/research/desk/us-economist.md](desk/us-economist.md)
 
 Note du desk : [docs/research/desk/emerging-markets-analyst.md](desk/emerging-markets-analyst.md)
 
-- desk : Indian equities : corrélation au S&P 500 en rupture (-0.48 sur 3 mois).
+- desk : Indian equities : corrélation au S&P 500 en rupture (-0.47 sur 3 mois).
 - pas au comité depuis 13 jours
 
 ### `cta-trend-strategist` — score 2.9

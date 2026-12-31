@@ -60,18 +60,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| EWT | Actions émergentes | détenu | -0,4 % | -11,7 % | +30,7 % | -0,64 |
-| VNM | Actions émergentes | hors univers | +0,1 % | -7,8 % | -20,8 % | -0,92 |
-| EIDO | Actions émergentes | hors univers | -0,3 % | -6,6 % | -44,0 % | -1,17 |
-| EWY | Actions émergentes | détenu | -0,2 % | -6,3 % | +43,6 % | -0,24 |
-| VWO | Actions émergentes | hors univers | +0,2 % | -6,1 % | -2,8 % | -0,91 |
-| IWM | Actions US | hors univers | -1,3 % | -5,6 % | +6,4 % | -0,44 |
-| MTUM | Actions US | univers | -1,1 % | +0,7 % | +7,1 % | -0,33 |
-| ARGT | Actions émergentes | hors univers | +0,1 % | +0,7 % | -21,8 % | -0,52 |
-| EPHE | Actions émergentes | hors univers | -0,4 % | +0,9 % | -10,3 % | -0,23 |
-| FXI | Actions émergentes | hors univers | +0,9 % | +1,8 % | -14,9 % | -0,23 |
-| QAT | Actions émergentes | hors univers | -0,7 % | +2,7 % | +2,7 % | +1,00 |
-| TUR | Actions émergentes | hors univers | +2,0 % | +3,3 % | -8,9 % | -0,22 |
+| EWT | Actions émergentes | détenu | -0,7 % | -12,0 % | +30,3 % | -0,67 |
+| VNM | Actions émergentes | hors univers | +0,1 % | -7,7 % | -20,7 % | -0,91 |
+| EIDO | Actions émergentes | hors univers | -0,5 % | -6,7 % | -44,1 % | -1,18 |
+| EWY | Actions émergentes | détenu | -0,6 % | -6,7 % | +43,0 % | -0,26 |
+| VWO | Actions émergentes | hors univers | +0,1 % | -6,2 % | -2,9 % | -0,91 |
+| IWM | Actions US | hors univers | -1,3 % | -5,6 % | +6,3 % | -0,44 |
+| MTUM | Actions US | univers | -1,2 % | +0,6 % | +7,0 % | -0,34 |
+| ARGT | Actions émergentes | hors univers | +0,0 % | +0,7 % | -21,8 % | -0,52 |
+| EPHE | Actions émergentes | hors univers | -0,5 % | +0,9 % | -10,4 % | -0,24 |
+| FXI | Actions émergentes | hors univers | +0,9 % | +1,9 % | -14,9 % | -0,23 |
+| QAT | Actions émergentes | hors univers | -0,6 % | +2,7 % | +2,7 % | +1,02 |
+| TUR | Actions émergentes | hors univers | +1,9 % | +3,2 % | -9,0 % | -0,23 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -232,18 +232,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | -1,9 % | +0,1 % | -6,3 % |
-| Crédit | 16 | -0,8 % | -0,6 % | -1,5 % |
-| Obligations d'État | 12 | -0,6 % | -1,1 % | -1,5 % |
-| Actions monde | 18 | -1,1 % | -1,6 % | +5,3 % |
-| Devises | 9 | -0,5 % | -1,9 % | -4,2 % |
-| Secteurs US | 17 | -1,9 % | -2,1 % | +10,4 % |
-| Actions US | 13 | -1,5 % | -2,2 % | +7,9 % |
-| Actions émergentes | 22 | -0,6 % | -2,4 % | -5,3 % |
-| Thématiques | 9 | -1,9 % | -2,6 % | -11,7 % |
-| Stratégies alternatives | 15 | -1,3 % | -2,7 % | -4,5 % |
-| Matières premières | 18 | -0,9 % | -2,8 % | -2,4 % |
-| Crypto | 3 | +3,9 % | -18,9 % | -45,9 % |
+| Immobilier | 3 | -1,5 % | +0,1 % | -6,3 % |
+| Crédit | 16 | -0,9 % | -0,7 % | -1,6 % |
+| Obligations d'État | 12 | -0,7 % | -1,2 % | -1,5 % |
+| Actions monde | 18 | -1,1 % | -1,6 % | +5,2 % |
+| Devises | 9 | -0,6 % | -2,1 % | -4,2 % |
+| Stratégies alternatives | 15 | -0,8 % | -2,2 % | -4,6 % |
+| Secteurs US | 17 | -2,0 % | -2,3 % | +10,2 % |
+| Actions US | 13 | -1,5 % | -2,3 % | +8,0 % |
+| Actions émergentes | 22 | -0,8 % | -2,5 % | -5,3 % |
+| Thématiques | 9 | -2,0 % | -2,6 % | -11,6 % |
+| Matières premières | 18 | -0,8 % | -2,8 % | -2,5 % |
+| Crypto | 3 | +4,1 % | -18,8 % | -45,8 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

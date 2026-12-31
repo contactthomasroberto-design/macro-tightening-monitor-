@@ -3,7 +3,7 @@ date,agent,ticker,direction,threshold,horizon,probability,naive,edge,low_edge,vo
 2026-12-15,financials-analyst,LQD,below,0.0,2027-01-22,0.45,0.4,0.05,False,0,,,,docs/research/notes/2026-12-15/financials-analyst.md
 2026-12-15,metals-analyst,GLD,above,-0.02,2027-01-15,0.55,0.769,-0.219,False,0,,,,docs/research/notes/2026-12-15/metals-analyst.md
 2026-12-15,metals-analyst,CPER,above,0.0,2027-01-15,0.55,0.57,-0.02,True,0,,,,docs/research/notes/2026-12-15/metals-analyst.md
-2026-12-15,rates-credit-analyst,SHY,above,0.0025,2027-01-15,0.58,0.364,0.216,False,0,,,,docs/research/notes/2026-12-15/rates-credit-analyst.md
+2026-12-15,rates-credit-analyst,SHY,above,0.0025,2027-01-15,0.58,0.363,0.217,False,0,,,,docs/research/notes/2026-12-15/rates-credit-analyst.md
 2026-12-15,rates-credit-analyst,LQD,below,0.0,2027-01-22,0.46,0.4,0.06,False,0,,,,docs/research/notes/2026-12-15/rates-credit-analyst.md
 2026-12-15,risk-manager,HYG,below,-0.02,2027-01-22,0.3,0.083,0.217,False,0,,,,docs/research/notes/2026-12-15/risk-manager.md
 2026-12-15,risk-manager,SPY,below,-0.03,2027-01-15,0.35,0.152,0.198,False,0,,,,docs/research/notes/2026-12-15/risk-manager.md

@@ -5,9 +5,33 @@
    "id": "CPER",
    "label": "CPER (Matières premières)",
    "date": "2026-12-31",
-   "change": 0.10445,
+   "change": 0.10783,
    "pct": true,
-   "z": 4.956779607916592
+   "z": 5.051043652018556
+  },
+  {
+   "id": "LQD",
+   "label": "LQD (Crédit)",
+   "date": "2026-12-31",
+   "change": -0.00998,
+   "pct": true,
+   "z": -2.817993392147771
+  },
+  {
+   "id": "VCIT",
+   "label": "VCIT (Crédit)",
+   "date": "2026-12-31",
+   "change": -0.00852,
+   "pct": true,
+   "z": -2.8008036243864542
+  },
+  {
+   "id": "DBB",
+   "label": "DBB (Matières premières)",
+   "date": "2026-12-31",
+   "change": 0.03783,
+   "pct": true,
+   "z": 2.7734384731235435
   },
   {
    "id": "BIL",
@@ -18,20 +42,44 @@
    "z": 2.700302884488603
   },
   {
-   "id": "DBB",
-   "label": "DBB (Matières premières)",
+   "id": "MBB",
+   "label": "MBB (Crédit)",
    "date": "2026-12-31",
-   "change": 0.0347,
+   "change": -0.00966,
    "pct": true,
-   "z": 2.5710404805771194
+   "z": -2.6865407496374156
+  },
+  {
+   "id": "PCY",
+   "label": "PCY (Crédit)",
+   "date": "2026-12-31",
+   "change": -0.01298,
+   "pct": true,
+   "z": -2.6471108954998757
+  },
+  {
+   "id": "AGG",
+   "label": "AGG (Crédit)",
+   "date": "2026-12-31",
+   "change": -0.00751,
+   "pct": true,
+   "z": -2.539785983736056
   },
   {
    "id": "COPX",
    "label": "COPX (Thématiques)",
    "date": "2026-12-31",
-   "change": 0.07799,
+   "change": 0.07884,
    "pct": true,
-   "z": 2.514374517150155
+   "z": 2.538787756224504
+  },
+  {
+   "id": "BND",
+   "label": "BND (Crédit)",
+   "date": "2026-12-31",
+   "change": -0.00757,
+   "pct": true,
+   "z": -2.5171768862286075
   }
  ],
  "analogs": [
