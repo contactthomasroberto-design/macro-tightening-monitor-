@@ -5,8 +5,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- DBMF : -5,1 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
-- QAI : -2,5 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- CPER : +10,2 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -50,14 +49,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
-- -0,86 · Reuters (via Google News) · Fed tightening sets gold for worst year since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
-- +0,89 · Bloomberg (via Google News) · Chinese Holdings of Overseas Debt Climb 7% to New All-Time High - Bloomberg.com (China) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNTjE5T1B4dDNUemttekFKWXZvOWF3TFVVWWswbDRuRkZ6ekp4dHEyVWZlRUdXTHY4aE1zNklYcnJXaTEwY1M1SWtzZVp1eDBSMnltbTZHUVpUVzl4dG4zTnotdERhX2V3MWE5YXBWbUdHUGVneTV1VmFPWkprRi1QRlRQaHJfZEhROUNxcGlNSWZIenloTVJ3X3djYmM2UUdkcU96UzVZeDdPd1VsUzdQbDRyYw?oc=5
-- -0,90 · Reuters (via Google News) · Indian rupee set for worst month since March as dollar, oil harden - Reuters (Oil and energy, Dollar) — https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5
-- -0,93 · Reuters (via Google News) · China's factory slump persists in December as demand sags - Reuters (China) — https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXpiUkVPdXBINDdHM2VMMEE5YzEyMVpUd1FGN2J0Q183OXBxS2ZrZE1pSmZ3akN1cFFGVHFTOVAySmkwMVVCb2tRcU9leGZLYmd6UmxOZnFZVEgteU5FODk4Ql9JSUNVaVB3dGd0VkhJR0tESHV2YmpmOXNDd29kME5mMG4wS2RaUGV2UVBSbHNqVXJhT0I4YWtVVmpHRFAyWk41dQ?oc=5
-- +0,93 · Memory chips (Google News) · Key facts: Micron sequential revenue rose 17%; 2027 HBM sold out; SSD sales neared $13B - TradingView (Micron, Memory chips) — https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUHJfSGw5a2VNSVMyZzcxM1UzRFVmVFI4QW1WY1p3ZU5IVXlTQ3hWakpMYk9tWDBiNUdjQURkSGFMNGprWC1MLUFVM1EwNVJxdV9RWlQ1NlA2Wm51OWpMVFA4OG82ekkxWnFUeEk0YVpxNmVOLWJmUFVuU0VUZ0ZqUVhnT2hMSHZBNHhzeVdSaHhlbFhUNF9sanA2YXlmbmZaR0ViN1BqZ0xYSjhjQldWZm1IcUJxNkRsNlVNWXJTZWpWNUxBZXNrcUVTS0tvYXlyUWFfYlJ3MWxTQ1lW?oc=5
-- +0,93 · Memory chips (Google News) · Key facts: Apple revenue up 15%; Samsung DRAM bill up about 30%; iPhone Duo demand beat supply - TradingView (Samsung, Memory chips) — https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX2pQbVZBclg0U0JXQVJINUxWcmd1RFRVVU0tQXZQNzJBNXNleVhvblNEaXRvRGlyTTNXQVR1Z090bU5Pb18zSmZYaVltc2d2dHUzcXJrR0ZnQ2VkUFFsRUd1NEdLdEJoZHlCZ2J0UUZ1UzA5dVVGdHp4QmlYZnU2c054bVRfMzdEQVlhOWVoS1lfUnBHWWJ1a3FqY2xqSFVONjlwRDhaeklUSXJfMHF6T3dUcmNHdXNHaWJ6WkRObEpiZV91ZExIT2E5V1VfdTJOYkg0d2lWckQ5cTRwczVXZnJoQTV5dw?oc=5
-- -0,96 · BBC Business · Household energy bills forecast to fall in spring - but by just 1% (Oil and energy) — https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss
-- +0,89 · Memory chips (Google News) · Samsung Electronics' operating profit to jump ninefold in a year, eyeing 600 trillion won next year - 머니투데이 (Samsung) — https://news.google.com/rss/articles/CBMicEFVX3lxTE40Wm4tN25wTjhlczgzb3d6SW5Rdmlxckw4dFl0ZF9PWXlGeUNxVU1wRWlGekprdUZBZWRqRFJ6UWpHSFJDSWc4RWprZE9JeGxjSnJqU2pONGhhRlZRMEF1WWxLb1kycW5lRkFfM09McDM?oc=5
+- +0,92 · MarketWatch · After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 (Micron, US stocks) — https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories
+- -0,96 · Bloomberg (via Google News) · China Growth Slows to 4.6% as Xi Projects Confidence for 2027 - Bloomberg (China) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQeVRmQ1JqMkJzblBfcnlpcVFJdWhTdW1pT2hnZFptelZtTEpyaV9YWFp4TkU1LUdHQjhVVHFvbW5fZm42ZnpmRmlWS1pCbE1aMng3Mk1sRk1KLUNRLU9EQWJWVFZLUHhHcnY5YXE1Q2FCSHNYdEhyODNnQWlpMDZxaktfcUVRY3ZiS01xSzRjQkF2OGVOU053dkZyb0lSYnp5ZlJUT2FpaWtFcmtGeUk2TA?oc=5
+- -0,94 · Reuters (via Google News) · BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters (China) — https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHB5T0FRTm4zYXJpdHY4d3FZcGh1N2E0SC1FV2FCZXk3N0VHYkNVWmlGS0taVWNTWUx5WmxmZGlWemwwbVZyYjdBNTN1cnZHeFRZRVB2SkloVi1BaFBUUFM4NFNHTzdJOVFTVm51bUdBb3JNUWkySld6OEwtbFJHaW16V0xZcGd1ZWxub3AxcHNnRnNGLVpQRVpjLS1vaXY2eVowak1Mc1lxWi04clowdTNyeDJiTTM4YlM2RTh1NWFMZjF0MXNuek5wSF9Vdw?oc=5
+- -0,89 · Reuters (via Google News) · Indian rupee falls for ninth year as oil, outflows test RBI defences - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5
+- +0,87 · Bloomberg (via Google News) · Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0V6WEFuQ3Y0SkNhcUhGbHp6M20zd2Z5Q29YeUk0WGhVTlhQRzQ2UWxkXzBOZEhpVEVxNXhSRFdGSEdNTmQ2VmFaQkk1aFE5Ym54RFhfeTFGcmU5TC1FQnNORE9fSnRYSzliOTBoZnpmdEZNUFVPbnh2Sld0UjFiWGxQX1NfZm5iZkhGUVRycWFLaGNJbklTY1ZSdlhYZ3ZCbnlWdDhYMll6akk0cmFjTTdGV3hyUQ?oc=5
+- +0,86 · Reuters (via Google News) · Xi says China attains year's major economic goals, expects growth of about 4.6% - Reuters (China) — https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWZtNlV1eHgtcUhneGxSdzRmNnRnRkNGdHZKUjMwUGUzU2lKMHFWLXMwdFRvZWN3cEpsMm5nREhyVklGcmd2dHFYcGhBSWFBenktMGNxQnlWV213M1M3YkY1SzJ1bVNCMmNiUE11TG1pOTBka3NyN0xMVUp2SFF5U3paR08xcXl6STBYdnhpamJ4ZzZSeThDZHZueWNUVUlCazVtOHZmaDEzaVZNUjM5UTJRZGJfanRhOUlZMw?oc=5
+- -0,89 · Bloomberg (via Google News) · US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHpJMmZ5V3JwSURPb3EzaEhYa0xsck0xeE5IbUdlTUJ4eUgyZEZQTmVjeTh4YlZSU09pcUMyQVQwRm4yWGE5bHJDb3VsajBONF9lN2V0alRMaFBGbVlwS25zNm1MU2Jud0JQNU1GaXVHY2JiY09FS3NndnNTQnZZeWVxRE9VX29oTG9YWnkwMG1MOHcyWjMyd1B2X2h5THpKQ1dVZkQtZ05FRHVHYXByZ2tKazY0dw?oc=5
+- -0,96 · Memory chips (Google News) · Wall Street stays bullish on Micron for 2027 after its stock fell 42% from June highs - PrimeXBT (Micron, US stocks) — https://news.google.com/rss/articles/CBMirwFBVV95cUxOOEJ5VnVGdjNkOEpEU3p0eXZ1OUswMVEtZTRTYTljQjlzTlA2SUdjX0NoV19QRXlRUDc0NTFZNmxqRklwNGdhZEpkVUwtc0tDSmIyXzBCYjVlbU9NWTZEUXcxczFQN2JOOTE0cTUxMFVtRjA0WGJIWmR1SXVHNnpRYmFlS3pIQnp2dzNxWkZrTkx4U3hOYUdMZE1xRW5qNWtTa0xEQ3FDdjRDclhDdnlz?oc=5
 
 ## Paris en cours du desk
 
@@ -188,9 +187,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 29/12 | +0 pb | +0 pb | -1 pb |
 | Spread haut rendement (OAS) | 3,51 | 29/12 | -1 pb | -6 pb | -17 pb |
-| VIX | 17,67 | 31/12 | +0,85 pt | +1,99 pt | -1,59 pt |
+| VIX | 17,58 | 31/12 | +0,76 pt | +1,90 pt | -1,68 pt |
 | VIX 3 mois | 18,45 | 29/12 | +0,20 pt | -1,44 pt | -5,37 pt |
-| MOVE (volatilité des taux) | 88,64 | 30/12 | -0,50 pt | +1,75 pt | -5,73 pt |
+| MOVE (volatilité des taux) | 93,41 | 31/12 | +4,77 pt | +8,36 pt | +2,86 pt |
 | Conditions financières (Chicago Fed) | -0,46 | 25/12 | -0,01 pt | -0,03 pt | +0,08 pt |
 | Stress financier (St. Louis Fed) | -0,72 | 25/12 | -0,49 pt | -0,66 pt | -0,22 pt |
 
@@ -215,8 +214,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 30/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2007 |
 | Taux réel 10 ans | 2,89 | 29/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,67 | 31/12/2026 | 52 | -0,2 | 9,14 / 82,69 | 2007 |
-| MOVE | 88,64 | 30/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2007 |
+| VIX | 17,58 | 31/12/2026 | 51 | -0,3 | 9,14 / 82,69 | 2007 |
+| MOVE | 93,41 | 31/12/2026 | 66 | +0,2 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

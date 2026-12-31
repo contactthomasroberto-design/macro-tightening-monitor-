@@ -2,36 +2,52 @@
  "date": "2026-12-31",
  "alerts": [
   {
-   "id": "DBMF",
-   "label": "DBMF (Stratégies alternatives)",
-   "date": "2026-12-30",
-   "change": -0.05132,
+   "id": "CPER",
+   "label": "CPER (Matières premières)",
+   "date": "2026-12-31",
+   "change": 0.10169,
    "pct": true,
-   "z": -5.268915688158121
+   "z": 4.877269638446279
   },
   {
-   "id": "QAI",
-   "label": "QAI (Stratégies alternatives)",
-   "date": "2026-12-30",
-   "change": -0.02487,
+   "id": "PALL",
+   "label": "PALL (Matières premières)",
+   "date": "2026-12-31",
+   "change": 0.0817,
    "pct": true,
-   "z": -3.9054210172822064
+   "z": 3.034007749511924
   },
   {
-   "id": "BTAL",
-   "label": "BTAL (Stratégies alternatives)",
-   "date": "2026-12-30",
-   "change": -0.05022,
+   "id": "PPLT",
+   "label": "PPLT (Matières premières)",
+   "date": "2026-12-31",
+   "change": 0.07528,
    "pct": true,
-   "z": -2.807599172565531
+   "z": 2.9633569374901536
   },
   {
-   "id": "RPAR",
-   "label": "RPAR (Stratégies alternatives)",
-   "date": "2026-12-30",
-   "change": -0.01641,
+   "id": "COPX",
+   "label": "COPX (Thématiques)",
+   "date": "2026-12-31",
+   "change": 0.09078,
    "pct": true,
-   "z": -2.508915285441776
+   "z": 2.8728675573355553
+  },
+  {
+   "id": "BIL",
+   "label": "BIL (Obligations d'État)",
+   "date": "2026-12-31",
+   "change": 0.00033,
+   "pct": true,
+   "z": 2.700302884488603
+  },
+  {
+   "id": "DBB",
+   "label": "DBB (Matières premières)",
+   "date": "2026-12-31",
+   "change": 0.03639,
+   "pct": true,
+   "z": 2.681240850581772
   }
  ],
  "analogs": [
@@ -87,11 +103,6 @@
   }
  ],
  "bets_due": [
-  {
-   "id": "2026-11-18-central-bank-watcher-1",
-   "agent": "central-bank-watcher",
-   "horizon": "2026-12-31"
-  },
   {
    "id": "2026-11-18-central-bank-watcher-2",
    "agent": "central-bank-watcher",

@@ -10,7 +10,9 @@ Aucun mouvement inhabituel.
 
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
-| DBMF | Stratégies alternatives | univers | -5,1 % | **-5,3** |
-| QAI | Stratégies alternatives | univers | -2,5 % | **-3,9** |
-| BTAL | Stratégies alternatives | univers | -5,0 % | **-2,8** |
-| RPAR | Stratégies alternatives | univers | -1,6 % | **-2,5** |
+| CPER | Matières premières | univers | +10,2 % | **+4,9** |
+| PALL | Matières premières | hors univers | +8,2 % | **+3,0** |
+| PPLT | Matières premières | hors univers | +7,5 % | **+3,0** |
+| COPX | Thématiques | hors univers | +9,1 % | **+2,9** |
+| BIL | Obligations d'État | univers | +0,0 % | **+2,7** |
+| DBB | Matières premières | hors univers | +3,6 % | **+2,7** |

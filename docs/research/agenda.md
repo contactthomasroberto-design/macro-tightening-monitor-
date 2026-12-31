@@ -2,7 +2,7 @@
 
 **Mode : séance courte.** Calculé par GitHub, sans IA, à partir du desk, des paris en cours et du temps écoulé depuis le dernier passage de chaque analyste (src/macro/agenda.py).
 
-- Siègent : `chief-investment-officer`, `risk-manager`, `rates-credit-analyst`, `central-bank-watcher`, `financials-analyst`, `us-economist`, `volatility-tail-strategist`
+- Siègent : `chief-investment-officer`, `risk-manager`, `rates-credit-analyst`, `financials-analyst`, `us-economist`, `emerging-markets-analyst`, `volatility-tail-strategist`
 - Débats : 2 sujets au plus ; revue de stratégie : non (vendredi)
 
 ## Dossier de chaque analyste retenu
@@ -15,13 +15,6 @@ Note du desk : [docs/research/desk/rates-credit-analyst.md](desk/rates-credit-an
 - desk : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
 - desk : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.47 sur 3 mois).
 - desk : US Treasuries 7-10y : corrélation au S&P 500 en rupture (-0.45 sur 3 mois).
-
-### `central-bank-watcher` — score 4.1
-
-Note du desk : [docs/research/desk/central-bank-watcher.md](desk/central-bank-watcher.md)
-
-- pari sur DFEDTARU à échéance le 31/12
-- pari sur JP_CALL_D à échéance le 31/12
 
 ### `financials-analyst` — score 3.1
 
@@ -38,6 +31,13 @@ Note du desk : [docs/research/desk/us-economist.md](desk/us-economist.md)
 - desk : CPI core réaccélère (3 mois +3,6 % > 12 mois +2,9 %).
 - pas au comité depuis 13 jours
 
+### `emerging-markets-analyst` — score 2.9
+
+Note du desk : [docs/research/desk/emerging-markets-analyst.md](desk/emerging-markets-analyst.md)
+
+- desk : Indian equities : corrélation au S&P 500 en rupture (-0.48 sur 3 mois).
+- pas au comité depuis 13 jours
+
 ### `volatility-tail-strategist` — score 2.1
 
 Note du desk : [docs/research/desk/volatility-tail-strategist.md](desk/volatility-tail-strategist.md)
@@ -50,7 +50,6 @@ Note du desk : [docs/research/desk/volatility-tail-strategist.md](desk/volatilit
 | Analyste | Points du desk | Paris à échéance | Jours sans comité | Score |
 |---|---|---|---|---|
 | `rates-credit-analyst` | 8 | 0 | 1 | 4.1 |
-| `central-bank-watcher` | 0 | 2 | 1 | 4.1 |
 | `financials-analyst` | 3 | 0 | 1 | 3.1 |
 | `us-economist` | 1 | 0 | 13 | 2.9 |
 | `emerging-markets-analyst` | 1 | 0 | 13 | 2.9 |
@@ -62,6 +61,7 @@ Note du desk : [docs/research/desk/volatility-tail-strategist.md](desk/volatilit
 | `us-equity-analyst` | 1 | 0 | 9 | 2.3 |
 | `high-yield-credit-analyst` | 2 | 0 | 1 | 2.1 |
 | `volatility-tail-strategist` | 2 | 0 | 1 | 2.1 |
+| `central-bank-watcher` | 0 | 1 | 1 | 2.1 |
 | `japan-asia-analyst` | 0 | 0 | 13 | 1.9 |
 | `defense-industrials-analyst` | 0 | 0 | 13 | 1.9 |
 | `em-debt-analyst` | 0 | 0 | 13 | 1.9 |

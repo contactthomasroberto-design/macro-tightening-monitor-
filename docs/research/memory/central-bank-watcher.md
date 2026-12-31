@@ -32,9 +32,9 @@ Relue avant chaque réunion. L'analyste tient à jour les sections ci-dessous ; 
 
 ## Mes paris (mis à jour par GitHub)
 
-2 en cours, 0 notés.
+1 en cours, 1 notés ; score de Brier 0.005.
 
-- 2026-11-18 → 2026-12-31 · p=0.93 · **en cours** · La Fed relève sa borne haute au-dessus de 4,10 % d'ici fin décembre (hausse du 9/12).
+- 2026-11-18 → 2026-12-31 · p=0.93 · **gagné** · La Fed relève sa borne haute au-dessus de 4,10 % d'ici fin décembre (hausse du 9/12).
 - 2026-11-18 → 2026-12-31 · p=0.70 · **en cours** · La BoJ relève son taux : le call rate dépasse 1,40 % fin décembre.
 
 <!-- auto:end -->

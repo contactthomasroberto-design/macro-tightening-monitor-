@@ -3,9 +3,9 @@
  "mode": "séance courte",
  "analysts": [
   "rates-credit-analyst",
-  "central-bank-watcher",
   "financials-analyst",
   "us-economist",
+  "emerging-markets-analyst",
   "volatility-tail-strategist"
  ],
  "always": [

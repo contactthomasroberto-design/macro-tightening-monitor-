@@ -35,12 +35,12 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 - -0,86 · Reuters (via Google News) · Fed tightening sets gold for worst year since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
 - -0,90 · Reuters (via Google News) · Indian rupee set for worst month since March as dollar, oil harden - Reuters (Oil and energy, Dollar) — https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5
+- -0,75 · Bloomberg (via Google News) · Treasuries Drop as Oil Jumps on Report US May Strike Iran - Bloomberg.com (Oil and energy, Rates) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHpJMmZ5V3JwSURPb3EzaEhYa0xsck0xeE5IbUdlTUJ4eUgyZEZQTmVjeTh4YlZSU09pcUMyQVQwRm4yWGE5bHJDb3VsajBONF9lN2V0alRMaFBGbVlwS25zNm1MU2Jud0JQNU1GaXVHY2JiY09FS3NndnNTQnZZeWVxRE9VX29oTG9YWnkwMG1MOHcyWjMyd1B2X2h5THpKQ1dVZkQtZ05FRHVHYXByZ2tKazY0dw?oc=5
 - -0,93 · Reuters (via Google News) · World shares stay down after hawkish Fed minutes, oil drops - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5
 - -0,93 · Reuters (via Google News) · World shares stay down after Fed minutes, oil drops as US inventories rise - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5
 - -0,96 · Bloomberg (via Google News) · South Africa’s Rand Breaches 18 per Dollar, Weakest Since 2025S - Bloomberg (Dollar) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQdThoNmVhcE43Mk5BV3Q5elhoTnFfQzFvQXNpVGpxX1VwQkFsekdpNFJidDd2YmFXWG5OSC1rVFhHdDM3Z3JXNTBtUHZTT2dHaTV3d21sTU5ZcjQ1bjRtX3VTRm5MMzRST2NIZTduMVZRa0dzX0l1VkZ3U1lZaGwwTldYUjlzeHVyelBOaUFGajhFQ0E0cGRTbmJFZGdkd3lTTV9sZTN3MHBKdHFnR1FMVA?oc=5
 - -0,95 · Bloomberg (via Google News) · South African Rand Breaches 18 Per Dollar, Weakest in 16 Months - Bloomberg.com (Dollar) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQdThoNmVhcE43Mk5BV3Q5elhoTnFfQzFvQXNpVGpxX1VwQkFsekdpNFJidDd2YmFXWG5OSC1rVFhHdDM3Z3JXNTBtUHZTT2dHaTV3d21sTU5ZcjQ1bjRtX3VTRm5MMzRST2NIZTduMVZRa0dzX0l1VkZ3U1lZaGwwTldYUjlzeHVyelBOaUFGajhFQ0E0cGRTbmJFZGdkd3lTTV9sZTN3MHBKdHFnR1FMVA?oc=5
 - -0,65 · Reuters (via Google News) · Stocks dip, dollar stands tall as AI worries loom over 2027 - Reuters (Dollar) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5
-- -0,95 · Bloomberg (via Google News) · BMO Bond Market Share Hits 20-Year Low as It Misses AI Debt Boom - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHl2SDdGa09LTUR2YkVTMzVvQUlFdll3YV82eDhTVDk5SjBkQlpoamU5em51TU11czhzX2FsYlZnMlY1dFN6ZmtSbXd2NGRraFQ5S0V6MmpBNER2LVI1VDlXdlBWcFBHMFlkdTRGNEJvaTF5QXdVczA1dUFXb29KdENIWlBsVUQ3elByMWhvZmczR3JxakpNUDRDQjhNakYxb0VMQVZJTkowbmIyM1FyeGJsMA?oc=5
 
 ## Paris en cours du desk
 
@@ -55,17 +55,17 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
 | UDN | Devises | hors univers | -0,2 % | -6,3 % | -10,6 % | -2,43 |
-| EDV | Obligations d'État | hors univers | -0,6 % | -5,0 % | -10,0 % | -0,43 |
+| EDV | Obligations d'État | hors univers | -1,8 % | -4,6 % | -11,7 % | -0,51 |
 | FXF | Devises | univers | -0,1 % | -3,3 % | -9,4 % | -1,20 |
-| IGOV | Obligations d'État | hors univers | -0,3 % | -2,7 % | -7,3 % | -0,90 |
-| FXE | Devises | univers | -0,3 % | -2,6 % | -9,0 % | -1,53 |
+| FXE | Devises | univers | -0,2 % | -2,6 % | -9,2 % | -1,47 |
 | FXB | Devises | hors univers | -0,2 % | -2,4 % | -3,8 % | -1,01 |
-| BIL | Obligations d'État | univers | +0,0 % | +0,3 % | +3,7 % | +10,45 |
-| HYG | Crédit | univers | -0,3 % | +0,4 % | +0,2 % | +0,19 |
-| FLOT | Crédit | hors univers | -0,0 % | +0,4 % | +4,1 % | +1,81 |
-| UUP | Devises | détenu | +0,1 % | +0,4 % | +10,8 % | +1,05 |
-| BKLN | Crédit | hors univers | +0,0 % | +0,8 % | +3,9 % | +1,13 |
-| CWB | Crédit | hors univers | -0,6 % | +1,3 % | +4,5 % | -0,23 |
+| IGOV | Obligations d'État | hors univers | -0,5 % | -2,4 % | -7,7 % | -0,87 |
+| SRLN | Crédit | hors univers | -0,0 % | +0,1 % | +3,7 % | +0,65 |
+| SHY | Obligations d'État | détenu | -0,1 % | +0,3 % | +1,5 % | +0,91 |
+| FLOT | Crédit | hors univers | +0,1 % | +0,3 % | +4,2 % | +1,84 |
+| BIL | Obligations d'État | univers | +0,0 % | +0,4 % | +3,7 % | +10,54 |
+| UUP | Devises | détenu | +0,2 % | +0,4 % | +11,1 % | +1,00 |
+| BKLN | Crédit | hors univers | -0,0 % | +0,4 % | +3,9 % | +0,95 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -190,8 +190,8 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Fed, borne haute | 4,25 | 30/12 | +0 pb | +0 pb | +25 pb |
-| SOFR | 4,21 | 29/12 | -1 pb | +4 pb | +23 pb |
+| Fed, borne haute | 4,25 | 31/12 | +0 pb | +0 pb | +0 pb |
+| SOFR | 4,20 | 30/12 | -1 pb | +3 pb | +17 pb |
 | Treasury 2 ans | 4,85 | 29/12 | +0 pb | -1 pb | +16 pb |
 | Treasury 10 ans | 5,07 | 29/12 | +3 pb | +5 pb | +13 pb |
 | Treasury 30 ans | 5,46 | 29/12 | +2 pb | +5 pb | +13 pb |
@@ -212,9 +212,9 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 29/12 | +0 pb | +0 pb | -1 pb |
 | Spread haut rendement (OAS) | 3,51 | 29/12 | -1 pb | -6 pb | -17 pb |
-| VIX | 17,67 | 31/12 | +0,85 pt | +1,99 pt | -1,59 pt |
+| VIX | 17,58 | 31/12 | +0,76 pt | +1,90 pt | -1,68 pt |
 | VIX 3 mois | 18,45 | 29/12 | +0,20 pt | -1,44 pt | -5,37 pt |
-| MOVE (volatilité des taux) | 88,64 | 30/12 | -0,50 pt | +1,75 pt | -5,73 pt |
+| MOVE (volatilité des taux) | 93,41 | 31/12 | +4,77 pt | +8,36 pt | +2,86 pt |
 | Conditions financières (Chicago Fed) | -0,46 | 25/12 | -0,01 pt | -0,03 pt | +0,08 pt |
 | Stress financier (St. Louis Fed) | -0,72 | 25/12 | -0,49 pt | -0,66 pt | -0,22 pt |
 
@@ -222,11 +222,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,97 | 31/12 | -0,0 % | +0,6 % | +2,1 % |
-| EUR/USD | 1,06 | 31/12 | -0,3 % | -1,0 % | -2,6 % |
-| USD/JPY | 162,53 | 31/12 | -0,1 % | +0,6 % | +1,8 % |
-| Brent | 88,90 | 31/12 | +2,1 % | -1,9 % | -6,2 % |
-| Or | 3574,90 | 31/12 | +1,2 % | -1,2 % | -1,5 % |
+| Dollar (DXY) | 107,12 | 31/12 | +0,1 % | +0,7 % | +2,3 % |
+| EUR/USD | 1,06 | 31/12 | -0,5 % | -1,2 % | -2,8 % |
+| USD/JPY | 162,75 | 31/12 | +0,0 % | +0,7 % | +2,0 % |
+| Brent | 88,99 | 31/12 | +2,3 % | -1,8 % | -6,1 % |
+| Or | 3583,60 | 31/12 | +1,4 % | -1,0 % | -1,2 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -249,8 +249,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 30/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2007 |
 | Taux réel 10 ans | 2,89 | 29/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,67 | 31/12/2026 | 52 | -0,2 | 9,14 / 82,69 | 2007 |
-| MOVE | 88,64 | 30/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2007 |
+| VIX | 17,58 | 31/12/2026 | 51 | -0,3 | 9,14 / 82,69 | 2007 |
+| MOVE | 93,41 | 31/12/2026 | 66 | +0,2 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

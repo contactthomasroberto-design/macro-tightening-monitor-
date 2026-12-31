@@ -4,14 +4,16 @@ Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/s
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
+| Série | Période | Lecture | Dernier | Précédent | Région |
+|---|---|---|---|---|---|
+| Initial jobless claims (`ICSA`) | 26/12/2026 | niveau | **188 000** | 182 000 | US |
 
 ## 2. Taux et banques centrales (variations en points de base)
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Fed, borne haute | 4,25 | 30/12 | +0 pb | +0 pb | +25 pb |
-| SOFR | 4,21 | 29/12 | -1 pb | +4 pb | +23 pb |
+| Fed, borne haute | 4,25 | 31/12 | +0 pb | +0 pb | +0 pb |
+| SOFR | 4,20 | 30/12 | -1 pb | +3 pb | +17 pb |
 | Treasury 2 ans | 4,85 | 29/12 | +0 pb | -1 pb | +16 pb |
 | Treasury 10 ans | 5,07 | 29/12 | +3 pb | +5 pb | +13 pb |
 | Treasury 30 ans | 5,46 | 29/12 | +2 pb | +5 pb | +13 pb |
@@ -32,9 +34,9 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 29/12 | +0 pb | +0 pb | -1 pb |
 | Spread haut rendement (OAS) | 3,51 | 29/12 | -1 pb | -6 pb | -17 pb |
-| VIX | 17,67 | 31/12 | +0,85 pt | +1,99 pt | -1,59 pt |
+| VIX | 17,58 | 31/12 | +0,76 pt | +1,90 pt | -1,68 pt |
 | VIX 3 mois | 18,45 | 29/12 | +0,20 pt | -1,44 pt | -5,37 pt |
-| MOVE (volatilité des taux) | 88,64 | 30/12 | -0,50 pt | +1,75 pt | -5,73 pt |
+| MOVE (volatilité des taux) | 93,41 | 31/12 | +4,77 pt | +8,36 pt | +2,86 pt |
 | Conditions financières (Chicago Fed) | -0,46 | 25/12 | -0,01 pt | -0,03 pt | +0,08 pt |
 | Stress financier (St. Louis Fed) | -0,72 | 25/12 | -0,49 pt | -0,66 pt | -0,22 pt |
 
@@ -42,11 +44,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,97 | 31/12 | -0,0 % | +0,6 % | +2,1 % |
-| EUR/USD | 1,06 | 31/12 | -0,3 % | -1,0 % | -2,6 % |
-| USD/JPY | 162,53 | 31/12 | -0,1 % | +0,6 % | +1,8 % |
-| Brent | 88,90 | 31/12 | +2,1 % | -1,9 % | -6,2 % |
-| Or | 3574,90 | 31/12 | +1,2 % | -1,2 % | -1,5 % |
+| Dollar (DXY) | 107,12 | 31/12 | +0,1 % | +0,7 % | +2,3 % |
+| EUR/USD | 1,06 | 31/12 | -0,5 % | -1,2 % | -2,8 % |
+| USD/JPY | 162,75 | 31/12 | +0,0 % | +0,7 % | +2,0 % |
+| Brent | 88,99 | 31/12 | +2,3 % | -1,8 % | -6,1 % |
+| Or | 3583,60 | 31/12 | +1,4 % | -1,0 % | -1,2 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -69,8 +71,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 30/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2007 |
 | Taux réel 10 ans | 2,89 | 29/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,67 | 31/12/2026 | 52 | -0,2 | 9,14 / 82,69 | 2007 |
-| MOVE | 88,64 | 30/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2007 |
+| VIX | 17,58 | 31/12/2026 | 51 | -0,3 | 9,14 / 82,69 | 2007 |
+| MOVE | 93,41 | 31/12/2026 | 66 | +0,2 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
@@ -89,7 +91,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Core PCE price index | 11/2026 | sur un an | **+3,4 %** | +3,3 % |
 | Unemployment rate | 11/2026 | niveau | **4,00** | 4,10 |
 | Nonfarm payrolls | 11/2026 | variation | **-6 k** | +144 k |
-| Initial jobless claims | 19/12/2026 | niveau | **181 000** | 181 000 |
+| Initial jobless claims | 26/12/2026 | niveau | **188 000** | 182 000 |
 | University of Michigan consumer sentiment | 11/2026 | sur un an | **+1,0 %** | -10,4 % |
 | HICP overall index | 11/2026 | sur un an | **+3,7 %** | +4,0 % |
 | HICP excl. energy | 11/2026 | sur un an | **+2,4 %** | +2,6 % |
@@ -209,18 +211,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | +0,0 % | +0,9 % | -5,6 % |
-| Crédit | 16 | -0,1 % | -0,3 % | -0,8 % |
-| Actions monde | 18 | +0,3 % | -0,5 % | +5,9 % |
-| Actions US | 13 | +0,3 % | -0,7 % | +9,6 % |
-| Secteurs US | 17 | +0,2 % | -1,0 % | +10,6 % |
-| Thématiques | 9 | -1,3 % | -1,0 % | -15,1 % |
-| Obligations d'État | 12 | -0,2 % | -1,2 % | -1,0 % |
-| Devises | 9 | -0,5 % | -1,9 % | -3,9 % |
-| Actions émergentes | 22 | -0,4 % | -2,5 % | -5,4 % |
-| Stratégies alternatives | 15 | -0,7 % | -3,2 % | -3,8 % |
-| Matières premières | 18 | -2,3 % | -3,7 % | -5,8 % |
-| Crypto | 3 | +2,5 % | -17,1 % | -46,7 % |
+| Immobilier | 3 | -1,4 % | +0,5 % | -6,0 % |
+| Crédit | 16 | -0,7 % | -0,4 % | -1,4 % |
+| Obligations d'État | 12 | -0,6 % | -1,0 % | -1,4 % |
+| Actions monde | 18 | -0,3 % | -1,2 % | +5,8 % |
+| Thématiques | 9 | -0,8 % | -1,4 % | -10,7 % |
+| Actions US | 13 | -0,7 % | -1,5 % | +9,2 % |
+| Actions émergentes | 22 | +0,1 % | -1,6 % | -4,9 % |
+| Secteurs US | 17 | -1,2 % | -1,6 % | +11,3 % |
+| Devises | 9 | -0,5 % | -1,9 % | -4,1 % |
+| Matières premières | 18 | -0,8 % | -2,5 % | -2,4 % |
+| Stratégies alternatives | 15 | -1,2 % | -3,0 % | -3,9 % |
+| Crypto | 3 | +8,0 % | -15,6 % | -43,7 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

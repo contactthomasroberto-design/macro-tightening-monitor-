@@ -5,8 +5,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- DBMF : -5,1 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
-- QAI : -2,5 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- CPER : +10,2 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -51,24 +50,23 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,86 · Reuters (via Google News) · Fed tightening sets gold for worst year since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
-- +0,83 · Bloomberg (via Google News) · China Extends Tariff Relief on Canada Under Deal With Carney - Bloomberg.com (Tariffs and trade, China) — https://news.google.com/rss/articles/CBMisAFBVV95cUxNRVJFTE5EdWg2NFZFYnQzaTlCR1FjSGtlNUF3VnJCVm41Nk9MZWJzaVhDUVV1cnFoeld6cFBMVjl1ZnkwTXBtQ0xRN1ZMM1JRRDU0SXlROWxHNXFXVC1BaFJQa0owWlNKVnBZY2VhSzllVFczOGtCMS1IUVBRQ0J3dUZJZ2VreENLVnBMWHZ1bHdndl9uV05Xb2k0cTRpeS0zb3E5bFdzVkhHSDl4OGxKOA?oc=5
+- -0,76 · Reuters (via Google News) · Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Reuters (Oil and energy, Tariffs and trade, Copper and metals) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5
+- +0,86 · Bloomberg (via Google News) · China Extends Tariff Relief on Canada Under Deal With Carney - Bloomberg (Tariffs and trade, China) — https://news.google.com/rss/articles/CBMisAFBVV95cUxNRVJFTE5EdWg2NFZFYnQzaTlCR1FjSGtlNUF3VnJCVm41Nk9MZWJzaVhDUVV1cnFoeld6cFBMVjl1ZnkwTXBtQ0xRN1ZMM1JRRDU0SXlROWxHNXFXVC1BaFJQa0owWlNKVnBZY2VhSzllVFczOGtCMS1IUVBRQ0J3dUZJZ2VreENLVnBMWHZ1bHdndl9uV05Xb2k0cTRpeS0zb3E5bFdzVkhHSDl4OGxKOA?oc=5
+- -0,75 · Bloomberg (via Google News) · Treasuries Drop as Oil Jumps on Report US May Strike Iran - Bloomberg.com (Oil and energy, Rates) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHpJMmZ5V3JwSURPb3EzaEhYa0xsck0xeE5IbUdlTUJ4eUgyZEZQTmVjeTh4YlZSU09pcUMyQVQwRm4yWGE5bHJDb3VsajBONF9lN2V0alRMaFBGbVlwS25zNm1MU2Jud0JQNU1GaXVHY2JiY09FS3NndnNTQnZZeWVxRE9VX29oTG9YWnkwMG1MOHcyWjMyd1B2X2h5THpKQ1dVZkQtZ05FRHVHYXByZ2tKazY0dw?oc=5
 - -0,86 · Memory chips (Google News) · Used Samsung DRAM Prices Plunge Over 60% in China After 10-Fold Surge - Businesskorea (Samsung, Memory chips, Inflation, China) — https://news.google.com/rss/articles/CBMidEFVX3lxTFB4dXFvenhPN2hBQ2xtZUxGUXVKYkVQa2NwZHZ2MDFIMlRMUlVGSF9uTDRGbS01VzJkcXJEcHZGbUg3ZjI5WEU5YlFpLXR3TWxiNXVGSzNnY2lyQ2hOUnRZWFJPYi1ycUtrWk4wNFc0NHlMenZI?oc=5
+- +0,74 · Memory chips (Google News) · Micron, SK Hynix in focus as report says DRAM contract prices flatlined in December (MU) - Seeking Alpha (SK Hynix, Micron, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMikwJBVV95cUxQS1dNX2F6MGtDVkg1NmdLeU5WREw1X3h3Unh1d0NETFJRTm5xM1pmdGxUU3NvTFRXa3Iyb3pXM3VXR0s5YzE0NFZGdnhJRXdrYm1zMzBSd0xiNkZ1OE9qbnY5R2dOM29EQl9yWnk4RjVsSXZ6YlF1ODhXRlNBcWJEbGlYX0txUmN2QlZXeTROeXN6YUlfN0J6UDJZYm1DZ2dnOWFJMXUxQ1JyZUU1cERRMnBUeFVtOEw0dmtqazNGSWNXQ211ZHdUX0FzTjR2RkZ3SHBXcXc3ZGtKejVvdVdDRUtZczkxMl9XQXIwN3ZQVGR1SEQ2amNoWnhUb1lOUE5yRUV2eUwxcncwN0pkM29vaVBzaw?oc=5
 - -0,93 · Reuters (via Google News) · World shares stay down after hawkish Fed minutes, oil drops - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5
 - -0,93 · Reuters (via Google News) · World shares stay down after Fed minutes, oil drops as US inventories rise - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5
-- -0,95 · Bloomberg (via Google News) · BMO Bond Market Share Hits 20-Year Low as It Misses AI Debt Boom - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHl2SDdGa09LTUR2YkVTMzVvQUlFdll3YV82eDhTVDk5SjBkQlpoamU5em51TU11czhzX2FsYlZnMlY1dFN6ZmtSbXd2NGRraFQ5S0V6MmpBNER2LVI1VDlXdlBWcFBHMFlkdTRGNEJvaTF5QXdVczA1dUFXb29KdENIWlBsVUQ3elByMWhvZmczR3JxakpNUDRDQjhNakYxb0VMQVZJTkowbmIyM1FyeGJsMA?oc=5
-- -0,90 · Memory chips (Google News) · “I Snapped Up Samsung Electronics and SK Hynix—What Should I Do?”; NAND Prices Forecast to Fall in Q1 Next Year - 매일경제 (SK Hynix, Samsung, Memory chips, Inflation) — https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JaEFLOWFGUnF6ZFUtYmFfckxYYWVoQU0tTElOcnh0eVBGZWkwTFIybUd1UDB1VHd3UHNVNURiVjFDd21rVlRaRVF0dVBnT3hKLWU4?oc=5
-- -0,93 · Bloomberg (via Google News) · BMO’s Bond Market Share Hits 20-Year Low Amid Hyperscaler Boom - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHl2SDdGa09LTUR2YkVTMzVvQUlFdll3YV82eDhTVDk5SjBkQlpoamU5em51TU11czhzX2FsYlZnMlY1dFN6ZmtSbXd2NGRraFQ5S0V6MmpBNER2LVI1VDlXdlBWcFBHMFlkdTRGNEJvaTF5QXdVczA1dUFXb29KdENIWlBsVUQ3elByMWhvZmczR3JxakpNUDRDQjhNakYxb0VMQVZJTkowbmIyM1FyeGJsMA?oc=5
 
 ## Paris en cours du desk
 
-- `central-bank-watcher` · échéance 2026-12-31 · p=0.93 · du bon côté · naïve 0.23 · La Fed relève sa borne haute au-dessus de 4,10 % d'ici fin décembre (hausse du 9/12).
 - `central-bank-watcher` · échéance 2026-12-31 · p=0.70 · du bon côté · naïve 0.05 · La BoJ relève son taux : le call rate dépasse 1,40 % fin décembre.
 - `macro-strategist` · échéance 2027-01-22 · p=0.46 · contre · naïve 0.30 · IEF gagne plus de 1 % d'ici le 22/01 (retrait partiel des hausses intégrées, taux réel au percentile 99). Invalidation : DGS10 au-dessus de 5,05 % en clôture, ou CPI core de décembre à +0,4 % ou plus sur un mois.
 - `macro-strategist` · échéance 2027-01-22 · p=0.42 · contre · naïve 0.20 · Le point mort d'inflation 10 ans US (T10YIE) finit sous 2,00 % le 22/01. Invalidation : T10YIE au-dessus de 2,20 % en clôture, ou CPI core de décembre à +0,4 % ou plus sur un mois.
 - `macro-strategist` · échéance 2027-01-22 · p=0.30 · contre · naïve 0.08 · Le JGB 10 ans (JP_10Y) finit au-dessus de 2,90 % le 22/01. Invalidation : JP_10Y sous 2,55 % en clôture, ou BoJ qui écarte toute nouvelle hausse avant avril 2027.
 - `macro-strategist` · échéance 2027-02-17 · p=0.65 · du bon côté · naïve 0.74 · Le taux réel 10 ans US reste au-dessus de 2,70 % mi-février.
 
-Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming/) : 2026-11-18-central-bank-watcher-1, 2026-11-18-central-bank-watcher-2.
+Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming/) : 2026-11-18-central-bank-watcher-2.
 
 ## Mémoire des membres (partie rédigée)
 
@@ -163,14 +161,16 @@ Paris à échéance sous 3 jours (fiches dans docs/research/postmortems/upcoming
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
+| Série | Période | Lecture | Dernier | Précédent | Région |
+|---|---|---|---|---|---|
+| Initial jobless claims (`ICSA`) | 26/12/2026 | niveau | **188 000** | 182 000 | US |
 
 ## 2. Taux et banques centrales (variations en points de base)
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Fed, borne haute | 4,25 | 30/12 | +0 pb | +0 pb | +25 pb |
-| SOFR | 4,21 | 29/12 | -1 pb | +4 pb | +23 pb |
+| Fed, borne haute | 4,25 | 31/12 | +0 pb | +0 pb | +0 pb |
+| SOFR | 4,20 | 30/12 | -1 pb | +3 pb | +17 pb |
 | Treasury 2 ans | 4,85 | 29/12 | +0 pb | -1 pb | +16 pb |
 | Treasury 10 ans | 5,07 | 29/12 | +3 pb | +5 pb | +13 pb |
 | Treasury 30 ans | 5,46 | 29/12 | +2 pb | +5 pb | +13 pb |
@@ -206,8 +206,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 30/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2007 |
 | Taux réel 10 ans | 2,89 | 29/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,67 | 31/12/2026 | 52 | -0,2 | 9,14 / 82,69 | 2007 |
-| MOVE | 88,64 | 30/12/2026 | 61 | +0,1 | 36,62 / 264,60 | 2007 |
+| VIX | 17,58 | 31/12/2026 | 51 | -0,3 | 9,14 / 82,69 | 2007 |
+| MOVE | 93,41 | 31/12/2026 | 66 | +0,2 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
@@ -226,7 +226,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Core PCE price index | 11/2026 | sur un an | **+3,4 %** | +3,3 % |
 | Unemployment rate | 11/2026 | niveau | **4,00** | 4,10 |
 | Nonfarm payrolls | 11/2026 | variation | **-6 k** | +144 k |
-| Initial jobless claims | 19/12/2026 | niveau | **181 000** | 181 000 |
+| Initial jobless claims | 26/12/2026 | niveau | **188 000** | 182 000 |
 | University of Michigan consumer sentiment | 11/2026 | sur un an | **+1,0 %** | -10,4 % |
 | HICP overall index | 11/2026 | sur un an | **+3,7 %** | +4,0 % |
 | HICP excl. energy | 11/2026 | sur un an | **+2,4 %** | +2,6 % |
