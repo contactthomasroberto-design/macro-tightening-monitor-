@@ -24,13 +24,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - +0,92 · MarketWatch · After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 (Micron, US stocks) — https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories
+- +0,89 · Bloomberg (via Google News) · MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment - Bloomberg (Credit, Japan) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQSk5VX1FpaG9KV01kd2YyWm9hZVcxaVhCUUplUlM1QUhTZ3RDTVFZbEhaMEhiaWE4aWQ3VmgzVDVRUHhxNFZLTDBUZTlGOEhiU3QtTU0zNV9ZV0JidV9zX0lOMUVFWWd0SUtxVE1VbVlURk9rWXRNeThYTEpvUlVxbVJPb2RBMXRzeDU5S1RZYzFSY1o4MjRoZWxNTTVZTF9aRFd2dERGSVpRVzhpWVc0OEl3Z0M?oc=5
+- -0,95 · US stocks (Google News) · S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice - moneywise.com (NVIDIA, Fed, US stocks) — https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5
 - -0,92 · Reuters (via Google News) · Fed rate hike fears drag gold towards worst annual loss since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
 - -0,93 · Bloomberg (via Google News) · US Futures Slump as Surging Copper, Oil Reignite Inflation Fears - Bloomberg (Inflation, Oil and energy, Copper and metals) — https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5
 - -0,93 · Reuters (via Google News) · Indian bonds suffer worst year since 2022 on oil shock, rate hikes - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk85ejZhY3dkTXZMazlTS1VIT3hiS0NJZ3BrLTNmQkxFX0VCcjNIVjg5aEk4YTc0emVINjExVzlvZWhWVnVqQlZGUG92eDdnWk1sd29uY0JXdFhOWWtBUmVaVV9LYXdVZUNNMWpQdGhPTENhVGRlRGdTZkF6QjFjYl9EMWRScE92YkJEaFhhek53NVM1YlpBcFp5bXJ3d01lekZqRmJHbm9uTnJfbmh4UTJtUTNqQ193bFlPLTE0a3M?oc=5
 - -0,96 · Memory chips (Google News) · Micron (NASDAQ:MU) Stock Falls 42% From Its Peak, but Wall Street Sees 91% Potential Upside in 2027 - Stocks Down Under (Micron, US stocks) — https://news.google.com/rss/articles/CBMif0FVX3lxTE1ndXRSamdEd2NCbzc1NlNWdHQzNEl3MlBaaUhIeGowR3Q0R0NqM3BtY3FYMGZRSFpLaXcwQ3dHa1lGSTMyMENPUkY1OVo0aFVqbVNJMnRhTV9KdkYyX2NVbjdUSDh4Y0d5ZlU5ZjBoRjNhQVQwNDYwck5RLTZobEE?oc=5
 - -0,89 · Reuters (via Google News) · Indian rupee falls for ninth year as oil, outflows test RBI defences - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5
-- +0,87 · Bloomberg (via Google News) · Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0V6WEFuQ3Y0SkNhcUhGbHp6M20zd2Z5Q29YeUk0WGhVTlhQRzQ2UWxkXzBOZEhpVEVxNXhSRFdGSEdNTmQ2VmFaQkk1aFE5Ym54RFhfeTFGcmU5TC1FQnNORE9fSnRYSzliOTBoZnpmdEZNUFVPbnh2Sld0UjFiWGxQX1NfZm5iZkhGUVRycWFLaGNJbklTY1ZSdlhYZ3ZCbnlWdDhYMll6akk0cmFjTTdGV3hyUQ?oc=5
-- -0,89 · Bloomberg (via Google News) · US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHpJMmZ5V3JwSURPb3EzaEhYa0xsck0xeE5IbUdlTUJ4eUgyZEZQTmVjeTh4YlZSU09pcUMyQVQwRm4yWGE5bHJDb3VsajBONF9lN2V0alRMaFBGbVlwS25zNm1MU2Jud0JQNU1GaXVHY2JiY09FS3NndnNTQnZZeWVxRE9VX29oTG9YWnkwMG1MOHcyWjMyd1B2X2h5THpKQ1dVZkQtZ05FRHVHYXByZ2tKazY0dw?oc=5
 
 ## Paris en cours du desk
 
@@ -44,18 +44,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| IBIT | Crypto | hors univers | +1,7 % | -18,8 % | -44,1 % | -1,31 |
-| BITO | Crypto | hors univers | +1,8 % | -18,8 % | -45,8 % | -1,32 |
-| CTA | Stratégies alternatives | univers | -0,4 % | -11,7 % | -10,2 % | -1,57 |
-| ETHA | Crypto | hors univers | +1,4 % | -6,2 % | -46,9 % | -0,73 |
-| VIXY | Stratégies alternatives | hors univers | +2,1 % | -4,5 % | -30,3 % | -0,16 |
-| PSP | Stratégies alternatives | hors univers | -1,4 % | -4,5 % | -12,4 % | -0,38 |
-| MNA | Stratégies alternatives | univers | +0,1 % | -0,3 % | +2,5 % | +0,02 |
-| REM | Immobilier | hors univers | -0,6 % | +0,1 % | -22,7 % | -0,70 |
-| VNQI | Immobilier | hors univers | -0,7 % | +0,1 % | -6,3 % | -0,05 |
-| VNQ | Immobilier | détenu | -1,2 % | +0,8 % | +11,3 % | +0,58 |
-| MLPX | Stratégies alternatives | hors univers | -1,3 % | +1,6 % | +28,0 % | +0,84 |
-| AMLP | Stratégies alternatives | hors univers | -0,7 % | +1,9 % | +17,7 % | +0,52 |
+| BITO | Crypto | hors univers | +2,0 % | -18,6 % | -45,6 % | -1,31 |
+| IBIT | Crypto | hors univers | +2,1 % | -18,5 % | -43,9 % | -1,30 |
+| CTA | Stratégies alternatives | univers | -0,5 % | -11,8 % | -10,2 % | -1,58 |
+| ETHA | Crypto | hors univers | +1,8 % | -5,9 % | -46,7 % | -0,72 |
+| VIXY | Stratégies alternatives | hors univers | +1,8 % | -4,8 % | -30,5 % | -0,17 |
+| DBMF | Stratégies alternatives | univers | +0,8 % | -4,4 % | +11,1 % | -0,50 |
+| MNA | Stratégies alternatives | univers | +0,1 % | -0,4 % | +2,4 % | -0,02 |
+| VNQI | Immobilier | hors univers | -0,7 % | +0,2 % | -6,3 % | -0,05 |
+| REM | Immobilier | hors univers | -0,4 % | +0,4 % | -22,5 % | -0,67 |
+| VNQ | Immobilier | détenu | -1,3 % | +0,7 % | +11,1 % | +0,56 |
+| MLPX | Stratégies alternatives | hors univers | -1,4 % | +1,5 % | +27,9 % | +0,83 |
+| AMLP | Stratégies alternatives | hors univers | -0,8 % | +1,8 % | +17,6 % | +0,51 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -69,6 +69,7 @@ _(thèse, date, ce qui la ferait abandonner)_
 - 18/12/2026 — Dispersion des fonds de tendance (dossier : CTA −5,3 % sur un mois, KMLM +0,8 %) : lecture « marché haché » de la thèse du 15/12, contestée par `multi-strategy-analyst` (problème de véhicule). Condition d'abandon non testable sans le S&P ni DBMF au dossier ; thèse maintenue sans renfort.
 - 22/12/2026 — KMLM −4,43 % sur la séance, seul (DBMF +0,06 %, CTA +0,73 %, WTMF −0,09 %, scan_universe.csv d1) : forte présomption de distribution de fin d'année (date ex 22/12/2025 l'an dernier ; estimation KraneShares de novembre : 1,08409 $, paiement 23/12/2026, non définitive). Les mesures de prix de KMLM sont faussées à partir du 22/12. Abandon du verdict si l'émetteur ne confirme aucune distribution au 22/12.
 - 30/12/2026 — DBMF −5,26 % le 30/12, seul (KMLM −0,28 %, CTA −1,28 %, WTMF +0,43 %, scan_universe.csv d1) : distribution de fin d'année non ajustée (forte présomption ; dividende trimestriel, montant de l'émetteur non trouvé). Non détenu. Mesures de DBMF faussées à partir du 30/12 (1 semaine, 1 mois, tendance −0,51). La condition d'abandon du 15/12 (« les fonds rattrapent TREND ») ne se teste plus que sur WTMF et CTA. Abandon du verdict si la série corrigée garde un écart de plusieurs fois avec WTMF le 30/12.
+- 31/12/2026 — Le calme se fissure, dans le sens de TREND : VIX 16,82 (30/12) puis 18,68 en séance, MOVE 96,05, 10 ans 5,07 % (29/12), USD/JPY au-dessus de 162 trois séances. TREND (long dollar +15 %, court yen −23 %, euro −20 %, TIPS −28 %) gagne mais double UUP (tendance 63 %) et la duration courte. Pari VIXM < −5 % : invalidations non touchées (VIX 16,82, VIX/VIX3M 0,88 au 30/12, OAS HY 3,56) ; VIXM −11,1 % depuis le 15/12. KMLM (22/12 : −4,47 % contre DBMF −0,03 %) et DBMF (30/12 : −5,13 % contre KMLM −0,18 %, CTA −1,11 %, WTMF +0,76 %) toujours non ajustés. Risque principal : intervention sur le yen. Aucune proposition.
 
 #### Erreurs passées et leçons
 
@@ -78,6 +79,7 @@ _(date, erreur, leçon)_
 - 18/12/2026 — Desk sans proposition : chaque piste (KMLM positif, CTA négatif) suivait le modèle ou supposait une persistance non prouvée. Ne pas remplacer VIXM absent par VIXY (autre partie de la courbe).
 - 22/12/2026 — Un mouvement extrême d'un seul fonds en fin d'année se recoupe d'abord avec les fonds voisins le même jour, puis avec le calendrier de distributions de l'émetteur, avant toute lecture de tendance. Signalé au comité : le signal de tendance du modèle sur KMLM doit lire un prix ajusté des distributions.
 - 30/12/2026 — Deux des quatre fonds de managed futures (KMLM au 22/12, DBMF au 30/12) sont faussés par une distribution en fin d'année : en décembre, ne lire une tendance de fonds qu'après avoir écarté le détachement, fonds par fonds. KMLM toujours non ajusté au 30/12 (22/12 : −4,47 % contre −0,03 % pour DBMF).
+- 31/12/2026 — Quand TREND gagne avec le choc du jour, vérifier s'il diversifie ou s'il double le livre : ici il porte la même mise dollar que UUP (gelée, donc irréductible). Le risque se lit sur le retournement de ses propres tendances (yen), pas sur la baisse des actions.
 
 #### Sources fiables et pièges
 
@@ -85,6 +87,7 @@ _(date, erreur, leçon)_
 - 18/12/2026 — Recherche « managed futures December 2026 » : le plus récent est Resonanz Capital (14/12, tableau illisible), au-delà de 72 h. Toujours rien de frais sur les CTA.
 - 22/12/2026 — Distributions KraneShares : documents de l'émetteur sur kraneshares.com/resources (estimation « 2026_11 », rapport « 2025_12_30 ») ; ils sont fiables mais ont plus de 72 h. stockevents.app ne donne que des projections d'agrégateur : non retenu.
 - 30/12/2026 — Recherches « DBMF distribution December 2026 » et « DBMF year-end capital gain 2026 » : seulement des agrégateurs (dividendhistory.net, 11/12 ; 0,15 $ en juin, 0,14 $ en septembre), aucun avis de l'émetteur iMGP. Le résumé d'une recherche affirmait qu'une distribution de décembre n'était « pas attendue » pour un fonds trimestriel : faux raisonnement, ne pas reprendre.
+- 31/12/2026 — Recherche « positionnement CTA fin décembre 2026 » : rien de moins de 72 h (BofA Systematic Flows du 08/11 via Tickmill, LPL non daté). Piège : l'écart DBMF du scanner (−5,26 %) diffère du dépôt (−5,13 %) ; lire le rendement de détachement dans snapshot/live/data.parquet.
 
 ### `volatility-tail-strategist`
 
@@ -162,9 +165,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 30/12 | +0 pb | -1 pb | +0 pb |
 | Spread haut rendement (OAS) | 3,56 | 30/12 | +5 pb | -2 pb | -4 pb |
-| VIX | 19,12 | 31/12 | +2,30 pt | +3,44 pt | -0,14 pt |
+| VIX | 17,89 | 31/12 | +1,07 pt | +2,21 pt | -1,37 pt |
 | VIX 3 mois | 19,12 | 30/12 | +0,67 pt | -1,01 pt | -3,51 pt |
-| MOVE (volatilité des taux) | 97,88 | 31/12 | +9,24 pt | +12,83 pt | +7,33 pt |
+| MOVE (volatilité des taux) | 100,29 | 31/12 | +11,65 pt | +15,24 pt | +9,74 pt |
 | Conditions financières (Chicago Fed) | -0,46 | 25/12 | -0,01 pt | -0,03 pt | +0,08 pt |
 | Stress financier (St. Louis Fed) | -0,72 | 25/12 | -0,49 pt | -0,66 pt | -0,22 pt |
 
@@ -189,8 +192,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 30/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2007 |
 | Taux réel 10 ans | 2,89 | 29/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,25 | 31/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2007 |
-| VIX | 19,12 | 31/12/2026 | 60 | -0,1 | 9,14 / 82,69 | 2007 |
-| MOVE | 97,88 | 31/12/2026 | 70 | +0,4 | 36,62 / 264,60 | 2007 |
+| VIX | 17,89 | 31/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2007 |
+| MOVE | 100,29 | 31/12/2026 | 72 | +0,4 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

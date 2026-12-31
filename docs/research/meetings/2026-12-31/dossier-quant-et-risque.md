@@ -5,7 +5,9 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- CPER : +10,8 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- BIL : +0,0 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- LQD : -1,1 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- CPER : +10,1 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -18,7 +20,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 | XLE | 5,7 % | 0,0 % | +5,7 pts | macro 40 %, trend 40 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
 | BNO | 4,0 % | 0,0 % | +4,0 pts | trend 57 %, macro 21 % | — |
-| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 70 %, value 30 % | — |
+| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 70 %, value 30 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -49,14 +51,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,96 · MarketWatch · Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories
 - +0,92 · MarketWatch · After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 (Micron, US stocks) — https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories
+- -0,95 · Memory chips (Google News) · Micron (MU) Stock Extends Slide to Ninth Straight Decline - GuruFocus (Micron) — https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUdpeEUwaXl3cW9iXzF0djk1T0I4Z3h5NnRfNU9YRlg0QjN0MWN4Y09lY3h0T0YtN2ZSbkZTOVRUN2xocHgtRUstYlNLZGprYXhzT0RZdHA5RjR4MXZsVVd4SGxsRUZyOU44UU9GRXd0NW9uY3B2V1E2M1liWWNTSk5sMllzNVhpdWRUaG9QQ3Zfbm55NTlSUXZ3?oc=5
+- -0,93 · Memory chips (Google News) · Micron stock on track for first 9-day losing streak since 2015 - TradingView (Micron) — https://news.google.com/rss/articles/CBMiwwFBVV95cUxOclRFeVhmS1JuSWVDOGdXYnFhVUxiaFQ4dE5LWUdyNUItRzZfeTFxLTBXYXpiNmpsbTNIUVZtQV92ejBfakIzZldUWURaUXBpeXhKa2xXZXRSdHlDVF94QmlMcTUtSmZmQmJSTFdXcUJwQnFBb01UdG1Fdzc5Nmk3UnhwN08wUzdCbjl3Nm4wdTJNd3k0d1MxdFRDY0VnY0NzM2ZqdVJ0REZYMzJHN094clQzYnVvMGsxVl84bjlSNkJ0YzA?oc=5
+- +0,89 · Bloomberg (via Google News) · MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment - Bloomberg (Credit, Japan) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQSk5VX1FpaG9KV01kd2YyWm9hZVcxaVhCUUplUlM1QUhTZ3RDTVFZbEhaMEhiaWE4aWQ3VmgzVDVRUHhxNFZLTDBUZTlGOEhiU3QtTU0zNV9ZV0JidV9zX0lOMUVFWWd0SUtxVE1VbVlURk9rWXRNeThYTEpvUlVxbVJPb2RBMXRzeDU5S1RZYzFSY1o4MjRoZWxNTTVZTF9aRFd2dERGSVpRVzhpWVc0OEl3Z0M?oc=5
+- -0,95 · US stocks (Google News) · S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice - moneywise.com (NVIDIA, Fed, US stocks) — https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5
 - -0,92 · Reuters (via Google News) · Fed rate hike fears drag gold towards worst annual loss since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
 - -0,93 · Bloomberg (via Google News) · US Futures Slump as Surging Copper, Oil Reignite Inflation Fears - Bloomberg (Inflation, Oil and energy, Copper and metals) — https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5
-- -0,96 · Bloomberg (via Google News) · China Growth Slows to 4.6% as Xi Projects Confidence for 2027 - Bloomberg (China) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQeVRmQ1JqMkJzblBfcnlpcVFJdWhTdW1pT2hnZFptelZtTEpyaV9YWFp4TkU1LUdHQjhVVHFvbW5fZm42ZnpmRmlWS1pCbE1aMng3Mk1sRk1KLUNRLU9EQWJWVFZLUHhHcnY5YXE1Q2FCSHNYdEhyODNnQWlpMDZxaktfcUVRY3ZiS01xSzRjQkF2OGVOU053dkZyb0lSYnp5ZlJUT2FpaWtFcmtGeUk2TA?oc=5
-- -0,93 · Reuters (via Google News) · Indian bonds suffer worst year since 2022 on oil shock, rate hikes - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk85ejZhY3dkTXZMazlTS1VIT3hiS0NJZ3BrLTNmQkxFX0VCcjNIVjg5aEk4YTc0emVINjExVzlvZWhWVnVqQlZGUG92eDdnWk1sd29uY0JXdFhOWWtBUmVaVV9LYXdVZUNNMWpQdGhPTENhVGRlRGdTZkF6QjFjYl9EMWRScE92YkJEaFhhek53NVM1YlpBcFp5bXJ3d01lekZqRmJHbm9uTnJfbmh4UTJtUTNqQ193bFlPLTE0a3M?oc=5
-- -0,94 · Reuters (via Google News) · BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters (China) — https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHB5T0FRTm4zYXJpdHY4d3FZcGh1N2E0SC1FV2FCZXk3N0VHYkNVWmlGS0taVWNTWUx5WmxmZGlWemwwbVZyYjdBNTN1cnZHeFRZRVB2SkloVi1BaFBUUFM4NFNHTzdJOVFTVm51bUdBb3JNUWkySld6OEwtbFJHaW16V0xZcGd1ZWxub3AxcHNnRnNGLVpQRVpjLS1vaXY2eVowak1Mc1lxWi04clowdTNyeDJiTTM4YlM2RTh1NWFMZjF0MXNuek5wSF9Vdw?oc=5
-- -0,96 · Memory chips (Google News) · Micron (NASDAQ:MU) Stock Falls 42% From Its Peak, but Wall Street Sees 91% Potential Upside in 2027 - Stocks Down Under (Micron, US stocks) — https://news.google.com/rss/articles/CBMif0FVX3lxTE1ndXRSamdEd2NCbzc1NlNWdHQzNEl3MlBaaUhIeGowR3Q0R0NqM3BtY3FYMGZRSFpLaXcwQ3dHa1lGSTMyMENPUkY1OVo0aFVqbVNJMnRhTV9KdkYyX2NVbjdUSDh4Y0d5ZlU5ZjBoRjNhQVQwNDYwck5RLTZobEE?oc=5
-- -0,96 · Memory chips (Google News) · Chamath Palihapitiya Says Micron CEO Sanjay Mehrotra Made Investors Almost $600 Billion. Shares Are Down 11% in a Week as TrendForce Warns of Weaker Gadget Demand - The Globe and Mail (Micron) — https://news.google.com/rss/articles/CBMi3wJBVV95cUxNQzQ1UnZiamIydFNvSDNkRHNFZ1Ayc0xhZGExVkgxeTFsZHRFU2RzR3JnVnFQXzZZdWI5OEYzay1FNG5ZZE5lbGNnOENSU1NFVGVLTmZLT1J1V0dPNzZaQ0ZObk1ZUHV6cUFTSXpNcWxfUVFyTk5fRkRoT0hQZEZHRzNJc3pJckFxVFBBcWh2QVNaaENXc1hsZnFYYWdrOEppNFNPYW9pMnpkbDhlRFpoRW9fbmtEdmpJM0I5ekx6TzhjM2I0ZWpNNC1BbVNCbk1OdWVQUHdhUEdPbnEtbEV4TDdOT09SYlhHVzRNcTZYVlZNeW1uUDFzdXdkNXA1RUhkSTF2Wnd5Z0JsSkVpXzZjOG9jZk4zXzN1Z2tmOEltUVgxNzVKZXFNSDE5SkR2SlUxZ0dBaDBIb2UtTXJFQ21hUmZ3YVNNMnJVNUV6YWx2Z0tXa3g2UGluTkw5OXh1ZHc?oc=5
 
 ## Paris en cours du desk
 
@@ -187,9 +189,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 30/12 | +0 pb | -1 pb | +0 pb |
 | Spread haut rendement (OAS) | 3,56 | 30/12 | +5 pb | -2 pb | -4 pb |
-| VIX | 19,12 | 31/12 | +2,30 pt | +3,44 pt | -0,14 pt |
+| VIX | 17,89 | 31/12 | +1,07 pt | +2,21 pt | -1,37 pt |
 | VIX 3 mois | 19,12 | 30/12 | +0,67 pt | -1,01 pt | -3,51 pt |
-| MOVE (volatilité des taux) | 97,88 | 31/12 | +9,24 pt | +12,83 pt | +7,33 pt |
+| MOVE (volatilité des taux) | 100,29 | 31/12 | +11,65 pt | +15,24 pt | +9,74 pt |
 | Conditions financières (Chicago Fed) | -0,46 | 25/12 | -0,01 pt | -0,03 pt | +0,08 pt |
 | Stress financier (St. Louis Fed) | -0,72 | 25/12 | -0,49 pt | -0,66 pt | -0,22 pt |
 
@@ -214,8 +216,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 30/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2007 |
 | Taux réel 10 ans | 2,89 | 29/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,25 | 31/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2007 |
-| VIX | 19,12 | 31/12/2026 | 60 | -0,1 | 9,14 / 82,69 | 2007 |
-| MOVE | 97,88 | 31/12/2026 | 70 | +0,4 | 36,62 / 264,60 | 2007 |
+| VIX | 17,89 | 31/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2007 |
+| MOVE | 100,29 | 31/12/2026 | 72 | +0,4 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

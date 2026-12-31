@@ -1,11 +1,11 @@
 # Stress tests prospectifs et crises rejouées (calcul GitHub)
 
-*`stress-testing-analyst` — 31/12/2026 18:33 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`stress-testing-analyst` — 31/12/2026 21:12 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Pire scénario : Crise de crédit (2008 atténuée ; HY −20 %) (-14,1 %) ; 0 hors limite.
 
-- Crise de crédit (2008 atténuée ; HY −20 %) : livre -14,1 % (dont couverture +3,4 %), 60/40 -20,8 % ; pertes : SPY -6.2%, VGK -2.6%, EWJ -1.6%.
-- Taux et actions ensemble (2022 rejoué ; 03/01-14/10/2022, corrélation actions-obligations positive) : livre -11,4 % (dont couverture +2,6 %), 60/40 -22,5 % ; pertes : SPY -4.9%, AGG -4.5%, VGK -2.3%.
+- Crise de crédit (2008 atténuée ; HY −20 %) : livre -14,1 % (dont couverture +3,4 %), 60/40 -20,7 % ; pertes : SPY -6.2%, VGK -2.6%, EWJ -1.6%.
+- Taux et actions ensemble (2022 rejoué ; 03/01-14/10/2022, corrélation actions-obligations positive) : livre -11,4 % (dont couverture +2,6 %), 60/40 -22,5 % ; pertes : SPY -4.9%, AGG -4.5%, VGK -2.2%.
 - Choc de taux (2022 ; 10 ans +150 pb) : livre -7,4 % (dont couverture +1,4 %), 60/40 -12,2 % ; pertes : SPY -3.1%, AGG -2.3%, VGK -1.0%.
 - Krach IA / semis (2000, 2022 ; SOX −45 %) : livre -6,7 % (dont couverture +1,8 %), 60/40 -10,1 % ; pertes : SPY -3.7%, MU -0.9%, VGK -0.8%.
 - Stagflation (1970s compressée ; CPI 6 %, Fed en retard) : livre -6,5 % (dont couverture +2,0 %), 60/40 -11,7 % ; pertes : SPY -4.1%, AGG -1.5%, MU -0.8%.

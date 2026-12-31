@@ -5,7 +5,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- CPER : +10,8 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- CPER : +10,1 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -14,7 +14,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 70 %, value 28 % | — |
 | XLE | 5,7 % | 0,0 % | +5,7 pts | macro 40 %, trend 40 % | valeur |
 | BNO | 4,0 % | 0,0 % | +4,0 pts | trend 57 %, macro 21 % | — |
-| SLV | -3,1 % | 0,0 % | -3,1 pts | trend 70 %, value 30 % | — |
+| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 70 %, value 30 % | — |
 | MU | 2,0 % | 0,0 % | +2,0 pts | trend 41 %, micro 31 % | — |
 | SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 43 %, macro 20 % | — |
 | NVDA | -1,7 % | 0,0 % | -1,7 pts | trend 73 %, micro 22 % | — |
@@ -37,14 +37,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,96 · MarketWatch · Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories
 - +0,92 · MarketWatch · After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 (Micron, US stocks) — https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories
+- -0,95 · Memory chips (Google News) · Micron (MU) Stock Extends Slide to Ninth Straight Decline - GuruFocus (Micron) — https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUdpeEUwaXl3cW9iXzF0djk1T0I4Z3h5NnRfNU9YRlg0QjN0MWN4Y09lY3h0T0YtN2ZSbkZTOVRUN2xocHgtRUstYlNLZGprYXhzT0RZdHA5RjR4MXZsVVd4SGxsRUZyOU44UU9GRXd0NW9uY3B2V1E2M1liWWNTSk5sMllzNVhpdWRUaG9QQ3Zfbm55NTlSUXZ3?oc=5
+- -0,93 · Memory chips (Google News) · Micron stock on track for first 9-day losing streak since 2015 - TradingView (Micron) — https://news.google.com/rss/articles/CBMiwwFBVV95cUxOclRFeVhmS1JuSWVDOGdXYnFhVUxiaFQ4dE5LWUdyNUItRzZfeTFxLTBXYXpiNmpsbTNIUVZtQV92ejBfakIzZldUWURaUXBpeXhKa2xXZXRSdHlDVF94QmlMcTUtSmZmQmJSTFdXcUJwQnFBb01UdG1Fdzc5Nmk3UnhwN08wUzdCbjl3Nm4wdTJNd3k0d1MxdFRDY0VnY0NzM2ZqdVJ0REZYMzJHN094clQzYnVvMGsxVl84bjlSNkJ0YzA?oc=5
+- -0,95 · US stocks (Google News) · S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice - moneywise.com (NVIDIA, Fed, US stocks) — https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5
 - -0,92 · Reuters (via Google News) · Fed rate hike fears drag gold towards worst annual loss since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
 - -0,93 · Bloomberg (via Google News) · US Futures Slump as Surging Copper, Oil Reignite Inflation Fears - Bloomberg (Inflation, Oil and energy, Copper and metals) — https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5
 - -0,93 · Reuters (via Google News) · Indian bonds suffer worst year since 2022 on oil shock, rate hikes - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk85ejZhY3dkTXZMazlTS1VIT3hiS0NJZ3BrLTNmQkxFX0VCcjNIVjg5aEk4YTc0emVINjExVzlvZWhWVnVqQlZGUG92eDdnWk1sd29uY0JXdFhOWWtBUmVaVV9LYXdVZUNNMWpQdGhPTENhVGRlRGdTZkF6QjFjYl9EMWRScE92YkJEaFhhek53NVM1YlpBcFp5bXJ3d01lekZqRmJHbm9uTnJfbmh4UTJtUTNqQ193bFlPLTE0a3M?oc=5
-- -0,96 · Memory chips (Google News) · Micron (NASDAQ:MU) Stock Falls 42% From Its Peak, but Wall Street Sees 91% Potential Upside in 2027 - Stocks Down Under (Micron, US stocks) — https://news.google.com/rss/articles/CBMif0FVX3lxTE1ndXRSamdEd2NCbzc1NlNWdHQzNEl3MlBaaUhIeGowR3Q0R0NqM3BtY3FYMGZRSFpLaXcwQ3dHa1lGSTMyMENPUkY1OVo0aFVqbVNJMnRhTV9KdkYyX2NVbjdUSDh4Y0d5ZlU5ZjBoRjNhQVQwNDYwck5RLTZobEE?oc=5
-- -0,96 · Memory chips (Google News) · Chamath Palihapitiya Says Micron CEO Sanjay Mehrotra Made Investors Almost $600 Billion. Shares Are Down 11% in a Week as TrendForce Warns of Weaker Gadget Demand - The Globe and Mail (Micron) — https://news.google.com/rss/articles/CBMi3wJBVV95cUxNQzQ1UnZiamIydFNvSDNkRHNFZ1Ayc0xhZGExVkgxeTFsZHRFU2RzR3JnVnFQXzZZdWI5OEYzay1FNG5ZZE5lbGNnOENSU1NFVGVLTmZLT1J1V0dPNzZaQ0ZObk1ZUHV6cUFTSXpNcWxfUVFyTk5fRkRoT0hQZEZHRzNJc3pJckFxVFBBcWh2QVNaaENXc1hsZnFYYWdrOEppNFNPYW9pMnpkbDhlRFpoRW9fbmtEdmpJM0I5ekx6TzhjM2I0ZWpNNC1BbVNCbk1OdWVQUHdhUEdPbnEtbEV4TDdOT09SYlhHVzRNcTZYVlZNeW1uUDFzdXdkNXA1RUhkSTF2Wnd5Z0JsSkVpXzZjOG9jZk4zXzN1Z2tmOEltUVgxNzVKZXFNSDE5SkR2SlUxZ0dBaDBIb2UtTXJFQ21hUmZ3YVNNMnJVNUV6YWx2Z0tXa3g2UGluTkw5OXh1ZHc?oc=5
-- -0,89 · Reuters (via Google News) · Indian rupee falls for ninth year as oil, outflows test RBI defences - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5
-- +0,87 · Bloomberg (via Google News) · Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0V6WEFuQ3Y0SkNhcUhGbHp6M20zd2Z5Q29YeUk0WGhVTlhQRzQ2UWxkXzBOZEhpVEVxNXhSRFdGSEdNTmQ2VmFaQkk1aFE5Ym54RFhfeTFGcmU5TC1FQnNORE9fSnRYSzliOTBoZnpmdEZNUFVPbnh2Sld0UjFiWGxQX1NfZm5iZkhGUVRycWFLaGNJbklTY1ZSdlhYZ3ZCbnlWdDhYMll6akk0cmFjTTdGV3hyUQ?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | -0,9 % | -12,8 % | -5,7 % | -1,01 |
-| UNG | Matières premières | hors univers | -3,2 % | -11,8 % | -29,0 % | -0,59 |
-| XHB | Secteurs US | hors univers | -2,1 % | -10,1 % | -10,1 % | -0,68 |
-| SMH | Secteurs US | hors univers | -1,7 % | -7,7 % | +19,7 % | -0,56 |
-| WEAT | Matières premières | hors univers | -1,0 % | -7,2 % | +0,0 % | -0,95 |
-| DBC | Matières premières | univers | +2,8 % | -5,5 % | +26,4 % | -0,41 |
-| ITA | Secteurs US | univers | -2,4 % | +1,4 % | +2,4 % | +0,27 |
-| XLRE | Secteurs US | hors univers | -1,2 % | +1,4 % | +12,1 % | +0,69 |
-| XLC | Secteurs US | hors univers | -1,1 % | +2,5 % | -2,6 % | +0,23 |
-| PALL | Matières premières | hors univers | +5,9 % | +5,9 % | -40,7 % | -0,48 |
-| CPER | Matières premières | univers | +10,8 % | +8,8 % | +3,1 % | +0,17 |
-| PPLT | Matières premières | hors univers | +6,1 % | +11,1 % | -29,3 % | -0,22 |
+| KRE | Secteurs US | hors univers | -0,4 % | -12,4 % | -5,3 % | -0,97 |
+| UNG | Matières premières | hors univers | -2,5 % | -11,1 % | -28,5 % | -0,56 |
+| XHB | Secteurs US | hors univers | -1,6 % | -9,7 % | -9,6 % | -0,64 |
+| SMH | Secteurs US | hors univers | -1,4 % | -7,4 % | +20,1 % | -0,54 |
+| WEAT | Matières premières | hors univers | -0,6 % | -6,8 % | +0,4 % | -0,92 |
+| DBC | Matières premières | univers | +2,5 % | -5,8 % | +26,1 % | -0,45 |
+| XLRE | Secteurs US | hors univers | -1,4 % | +1,3 % | +11,9 % | +0,67 |
+| ITA | Secteurs US | univers | -1,8 % | +2,0 % | +3,0 % | +0,34 |
+| XLC | Secteurs US | hors univers | -0,4 % | +3,1 % | -2,0 % | +0,31 |
+| PALL | Matières premières | hors univers | +5,2 % | +5,1 % | -41,1 % | -0,52 |
+| CPER | Matières premières | univers | +10,1 % | +8,1 % | +2,5 % | +0,13 |
+| PPLT | Matières premières | hors univers | +5,2 % | +10,2 % | -29,9 % | -0,27 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -84,6 +84,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - 28/12/2026 (rôle baissier imposé) : le projet de loi sur les puces destinées à la Chine (News du desk, Reuters) et l'inculpation de Megaspeed (CNBC, 27/12) menacent le long mémoire du modèle (MU +2,2, SAMSUNG +1,7, HYNIX +1,5 pt). Aucun pari : NVDA est déjà porté par le modèle (−1,7 pt), MU par mon pari, et HYNIX et SAMSUNG n'ont pas de clôture depuis le 24/12. Abandon si HYNIX et SAMSUNG, une fois leurs clôtures revenues, gagnent chacun plus de 5 % depuis le 24/12.
 - 29/12/2026 (rôle baissier imposé) : la baisse de la mémoire se lit dans les clôtures : MU 724,50 $ (−10,1 % depuis le 18/12, pari MU du bon côté, invalidation à 859,64 $ loin) ; HYNIX −3,7 % et SAMSUNG −2,7 % du 24 au 28/12, pas de clôture de Séoul au 29/12. News du desk : CXMT retiré de la liste noire, NAND −8 % annoncée par TrendForce. Pari NVDA : −6,45 % au 29/12, environ +6,9 % requis en deux séances (une ligne ajoutée à la fiche). Hypothèse non prouvée : le stress des BDC (BIZD) et celui de la mémoire viendraient du même choc sur l'IA. Aucun pari : HYNIX ou SAMSUNG doublerait MU, NVDA irait avec le modèle. Abandon inchangé : HYNIX et SAMSUNG à plus de +5 % chacun depuis le 24/12.
 - 30/12/2026 (rôle baissier imposé) : MU à 712,35 $ à la clôture du 29/12, soit −12,95 % depuis le 18/12 au point de séance du 30/12 (701,78 $). Le pari MU est du bon côté. Clôtures de Séoul du 29/12 depuis le 18/12 : HYNIX −5,55 %, SAMSUNG +1,68 %. Les invalidations ne sont pas touchées. Depuis le 24/12, HYNIX fait −1,8 % et SAMSUNG −1,4 % : l'abandon n'est pas atteint. News du desk : Samsung vers son pire trimestre en 26 ans (Bloomberg) ; Micron −7 % sur la semaine. Le modèle reste long d'environ 5,5 points sur la mémoire. Pari NVDA : −2,12 % sur le jour au 30/12 (séance), −9,01 % depuis le 18/11, perdu sauf accident ; une ligne ajoutée à la fiche. Aucun pari : HYNIX ou SAMSUNG doublerait MU. Abandon inchangé.
+- 31/12/2026 (rôle baissier imposé) : clôtures du 30/12 : MU 698,22 $ (−13,4 % depuis le 18/12, pari du bon côté, loin de 859,64 $) ; à Séoul depuis le 18/12, HYNIX −8,2 % et SAMSUNG −1,1 % ; depuis le 24/12, HYNIX −4,6 % et SAMSUNG −4,1 % : abandon non atteint. Pari SOXX négatif étudié puis écarté : SOXX couvre MU, HYNIX et SAMSUNG (config/portfolio.yaml), il doublerait MU, et il manque un catalyseur de moins de 72 h. Critique reçue : SOXX fait +7,3 % depuis le 15/12. Pari NVDA noté : perdu. Abandon inchangé.
 
 #### Erreurs passées et leçons
 
@@ -92,6 +93,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - 28/12/2026 (fiche postmortem du pari NVDA) : pari à −7,22 % à trois séances de l'échéance, probabilité revue à environ 0,08. À 0,55 contre une naïve de 0,65, il était baissier dans les faits, mal étiqueté et sans invalidation écrite. Leçon : nommer le sens d'un pari d'après l'écart à la naïve, toujours écrire une invalidation sur une série du magasin, et ne pas étendre un catalyseur d'une séance à six semaines exposées au risque d'export.
 - 29/12/2026 : le −7,22 % écrit le 28/12 sur la fiche NVDA ne se retrouve pas dans le magasin (−5,9 % le 28/12 sur 150,72 $ du 18/11). Leçon : calculer l'écart d'un pari à partir de la série du magasin et nommer la clôture de référence, pas recopier un chiffre de séance.
 - 30/12/2026 : la clôture NVDA du 29/12 écrite hier sur la fiche (140,99 $, −6,45 %) est fausse : le magasin donne 140,11 $ (−7,04 %). C'est le second écart sur cette fiche. Leçon : un relevé fait le jour même avant la clôture est un point de séance ; ne l'appeler « clôture » qu'au relevé du lendemain.
+- 31/12/2026 (post-mortem NVDA, réponses du desk sur la fiche) : perdu, −9,95 % selon le code, Brier 0,303, contre 0,426 pour la naïve sur le même pari. La thèse « résultats battus » ignorait ce que ma note du 18/11 disait déjà (marge guidée en baisse, HSBC à Conserver, règle BIS). Le libellé vise le 17/11, alors que la cible part du 18/11. Leçon : faire coïncider la date de référence du libellé et celle de la cible, et ajuster la façon de parier (sens nommé d'après la naïve, invalidation sur une série du magasin).
 
 #### Sources fiables et pièges
 
@@ -100,6 +102,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - 28/12/2026 : fiable, CNBC (article daté à la minute) pour Megaspeed. Piège : les recherches « Nvidia chip bill » renvoient des articles du 22/12 (plus de 72 h) et un article de thestandard.com.hk sans date (identifiant voisin d'un article du 09/11) ; ne pas les citer. L'article CNBC ne donne aucun mouvement de cours.
 - 29/12/2026 : la recherche « Nvidia shares December 29 2026 » ne remonte rien de moins de 72 h (le plus récent : 25/11) ; les clôtures du magasin (NVDA, MU) suffisent pour l'état des paris.
 - 30/12/2026 : la recherche « Samsung worst quarter in 26 years » ne remonte rien de moins de 72 h (juillet 2026, 2024-2025). Pour la mémoire, s'en tenir au titre Bloomberg des News du desk.
+- 31/12/2026 : la recherche « Nvidia shares December 30 2026 » ne remonte encore rien de moins de 72 h (le plus récent : fin novembre). Le relevé NVDA du 31/12 (134,92 $ à 16:53 UTC) est un point de séance, pas une clôture.
 
 ### `energy-commodities-analyst`
 
@@ -138,14 +141,17 @@ _(date, erreur, leçon)_
 #### Thèses ouvertes
 
 - 15/12/2026 (rôle baissier imposé) : cuivre encore exposé à une liquidation (COMEX net long, percentile 36 ; dollar large z +1,8). Abandon si dollar large sous 122, position CFTC cuivre sous le percentile 10 ou données chinoises de décembre en hausse.
+- 31/12/2026 (convoqué pour CPER z +5,0) : CPER +10,4 % au d1, confirmé par trois émetteurs (COPX +7,8 %, DBB +3,5 %) et par FCX (+11 à +12 % avant l'ouverture, presse). Cause datée : décret qui impose un droit de 15 % sur le cuivre raffiné importé dès le 01/01/2027 (30 % en 2028). Comex environ +10 %, LME environ +2 % : c'est une prime américaine, pas une hausse de la demande. Pari CPER positif : clôture du 30/12 à 32,55 $ (+3,3 %), 35,855 $ en séance (+13,8 %) ; invalidations non touchées (CPER au-dessus de 29,5 $, SPY à 729,61 $). Aucun pari : CPER est déjà porté, COPX et DBB sont hors univers. **Thèse baissière du 15/12 abandonnée par jugement** (aucun critère écrit atteint) : la liquidation n'est pas venue (CFTC cuivre au percentile 43 au 28/12), et le tarif change la nature du risque. Nouveau suivi : relire le pari CPER s'il rend sa séance du 31/12 (sous 32,55 $), c'est-à-dire si l'écart Comex-LME se referme.
 
 #### Erreurs passées et leçons
 
 - 15/12/2026 : mes paris « stabilisation » sont sous l'histoire : GLD > −2 % à 0,55 contre 0,77 (−22 points, fortement baissier) et CPER > 0 à 0,55 contre 0,57. Leçon : le libellé doit refléter l'écart à la naïve, pas l'intention.
+- 31/12/2026 : mon pari CPER est du bon côté pour une cause (prime de douane) qui n'est pas celle écrite (rebond technique). Leçon : à la notation, distinguer le prix confirmé de la thèse confirmée ; recouper un choc sur une matière première entre Comex et LME (CPER contre DBB) avant de le lire comme une demande.
 
 #### Sources fiables et pièges
 
 - Fiable : CFTC désagrégé et LME (prix officiels). Piège : soutien du modèle au cuivre surtout par value (IC complet négatif) ; articles de presse sur le cuivre aux dates incohérentes (vérifier la date de publication).
+- 31/12/2026 : concordants et datés du 31/12, Unusual Whales (https://unusualwhales.com/news/freeport-mcmoran-stock-jumps-premarket-copper-tariff-2026-12-30, 6:03 ET) et ZeroHedge (https://www.zerohedge.com/markets/futures-slide-oil-and-copper-soar-trump-rings-out-2026-iran-strike-threat-metal-tariffs, 8:23). Ce sont deux agrégateurs, pas le texte du décret, et leurs chiffres de séance diffèrent. Piège : la recherche « copper price surge December 31 2026 » renvoie les articles du 31/12/2025 (meilleure année depuis 2009) ; vérifier l'année. FCX n'est pas dans scan_universe.csv.
 
 ### `financials-analyst`
 
@@ -158,6 +164,7 @@ _(date, erreur, leçon)_
 - 22/12/2026 (seul au desk, statu quo) : aucune proposition ; dossier sans série financière hors KRE (−0,5 % jour, −10,9 % sur un mois, tendance −0,92). Choc du jour : Match Act sur les semis, sans lien de crédit documenté. Le scénario baissier (contagion vers XLF) est déjà porté par le pari XLF sous −3 %. Mêmes critères d'abandon (OAS HY > 4,50 % ou stress de St Louis > 0).
 - 23/12/2026 (scénario baissier défendu, desk sur DBA/DBB) : artefact de distribution concédé ; baisse de fond plaidée (DBB tendance −1,12, métaux en recul dans les News du desk, KRE −11,7 % sur un mois). Fed du 21/12 : surcharge en capital des grandes banques maintenue au niveau 2026 jusqu'au 31/12/2027, un report et non un allègement, qui affaiblit encore mon pari XLF > +2 %. Aucun pari : la vue baissière XLF est déjà portée. Mêmes critères d'abandon.
 - 29/12/2026 (statu quo défendu, convoqué pour l'alerte BIZD z −2,9) : BIZD −3,46 % au d1 contre PSP −0,32 %, BKLN −0,07 %, SRLN −0,06 %, HYG −0,03 % : forte présomption de distribution trimestrielle non ajustée (date ex projetée au 29/12 par Market Chameleon, 0,4371 $ ; avis VanEck 2025 avec enregistrement au 29/12/2025). Aucune lecture de crédit privé sur la séance. Fond négatif en prix (−5,2 % sur un mois, −8,0 % sur un an, tendance −0,71), exagéré par les distributions. Aucun pari : BIZD n'a pas de série, et la vue baissière est portée par XLF sous −3 %. Abandon du verdict si l'avis VanEck 2026 ne montre aucun détachement le 29/12, ou si BIZD s'écarte encore de plus de 2 points de PSP et de BKLN sur une séance sans détachement.
+- 31/12/2026 (statu quo défendu, desk sur le cuivre) : aucune proposition. Relu dans le magasin à la clôture du 30/12 : XLF 55,43 $ (+5,4 % depuis le 15/12, pari > +2 % du bon côté, loin de 50,50 $) ; OAS HY 3,56 ; LQD 102,67 $ (environ −0,9 %, du bon côté ; OAS IG 0,96, sous 106,50 $) ; invalidation de XLF < −3 % touchée depuis le 23/12, inchangée. XLF −1,0 % en séance le 31/12, dans le sillage de SPY, après un tarif sur le cuivre qui touche les prix et pas le crédit. Mêmes critères d'abandon (OAS HY au-dessus de 4,50 ou stress St. Louis au-dessus de 0).
 
 #### Erreurs passées et leçons
 
@@ -167,6 +174,7 @@ _(date, erreur, leçon)_
 - 22/12/2026 : ne pas lire une variation sur un mois glissant (KRE −12,2 % le 18/12 → −10,9 % le 22/12) comme une stabilisation : c'est aussi un effet de fenêtre ; regarder la journée et la tendance.
 - 29/12/2026 : le scanner ne contient aucun jumeau de BIZD (ni PBDC ni BDCZ) ; PSP, de la même classe, n'est pas une BDC. Leçon : un recoupement avec un voisin imparfait donne une présomption, pas une preuve ; la compléter par le crédit à effet de levier coté (BKLN, SRLN) et par le calendrier de l'émetteur, et le dire.
 - 30/12/2026 : erreur. L'invalidation de mon pari « XLF sous −3 % » (XLF au-dessus de 55,50 $ en clôture) est touchée depuis le 23/12 (55,52 $, puis 56,10, 55,98 et 55,97 $ jusqu'au 29/12 dans le magasin). Je ne l'ai vue ni le 24, ni le 28, ni le 29/12, et j'ai continué à présenter ce pari comme le porteur de la vue baissière. Second critère (OAS HY sous 3,50) : 3,51 au 29/12. XLF fait +5,68 % depuis le 15/12 : mon pari « au-dessus de +2 % » est du bon côté. Leçon : à chaque réunion, relire chaque seuil en dollars dans snapshot/live/data.parquet, car le dossier Secteurs ne donne ni XLF ni l'OAS. Statu quo maintenu (stress St. Louis −0,72 au 25/12) ; KRE −12,5 % sur un mois suivi sans pari. Aucune proposition.
+- 31/12/2026 : critique reçue (semis) : mon statu quo ne surveille que le crédit, pas les taux, le jour où cuivre et pétrole relancent les craintes d'inflation. Leçon : ajouter un repère de taux (10 ans, magasin) à mes critères d'abandon.
 
 #### Sources fiables et pièges
 
@@ -177,6 +185,7 @@ _(date, erreur, leçon)_
 - 23/12/2026 : une recherche ciblée sur federalreserve.gov a enfin trouvé une source primaire de moins de 72 h (communiqué du 21/12, surcharge des grandes banques : https://federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm). Leçon : viser la page des communiqués de la Fed par date plutôt que « bank stocks ».
 - 29/12/2026 : Market Chameleon (dividendes BIZD) donne une date ex projetée, pas un avis de l'émetteur ; les avis 19(a) de VanEck (vaneck.com/us/en/resources/etf-distributions/) sont la source primaire. Piège : la revue Reuters sur le crédit privé (Kitco, 24/12) a plus de 72 h le 29/12 ; la recherche « private credit BDC redemptions » ne remonte rien de plus récent. Le dossier Secteurs ne donne ni OAS HY ni stress de St. Louis : mes critères d'abandon se lisent au dossier Taux et crédit.
 - 30/12/2026 : la recherche ciblée sur federalreserve.gov fonctionne encore. Communiqué du 29/12 (https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm) sur les seuils du CRA pour 2027 : il est daté mais technique, et n'apporte rien pour XLF.
+- 31/12/2026 : la recherche ciblée sur federalreserve.gov renvoie le compte rendu du FOMC des 8-9/12, publié le 30/12 (https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm). La page de communiqué ne contient rien sur les banques ; le texte complet n'a pas été lu.
 
 ### `defense-industrials-analyst`
 
@@ -197,11 +206,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 107,42 | 31/12 | +0,4 % | +1,0 % | +2,6 % |
-| EUR/USD | 1,05 | 31/12 | -0,8 % | -1,4 % | -3,1 % |
-| USD/JPY | 162,86 | 31/12 | +0,1 % | +0,8 % | +2,0 % |
-| Brent | 89,49 | 31/12 | +2,8 % | -1,3 % | -5,6 % |
-| Or | 3590,80 | 31/12 | +1,6 % | -0,8 % | -1,0 % |
+| Dollar (DXY) | 107,46 | 31/12 | +0,4 % | +1,0 % | +2,6 % |
+| EUR/USD | 1,05 | 31/12 | -0,8 % | -1,5 % | -3,1 % |
+| USD/JPY | 162,97 | 31/12 | +0,1 % | +0,8 % | +2,1 % |
+| Brent | 90,16 | 31/12 | +3,6 % | -0,5 % | -4,9 % |
+| Or | 3587,80 | 31/12 | +1,5 % | -0,9 % | -1,1 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

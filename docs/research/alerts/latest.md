@@ -4,19 +4,25 @@
 
 ## Séries macro et marchés
 
-Aucun mouvement inhabituel.
+| Série | Date | Dernier | Variation | z |
+|---|---|---|---|---|
+| ICE BofA MOVE index (Yahoo) (`MOVE`) | 31/12 | 100.29 | +13,15 % | **+2,3** |
+| EURUSD spot (`EURUSD`) | 31/12 | 1.05 | -0,82 % | **-2,1** |
 
 ## Instruments du scanner (|z| ≥ 2,5 sur le jour, volatilité 3 mois)
 
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
-| CPER | Matières premières | univers | +10,8 % | **+5,1** |
-| LQD | Crédit | univers | -1,0 % | **-2,8** |
-| VCIT | Crédit | hors univers | -0,9 % | **-2,8** |
-| DBB | Matières premières | hors univers | +3,8 % | **+2,8** |
-| BIL | Obligations d'État | univers | +0,0 % | **+2,7** |
-| MBB | Crédit | hors univers | -1,0 % | **-2,7** |
-| PCY | Crédit | hors univers | -1,3 % | **-2,6** |
-| AGG | Crédit | détenu | -0,8 % | **-2,5** |
-| COPX | Thématiques | hors univers | +7,9 % | **+2,5** |
-| BND | Crédit | hors univers | -0,8 % | **-2,5** |
+| CPER | Matières premières | univers | +10,1 % | **+4,9** |
+| BIL | Obligations d'État | univers | +0,0 % | **+3,5** |
+| VCIT | Crédit | hors univers | -0,9 % | **-3,1** |
+| LQD | Crédit | univers | -1,1 % | **-3,0** |
+| MBB | Crédit | hors univers | -1,0 % | **-2,9** |
+| AGG | Crédit | détenu | -0,8 % | **-2,7** |
+| PCY | Crédit | hors univers | -1,3 % | **-2,7** |
+| DBB | Matières premières | hors univers | +3,6 % | **+2,6** |
+| SHY | Obligations d'État | détenu | -0,3 % | **-2,6** |
+| HYG | Crédit | univers | -0,6 % | **-2,6** |
+| IEF | Obligations d'État | univers | -1,0 % | **-2,6** |
+| BND | Crédit | hors univers | -0,8 % | **-2,6** |
+| JNK | Crédit | hors univers | -0,7 % | **-2,5** |

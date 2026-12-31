@@ -4,10 +4,7 @@ Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/s
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-| Série | Période | Lecture | Dernier | Précédent | Région |
-|---|---|---|---|---|---|
-| 30-year fixed mortgage rate (Freddie Mac) (`MORTGAGE30US`) | 31/12/2026 | niveau | **7,25** | 7,21 | US |
-| Weekly Economic Index (Lewis-Mertens-Stock, Dallas Fed via FRED) (`WEI`) | 26/12/2026 | niveau | **3,25** | 3,26 | US |
+Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -35,9 +32,9 @@ Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/s
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 30/12 | +0 pb | -1 pb | +0 pb |
 | Spread haut rendement (OAS) | 3,56 | 30/12 | +5 pb | -2 pb | -4 pb |
-| VIX | 19,12 | 31/12 | +2,30 pt | +3,44 pt | -0,14 pt |
+| VIX | 17,89 | 31/12 | +1,07 pt | +2,21 pt | -1,37 pt |
 | VIX 3 mois | 19,12 | 30/12 | +0,67 pt | -1,01 pt | -3,51 pt |
-| MOVE (volatilité des taux) | 97,88 | 31/12 | +9,24 pt | +12,83 pt | +7,33 pt |
+| MOVE (volatilité des taux) | 100,29 | 31/12 | +11,65 pt | +15,24 pt | +9,74 pt |
 | Conditions financières (Chicago Fed) | -0,46 | 25/12 | -0,01 pt | -0,03 pt | +0,08 pt |
 | Stress financier (St. Louis Fed) | -0,72 | 25/12 | -0,49 pt | -0,66 pt | -0,22 pt |
 
@@ -45,11 +42,11 @@ Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/s
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 107,42 | 31/12 | +0,4 % | +1,0 % | +2,6 % |
-| EUR/USD | 1,05 | 31/12 | -0,8 % | -1,4 % | -3,1 % |
-| USD/JPY | 162,86 | 31/12 | +0,1 % | +0,8 % | +2,0 % |
-| Brent | 89,49 | 31/12 | +2,8 % | -1,3 % | -5,6 % |
-| Or | 3590,80 | 31/12 | +1,6 % | -0,8 % | -1,0 % |
+| Dollar (DXY) | 107,46 | 31/12 | +0,4 % | +1,0 % | +2,6 % |
+| EUR/USD | 1,05 | 31/12 | -0,8 % | -1,5 % | -3,1 % |
+| USD/JPY | 162,97 | 31/12 | +0,1 % | +0,8 % | +2,1 % |
+| Brent | 90,16 | 31/12 | +3,6 % | -0,5 % | -4,9 % |
+| Or | 3587,80 | 31/12 | +1,5 % | -0,9 % | -1,1 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -72,8 +69,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 30/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2007 |
 | Taux réel 10 ans | 2,89 | 29/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,25 | 31/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2007 |
-| VIX | 19,12 | 31/12/2026 | 60 | -0,1 | 9,14 / 82,69 | 2007 |
-| MOVE | 97,88 | 31/12/2026 | 70 | +0,4 | 36,62 / 264,60 | 2007 |
+| VIX | 17,89 | 31/12/2026 | 53 | -0,2 | 9,14 / 82,69 | 2007 |
+| MOVE | 100,29 | 31/12/2026 | 72 | +0,4 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
@@ -212,18 +209,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | -1,5 % | +0,1 % | -6,3 % |
-| Crédit | 16 | -0,9 % | -0,7 % | -1,6 % |
-| Obligations d'État | 12 | -0,7 % | -1,2 % | -1,5 % |
-| Actions monde | 18 | -1,1 % | -1,6 % | +5,2 % |
+| Immobilier | 3 | -1,4 % | +0,4 % | -6,3 % |
+| Crédit | 16 | -1,0 % | -0,7 % | -1,7 % |
+| Obligations d'État | 12 | -0,7 % | -1,1 % | -1,5 % |
+| Actions monde | 18 | -1,0 % | -1,2 % | +5,4 % |
+| Actions US | 13 | -1,3 % | -2,0 % | +8,4 % |
 | Devises | 9 | -0,6 % | -2,1 % | -4,2 % |
-| Stratégies alternatives | 15 | -0,8 % | -2,2 % | -4,6 % |
-| Secteurs US | 17 | -2,0 % | -2,3 % | +10,2 % |
-| Actions US | 13 | -1,5 % | -2,3 % | +8,0 % |
-| Actions émergentes | 22 | -0,8 % | -2,5 % | -5,3 % |
-| Thématiques | 9 | -2,0 % | -2,6 % | -11,6 % |
-| Matières premières | 18 | -0,8 % | -2,8 % | -2,5 % |
-| Crypto | 3 | +4,1 % | -18,8 % | -45,8 % |
+| Secteurs US | 17 | -1,9 % | -2,1 % | +10,2 % |
+| Stratégies alternatives | 15 | -0,8 % | -2,4 % | -4,4 % |
+| Actions émergentes | 22 | -0,9 % | -2,4 % | -5,3 % |
+| Thématiques | 9 | -1,5 % | -2,8 % | -12,1 % |
+| Matières premières | 18 | -1,1 % | -2,9 % | -2,6 % |
+| Crypto | 3 | +4,3 % | -18,5 % | -45,6 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

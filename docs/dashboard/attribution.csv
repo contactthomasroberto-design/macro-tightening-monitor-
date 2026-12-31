@@ -1,30 +1,30 @@
 asset,since_start,m1,w1,sleeve,name
-SPY,0.014583,-0.004941,-0.003704,equity,US equities (S&P 500)
-EEM,0.002901,-0.001896,-0.000253,equity,Emerging-market equities (broad)
-EWJ,0.002468,-0.000461,-0.000234,equity,Japanese equities
-UUP,0.002415,0.001746,0.000634,fx,US dollar index (long)
-XLE,0.002116,0.000235,0.000732,sector,US energy sector
-MU,0.001688,-5.3e-05,-0.002284,semis,Micron Technology
-EWT,0.001374,-0.001643,-9.4e-05,equity,Taiwanese equities
-EWY,0.001371,-0.000289,-2e-05,equity,Korean equities
-VGK,0.001336,-0.001803,-0.000539,equity,European equities
+SPY,0.015453,-0.004111,-0.002864,equity,US equities (S&P 500)
+EEM,0.00301,-0.001792,-0.000148,equity,Emerging-market equities (broad)
+EWJ,0.002695,-0.000244,-1.5e-05,equity,Japanese equities
+UUP,0.002498,0.001826,0.000715,fx,US dollar index (long)
+XLE,0.002278,0.000391,0.000889,sector,US energy sector
+MU,0.001735,-9e-06,-0.002239,semis,Micron Technology
+VGK,0.001522,-0.001625,-0.000359,equity,European equities
+EWT,0.001425,-0.001594,-4.4e-05,equity,Taiwanese equities
+EWY,0.001374,-0.000285,-1.7e-05,equity,Korean equities
 EWZ,0.00094,-0.000732,1.9e-05,,
-TSM,0.000841,-0.001691,-0.000271,semis,TSMC (ADR)
-BNO,0.000639,-0.001291,0.000418,real,Brent crude oil
-XLV,0.000525,0.00012,-0.000176,sector,US health-care sector
+TSM,0.00089,-0.001644,-0.000224,semis,TSMC (ADR)
+BNO,0.000766,-0.00117,0.00054,real,Brent crude oil
+XLV,0.000682,0.00027,-2.4e-05,sector,US health-care sector
 HYNIX,0.000422,-0.001936,-9e-05,semis,SK Hynix
 SOXX,0.00025,-0.000256,0.0,,
-VNQ,0.000165,0.000157,-0.000625,real,US real estate (REITs)
-ASML,0.000138,0.000132,-0.00026,semis,ASML
+ASML,0.000171,0.000163,-0.000229,semis,ASML
+VNQ,0.000123,0.000117,-0.000665,real,US real estate (REITs)
 CPER,4.6e-05,2.3e-05,0.0,,
+GLD,1.5e-05,1.4e-05,1.4e-05,real,Gold
 BIL,0.0,0.0,0.0,cash,Cash (US T-bills)
-GLD,-2e-06,-2e-06,-2e-06,real,Gold
-SHY,-1e-05,-9e-06,-2.8e-05,bond,US Treasuries 1-3y
-USMV,-7e-05,-6.7e-05,-6.7e-05,style,US minimum volatility factor
-KMLM,-0.000116,-0.000176,4e-06,alt,Managed futures (KFA Mount Lucas)
-INDA,-0.000285,-0.000287,-0.000199,equity,Indian equities
+USMV,-5.6e-05,-5.3e-05,-5.4e-05,style,US minimum volatility factor
+SHY,-7.8e-05,-7.5e-05,-9.4e-05,bond,US Treasuries 1-3y
+KMLM,-0.000114,-0.000175,6e-06,alt,Managed futures (KFA Mount Lucas)
+INDA,-0.0003,-0.000301,-0.000213,equity,Indian equities
 SAMSUNG,-0.000768,-0.001645,5.7e-05,semis,Samsung Electronics
-SLV,-0.001463,-0.001395,-0.000851,real,Silver
-NVDA,-0.002625,-0.002139,0.000833,semis,NVIDIA
-AGG,-0.002778,-0.000946,-0.002429,bond,US aggregate bonds
-TOTAL,0.0261,-0.021242,-0.009431,,rendement du livre papier depuis le 20/11/2026
+SLV,-0.001188,-0.001134,-0.000586,real,Silver
+NVDA,-0.002716,-0.002226,0.000745,semis,NVIDIA
+AGG,-0.00301,-0.001166,-0.002653,bond,US aggregate bonds
+TOTAL,0.028065,-0.019368,-0.007534,,rendement du livre papier depuis le 20/11/2026

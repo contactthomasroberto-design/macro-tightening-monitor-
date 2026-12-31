@@ -2,84 +2,124 @@
  "date": "2026-12-31",
  "alerts": [
   {
+   "id": "MOVE",
+   "label": "ICE BofA MOVE index (Yahoo)",
+   "date": "2026-12-31",
+   "change": 0.1314745061679834,
+   "pct": true,
+   "z": 2.319140853525471
+  },
+  {
+   "id": "EURUSD",
+   "label": "EURUSD spot",
+   "date": "2026-12-31",
+   "change": -0.008222543874464971,
+   "pct": true,
+   "z": -2.1459218081416944
+  },
+  {
    "id": "CPER",
    "label": "CPER (Matières premières)",
    "date": "2026-12-31",
-   "change": 0.10783,
+   "change": 0.10108,
    "pct": true,
-   "z": 5.051043652018556
-  },
-  {
-   "id": "LQD",
-   "label": "LQD (Crédit)",
-   "date": "2026-12-31",
-   "change": -0.00998,
-   "pct": true,
-   "z": -2.817993392147771
-  },
-  {
-   "id": "VCIT",
-   "label": "VCIT (Crédit)",
-   "date": "2026-12-31",
-   "change": -0.00852,
-   "pct": true,
-   "z": -2.8008036243864542
-  },
-  {
-   "id": "DBB",
-   "label": "DBB (Matières premières)",
-   "date": "2026-12-31",
-   "change": 0.03783,
-   "pct": true,
-   "z": 2.7734384731235435
+   "z": 4.859317571044042
   },
   {
    "id": "BIL",
    "label": "BIL (Obligations d'État)",
    "date": "2026-12-31",
-   "change": 0.00033,
+   "change": 0.00044,
    "pct": true,
-   "z": 2.700302884488603
+   "z": 3.5099414377942306
+  },
+  {
+   "id": "VCIT",
+   "label": "VCIT (Crédit)",
+   "date": "2026-12-31",
+   "change": -0.00941,
+   "pct": true,
+   "z": -3.0510440976860047
+  },
+  {
+   "id": "LQD",
+   "label": "LQD (Crédit)",
+   "date": "2026-12-31",
+   "change": -0.01081,
+   "pct": true,
+   "z": -3.0185299918320028
   },
   {
    "id": "MBB",
    "label": "MBB (Crédit)",
    "date": "2026-12-31",
-   "change": -0.00966,
+   "change": -0.01049,
    "pct": true,
-   "z": -2.6865407496374156
-  },
-  {
-   "id": "PCY",
-   "label": "PCY (Crédit)",
-   "date": "2026-12-31",
-   "change": -0.01298,
-   "pct": true,
-   "z": -2.6471108954998757
+   "z": -2.886524311291477
   },
   {
    "id": "AGG",
    "label": "AGG (Crédit)",
    "date": "2026-12-31",
-   "change": -0.00751,
+   "change": -0.00814,
    "pct": true,
-   "z": -2.539785983736056
+   "z": -2.727279316850878
   },
   {
-   "id": "COPX",
-   "label": "COPX (Thématiques)",
+   "id": "PCY",
+   "label": "PCY (Crédit)",
    "date": "2026-12-31",
-   "change": 0.07884,
+   "change": -0.01323,
    "pct": true,
-   "z": 2.538787756224504
+   "z": -2.691870534123394
+  },
+  {
+   "id": "DBB",
+   "label": "DBB (Matières premières)",
+   "date": "2026-12-31",
+   "change": 0.03566,
+   "pct": true,
+   "z": 2.6338107779992543
+  },
+  {
+   "id": "SHY",
+   "label": "SHY (Obligations d'État)",
+   "date": "2026-12-31",
+   "change": -0.00283,
+   "pct": true,
+   "z": -2.6179986749345425
+  },
+  {
+   "id": "HYG",
+   "label": "HYG (Crédit)",
+   "date": "2026-12-31",
+   "change": -0.00637,
+   "pct": true,
+   "z": -2.5941666267031467
+  },
+  {
+   "id": "IEF",
+   "label": "IEF (Obligations d'État)",
+   "date": "2026-12-31",
+   "change": -0.01016,
+   "pct": true,
+   "z": -2.5863534304441544
   },
   {
    "id": "BND",
    "label": "BND (Crédit)",
    "date": "2026-12-31",
-   "change": -0.00757,
+   "change": -0.00778,
    "pct": true,
-   "z": -2.5171768862286075
+   "z": -2.579441754396305
+  },
+  {
+   "id": "JNK",
+   "label": "JNK (Crédit)",
+   "date": "2026-12-31",
+   "change": -0.00659,
+   "pct": true,
+   "z": -2.5232273719125407
   }
  ],
  "analogs": [

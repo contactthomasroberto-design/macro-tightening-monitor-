@@ -12,7 +12,7 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
 | SPY | 20,6 % | 38,4 % | -17,8 pts | value 57 %, committee 20 % | — |
-| VGK | 6,7 % | 9,0 % | -2,3 pts | value 77 %, regime 14 % | tendance, macro, portage |
+| VGK | 6,8 % | 9,0 % | -2,2 pts | value 77 %, regime 14 % | tendance, macro, portage |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
 | EWY | 0,1 % | 0,8 % | -0,7 pts | value 60 %, micro 40 % | tendance, macro |
 
@@ -38,13 +38,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - +0,92 · MarketWatch · After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 (Micron, US stocks) — https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories
+- +0,89 · Bloomberg (via Google News) · MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment - Bloomberg (Credit, Japan) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQSk5VX1FpaG9KV01kd2YyWm9hZVcxaVhCUUplUlM1QUhTZ3RDTVFZbEhaMEhiaWE4aWQ3VmgzVDVRUHhxNFZLTDBUZTlGOEhiU3QtTU0zNV9ZV0JidV9zX0lOMUVFWWd0SUtxVE1VbVlURk9rWXRNeThYTEpvUlVxbVJPb2RBMXRzeDU5S1RZYzFSY1o4MjRoZWxNTTVZTF9aRFd2dERGSVpRVzhpWVc0OEl3Z0M?oc=5
+- -0,95 · US stocks (Google News) · S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice - moneywise.com (NVIDIA, Fed, US stocks) — https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5
 - -0,96 · Bloomberg (via Google News) · China Growth Slows to 4.6% as Xi Projects Confidence for 2027 - Bloomberg (China) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQeVRmQ1JqMkJzblBfcnlpcVFJdWhTdW1pT2hnZFptelZtTEpyaV9YWFp4TkU1LUdHQjhVVHFvbW5fZm42ZnpmRmlWS1pCbE1aMng3Mk1sRk1KLUNRLU9EQWJWVFZLUHhHcnY5YXE1Q2FCSHNYdEhyODNnQWlpMDZxaktfcUVRY3ZiS01xSzRjQkF2OGVOU053dkZyb0lSYnp5ZlJUT2FpaWtFcmtGeUk2TA?oc=5
 - -0,94 · Reuters (via Google News) · BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters (China) — https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHB5T0FRTm4zYXJpdHY4d3FZcGh1N2E0SC1FV2FCZXk3N0VHYkNVWmlGS0taVWNTWUx5WmxmZGlWemwwbVZyYjdBNTN1cnZHeFRZRVB2SkloVi1BaFBUUFM4NFNHTzdJOVFTVm51bUdBb3JNUWkySld6OEwtbFJHaW16V0xZcGd1ZWxub3AxcHNnRnNGLVpQRVpjLS1vaXY2eVowak1Mc1lxWi04clowdTNyeDJiTTM4YlM2RTh1NWFMZjF0MXNuek5wSF9Vdw?oc=5
 - -0,96 · Memory chips (Google News) · Micron (NASDAQ:MU) Stock Falls 42% From Its Peak, but Wall Street Sees 91% Potential Upside in 2027 - Stocks Down Under (Micron, US stocks) — https://news.google.com/rss/articles/CBMif0FVX3lxTE1ndXRSamdEd2NCbzc1NlNWdHQzNEl3MlBaaUhIeGowR3Q0R0NqM3BtY3FYMGZRSFpLaXcwQ3dHa1lGSTMyMENPUkY1OVo0aFVqbVNJMnRhTV9KdkYyX2NVbjdUSDh4Y0d5ZlU5ZjBoRjNhQVQwNDYwck5RLTZobEE?oc=5
 - +0,86 · Reuters (via Google News) · Xi says China attains year's major economic goals, expects growth of about 4.6% - Reuters (China) — https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWZtNlV1eHgtcUhneGxSdzRmNnRnRkNGdHZKUjMwUGUzU2lKMHFWLXMwdFRvZWN3cEpsMm5nREhyVklGcmd2dHFYcGhBSWFBenktMGNxQnlWV213M1M3YkY1SzJ1bVNCMmNiUE11TG1pOTBka3NyN0xMVUp2SFF5U3paR08xcXl6STBYdnhpamJ4ZzZSeThDZHZueWNUVUlCazVtOHZmaDEzaVZNUjM5UTJRZGJfanRhOUlZMw?oc=5
 - -0,96 · Memory chips (Google News) · Wall Street stays bullish on Micron for 2027 after its stock fell 42% from June highs - PrimeXBT (Micron, US stocks) — https://news.google.com/rss/articles/CBMirwFBVV95cUxOOEJ5VnVGdjNkOEpEU3p0eXZ1OUswMVEtZTRTYTljQjlzTlA2SUdjX0NoV19QRXlRUDc0NTFZNmxqRklwNGdhZEpkVUwtc0tDSmIyXzBCYjVlbU9NWTZEUXcxczFQN2JOOTE0cTUxMFVtRjA0WGJIWmR1SXVHNnpRYmFlS3pIQnp2dzNxWkZrTkx4U3hOYUdMZE1xRW5qNWtTa0xEQ3FDdjRDclhDdnlz?oc=5
-- +0,91 · Bloomberg (via Google News) · Chinese Holdings of Overseas Debt Climb 7% to New All-Time High - Bloomberg (China) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNTjE5T1B4dDNUemttekFKWXZvOWF3TFVVWWswbDRuRkZ6ekp4dHEyVWZlRUdXTHY4aE1zNklYcnJXaTEwY1M1SWtzZVp1eDBSMnltbTZHUVpUVzl4dG4zTnotdERhX2V3MWE5YXBWbUdHUGVneTV1VmFPWkprRi1QRlRQaHJfZEhROUNxcGlNSWZIenloTVJ3X3djYmM2UUdkcU96UzVZeDdPd1VsUzdQbDRyYw?oc=5
-- -0,94 · Memory chips (Google News) · Micron Faces Fresh China Threat as Stock Suffers Longest Losing Streak Since 2015 - TradingView (Micron, China) — https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTEFFbWNpNWxYeGV5bVh5OFFVd1FLS01rVjhUQURkVV9ndHZTTzRLamNmeDZrRG5RS2ZMWTVWcmE0dlZKT0ttYmdRY3VfMFI5YncwYjg4eFhmYnJzNDBfVEpDbEcxZlBmWFdoQXh0dWZRUDJfRXVPMEQ5VGUxU3VhWWpZV2tWbmlVQjIxLVNkQWJ6end4U1hIelFUZ1loaFdHQ0lNTWRrUDdrazhfQ3hkZFd6SWY3SjFhdXlJWG5EZnJrZVZJc1cydnFOM0ZrR3F2MkNjS0NKYzE?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| EWT | Actions émergentes | détenu | -0,7 % | -12,0 % | +30,3 % | -0,67 |
-| VNM | Actions émergentes | hors univers | +0,1 % | -7,7 % | -20,7 % | -0,91 |
-| EIDO | Actions émergentes | hors univers | -0,5 % | -6,7 % | -44,1 % | -1,18 |
-| EWY | Actions émergentes | détenu | -0,6 % | -6,7 % | +43,0 % | -0,26 |
-| VWO | Actions émergentes | hors univers | +0,1 % | -6,2 % | -2,9 % | -0,91 |
-| IWM | Actions US | hors univers | -1,3 % | -5,6 % | +6,3 % | -0,44 |
-| MTUM | Actions US | univers | -1,2 % | +0,6 % | +7,0 % | -0,34 |
-| ARGT | Actions émergentes | hors univers | +0,0 % | +0,7 % | -21,8 % | -0,52 |
-| EPHE | Actions émergentes | hors univers | -0,5 % | +0,9 % | -10,4 % | -0,24 |
-| FXI | Actions émergentes | hors univers | +0,9 % | +1,9 % | -14,9 % | -0,23 |
-| QAT | Actions émergentes | hors univers | -0,6 % | +2,7 % | +2,7 % | +1,02 |
-| TUR | Actions émergentes | hors univers | +1,9 % | +3,2 % | -9,0 % | -0,23 |
+| EWT | Actions émergentes | détenu | -0,6 % | -11,9 % | +30,5 % | -0,66 |
+| VNM | Actions émergentes | hors univers | +0,2 % | -7,6 % | -20,7 % | -0,90 |
+| EIDO | Actions émergentes | hors univers | -0,4 % | -6,7 % | -44,0 % | -1,18 |
+| EWY | Actions émergentes | détenu | -0,3 % | -6,4 % | +43,4 % | -0,25 |
+| VWO | Actions émergentes | hors univers | +0,2 % | -6,1 % | -2,9 % | -0,91 |
+| EEM | Actions émergentes | détenu | +0,1 % | -5,3 % | +5,1 % | -0,65 |
+| ARGT | Actions émergentes | hors univers | +0,1 % | +0,8 % | -21,7 % | -0,52 |
+| MTUM | Actions US | univers | -0,9 % | +0,9 % | +7,4 % | -0,31 |
+| EPHE | Actions émergentes | hors univers | -0,2 % | +1,2 % | -10,1 % | -0,21 |
+| FXI | Actions émergentes | hors univers | +1,0 % | +2,0 % | -14,8 % | -0,22 |
+| QAT | Actions émergentes | hors univers | -0,4 % | +2,9 % | +2,9 % | +1,05 |
+| TUR | Actions émergentes | hors univers | +2,2 % | +3,5 % | -8,7 % | -0,21 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -160,16 +160,19 @@ _(date, erreur, leçon)_
 - EWZ sous 28 $ au 29/01/2027 (p=0,25 ; probabilité naïve 0,20), maintenu le 15/12/2026. Abandon si EWZ clôture au-dessus de 31 $.
 - 15/12/2026 : complexe émergent hétérogène, pas en capitulation (INDA +3,6 % sur un mois, tendance +0,83). Abandon si INDA tombe sous sa moyenne mobile 50 jours en même temps qu'EEM.
 - 18/12/2026 (statu quo imposé) : rien de neuf à proposer. INDA fait +3,1 % sur un mois avec une tendance à +0,66. L'indicateur avancé de l'Inde gagne 0,56 sur 3 mois, celui de la Chine perd 1,22. MCHI est déjà à zéro dans le modèle. J'ai contesté le pari EWJ baissier : la hausse de la BoJ était attendue, et macro et carry (IC positif) soutiennent EWJ. Abandon du statu quo si EEM et INDA passent ensemble sous leur moyenne mobile 50 jours.
+- 31/12/2026 (seul au desk) : condition d'abandon des 15 et 18/12 **remplie** : INDA clôture sous sa MM50 le 30/12 (51,13 contre environ 51,18) avec EEM dessous (56,37 contre environ 58,42), marge d'environ 0,1 % sur cours non ajustés. Thèse « hétérogène » abandonnée, sans pari de remplacement. Pari EWZ < 28 $ non touché (29,98 le 30/12, seuil 31 $). CPER +10,4 % en séance sans effet sur EEM (+0,07 %), EWZ (+0,32 %), MCHI (+0,92 %). Reprise si INDA et EEM repassent ensemble au-dessus de leur MM50.
 
 #### Erreurs passées et leçons
 
 - 15/12/2026 : le scanner affichait EWY −13,9 % et EWT −11,0 % (cours Yahoo en séance), alors que les sous-jacents impliquaient environ −4 %. Leçon : avant toute alerte |z| > 3 sur un ETF pays, recouper avec les sous-jacents et le change, et vérifier les dates de détachement de dividende (EWY le 15/12).
+- 31/12/2026 : ma mémoire donnait une naïve de 0,20 pour le pari EWZ, le dossier 0,31. Sous H64, à 0,25 il entre comme une vue haussière (chute MOINS probable que l'histoire), à l'inverse de mon intention minoritaire, et c'est un pari de queue (p < 0,3). Leçon : relire la naïve de GitHub dans le dossier, pas dans ma mémoire, et vérifier le sens d'un pari par l'écart à la naïve.
 
 #### Sources fiables et pièges
 
 - Piège : cours Yahoo en séance sur les ETF pays, dont le chiffre varie au cours de la journée (−13,9 % puis −18,1 %). Utiliser une clôture.
 - Market Chameleon et Dividendmax donnent les dates de détachement des ETF iShares (vérifié le 15/12/2026). Aucune clôture du KOSPI datée trouvée en recherche web : chercher plutôt sur le site de la Bourse de Corée.
 - The Edge Malaysia (reprise de la dépêche « Emerging Markets » de Reuters) : won, roupie et indices asiatiques. Piège : la page affiche la date sans l'année (« Dec 16 »), et l'en-tête du site montre la date du jour, pas celle de l'article. Pour l'année, recouper avec le jour de la semaine indiqué dans l'index du site.
+- 31/12/2026 : la recherche « Xi croissance 4,6 % » renvoie au message du Nouvel An 2025 et à des articles Xinhua sans date lisible ; aucune source primaire de moins de 72 h. Les titres Reuters et Bloomberg du dossier restent le seul appui. Les MM50 se calculent sur la série du dépôt (snapshot/live/data.parquet).
 
 
 ## Extraits du bulletin macro
@@ -232,18 +235,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | -1,5 % | +0,1 % | -6,3 % |
-| Crédit | 16 | -0,9 % | -0,7 % | -1,6 % |
-| Obligations d'État | 12 | -0,7 % | -1,2 % | -1,5 % |
-| Actions monde | 18 | -1,1 % | -1,6 % | +5,2 % |
+| Immobilier | 3 | -1,4 % | +0,4 % | -6,3 % |
+| Crédit | 16 | -1,0 % | -0,7 % | -1,7 % |
+| Obligations d'État | 12 | -0,7 % | -1,1 % | -1,5 % |
+| Actions monde | 18 | -1,0 % | -1,2 % | +5,4 % |
+| Actions US | 13 | -1,3 % | -2,0 % | +8,4 % |
 | Devises | 9 | -0,6 % | -2,1 % | -4,2 % |
-| Stratégies alternatives | 15 | -0,8 % | -2,2 % | -4,6 % |
-| Secteurs US | 17 | -2,0 % | -2,3 % | +10,2 % |
-| Actions US | 13 | -1,5 % | -2,3 % | +8,0 % |
-| Actions émergentes | 22 | -0,8 % | -2,5 % | -5,3 % |
-| Thématiques | 9 | -2,0 % | -2,6 % | -11,6 % |
-| Matières premières | 18 | -0,8 % | -2,8 % | -2,5 % |
-| Crypto | 3 | +4,1 % | -18,8 % | -45,8 % |
+| Secteurs US | 17 | -1,9 % | -2,1 % | +10,2 % |
+| Stratégies alternatives | 15 | -0,8 % | -2,4 % | -4,4 % |
+| Actions émergentes | 22 | -0,9 % | -2,4 % | -5,3 % |
+| Thématiques | 9 | -1,5 % | -2,8 % | -12,1 % |
+| Matières premières | 18 | -1,1 % | -2,9 % | -2,6 % |
+| Crypto | 3 | +4,3 % | -18,5 % | -45,6 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 
