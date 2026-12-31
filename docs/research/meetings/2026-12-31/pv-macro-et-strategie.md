@@ -1,0 +1,28 @@
+# PV — Macro et stratégie — 31/12/2026 (fonds modèle, portefeuille sur papier, aucune recommandation d'investissement)
+
+*Présents : `us-economist` (rédige ; rôle statu quo) et `central-bank-watcher` (rôle baissier). `macro-strategist` est absent. Entrée unique : [dossier-macro-et-strategie.md](dossier-macro-et-strategie.md), dont les tableaux ne sont pas recopiés. Référence : [synthèse du 30/12](../2026-12-30/synthese-macro-et-strategie.md). Points tranchés hors dossier : DGS10, DFEDTARU et JP_CALL_D dans snapshot/live/data.parquet (relevé du 31/12, 16:52-16:55 UTC), et la note source du pari Fed (docs/research/daily/2026-11-18.md).*
+
+## Fait nouveau
+
+Le 10 ans a clôturé à **5,07 % le 29/12** (section 2 du dossier ; DGS10 dans le dépôt). C'est la première clôture datée au-dessus de 5,05 %. Le 30/12, nous écrivions « non mesuré » ; c'est désormais mesuré et **touché**. Le même seuil sert à deux invalidations :
+- celle du pari IEF de `macro-strategist` (« DGS10 au-dessus de 5,05 % en clôture »), absent aujourd'hui : nous le signalons au comité sans modifier le pari ;
+- celle de la décision IEF du 15/12, qui relève du desk Taux.
+
+Le pari T10YIE n'est pas touché : 2,16 % le 30/12, à 4 pb de 2,20 %. Le 30/12 n'est pas encore publié pour DGS10.
+
+## Positions
+
+**`us-economist` (statu quo).** Le statu quo porte sur les taux directeurs, pas sur la courbe. Fed 4,25 % (DFEDTARU au 31/12), BCE 2,75 %, BoJ 1,48 % au jour le jour (28/12) : rien ne bouge avant les réunions de janvier. La hausse du 10 ans ne vient pas d'une surprise de données. La section 1 du bulletin ne signale aucune publication nouvelle. Les surprises d'activité restent à −0,24, celles d'inflation à +0,06, et le PCE core de novembre à +0,246 % m/m (calculé le 28/12). Le mouvement est un mouvement de prime. Le taux réel monte de 2 pb (2,89 %, percentile 99) et la prime de terme ACM de 3 pb (0,70) le 29/12, alors que le point mort recule de 2 pb le 30/12 (2,16 %). Le choc pétrole et cuivre des titres Bloomberg et Reuters du dossier (24 h ; Iran, nouveaux droits de douane) n'a donc pas encore touché les anticipations d'inflation. Sur deux recherches, celle sur les nouveaux droits de douane ne remonte rien de moins de 72 h (résultats de 2025 et de janvier 2026). Stockanalysis (29/12, https://stockanalysis.com/news/10-year-treasury-yield-highest-year-end/) donnait déjà 5,054 % en début de séance ce jour-là, en route pour une première fin d'année au-dessus de 5 % depuis 2001. La source est secondaire, mais elle concorde avec la clôture FRED. La thèse stagflation reste à 20 % : sa seconde moitié, le CPI core de décembre, n'est pas publiée. Le chômage et les emplois de décembre sont attendus vers le 07/01 (section 8). Aucune proposition : un pari sur les taux longs doublerait la duration déjà portée par IEF, AGG et SHY. Confiance moyenne. Je changerais d'avis sur un CPI core de décembre à +0,4 % ou plus. Question aux quants : la famille macro, qui porte 80 % de la ligne AGG, lit-elle déjà la prime de terme, ou seulement les surprises ?
+
+**`central-bank-watcher` (baissier).** La lecture baissière, c'est une Fed qui confirme en janvier une hausse que le marché intègre déjà (85 %, CME FedWatch relayé le 26/12 ; ce prix a plus de 72 h et je n'en ai pas trouvé de plus récent). Le tout dans un choc d'offre (pétrole, cuivre, droits de douane) qui pousse les taux longs sans soutenir l'activité. Le 10 ans à 5,07 %, le 30 ans à 5,46 % et un MOVE à 96,05 (+7,41 pt le 31/12) vont dans ce sens. Les titres Reuters du dossier (24 h) attribuent à la « peur d'une hausse de la Fed » la pire année de l'or depuis 2013. Ma recherche (une seule) n'a trouvé aucun compte rendu daté des minutes du FOMC de décembre : seulement un aperçu Newsquawk non daté (https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est) et des résultats de 2025. Je ne cite donc rien sur leur contenu. Ce scénario n'a pas de véhicule propre. Un pari « DFEDTARU au-dessus de 4,40 % le 29/01 » collerait au prix du marché, ce qui en ferait le consensus. Un pari sous le prix serait une vue sur le maintien déguisée (leçon du 29/12). Un pari sur le 10 ans serait le miroir de l'invalidation IEF. Paris du 31/12 : la fiche Fed est notée (post-mortem complété ci-dessous). Pour la BoJ, JP_CALL_D vaut toujours 1,477-1,478 % depuis le 21/12, avec une dernière valeur au 28/12 : aucun fait ne change, la fiche upcoming ne reçoit aucune ligne. Question aux quants : le pari IEF de `macro-strategist` sort-il des poids dès que son invalidation est touchée, ou seulement quand le pari est noté ?
+
+## Critique (un tour)
+
+- `central-bank-watcher` à `us-economist` : « mouvement de prime » est une lecture, pas une mesure. La prime ACM ne prend que +3 pb sur le jour. Le 10 ans gagne +13 pb sur un mois, contre +10 pb pour le réel et +3 pb pour la prime : c'est surtout le réel qui monte, donc les anticipations de Fed. Votre statu quo dépend de janvier.
+- `us-economist` : c'est accepté pour la décomposition. Le statu quo reste borné aux taux directeurs jusqu'aux réunions de janvier ; la synthèse écrit « réel », pas « prime ».
+
+## Post-mortem `2026-11-18-central-bank-watcher-1`
+
+Section du comité complétée dans [la fiche](../../postmortems/bets/2026-11-18-central-bank-watcher-1.md). Le pari est juste, mais par un événement annoncé. Il n'avait pas d'invalidation écrite et rien de contraire n'est arrivé. Le Brier de 0,005 et l'écart à la naïve ne mesurent aucun talent. Leçon : noter le prix du marché au jour du pari dans `market`.
+
+Synthèse : [synthese-macro-et-strategie.md](synthese-macro-et-strategie.md). Aucun pari, aucune décision, aucun paramètre modifié.
