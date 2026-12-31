@@ -51,13 +51,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - -0,96 · MarketWatch · Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories
+- -0,79 · MarketWatch · Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback. (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories
 - +0,92 · MarketWatch · After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 (Micron, US stocks) — https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories
 - -0,95 · Memory chips (Google News) · Micron (MU) Stock Extends Slide to Ninth Straight Decline - GuruFocus (Micron) — https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUdpeEUwaXl3cW9iXzF0djk1T0I4Z3h5NnRfNU9YRlg0QjN0MWN4Y09lY3h0T0YtN2ZSbkZTOVRUN2xocHgtRUstYlNLZGprYXhzT0RZdHA5RjR4MXZsVVd4SGxsRUZyOU44UU9GRXd0NW9uY3B2V1E2M1liWWNTSk5sMllzNVhpdWRUaG9QQ3Zfbm55NTlSUXZ3?oc=5
 - -0,93 · Memory chips (Google News) · Micron stock on track for first 9-day losing streak since 2015 - TradingView (Micron) — https://news.google.com/rss/articles/CBMiwwFBVV95cUxOclRFeVhmS1JuSWVDOGdXYnFhVUxiaFQ4dE5LWUdyNUItRzZfeTFxLTBXYXpiNmpsbTNIUVZtQV92ejBfakIzZldUWURaUXBpeXhKa2xXZXRSdHlDVF94QmlMcTUtSmZmQmJSTFdXcUJwQnFBb01UdG1Fdzc5Nmk3UnhwN08wUzdCbjl3Nm4wdTJNd3k0d1MxdFRDY0VnY0NzM2ZqdVJ0REZYMzJHN094clQzYnVvMGsxVl84bjlSNkJ0YzA?oc=5
 - +0,89 · Bloomberg (via Google News) · MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment - Bloomberg (Credit, Japan) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQSk5VX1FpaG9KV01kd2YyWm9hZVcxaVhCUUplUlM1QUhTZ3RDTVFZbEhaMEhiaWE4aWQ3VmgzVDVRUHhxNFZLTDBUZTlGOEhiU3QtTU0zNV9ZV0JidV9zX0lOMUVFWWd0SUtxVE1VbVlURk9rWXRNeThYTEpvUlVxbVJPb2RBMXRzeDU5S1RZYzFSY1o4MjRoZWxNTTVZTF9aRFd2dERGSVpRVzhpWVc0OEl3Z0M?oc=5
 - -0,95 · US stocks (Google News) · S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice - moneywise.com (NVIDIA, Fed, US stocks) — https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5
 - -0,92 · Reuters (via Google News) · Fed rate hike fears drag gold towards worst annual loss since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
-- -0,93 · Bloomberg (via Google News) · US Futures Slump as Surging Copper, Oil Reignite Inflation Fears - Bloomberg (Inflation, Oil and energy, Copper and metals) — https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5
 
 ## Paris en cours du desk
 
@@ -206,13 +206,13 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Prime de risque obligataire excédentaire (Gilchrist-Zakrajšek) | -0,07 | 01/11/2026 | 53 | -0,2 | -0,95 / 3,42 | 2006 |
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
-| Baa moins Treasury 10 ans | 1,57 | 29/12/2026 | 7 | -1,1 | 1,36 / 6,16 | 2006 |
+| Baa moins Treasury 10 ans | 1,59 | 30/12/2026 | 8 | -1,1 | 1,36 / 6,16 | 2007 |
 | Spread IG (OAS ICE BofA) | 0,96 | 30/12/2026 | 85 | +1,0 | 0,73 / 1,21 | 2024 |
 | Spread haut rendement (OAS ICE BofA) | 3,56 | 30/12/2026 | 93 | +1,5 | 2,59 / 4,61 | 2024 |
-| Pente 10 ans - 3 mois | 0,60 | 30/12/2026 | 32 | -0,5 | -1,89 / 3,83 | 2007 |
-| Pente 10 ans - 2 ans | 0,23 | 30/12/2026 | 22 | -0,8 | -1,08 / 2,91 | 2007 |
+| Pente 10 ans - 3 mois | 0,75 | 31/12/2026 | 35 | -0,4 | -1,89 / 3,83 | 2007 |
+| Pente 10 ans - 2 ans | 0,23 | 31/12/2026 | 22 | -0,8 | -1,08 / 2,91 | 2007 |
 | Prime de terme 10 ans (ACM) | 0,71 | 30/12/2026 | 68 | +0,3 | -1,67 / 3,56 | 2007 |
-| Inflation anticipée 5 ans dans 5 ans | 2,17 | 30/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2007 |
+| Inflation anticipée 5 ans dans 5 ans | 2,18 | 31/12/2026 | 40 | -0,1 | 0,43 / 3,05 | 2007 |
 | Taux réel 10 ans | 2,90 | 30/12/2026 | 99 | +2,1 | -1,19 / 3,15 | 2007 |
 | Taux hypothécaire 30 ans | 7,25 | 31/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2007 |
 | VIX | 17,69 | 31/12/2026 | 52 | -0,2 | 9,14 / 82,69 | 2007 |

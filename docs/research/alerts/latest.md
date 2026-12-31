@@ -6,8 +6,9 @@
 
 | Série | Date | Dernier | Variation | z |
 |---|---|---|---|---|
+| 10Y minus 3M Treasury spread (`T10Y3M`) | 31/12 | 0.75 | +15 pb | **+3,3** |
 | ICE BofA MOVE index (Yahoo) (`MOVE`) | 31/12 | 100.29 | +13,15 % | **+2,3** |
-| EURUSD spot (`EURUSD`) | 31/12 | 1.05 | -0,80 % | **-2,1** |
+| EURUSD spot (`EURUSD`) | 31/12 | 1.05 | -0,84 % | **-2,2** |
 
 ## Instruments du scanner (|z| ≥ 2,5 sur le jour, volatilité 3 mois)
 

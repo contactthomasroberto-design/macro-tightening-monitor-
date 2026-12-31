@@ -1,6 +1,6 @@
 asset,name,sleeve,target,current,trade,in_house,d1,ytd,price_date
-AGG,US aggregate bonds,bond,0.28355,0.28355,0.0,False,-0.008087,-0.014727,2026-12-31
-SPY,US equities (S&P 500),equity,0.20634,0.20634,0.0,False,-0.008498,0.072615,2026-12-31
+AGG,US aggregate bonds,bond,0.28355,0.28355,0.0,False,-0.008087,-0.014726,2026-12-31
+SPY,US equities (S&P 500),equity,0.20634,0.20634,0.0,False,-0.008498,0.072614,2026-12-31
 UUP,US dollar index (long),fx,0.08186,0.08186,0.0,False,0.005341,0.114317,2026-12-31
 VGK,European equities,equity,0.0675,0.0675,0.0,False,-0.005222,0.023463,2026-12-31
 XLV,US health-care sector,sector,0.05981,0.05981,0.0,False,-0.005755,0.179716,2026-12-31

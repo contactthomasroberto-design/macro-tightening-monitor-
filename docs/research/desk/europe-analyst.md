@@ -1,6 +1,6 @@
 # Europe : actions, euro, franc, obligations (calcul GitHub)
 
-*`europe-analyst` — 31/12/2026 21:57 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`europe-analyst` — 31/12/2026 22:38 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : European equities (+0.5 pt/an) ; le moins attractif : Swiss franc (-0.6 pt/an). 1 désaccord(s) avec les vues publiées.
 
@@ -10,7 +10,7 @@
 - Swiss franc : 1 mois -3,3 %, 12 mois -10,0 %, -13 % du plus haut, vol 7 % ; familles trend -0.8, macro -0.2, regime -0.3, value -0.3 → **negative** (accord 100 %) ; vues publiées +0.0 (1) ; poids +0,0 % (+0,0 % vs 60/40).
 - **Marché au sens large**
 - Euro Stoxx 50 : 6,301 (+209 sur un mois, z +0.8 ; percentile 5 ans 96 %).
-- EUR/USD : 1.05 (-0.03 sur un mois, z -1.6 ; percentile 5 ans 17 %).
+- EUR/USD : 1.05 (-0.03 sur un mois, z -1.7 ; percentile 5 ans 16 %).
 - HICP : +3,7 % sur un an (précédent +4,0 %, au 11/2026).
 - HICP core : +2,4 % sur un an (précédent +2,6 %, au 11/2026).
 - HICP services : +3,1 % sur un an (précédent +3,3 %, au 11/2026).
