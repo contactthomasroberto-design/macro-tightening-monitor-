@@ -11,8 +11,8 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,6 % | 38,4 % | -17,8 pts | value 58 %, committee 20 % | — |
-| VGK | 6,8 % | 9,0 % | -2,2 pts | value 77 %, regime 14 % | tendance, macro, portage |
+| SPY | 20,6 % | 38,4 % | -17,8 pts | value 57 %, committee 20 % | — |
+| VGK | 6,7 % | 9,0 % | -2,3 pts | value 77 %, regime 14 % | tendance, macro, portage |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
 | EWY | 0,1 % | 0,8 % | -0,7 pts | value 60 %, micro 40 % | tendance, macro |
 
@@ -40,11 +40,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - +0,92 · MarketWatch · After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 (Micron, US stocks) — https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories
 - -0,96 · Bloomberg (via Google News) · China Growth Slows to 4.6% as Xi Projects Confidence for 2027 - Bloomberg (China) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQeVRmQ1JqMkJzblBfcnlpcVFJdWhTdW1pT2hnZFptelZtTEpyaV9YWFp4TkU1LUdHQjhVVHFvbW5fZm42ZnpmRmlWS1pCbE1aMng3Mk1sRk1KLUNRLU9EQWJWVFZLUHhHcnY5YXE1Q2FCSHNYdEhyODNnQWlpMDZxaktfcUVRY3ZiS01xSzRjQkF2OGVOU053dkZyb0lSYnp5ZlJUT2FpaWtFcmtGeUk2TA?oc=5
 - -0,94 · Reuters (via Google News) · BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters (China) — https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHB5T0FRTm4zYXJpdHY4d3FZcGh1N2E0SC1FV2FCZXk3N0VHYkNVWmlGS0taVWNTWUx5WmxmZGlWemwwbVZyYjdBNTN1cnZHeFRZRVB2SkloVi1BaFBUUFM4NFNHTzdJOVFTVm51bUdBb3JNUWkySld6OEwtbFJHaW16V0xZcGd1ZWxub3AxcHNnRnNGLVpQRVpjLS1vaXY2eVowak1Mc1lxWi04clowdTNyeDJiTTM4YlM2RTh1NWFMZjF0MXNuek5wSF9Vdw?oc=5
+- -0,96 · Memory chips (Google News) · Micron (NASDAQ:MU) Stock Falls 42% From Its Peak, but Wall Street Sees 91% Potential Upside in 2027 - Stocks Down Under (Micron, US stocks) — https://news.google.com/rss/articles/CBMif0FVX3lxTE1ndXRSamdEd2NCbzc1NlNWdHQzNEl3MlBaaUhIeGowR3Q0R0NqM3BtY3FYMGZRSFpLaXcwQ3dHa1lGSTMyMENPUkY1OVo0aFVqbVNJMnRhTV9KdkYyX2NVbjdUSDh4Y0d5ZlU5ZjBoRjNhQVQwNDYwck5RLTZobEE?oc=5
 - +0,86 · Reuters (via Google News) · Xi says China attains year's major economic goals, expects growth of about 4.6% - Reuters (China) — https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWZtNlV1eHgtcUhneGxSdzRmNnRnRkNGdHZKUjMwUGUzU2lKMHFWLXMwdFRvZWN3cEpsMm5nREhyVklGcmd2dHFYcGhBSWFBenktMGNxQnlWV213M1M3YkY1SzJ1bVNCMmNiUE11TG1pOTBka3NyN0xMVUp2SFF5U3paR08xcXl6STBYdnhpamJ4ZzZSeThDZHZueWNUVUlCazVtOHZmaDEzaVZNUjM5UTJRZGJfanRhOUlZMw?oc=5
 - -0,96 · Memory chips (Google News) · Wall Street stays bullish on Micron for 2027 after its stock fell 42% from June highs - PrimeXBT (Micron, US stocks) — https://news.google.com/rss/articles/CBMirwFBVV95cUxOOEJ5VnVGdjNkOEpEU3p0eXZ1OUswMVEtZTRTYTljQjlzTlA2SUdjX0NoV19QRXlRUDc0NTFZNmxqRklwNGdhZEpkVUwtc0tDSmIyXzBCYjVlbU9NWTZEUXcxczFQN2JOOTE0cTUxMFVtRjA0WGJIWmR1SXVHNnpRYmFlS3pIQnp2dzNxWkZrTkx4U3hOYUdMZE1xRW5qNWtTa0xEQ3FDdjRDclhDdnlz?oc=5
 - +0,91 · Bloomberg (via Google News) · Chinese Holdings of Overseas Debt Climb 7% to New All-Time High - Bloomberg (China) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNTjE5T1B4dDNUemttekFKWXZvOWF3TFVVWWswbDRuRkZ6ekp4dHEyVWZlRUdXTHY4aE1zNklYcnJXaTEwY1M1SWtzZVp1eDBSMnltbTZHUVpUVzl4dG4zTnotdERhX2V3MWE5YXBWbUdHUGVneTV1VmFPWkprRi1QRlRQaHJfZEhROUNxcGlNSWZIenloTVJ3X3djYmM2UUdkcU96UzVZeDdPd1VsUzdQbDRyYw?oc=5
 - -0,94 · Memory chips (Google News) · Micron Faces Fresh China Threat as Stock Suffers Longest Losing Streak Since 2015 - TradingView (Micron, China) — https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTEFFbWNpNWxYeGV5bVh5OFFVd1FLS01rVjhUQURkVV9ndHZTTzRLamNmeDZrRG5RS2ZMWTVWcmE0dlZKT0ttYmdRY3VfMFI5YncwYjg4eFhmYnJzNDBfVEpDbEcxZlBmWFdoQXh0dWZRUDJfRXVPMEQ5VGUxU3VhWWpZV2tWbmlVQjIxLVNkQWJ6end4U1hIelFUZ1loaFdHQ0lNTWRrUDdrazhfQ3hkZFd6SWY3SjFhdXlJWG5EZnJrZVZJc1cydnFOM0ZrR3F2MkNjS0NKYzE?oc=5
-- +0,92 · Memory chips (Google News) · Micron Technology (NASDAQ:MU) Delivers High Growth and Improving Fundamentals Across Earnings, Sales, and Cash Flow - ChartMill (Micron, US stocks) — https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVmVPdTgxSE5SOS1rRFFzWklGdnhTb3I3eUZwdjJpN0lMWEFQRHU2MFJ3SkhDakJPRm0ySHpndV9wdWxfeXlVVjFLXzJVSnMwTjlrRjBxaFFfVUJfZnBNa1dWeHFUb2Vkd3BNNHNxQ1lrczkzRmpjUldCa3k0bFFvM25aYWFGTnZuRDZ1Y1ZFX1A3M1VNZ3lTX01kTWV3ZlhRTG14SjNzTXNRbEotWFVEYmk2Tmc5S1BjSkROZlota3QtNmlvZnNhSkxibE1zNHkzenpJZFNKUmRyYmFJcUxZYUhHaEQ1NmRtTWY4bUw3ZGZ0dw?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| EWT | Actions émergentes | détenu | +0,3 % | -11,1 % | +31,6 % | -0,60 |
+| EWT | Actions émergentes | détenu | -0,4 % | -11,7 % | +30,7 % | -0,64 |
 | VNM | Actions émergentes | hors univers | +0,1 % | -7,8 % | -20,8 % | -0,92 |
-| EIDO | Actions émergentes | hors univers | -0,1 % | -6,4 % | -43,8 % | -1,15 |
-| EWY | Actions émergentes | détenu | +0,2 % | -6,0 % | +44,1 % | -0,22 |
-| VWO | Actions émergentes | hors univers | +0,6 % | -5,8 % | -2,5 % | -0,86 |
-| IWM | Actions US | hors univers | -0,9 % | -5,3 % | +6,8 % | -0,40 |
-| ARGT | Actions émergentes | hors univers | +0,3 % | +0,9 % | -21,6 % | -0,51 |
-| MTUM | Actions US | univers | -0,7 % | +1,1 % | +7,6 % | -0,30 |
-| EPHE | Actions émergentes | hors univers | -0,1 % | +1,3 % | -10,0 % | -0,19 |
-| QAT | Actions émergentes | hors univers | -1,9 % | +1,4 % | +1,4 % | +0,81 |
-| FXI | Actions émergentes | hors univers | +1,2 % | +2,2 % | -14,7 % | -0,21 |
-| TUR | Actions émergentes | hors univers | +2,3 % | +3,7 % | -8,6 % | -0,19 |
+| EIDO | Actions émergentes | hors univers | -0,3 % | -6,6 % | -44,0 % | -1,17 |
+| EWY | Actions émergentes | détenu | -0,2 % | -6,3 % | +43,6 % | -0,24 |
+| VWO | Actions émergentes | hors univers | +0,2 % | -6,1 % | -2,8 % | -0,91 |
+| IWM | Actions US | hors univers | -1,3 % | -5,6 % | +6,4 % | -0,44 |
+| MTUM | Actions US | univers | -1,1 % | +0,7 % | +7,1 % | -0,33 |
+| ARGT | Actions émergentes | hors univers | +0,1 % | +0,7 % | -21,8 % | -0,52 |
+| EPHE | Actions émergentes | hors univers | -0,4 % | +0,9 % | -10,3 % | -0,23 |
+| FXI | Actions émergentes | hors univers | +0,9 % | +1,8 % | -14,9 % | -0,23 |
+| QAT | Actions émergentes | hors univers | -0,7 % | +2,7 % | +2,7 % | +1,00 |
+| TUR | Actions émergentes | hors univers | +2,0 % | +3,3 % | -8,9 % | -0,22 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -232,18 +232,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | -1,6 % | +0,3 % | -6,2 % |
-| Crédit | 16 | -0,7 % | -0,4 % | -1,4 % |
-| Obligations d'État | 12 | -0,6 % | -1,0 % | -1,4 % |
-| Actions monde | 18 | -0,8 % | -1,5 % | +5,5 % |
-| Actions US | 13 | -1,2 % | -1,8 % | +8,4 % |
-| Devises | 9 | -0,4 % | -2,0 % | -4,1 % |
-| Secteurs US | 17 | -1,6 % | -2,0 % | +10,9 % |
-| Actions émergentes | 22 | -0,5 % | -2,0 % | -5,1 % |
-| Thématiques | 9 | -1,4 % | -2,1 % | -11,6 % |
-| Stratégies alternatives | 15 | -1,2 % | -2,7 % | -4,1 % |
-| Matières premières | 18 | -0,8 % | -2,7 % | -2,5 % |
-| Crypto | 3 | +6,6 % | -16,9 % | -44,5 % |
+| Immobilier | 3 | -1,9 % | +0,1 % | -6,3 % |
+| Crédit | 16 | -0,8 % | -0,6 % | -1,5 % |
+| Obligations d'État | 12 | -0,6 % | -1,1 % | -1,5 % |
+| Actions monde | 18 | -1,1 % | -1,6 % | +5,3 % |
+| Devises | 9 | -0,5 % | -1,9 % | -4,2 % |
+| Secteurs US | 17 | -1,9 % | -2,1 % | +10,4 % |
+| Actions US | 13 | -1,5 % | -2,2 % | +7,9 % |
+| Actions émergentes | 22 | -0,6 % | -2,4 % | -5,3 % |
+| Thématiques | 9 | -1,9 % | -2,6 % | -11,7 % |
+| Stratégies alternatives | 15 | -1,3 % | -2,7 % | -4,5 % |
+| Matières premières | 18 | -0,9 % | -2,8 % | -2,4 % |
+| Crypto | 3 | +3,9 % | -18,9 % | -45,9 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

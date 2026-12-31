@@ -24,13 +24,13 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 ## News du desk (24 h, classées par impact)
 
 - +0,92 · MarketWatch · After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 (Micron, US stocks) — https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories
+- -0,92 · Reuters (via Google News) · Fed rate hike fears drag gold towards worst annual loss since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
+- -0,93 · Bloomberg (via Google News) · US Futures Slump as Surging Copper, Oil Reignite Inflation Fears - Bloomberg (Inflation, Oil and energy, Copper and metals) — https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5
+- -0,96 · Memory chips (Google News) · Micron (NASDAQ:MU) Stock Falls 42% From Its Peak, but Wall Street Sees 91% Potential Upside in 2027 - Stocks Down Under (Micron, US stocks) — https://news.google.com/rss/articles/CBMif0FVX3lxTE1ndXRSamdEd2NCbzc1NlNWdHQzNEl3MlBaaUhIeGowR3Q0R0NqM3BtY3FYMGZRSFpLaXcwQ3dHa1lGSTMyMENPUkY1OVo0aFVqbVNJMnRhTV9KdkYyX2NVbjdUSDh4Y0d5ZlU5ZjBoRjNhQVQwNDYwck5RLTZobEE?oc=5
 - -0,89 · Reuters (via Google News) · Indian rupee falls for ninth year as oil, outflows test RBI defences - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5
 - +0,87 · Bloomberg (via Google News) · Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0V6WEFuQ3Y0SkNhcUhGbHp6M20zd2Z5Q29YeUk0WGhVTlhQRzQ2UWxkXzBOZEhpVEVxNXhSRFdGSEdNTmQ2VmFaQkk1aFE5Ym54RFhfeTFGcmU5TC1FQnNORE9fSnRYSzliOTBoZnpmdEZNUFVPbnh2Sld0UjFiWGxQX1NfZm5iZkhGUVRycWFLaGNJbklTY1ZSdlhYZ3ZCbnlWdDhYMll6akk0cmFjTTdGV3hyUQ?oc=5
 - -0,89 · Bloomberg (via Google News) · US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHpJMmZ5V3JwSURPb3EzaEhYa0xsck0xeE5IbUdlTUJ4eUgyZEZQTmVjeTh4YlZSU09pcUMyQVQwRm4yWGE5bHJDb3VsajBONF9lN2V0alRMaFBGbVlwS25zNm1MU2Jud0JQNU1GaXVHY2JiY09FS3NndnNTQnZZeWVxRE9VX29oTG9YWnkwMG1MOHcyWjMyd1B2X2h5THpKQ1dVZkQtZ05FRHVHYXByZ2tKazY0dw?oc=5
 - -0,96 · Memory chips (Google News) · Wall Street stays bullish on Micron for 2027 after its stock fell 42% from June highs - PrimeXBT (Micron, US stocks) — https://news.google.com/rss/articles/CBMirwFBVV95cUxOOEJ5VnVGdjNkOEpEU3p0eXZ1OUswMVEtZTRTYTljQjlzTlA2SUdjX0NoV19QRXlRUDc0NTFZNmxqRklwNGdhZEpkVUwtc0tDSmIyXzBCYjVlbU9NWTZEUXcxczFQN2JOOTE0cTUxMFVtRjA0WGJIWmR1SXVHNnpRYmFlS3pIQnp2dzNxWkZrTkx4U3hOYUdMZE1xRW5qNWtTa0xEQ3FDdjRDclhDdnlz?oc=5
-- -0,87 · Bloomberg (via Google News) · Treasuries Drop as Oil Jumps on Report US May Strike Iran - Bloomberg (Oil and energy, Rates) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHpJMmZ5V3JwSURPb3EzaEhYa0xsck0xeE5IbUdlTUJ4eUgyZEZQTmVjeTh4YlZSU09pcUMyQVQwRm4yWGE5bHJDb3VsajBONF9lN2V0alRMaFBGbVlwS25zNm1MU2Jud0JQNU1GaXVHY2JiY09FS3NndnNTQnZZeWVxRE9VX29oTG9YWnkwMG1MOHcyWjMyd1B2X2h5THpKQ1dVZkQtZ05FRHVHYXByZ2tKazY0dw?oc=5
-- -0,86 · Reuters (via Google News) · Fed tightening sets gold for worst year since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
-- -0,90 · Reuters (via Google News) · Indian rupee set for worst month since March as dollar, oil harden - Reuters (Oil and energy, Dollar) — https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5
 
 ## Paris en cours du desk
 
@@ -44,18 +44,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| IBIT | Crypto | hors univers | +4,1 % | -16,9 % | -42,8 % | -1,24 |
-| BITO | Crypto | hors univers | +4,2 % | -16,9 % | -44,5 % | -1,25 |
-| CTA | Stratégies alternatives | univers | -0,3 % | -11,6 % | -10,0 % | -1,55 |
-| VIXY | Stratégies alternatives | hors univers | +1,7 % | -4,9 % | -30,6 % | -0,17 |
-| DBMF | Stratégies alternatives | univers | +0,4 % | -4,8 % | +10,6 % | -0,57 |
-| KMLM | Stratégies alternatives | détenu | +0,6 % | -4,4 % | +9,2 % | -0,69 |
-| MNA | Stratégies alternatives | univers | +0,2 % | -0,3 % | +2,6 % | +0,04 |
-| REM | Immobilier | hors univers | -0,7 % | -0,0 % | -22,8 % | -0,71 |
-| VNQI | Immobilier | hors univers | -0,6 % | +0,3 % | -6,2 % | -0,03 |
-| VNQ | Immobilier | détenu | -0,8 % | +1,2 % | +11,7 % | +0,64 |
-| MLPX | Stratégies alternatives | hors univers | -0,4 % | +2,5 % | +29,2 % | +0,97 |
-| AMLP | Stratégies alternatives | hors univers | +0,2 % | +2,7 % | +18,7 % | +0,65 |
+| IBIT | Crypto | hors univers | +1,5 % | -18,9 % | -44,2 % | -1,31 |
+| BITO | Crypto | hors univers | +1,6 % | -18,9 % | -45,9 % | -1,33 |
+| CTA | Stratégies alternatives | univers | -0,3 % | -11,6 % | -10,1 % | -1,56 |
+| ETHA | Crypto | hors univers | +1,4 % | -6,2 % | -46,9 % | -0,73 |
+| VIXY | Stratégies alternatives | hors univers | +1,9 % | -4,6 % | -30,4 % | -0,16 |
+| DBMF | Stratégies alternatives | univers | +0,6 % | -4,6 % | +10,8 % | -0,54 |
+| REM | Immobilier | hors univers | -1,0 % | -0,3 % | -23,0 % | -0,74 |
+| MNA | Stratégies alternatives | univers | +0,2 % | -0,2 % | +2,6 % | +0,07 |
+| VNQI | Immobilier | hors univers | -0,7 % | +0,1 % | -6,3 % | -0,05 |
+| VNQ | Immobilier | détenu | -1,1 % | +0,9 % | +11,4 % | +0,59 |
+| MLPX | Stratégies alternatives | hors univers | -1,3 % | +1,6 % | +28,1 % | +0,85 |
+| AMLP | Stratégies alternatives | hors univers | -0,7 % | +1,8 % | +17,7 % | +0,52 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -162,9 +162,9 @@ _(date, erreur, leçon)_
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 30/12 | +0 pb | -1 pb | +0 pb |
 | Spread haut rendement (OAS) | 3,56 | 30/12 | +5 pb | -2 pb | -4 pb |
-| VIX | 17,40 | 31/12 | +0,58 pt | +1,72 pt | -1,86 pt |
+| VIX | 18,68 | 31/12 | +1,86 pt | +3,00 pt | -0,58 pt |
 | VIX 3 mois | 19,12 | 30/12 | +0,67 pt | -1,01 pt | -3,51 pt |
-| MOVE (volatilité des taux) | 93,36 | 31/12 | +4,72 pt | +8,31 pt | +2,81 pt |
+| MOVE (volatilité des taux) | 96,05 | 31/12 | +7,41 pt | +11,00 pt | +5,50 pt |
 | Conditions financières (Chicago Fed) | -0,46 | 25/12 | -0,01 pt | -0,03 pt | +0,08 pt |
 | Stress financier (St. Louis Fed) | -0,72 | 25/12 | -0,49 pt | -0,66 pt | -0,22 pt |
 
@@ -189,8 +189,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 30/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2007 |
 | Taux réel 10 ans | 2,89 | 29/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,40 | 31/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2007 |
-| MOVE | 93,36 | 31/12/2026 | 66 | +0,2 | 36,62 / 264,60 | 2007 |
+| VIX | 18,68 | 31/12/2026 | 58 | -0,1 | 9,14 / 82,69 | 2007 |
+| MOVE | 96,05 | 31/12/2026 | 68 | +0,3 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |

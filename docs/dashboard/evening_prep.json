@@ -5,25 +5,9 @@
    "id": "CPER",
    "label": "CPER (Matières premières)",
    "date": "2026-12-31",
-   "change": 0.10845,
+   "change": 0.10445,
    "pct": true,
-   "z": 5.067972852839945
-  },
-  {
-   "id": "DBB",
-   "label": "DBB (Matières premières)",
-   "date": "2026-12-31",
-   "change": 0.03855,
-   "pct": true,
-   "z": 2.8191932475664063
-  },
-  {
-   "id": "PPLT",
-   "label": "PPLT (Matières premières)",
-   "date": "2026-12-31",
-   "change": 0.07045,
-   "pct": true,
-   "z": 2.798696394361868
+   "z": 4.956779607916592
   },
   {
    "id": "BIL",
@@ -34,20 +18,20 @@
    "z": 2.700302884488603
   },
   {
-   "id": "PALL",
-   "label": "PALL (Matières premières)",
+   "id": "DBB",
+   "label": "DBB (Matières premières)",
    "date": "2026-12-31",
-   "change": 0.06818,
+   "change": 0.0347,
    "pct": true,
-   "z": 2.593386558514168
+   "z": 2.5710404805771194
   },
   {
    "id": "COPX",
    "label": "COPX (Thématiques)",
    "date": "2026-12-31",
-   "change": 0.07875,
+   "change": 0.07799,
    "pct": true,
-   "z": 2.536198280574586
+   "z": 2.514374517150155
   }
  ],
  "analogs": [

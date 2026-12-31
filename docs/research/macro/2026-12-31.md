@@ -32,9 +32,9 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 |---|---|---|---|---|---|
 | Spread crédit IG (OAS) | 0,96 | 30/12 | +0 pb | -1 pb | +0 pb |
 | Spread haut rendement (OAS) | 3,56 | 30/12 | +5 pb | -2 pb | -4 pb |
-| VIX | 17,40 | 31/12 | +0,58 pt | +1,72 pt | -1,86 pt |
+| VIX | 18,68 | 31/12 | +1,86 pt | +3,00 pt | -0,58 pt |
 | VIX 3 mois | 19,12 | 30/12 | +0,67 pt | -1,01 pt | -3,51 pt |
-| MOVE (volatilité des taux) | 93,36 | 31/12 | +4,72 pt | +8,31 pt | +2,81 pt |
+| MOVE (volatilité des taux) | 96,05 | 31/12 | +7,41 pt | +11,00 pt | +5,50 pt |
 | Conditions financières (Chicago Fed) | -0,46 | 25/12 | -0,01 pt | -0,03 pt | +0,08 pt |
 | Stress financier (St. Louis Fed) | -0,72 | 25/12 | -0,49 pt | -0,66 pt | -0,22 pt |
 
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 107,21 | 31/12 | +0,2 % | +0,8 % | +2,4 % |
-| EUR/USD | 1,06 | 31/12 | -0,5 % | -1,2 % | -2,8 % |
-| USD/JPY | 162,73 | 31/12 | -0,0 % | +0,7 % | +2,0 % |
-| Brent | 89,88 | 31/12 | +3,3 % | -0,8 % | -5,2 % |
-| Or | 3603,20 | 31/12 | +2,0 % | -0,4 % | -0,7 % |
+| Dollar (DXY) | 107,38 | 31/12 | +0,4 % | +0,9 % | +2,5 % |
+| EUR/USD | 1,06 | 31/12 | -0,7 % | -1,4 % | -3,0 % |
+| USD/JPY | 162,87 | 31/12 | +0,1 % | +0,8 % | +2,0 % |
+| Brent | 89,95 | 31/12 | +3,4 % | -0,8 % | -5,1 % |
+| Or | 3581,80 | 31/12 | +1,4 % | -1,0 % | -1,3 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -69,8 +69,8 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 30/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2007 |
 | Taux réel 10 ans | 2,89 | 29/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,40 | 31/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2007 |
-| MOVE | 93,36 | 31/12/2026 | 66 | +0,2 | 36,62 / 264,60 | 2007 |
+| VIX | 18,68 | 31/12/2026 | 58 | -0,1 | 9,14 / 82,69 | 2007 |
+| MOVE | 96,05 | 31/12/2026 | 68 | +0,3 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
@@ -169,7 +169,7 @@ Sources : BNS (data.snb.ch), Banque d'Angleterre (base IADB).
 | Pétrole brut hors réserve stratégique (milliers de barils) | 428 269 | 25/12/2026 | +4 960 | +1,3 % |
 | Essence (milliers de barils) | 226 758 | 25/12/2026 | -463 | -0,3 % |
 | Distillats (milliers de barils) | 119 384 | 25/12/2026 | +4 383 | -1,3 % |
-| Gaz naturel en stock, 48 États (milliards de pieds cubes) | 3 655 | 18/12/2026 | -101 | +6,3 % |
+| Gaz naturel en stock, 48 États (milliards de pieds cubes) | 3 576 | 25/12/2026 | -79 | +7,7 % |
 
 ## 5 sexies. Positionnement des gérants spéculatifs sur les matières premières (CFTC)
 
@@ -209,18 +209,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | -1,6 % | +0,3 % | -6,2 % |
-| Crédit | 16 | -0,7 % | -0,4 % | -1,4 % |
-| Obligations d'État | 12 | -0,6 % | -1,0 % | -1,4 % |
-| Actions monde | 18 | -0,8 % | -1,5 % | +5,5 % |
-| Actions US | 13 | -1,2 % | -1,8 % | +8,4 % |
-| Devises | 9 | -0,4 % | -2,0 % | -4,1 % |
-| Secteurs US | 17 | -1,6 % | -2,0 % | +10,9 % |
-| Actions émergentes | 22 | -0,5 % | -2,0 % | -5,1 % |
-| Thématiques | 9 | -1,4 % | -2,1 % | -11,6 % |
-| Stratégies alternatives | 15 | -1,2 % | -2,7 % | -4,1 % |
-| Matières premières | 18 | -0,8 % | -2,7 % | -2,5 % |
-| Crypto | 3 | +6,6 % | -16,9 % | -44,5 % |
+| Immobilier | 3 | -1,9 % | +0,1 % | -6,3 % |
+| Crédit | 16 | -0,8 % | -0,6 % | -1,5 % |
+| Obligations d'État | 12 | -0,6 % | -1,1 % | -1,5 % |
+| Actions monde | 18 | -1,1 % | -1,6 % | +5,3 % |
+| Devises | 9 | -0,5 % | -1,9 % | -4,2 % |
+| Secteurs US | 17 | -1,9 % | -2,1 % | +10,4 % |
+| Actions US | 13 | -1,5 % | -2,2 % | +7,9 % |
+| Actions émergentes | 22 | -0,6 % | -2,4 % | -5,3 % |
+| Thématiques | 9 | -1,9 % | -2,6 % | -11,7 % |
+| Stratégies alternatives | 15 | -1,3 % | -2,7 % | -4,5 % |
+| Matières premières | 18 | -0,9 % | -2,8 % | -2,4 % |
+| Crypto | 3 | +3,9 % | -18,9 % | -45,9 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

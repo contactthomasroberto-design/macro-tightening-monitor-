@@ -13,8 +13,8 @@ Note du desk : [docs/research/desk/rates-credit-analyst.md](desk/rates-credit-an
 
 - desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - desk : International government bonds (unhedged) : nos signaux (negative) contredisent les vues publiées (+0.5) — à débattre.
-- desk : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.47 sur 3 mois).
-- desk : US Treasuries 7-10y : corrélation au S&P 500 en rupture (-0.43 sur 3 mois).
+- desk : US Treasuries 1-3y : corrélation au S&P 500 en rupture (-0.46 sur 3 mois).
+- desk : US Treasuries 7-10y : corrélation au S&P 500 en rupture (-0.41 sur 3 mois).
 
 ### `financials-analyst` — score 3.1
 
@@ -22,7 +22,7 @@ Note du desk : [docs/research/desk/financials-analyst.md](desk/financials-analys
 
 - desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - desk : Mouvement anormal : St Louis financial stress : -0.72 (-0.58 sur un mois, z -2.2 ; percentile 5 ans 23 %) ⚠.
-- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.40 sur 3 mois).
+- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.38 sur 3 mois).
 
 ### `us-economist` — score 2.9
 
@@ -42,7 +42,7 @@ Note du desk : [docs/research/desk/emerging-markets-analyst.md](desk/emerging-ma
 
 Note du desk : [docs/research/desk/cta-trend-strategist.md](desk/cta-trend-strategist.md)
 
-- desk : Managed futures (Simplify, CTA) : mouvement d'un mois à z -2.4.
+- desk : Managed futures (Simplify, CTA) : mouvement d'un mois à z -2.5.
 - pas au comité depuis 13 jours
 
 ## Classement complet
