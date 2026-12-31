@@ -1,11 +1,11 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "mode": "séance courte",
  "analysts": [
   "rates-credit-analyst",
   "central-bank-watcher",
   "financials-analyst",
-  "high-yield-credit-analyst",
+  "us-economist",
   "volatility-tail-strategist"
  ],
  "always": [

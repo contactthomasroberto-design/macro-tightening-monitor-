@@ -1,15 +1,15 @@
 # Tour d'horizon cross-asset : tous les marchés suivis (calcul GitHub)
 
-*`macro-strategist` — 30/12/2026 22:48 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`macro-strategist` — 31/12/2026 02:12 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : 23 marchés ; 0 mouvement(s) d'un mois au-delà de 2 écarts-types.
 
-- [FX] EUR/USD : 1.06 (-0.03 sur un mois, z -1.6 ; percentile 5 ans 20 %).
-- [Commodities] Brent (front month) : 85 (-9 sur un mois, z -1.1 ; percentile 5 ans 60 %).
+- [FX] EUR/USD : 1.06 (-0.03 sur un mois, z -1.4 ; percentile 5 ans 20 %).
+- [Equities] Euro Stoxx 50 : 6,297 (+282 sur un mois, z +1.1 ; percentile 5 ans 96 %).
 - [Volatility] VIX (equity vol) : 16.82 (-5.14 sur un mois, z -1.0 ; percentile 5 ans 41 %).
+- [Commodities] Brent (front month) : 86 (-9 sur un mois, z -1.0 ; percentile 5 ans 61 %).
 - [Rates] Japan 2Y : 1.89 (+0.13 sur un mois, z +1.0 ; percentile 5 ans 98 %).
-- [Equities] Euro Stoxx 50 : 6,311 (+222 sur un mois, z +0.9 ; percentile 5 ans 96 %).
-- [Commodities] Gold (front month) : 3,537 (-129 sur un mois, z -0.8 ; percentile 5 ans 74 %).
+- [Commodities] Gold (front month) : 3,522 (-144 sur un mois, z -0.8 ; percentile 5 ans 73 %).
 - [FX] US dollar (broad) : 125 (+1 sur un mois, z +0.7 ; percentile 5 ans 88 %).
 - [Rates] US 2Y : 4.85 (+0.16 sur un mois, z +0.6 ; percentile 5 ans 90 %).
 - [FX] USD/JPY : 162 (+3 sur un mois, z +0.6 ; percentile 5 ans 99 %).

@@ -1,4 +1,4 @@
-# Bulletin macro — 30/12/2026
+# Bulletin macro — 31/12/2026
 
 Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/series.yaml : FRED, BCE, BoJ, NY Fed, Yahoo…). Des faits et leurs sources : aucune prévision, aucune opinion. Portefeuille modèle sur papier.
 
@@ -19,7 +19,7 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Taux réel 10 ans (TIPS) | 2,89 | 29/12 | +2 pb | +2 pb | +10 pb |
 | Point mort d'inflation 10 ans | 2,16 | 30/12 | -2 pb | +0 pb | +1 pb |
 | Prime de terme 10 ans (ACM) | 0,70 | 29/12 | +3 pb | +5 pb | +3 pb |
-| BCE, taux de dépôt | 2,75 | 30/12 | +0 pb | +0 pb | +25 pb |
+| BCE, taux de dépôt | 2,75 | 31/12 | +0 pb | +0 pb | +25 pb |
 | Zone euro AAA 2 ans | 3,03 | 29/12 | +2 pb | +5 pb | +1 pb |
 | Zone euro AAA 10 ans | 3,34 | 29/12 | +3 pb | +8 pb | +3 pb |
 | BoJ, taux au jour le jour | 1,48 | 28/12 | +0 pb | +0 pb | +25 pb |
@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,95 | 30/12 | +0,1 % | +0,8 % | +2,4 % |
-| EUR/USD | 1,06 | 30/12 | -0,7 % | -1,0 % | -3,0 % |
-| USD/JPY | 162,35 | 30/12 | -0,1 % | +0,4 % | +1,7 % |
-| Brent | 85,44 | 30/12 | -4,4 % | -9,0 % | -10,7 % |
-| Or | 3537,00 | 30/12 | -0,8 % | -1,9 % | -3,5 % |
+| Dollar (DXY) | 106,99 | 31/12 | +0,2 % | +0,8 % | +2,5 % |
+| EUR/USD | 1,06 | 31/12 | -0,3 % | -1,0 % | -2,6 % |
+| USD/JPY | 162,35 | 31/12 | -0,2 % | +0,5 % | +1,7 % |
+| Brent | 85,87 | 31/12 | -3,9 % | -8,6 % | -10,2 % |
+| Or | 3521,60 | 31/12 | -1,2 % | -2,4 % | -3,9 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -103,21 +103,21 @@ Chaque publication mensuelle est comparée à la moyenne de ses 6 variations pr�
 
 | Panier | Aujourd'hui | Il y a 1 mois | Il y a 3 mois | Publications |
 |---|---|---|---|---|
-| Activité, États-Unis | **-0,14** | -0,24 | -0,17 | 27 |
+| Activité, États-Unis | **-0,24** | -0,24 | -0,17 | 29 |
 | Inflation, États-Unis | **+0,06** | +0,66 | -0,45 | 36 |
-| Activité, zone euro | **-0,16** | -0,48 | -0,04 | 3 |
+| Activité, zone euro | **-0,16** | -0,62 | -0,05 | 3 |
 | Inflation, zone euro | **-0,50** | +0,28 | -0,32 | 18 |
 
 Dernières publications qui font l'indice (variation publiée, tendance, surprise en écarts-types) :
 
 | Panier | Série | Période | Publié | Tendance | Surprise |
 |---|---|---|---|---|---|
+| Activité, États-Unis | Dallas Fed Texas manufacturing outlook, current general business activity (replaces the Empire State survey, no longer on FRED) | 12/2026 | -8,70 | +1,07 | -1,2 |
+| Activité, États-Unis | Philadelphia Fed manufacturing current activity | 12/2026 | -4,00 | +1,12 | -0,4 |
 | Activité, États-Unis | Real personal consumption expenditures | 11/2026 | +0,34 | +0,25 | +0,3 |
 | Activité, États-Unis | Housing starts | 11/2026 | -7,10 | -0,90 | -0,7 |
 | Activité, États-Unis | Industrial production | 11/2026 | -0,12 | +0,13 | -0,4 |
 | Activité, États-Unis | Advance retail sales | 11/2026 | +0,01 | +0,56 | -0,5 |
-| Activité, États-Unis | Unemployment rate | 11/2026 | -0,10 | -0,03 | +0,4 |
-| Activité, États-Unis | Nonfarm payrolls | 11/2026 | -6,00 | +69,50 | -0,6 |
 | Inflation, États-Unis | Core PCE price index | 11/2026 | +0,25 | +0,25 | -0,1 |
 | Inflation, États-Unis | PCE price index | 11/2026 | +0,06 | +0,27 | -1,4 |
 | Inflation, États-Unis | CPI energy SA | 11/2026 | -4,56 | +0,78 | -2,5 |
@@ -209,18 +209,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | +0,0 % | +0,9 % | -5,6 % |
-| Crédit | 16 | -0,1 % | -0,3 % | -0,8 % |
-| Actions monde | 18 | +0,3 % | -0,5 % | +5,9 % |
-| Actions US | 13 | +0,3 % | -0,7 % | +9,6 % |
-| Secteurs US | 17 | +0,2 % | -1,0 % | +10,6 % |
-| Thématiques | 9 | -1,3 % | -1,0 % | -15,1 % |
-| Obligations d'État | 12 | -0,2 % | -1,2 % | -1,0 % |
-| Devises | 9 | -0,5 % | -1,9 % | -3,9 % |
-| Actions émergentes | 22 | -0,4 % | -2,5 % | -5,4 % |
-| Stratégies alternatives | 15 | -0,7 % | -3,2 % | -3,8 % |
-| Matières premières | 18 | -2,3 % | -3,7 % | -5,8 % |
-| Crypto | 3 | +2,5 % | -17,1 % | -46,7 % |
+| Immobilier | 3 | +1,8 % | +1,0 % | -4,9 % |
+| Thématiques | 9 | -0,4 % | +1,0 % | -15,2 % |
+| Secteurs US | 17 | +1,4 % | +0,4 % | +12,5 % |
+| Actions US | 13 | +0,7 % | -0,1 % | +10,4 % |
+| Actions monde | 18 | +1,5 % | -0,2 % | +6,3 % |
+| Crédit | 16 | -0,0 % | -0,3 % | -0,8 % |
+| Obligations d'État | 12 | -0,1 % | -1,1 % | -1,0 % |
+| Actions émergentes | 22 | -0,3 % | -1,7 % | -4,9 % |
+| Devises | 9 | -0,3 % | -2,1 % | -4,1 % |
+| Stratégies alternatives | 15 | +0,1 % | -2,2 % | -2,2 % |
+| Matières premières | 18 | -2,1 % | -3,1 % | -6,0 % |
+| Crypto | 3 | +7,2 % | -19,9 % | -47,1 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 
@@ -228,7 +228,6 @@ Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest
 
 | Date | Publication |
 |---|---|
-| Wed 30/12 | Fed (communiqué du FOMC) |
 | Thu 31/12 | Fed (communiqué du FOMC) |
 | Thu 31/12 | Inscriptions au chômage |
 | Fri 01/01 | Fed (communiqué du FOMC) |
@@ -245,6 +244,8 @@ Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest
 | Mon 11/01 | Fed (communiqué du FOMC) |
 | Tue 12/01 | Fed (communiqué du FOMC) |
 | Wed 13/01 | Fed (communiqué du FOMC) |
+| Thu 14/01 | Fed (communiqué du FOMC) |
+| Thu 14/01 | Inscriptions au chômage |
 
 ## 8. Prochaines publications estimées (10 jours)
 
@@ -252,7 +253,6 @@ Estimation à partir de la dernière période publiée et du délai habituel de 
 
 | Série | Période attendue | Vers le |
 |---|---|---|
-| Japan CPI all items (BIS long CPI series; replaces the discontinued OECD MEI series on FRED; BIS republishes national CPI with a ~2-month delay) (`JP_CPI`) | 10/2026 | 30/12 |
 | University of Michigan 1-year inflation expectations (`MICH`) | 12/2026 | 31/12 |
 | University of Michigan consumer sentiment (`UMCSENT`) | 12/2026 | 31/12 |
 | NBER recession indicator (dated with long lags by NBER) (`USREC`) | 12/2026 | 31/12 |
@@ -265,3 +265,7 @@ Estimation à partir de la dernière période publiée et du délai habituel de 
 | Fed Board staff model probability of recession in the next 12 months (EBP model) (`EBP_PROB`) | 12/2026 | 05/01 |
 | Unemployment rate (`UNRATE`) | 12/2026 | 07/01 |
 | Nonfarm payrolls (`PAYEMS`) | 12/2026 | 07/01 |
+| Germany 10Y long-term interest rate (convergence criterion) (`DE_10Y`) | 12/2026 | 10/01 |
+| France 10Y long-term interest rate (`FR_10Y`) | 12/2026 | 10/01 |
+| Italy 10Y long-term interest rate (`IT_10Y`) | 12/2026 | 10/01 |
+| Spain 10Y long-term interest rate (`ES_10Y`) | 12/2026 | 10/01 |
