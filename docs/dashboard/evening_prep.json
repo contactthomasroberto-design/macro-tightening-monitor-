@@ -5,33 +5,25 @@
    "id": "CPER",
    "label": "CPER (Matières premières)",
    "date": "2026-12-31",
-   "change": 0.10169,
+   "change": 0.10845,
    "pct": true,
-   "z": 4.877269638446279
+   "z": 5.067972852839945
   },
   {
-   "id": "PALL",
-   "label": "PALL (Matières premières)",
+   "id": "DBB",
+   "label": "DBB (Matières premières)",
    "date": "2026-12-31",
-   "change": 0.0817,
+   "change": 0.03855,
    "pct": true,
-   "z": 3.034007749511924
+   "z": 2.8191932475664063
   },
   {
    "id": "PPLT",
    "label": "PPLT (Matières premières)",
    "date": "2026-12-31",
-   "change": 0.07528,
+   "change": 0.07045,
    "pct": true,
-   "z": 2.9633569374901536
-  },
-  {
-   "id": "COPX",
-   "label": "COPX (Thématiques)",
-   "date": "2026-12-31",
-   "change": 0.09078,
-   "pct": true,
-   "z": 2.8728675573355553
+   "z": 2.798696394361868
   },
   {
    "id": "BIL",
@@ -42,12 +34,20 @@
    "z": 2.700302884488603
   },
   {
-   "id": "DBB",
-   "label": "DBB (Matières premières)",
+   "id": "PALL",
+   "label": "PALL (Matières premières)",
    "date": "2026-12-31",
-   "change": 0.03639,
+   "change": 0.06818,
    "pct": true,
-   "z": 2.681240850581772
+   "z": 2.593386558514168
+  },
+  {
+   "id": "COPX",
+   "label": "COPX (Thématiques)",
+   "date": "2026-12-31",
+   "change": 0.07875,
+   "pct": true,
+   "z": 2.536198280574586
   }
  ],
  "analogs": [
@@ -106,11 +106,6 @@
   {
    "id": "2026-11-18-central-bank-watcher-2",
    "agent": "central-bank-watcher",
-   "horizon": "2026-12-31"
-  },
-  {
-   "id": "2026-11-18-semis-tech-analyst-1",
-   "agent": "semis-tech-analyst",
    "horizon": "2026-12-31"
   }
  ],

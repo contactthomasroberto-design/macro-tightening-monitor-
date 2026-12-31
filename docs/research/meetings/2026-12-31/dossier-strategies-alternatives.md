@@ -28,34 +28,34 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - +0,87 · Bloomberg (via Google News) · Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0V6WEFuQ3Y0SkNhcUhGbHp6M20zd2Z5Q29YeUk0WGhVTlhQRzQ2UWxkXzBOZEhpVEVxNXhSRFdGSEdNTmQ2VmFaQkk1aFE5Ym54RFhfeTFGcmU5TC1FQnNORE9fSnRYSzliOTBoZnpmdEZNUFVPbnh2Sld0UjFiWGxQX1NfZm5iZkhGUVRycWFLaGNJbklTY1ZSdlhYZ3ZCbnlWdDhYMll6akk0cmFjTTdGV3hyUQ?oc=5
 - -0,89 · Bloomberg (via Google News) · US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again - Bloomberg (Oil and energy) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHpJMmZ5V3JwSURPb3EzaEhYa0xsck0xeE5IbUdlTUJ4eUgyZEZQTmVjeTh4YlZSU09pcUMyQVQwRm4yWGE5bHJDb3VsajBONF9lN2V0alRMaFBGbVlwS25zNm1MU2Jud0JQNU1GaXVHY2JiY09FS3NndnNTQnZZeWVxRE9VX29oTG9YWnkwMG1MOHcyWjMyd1B2X2h5THpKQ1dVZkQtZ05FRHVHYXByZ2tKazY0dw?oc=5
 - -0,96 · Memory chips (Google News) · Wall Street stays bullish on Micron for 2027 after its stock fell 42% from June highs - PrimeXBT (Micron, US stocks) — https://news.google.com/rss/articles/CBMirwFBVV95cUxOOEJ5VnVGdjNkOEpEU3p0eXZ1OUswMVEtZTRTYTljQjlzTlA2SUdjX0NoV19QRXlRUDc0NTFZNmxqRklwNGdhZEpkVUwtc0tDSmIyXzBCYjVlbU9NWTZEUXcxczFQN2JOOTE0cTUxMFVtRjA0WGJIWmR1SXVHNnpRYmFlS3pIQnp2dzNxWkZrTkx4U3hOYUdMZE1xRW5qNWtTa0xEQ3FDdjRDclhDdnlz?oc=5
+- -0,87 · Bloomberg (via Google News) · Treasuries Drop as Oil Jumps on Report US May Strike Iran - Bloomberg (Oil and energy, Rates) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHpJMmZ5V3JwSURPb3EzaEhYa0xsck0xeE5IbUdlTUJ4eUgyZEZQTmVjeTh4YlZSU09pcUMyQVQwRm4yWGE5bHJDb3VsajBONF9lN2V0alRMaFBGbVlwS25zNm1MU2Jud0JQNU1GaXVHY2JiY09FS3NndnNTQnZZeWVxRE9VX29oTG9YWnkwMG1MOHcyWjMyd1B2X2h5THpKQ1dVZkQtZ05FRHVHYXByZ2tKazY0dw?oc=5
 - -0,86 · Reuters (via Google News) · Fed tightening sets gold for worst year since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
 - -0,90 · Reuters (via Google News) · Indian rupee set for worst month since March as dollar, oil harden - Reuters (Oil and energy, Dollar) — https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5
-- +0,92 · Memory chips (Google News) · Micron Technology (NASDAQ:MU) Delivers High Growth and Improving Fundamentals Across Earnings, Sales, and Cash Flow - ChartMill (Micron, US stocks) — https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVmVPdTgxSE5SOS1rRFFzWklGdnhTb3I3eUZwdjJpN0lMWEFQRHU2MFJ3SkhDakJPRm0ySHpndV9wdWxfeXlVVjFLXzJVSnMwTjlrRjBxaFFfVUJfZnBNa1dWeHFUb2Vkd3BNNHNxQ1lrczkzRmpjUldCa3k0bFFvM25aYWFGTnZuRDZ1Y1ZFX1A3M1VNZ3lTX01kTWV3ZlhRTG14SjNzTXNRbEotWFVEYmk2Tmc5S1BjSkROZlota3QtNmlvZnNhSkxibE1zNHkzenpJZFNKUmRyYmFJcUxZYUhHaEQ1NmRtTWY4bUw3ZGZ0dw?oc=5
 
 ## Paris en cours du desk
 
 - `volatility-tail-strategist` · échéance 2027-01-15 · p=0.70 · du bon côté · naïve 0.88 · SPY reste au-dessus de −4 % au 15/01. Invalidation : S&P 500 sous 6 800 ou VIX au-dessus de 30 deux jours de suite.
 - `volatility-tail-strategist` · échéance 2027-01-15 · p=0.58 · du bon côté · naïve 0.60 · VIXM finit négatif au 15/01. Invalidation : VIX au-dessus de 30 en clôture ou inversion durable de la courbe.
 - `cta-trend-strategist` · échéance 2027-01-15 · p=0.38 · du bon côté · naïve 0.29 · VIXM perd plus de 5 % d'ici le 15/01 (retour à la moyenne après +10,5 % en un mois, contango). Invalidation : VIX au-dessus de 30 en clôture, ou VIX/VIX3M au-dessus de 1,00 deux clôtures de suite, ou OAS HY au-dessus de 4,20.
-- `multi-strategy-analyst` · échéance 2027-01-15 · p=0.60 · contre · naïve 0.61 · MNA finit positif au 15/01 (arbitrage de fusion). Invalidation : MNA en baisse de plus de 1,5 % depuis le 16/12, ou OAS HY au-dessus de 4,20, ou VIX au-dessus de 30 en clôture.
+- `multi-strategy-analyst` · échéance 2027-01-15 · p=0.60 · du bon côté · naïve 0.61 · MNA finit positif au 15/01 (arbitrage de fusion). Invalidation : MNA en baisse de plus de 1,5 % depuis le 16/12, ou OAS HY au-dessus de 4,20, ou VIX au-dessus de 30 en clôture.
 - `volatility-tail-strategist` · échéance 2027-01-15 · p=0.55 · contre · naïve 0.52 · Le VIX (VIXCLS) reste au-dessus de 20 le 15/01. Invalidation : OAS HY sous 3,65 en clôture, ou VIX sous 17 deux clôtures de suite.
 
 ## Scanner : instruments du desk (classés par 1 mois)
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| IBIT | Crypto | hors univers | +5,5 % | -15,8 % | -42,0 % | -1,19 |
-| BITO | Crypto | hors univers | +5,7 % | -15,6 % | -43,7 % | -1,20 |
-| CTA | Stratégies alternatives | univers | +0,0 % | -11,3 % | -9,8 % | -1,53 |
-| VIXM | Stratégies alternatives | univers | +0,8 % | -6,8 % | -13,0 % | -0,31 |
-| VIXY | Stratégies alternatives | hors univers | +1,4 % | -5,1 % | -30,7 % | -0,18 |
-| DBMF | Stratégies alternatives | univers | +0,3 % | -4,8 % | +10,5 % | -0,59 |
+| IBIT | Crypto | hors univers | +4,1 % | -16,9 % | -42,8 % | -1,24 |
+| BITO | Crypto | hors univers | +4,2 % | -16,9 % | -44,5 % | -1,25 |
+| CTA | Stratégies alternatives | univers | -0,3 % | -11,6 % | -10,0 % | -1,55 |
+| VIXY | Stratégies alternatives | hors univers | +1,7 % | -4,9 % | -30,6 % | -0,17 |
+| DBMF | Stratégies alternatives | univers | +0,4 % | -4,8 % | +10,6 % | -0,57 |
+| KMLM | Stratégies alternatives | détenu | +0,6 % | -4,4 % | +9,2 % | -0,69 |
 | MNA | Stratégies alternatives | univers | +0,2 % | -0,3 % | +2,6 % | +0,04 |
-| REM | Immobilier | hors univers | -0,5 % | +0,2 % | -22,6 % | -0,69 |
-| VNQI | Immobilier | hors univers | -0,3 % | +0,5 % | -6,0 % | +0,01 |
-| VNQ | Immobilier | détenu | -0,6 % | +1,4 % | +11,9 % | +0,67 |
-| AMLP | Stratégies alternatives | hors univers | +0,1 % | +2,7 % | +18,7 % | +0,64 |
-| MLPX | Stratégies alternatives | hors univers | +0,1 % | +3,0 % | +29,8 % | +1,02 |
+| REM | Immobilier | hors univers | -0,7 % | -0,0 % | -22,8 % | -0,71 |
+| VNQI | Immobilier | hors univers | -0,6 % | +0,3 % | -6,2 % | -0,03 |
+| VNQ | Immobilier | détenu | -0,8 % | +1,2 % | +11,7 % | +0,64 |
+| MLPX | Stratégies alternatives | hors univers | -0,4 % | +2,5 % | +29,2 % | +0,97 |
+| AMLP | Stratégies alternatives | hors univers | +0,2 % | +2,7 % | +18,7 % | +0,65 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -160,11 +160,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Spread crédit IG (OAS) | 0,96 | 29/12 | +0 pb | +0 pb | -1 pb |
-| Spread haut rendement (OAS) | 3,51 | 29/12 | -1 pb | -6 pb | -17 pb |
-| VIX | 17,58 | 31/12 | +0,76 pt | +1,90 pt | -1,68 pt |
-| VIX 3 mois | 18,45 | 29/12 | +0,20 pt | -1,44 pt | -5,37 pt |
-| MOVE (volatilité des taux) | 93,41 | 31/12 | +4,77 pt | +8,36 pt | +2,86 pt |
+| Spread crédit IG (OAS) | 0,96 | 30/12 | +0 pb | -1 pb | +0 pb |
+| Spread haut rendement (OAS) | 3,56 | 30/12 | +5 pb | -2 pb | -4 pb |
+| VIX | 17,40 | 31/12 | +0,58 pt | +1,72 pt | -1,86 pt |
+| VIX 3 mois | 19,12 | 30/12 | +0,67 pt | -1,01 pt | -3,51 pt |
+| MOVE (volatilité des taux) | 93,36 | 31/12 | +4,72 pt | +8,31 pt | +2,81 pt |
 | Conditions financières (Chicago Fed) | -0,46 | 25/12 | -0,01 pt | -0,03 pt | +0,08 pt |
 | Stress financier (St. Louis Fed) | -0,72 | 25/12 | -0,49 pt | -0,66 pt | -0,22 pt |
 
@@ -181,20 +181,20 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread de crédit GZ | 1,08 | 01/11/2026 | 12 | -0,9 | 0,83 / 7,84 | 2006 |
 | Probabilité de récession 12 mois (modèle EBP) | 17 % | 01/11/2026 | 53 | -0,3 | 2 % / 100 % | 2006 |
 | Baa moins Treasury 10 ans | 1,57 | 29/12/2026 | 7 | -1,1 | 1,36 / 6,16 | 2006 |
-| Spread IG (OAS ICE BofA) | 0,96 | 29/12/2026 | 85 | +1,0 | 0,73 / 1,21 | 2023 |
-| Spread haut rendement (OAS ICE BofA) | 3,51 | 29/12/2026 | 91 | +1,4 | 2,59 / 4,61 | 2023 |
+| Spread IG (OAS ICE BofA) | 0,96 | 30/12/2026 | 85 | +1,0 | 0,73 / 1,21 | 2024 |
+| Spread haut rendement (OAS ICE BofA) | 3,56 | 30/12/2026 | 93 | +1,5 | 2,59 / 4,61 | 2024 |
 | Pente 10 ans - 3 mois | 0,60 | 30/12/2026 | 32 | -0,5 | -1,89 / 3,83 | 2007 |
 | Pente 10 ans - 2 ans | 0,23 | 30/12/2026 | 22 | -0,8 | -1,08 / 2,91 | 2007 |
 | Prime de terme 10 ans (ACM) | 0,70 | 29/12/2026 | 68 | +0,3 | -1,67 / 3,56 | 2006 |
 | Inflation anticipée 5 ans dans 5 ans | 2,17 | 30/12/2026 | 38 | -0,1 | 0,43 / 3,05 | 2007 |
 | Taux réel 10 ans | 2,89 | 29/12/2026 | 99 | +2,0 | -1,19 / 3,15 | 2006 |
 | Taux hypothécaire 30 ans | 7,21 | 24/12/2026 | 98 | +1,8 | 2,65 / 7,79 | 2006 |
-| VIX | 17,58 | 31/12/2026 | 51 | -0,3 | 9,14 / 82,69 | 2007 |
-| MOVE | 93,41 | 31/12/2026 | 66 | +0,2 | 36,62 / 264,60 | 2007 |
+| VIX | 17,40 | 31/12/2026 | 50 | -0,3 | 9,14 / 82,69 | 2007 |
+| MOVE | 93,36 | 31/12/2026 | 66 | +0,2 | 36,62 / 264,60 | 2007 |
 | Italie - Allemagne 10 ans (BTP-Bund) | 1,20 | 01/11/2026 | 31 | -0,5 | 0,21 / 5,19 | 2006 |
 | France - Allemagne 10 ans (OAT-Bund) | 1,52 | 01/11/2026 | 100 | +3,9 | 0,03 / 1,54 | 2006 |
 | Espagne - Allemagne 10 ans | 0,59 | 01/11/2026 | 18 | -0,7 | 0,04 / 5,55 | 2006 |
 | États-Unis - Allemagne 10 ans | 1,64 | 01/11/2026 | 61 | +0,5 | -0,80 / 2,75 | 2006 |
 | États-Unis - Japon 10 ans | 2,31 | 01/12/2026 | 64 | +0,2 | 0,53 / 3,93 | 2006 |
-| Haut rendement - IG (OAS) | 2,55 | 01/12/2026 | 89 | +1,5 | 1,83 / 2,85 | 2023 |
+| Haut rendement - IG (OAS) | 2,60 | 01/12/2026 | 94 | +1,7 | 1,83 / 2,85 | 2024 |
 

@@ -10,9 +10,9 @@ Aucun mouvement inhabituel.
 
 | Instrument | Classe | Statut | Jour | z |
 |---|---|---|---|---|
-| CPER | Matières premières | univers | +10,2 % | **+4,9** |
-| PALL | Matières premières | hors univers | +8,2 % | **+3,0** |
-| PPLT | Matières premières | hors univers | +7,5 % | **+3,0** |
-| COPX | Thématiques | hors univers | +9,1 % | **+2,9** |
+| CPER | Matières premières | univers | +10,8 % | **+5,1** |
+| DBB | Matières premières | hors univers | +3,9 % | **+2,8** |
+| PPLT | Matières premières | hors univers | +7,0 % | **+2,8** |
 | BIL | Obligations d'État | univers | +0,0 % | **+2,7** |
-| DBB | Matières premières | hors univers | +3,6 % | **+2,7** |
+| PALL | Matières premières | hors univers | +6,8 % | **+2,6** |
+| COPX | Thématiques | hors univers | +7,9 % | **+2,5** |
