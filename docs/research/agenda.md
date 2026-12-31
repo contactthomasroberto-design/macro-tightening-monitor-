@@ -29,7 +29,7 @@ Note du desk : [docs/research/desk/financials-analyst.md](desk/financials-analys
 
 - desk : US investment-grade credit : nos signaux (positive) contredisent les vues publiées (-0.2) — à débattre.
 - desk : Mouvement anormal : St Louis financial stress : -0.72 (-0.58 sur un mois, z -2.2 ; percentile 5 ans 23 %) ⚠.
-- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.42 sur 3 mois).
+- desk : US investment-grade credit : corrélation au S&P 500 en rupture (-0.41 sur 3 mois).
 
 ### `us-economist` — score 2.9
 

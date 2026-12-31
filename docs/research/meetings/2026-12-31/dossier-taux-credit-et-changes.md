@@ -11,8 +11,8 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| AGG | 28,4 % | 40,0 % | -11,6 pts | macro 80 %, value 13 % | tendance, portage |
-| UUP | 8,1 % | 0,0 % | +8,1 pts | trend 63 %, carry 27 % | valeur |
+| AGG | 28,5 % | 40,0 % | -11,5 pts | macro 80 %, value 13 % | tendance, portage |
+| UUP | 8,1 % | 0,0 % | +8,1 pts | trend 64 %, carry 27 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
 
 ## Maisons publiées (6 derniers mois)
@@ -33,14 +33,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,90 · Reuters (via Google News) · Indian rupee set for worst month since March as dollar, oil harden - Reuters (Oil and energy, Dollar) — https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5
 - -0,93 · Reuters (via Google News) · World shares stay down after hawkish Fed minutes, oil drops - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5
 - -0,93 · Reuters (via Google News) · World shares stay down after Fed minutes, oil drops as US inventories rise - Reuters (Fed, Oil and energy) — https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5
 - -0,96 · Bloomberg (via Google News) · South Africa’s Rand Breaches 18 per Dollar, Weakest Since 2025S - Bloomberg (Dollar) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQdThoNmVhcE43Mk5BV3Q5elhoTnFfQzFvQXNpVGpxX1VwQkFsekdpNFJidDd2YmFXWG5OSC1rVFhHdDM3Z3JXNTBtUHZTT2dHaTV3d21sTU5ZcjQ1bjRtX3VTRm5MMzRST2NIZTduMVZRa0dzX0l1VkZ3U1lZaGwwTldYUjlzeHVyelBOaUFGajhFQ0E0cGRTbmJFZGdkd3lTTV9sZTN3MHBKdHFnR1FMVA?oc=5
 - -0,95 · Bloomberg (via Google News) · South African Rand Breaches 18 Per Dollar, Weakest in 16 Months - Bloomberg.com (Dollar) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQdThoNmVhcE43Mk5BV3Q5elhoTnFfQzFvQXNpVGpxX1VwQkFsekdpNFJidDd2YmFXWG5OSC1rVFhHdDM3Z3JXNTBtUHZTT2dHaTV3d21sTU5ZcjQ1bjRtX3VTRm5MMzRST2NIZTduMVZRa0dzX0l1VkZ3U1lZaGwwTldYUjlzeHVyelBOaUFGajhFQ0E0cGRTbmJFZGdkd3lTTV9sZTN3MHBKdHFnR1FMVA?oc=5
+- -0,65 · Reuters (via Google News) · Stocks dip, dollar stands tall as AI worries loom over 2027 - Reuters (Dollar) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5
 - -0,95 · Bloomberg (via Google News) · BMO Bond Market Share Hits 20-Year Low as It Misses AI Debt Boom - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHl2SDdGa09LTUR2YkVTMzVvQUlFdll3YV82eDhTVDk5SjBkQlpoamU5em51TU11czhzX2FsYlZnMlY1dFN6ZmtSbXd2NGRraFQ5S0V6MmpBNER2LVI1VDlXdlBWcFBHMFlkdTRGNEJvaTF5QXdVczA1dUFXb29KdENIWlBsVUQ3elByMWhvZmczR3JxakpNUDRDQjhNakYxb0VMQVZJTkowbmIyM1FyeGJsMA?oc=5
 - -0,93 · Bloomberg (via Google News) · BMO’s Bond Market Share Hits 20-Year Low Amid Hyperscaler Boom - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHl2SDdGa09LTUR2YkVTMzVvQUlFdll3YV82eDhTVDk5SjBkQlpoamU5em51TU11czhzX2FsYlZnMlY1dFN6ZmtSbXd2NGRraFQ5S0V6MmpBNER2LVI1VDlXdlBWcFBHMFlkdTRGNEJvaTF5QXdVczA1dUFXb29KdENIWlBsVUQ3elByMWhvZmczR3JxakpNUDRDQjhNakYxb0VMQVZJTkowbmIyM1FyeGJsMA?oc=5
-- -0,81 · Reuters (via Google News) · Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters (Fed, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5
-- -0,70 · Reuters (via Google News) · Gold wallows at five-week low on Fed's hawkish tilt, dollar strength - Reuters (Fed, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5
 
 ## Paris en cours du desk
 
@@ -54,18 +54,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| UDN | Devises | hors univers | -0,3 % | -6,5 % | -10,4 % | -2,44 |
-| EDV | Obligations d'État | hors univers | -0,7 % | -4,1 % | -9,5 % | -0,38 |
-| FXF | Devises | univers | -0,4 % | -3,7 % | -9,3 % | -1,27 |
-| FXE | Devises | univers | -0,4 % | -2,8 % | -8,8 % | -1,53 |
-| FXB | Devises | hors univers | -0,3 % | -2,6 % | -3,6 % | -0,98 |
-| IGOV | Obligations d'État | hors univers | -0,7 % | -2,3 % | -7,0 % | -0,82 |
-| JNK | Crédit | hors univers | -0,0 % | +0,6 % | +0,6 % | +0,29 |
-| HYG | Crédit | univers | -0,0 % | +0,6 % | +0,5 % | +0,29 |
-| UUP | Devises | détenu | +0,5 % | +0,7 % | +10,7 % | +1,08 |
-| BKLN | Crédit | hors univers | +0,0 % | +0,7 % | +3,9 % | +1,08 |
-| PFF | Crédit | hors univers | -0,6 % | +1,1 % | -5,9 % | -0,44 |
-| CWB | Crédit | hors univers | -0,1 % | +3,5 % | +5,1 % | -0,02 |
+| UDN | Devises | hors univers | -0,2 % | -6,3 % | -10,6 % | -2,43 |
+| EDV | Obligations d'État | hors univers | -0,6 % | -5,0 % | -10,0 % | -0,43 |
+| FXF | Devises | univers | -0,1 % | -3,3 % | -9,4 % | -1,20 |
+| IGOV | Obligations d'État | hors univers | -0,3 % | -2,7 % | -7,3 % | -0,90 |
+| FXE | Devises | univers | -0,3 % | -2,6 % | -9,0 % | -1,53 |
+| FXB | Devises | hors univers | -0,2 % | -2,4 % | -3,8 % | -1,01 |
+| BIL | Obligations d'État | univers | +0,0 % | +0,3 % | +3,7 % | +10,45 |
+| HYG | Crédit | univers | -0,3 % | +0,4 % | +0,2 % | +0,19 |
+| FLOT | Crédit | hors univers | -0,0 % | +0,4 % | +4,1 % | +1,81 |
+| UUP | Devises | détenu | +0,1 % | +0,4 % | +10,8 % | +1,05 |
+| BKLN | Crédit | hors univers | +0,0 % | +0,8 % | +3,9 % | +1,13 |
+| CWB | Crédit | hors univers | -0,6 % | +1,3 % | +4,5 % | -0,23 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -222,11 +222,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 106,99 | 31/12 | +0,2 % | +0,8 % | +2,5 % |
-| EUR/USD | 1,06 | 31/12 | -0,3 % | -1,0 % | -2,6 % |
-| USD/JPY | 162,35 | 31/12 | -0,2 % | +0,5 % | +1,7 % |
-| Brent | 85,87 | 31/12 | -3,9 % | -8,6 % | -10,2 % |
-| Or | 3521,60 | 31/12 | -1,2 % | -2,4 % | -3,9 % |
+| Dollar (DXY) | 107,05 | 31/12 | +0,0 % | +0,6 % | +2,2 % |
+| EUR/USD | 1,06 | 31/12 | -0,4 % | -1,1 % | -2,7 % |
+| USD/JPY | 162,45 | 31/12 | -0,2 % | +0,5 % | +1,8 % |
+| Brent | 87,86 | 31/12 | +1,0 % | -3,1 % | -7,3 % |
+| Or | 3581,40 | 31/12 | +1,4 % | -1,0 % | -1,3 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 

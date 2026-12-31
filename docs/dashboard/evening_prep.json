@@ -1,6 +1,39 @@
 {
  "date": "2026-12-31",
- "alerts": [],
+ "alerts": [
+  {
+   "id": "DBMF",
+   "label": "DBMF (Stratégies alternatives)",
+   "date": "2026-12-30",
+   "change": -0.05132,
+   "pct": true,
+   "z": -5.268915688158121
+  },
+  {
+   "id": "QAI",
+   "label": "QAI (Stratégies alternatives)",
+   "date": "2026-12-30",
+   "change": -0.02487,
+   "pct": true,
+   "z": -3.9054210172822064
+  },
+  {
+   "id": "BTAL",
+   "label": "BTAL (Stratégies alternatives)",
+   "date": "2026-12-30",
+   "change": -0.05022,
+   "pct": true,
+   "z": -2.807599172565531
+  },
+  {
+   "id": "RPAR",
+   "label": "RPAR (Stratégies alternatives)",
+   "date": "2026-12-30",
+   "change": -0.01641,
+   "pct": true,
+   "z": -2.508915285441776
+  }
+ ],
  "analogs": [
   {
    "date": "2006-06-01",

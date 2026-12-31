@@ -5,19 +5,20 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-Rien à signaler : toutes les clôtures du desk sont à jour.
+- DBMF : -5,1 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- QAI : -2,5 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,8 % | 38,4 % | -17,6 pts | value 58 %, committee 20 % | — |
-| AGG | 28,4 % | 40,0 % | -11,6 pts | macro 80 %, value 13 % | tendance, portage |
-| UUP | 8,1 % | 0,0 % | +8,1 pts | trend 63 %, carry 27 % | valeur |
+| SPY | 20,7 % | 38,4 % | -17,7 pts | value 58 %, committee 20 % | — |
+| AGG | 28,5 % | 40,0 % | -11,5 pts | macro 80 %, value 13 % | tendance, portage |
+| UUP | 8,1 % | 0,0 % | +8,1 pts | trend 64 %, carry 27 % | valeur |
 | XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 28 % | — |
-| XLE | 5,7 % | 0,0 % | +5,7 pts | macro 41 %, trend 40 % | valeur |
+| XLE | 5,6 % | 0,0 % | +5,6 pts | trend 41 %, macro 39 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
-| BNO | 4,1 % | 0,0 % | +4,1 pts | trend 57 %, macro 21 % | — |
+| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 57 %, macro 22 % | — |
 | SLV | -2,9 % | 0,0 % | -2,9 pts | trend 70 %, value 30 % | — |
 
 ## Maisons publiées (6 derniers mois)
@@ -56,7 +57,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,93 · Bloomberg (via Google News) · BMO’s Bond Market Share Hits 20-Year Low Amid Hyperscaler Boom - Bloomberg (Rates) — https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHl2SDdGa09LTUR2YkVTMzVvQUlFdll3YV82eDhTVDk5SjBkQlpoamU5em51TU11czhzX2FsYlZnMlY1dFN6ZmtSbXd2NGRraFQ5S0V6MmpBNER2LVI1VDlXdlBWcFBHMFlkdTRGNEJvaTF5QXdVczA1dUFXb29KdENIWlBsVUQ3elByMWhvZmczR3JxakpNUDRDQjhNakYxb0VMQVZJTkowbmIyM1FyeGJsMA?oc=5
 - -0,81 · Reuters (via Google News) · Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters (Fed, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5
 - -0,70 · Reuters (via Google News) · Gold wallows at five-week low on Fed's hawkish tilt, dollar strength - Reuters (Fed, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5
-- -0,96 · Gold and metals (Google News) · NY Gold Futures Fall for Third Straight Session to $3,532; Cuba Airstrike Concerns Fuel Prolonged Inflation Expectations, Annual Drop of 18% Projected - BigGo Finance (Inflation, Gold and silver) — https://news.google.com/rss/articles/CBMidkFVX3lxTE96WWRhbjgxZll2MTJQTURUTnBxMUNZVTJubE01OXRZRXI4aERYbF9od0RjVm0xVUtLZzNHZU93Z0lkalBJQzAtbF9VZlg2ZkpZU2VaVjJTOGFRTUczMGVxdldzSGVOXzlDSWZ6c005dmpBRTBxMUE?oc=5
+- -0,91 · Oil and commodities (Google News) · Voltas Share Price Falls 6% in Early Trade as US Copper Tariff Raises Cost Concerns for Air Conditioner Makers Ahead of 2027 - Kotak Neo (Tariffs and trade, Copper and metals) — https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVWhSVVRuN0R3YlJ6SzVpbGhoZUpUOV9wR0ttNU5mWE9ZQnBBYzEyaFVhamoxYXRlQmRSUTE0dlFuZy1VY0tYa01YTm1iVTFRQ0pkdnhQUjY1c3R6bUh4VHVfUnNXWk42N0JIRUpWeEVzQkE3TXhyakg4UUNRXzFQcE9mU3RuYnFaVGx0VUNvNENrcmhjaW5VLVF3cWt0UWE0aVhJTnZSRDBha0c5ZFNnMDVYOXNLVGZ4MWVOZU1BendiQmVoUk9ScGtaVzNZcmRjMlFIQXdEN1F0cFdPd0lYa3RNS3lGLWdRNDcyOVRxUzJ3MG4tbVpFalFNREF6dw?oc=5
 
 ## Paris en cours du desk
 

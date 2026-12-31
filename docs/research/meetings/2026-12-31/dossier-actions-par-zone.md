@@ -11,8 +11,8 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,8 % | 38,4 % | -17,6 pts | value 58 %, committee 20 % | — |
-| VGK | 6,8 % | 9,0 % | -2,2 pts | value 77 %, regime 14 % | tendance, macro, portage |
+| SPY | 20,7 % | 38,4 % | -17,7 pts | value 58 %, committee 20 % | — |
+| VGK | 6,8 % | 9,0 % | -2,2 pts | value 78 %, regime 13 % | tendance, macro, portage |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
 | EWY | 0,1 % | 0,8 % | -0,7 pts | value 60 %, micro 40 % | tendance, macro |
 
@@ -37,14 +37,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,93 · Reuters (via Google News) · China's factory slump persists in December as demand sags - Reuters (China) — https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXpiUkVPdXBINDdHM2VMMEE5YzEyMVpUd1FGN2J0Q183OXBxS2ZrZE1pSmZ3akN1cFFGVHFTOVAySmkwMVVCb2tRcU9leGZLYmd6UmxOZnFZVEgteU5FODk4Ql9JSUNVaVB3dGd0VkhJR0tESHV2YmpmOXNDd29kME5mMG4wS2RaUGV2UVBSbHNqVXJhT0I4YWtVVmpHRFAyWk41dQ?oc=5
+- -0,90 · Bloomberg (via Google News) · China’s Factory Activity Ends 2026 With Third Monthly Drop - Bloomberg.com (China) — https://news.google.com/rss/articles/CBMisgFBVV95cUxOb190SjdGc2FFeVM3Q2ZoYXlQbzhON3JyWXp6WWpOQkhVSS1PcUo4RnIzdTYwSGp0NEZidm5iZWVEOGV6RG1wdDZyVDNGUHZyWWZaNm5Qd1prYXpNck0ta3VYYXJ3dVQzWG9PZnJ6MjFIQ21JX3RvMWJfeFJlbjA0WU81QzZPYmo3dVZjZjlnejBEU3pTZjlvVW9uTGc2Q0FzVjNGTllNZi02eEZ0dHlubXZn?oc=5
+- -0,82 · Memory chips (Google News) · Samsung and SK Hynix Face Delays in U.S. Permit Renewal for China - 조선일보 (SK Hynix, Samsung, China) — https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbTBTeVBMaGZPWThtVXctdnZLT21HRWtEMkxDOG9xQVIwa3AyZmhaOHVaLUh0blI4YlpxRDlwcTZBQTN2Ym02QXdSai1lQWJKNmg3c2ptUmhEakxvVFlSUzFwWnRyakJoQkJYdUNNTmhwRlc2M01JWWJPLU5LQ2FPY3VhOHNSZzU0?oc=5
+- -0,91 · CNBC · China's factory activity contracts for a third straight month (China) — https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html
 - -0,93 · Japan and Asia markets (Google News) · KOSPI Slumps to the 5,100s After Hitting 9,000...“Samsung Electronics Earnings and CES Hold the Key to the First New Year Rally” [Today’s Report] - 매일경제 (Samsung, Korea and Taiwan) — https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TTHhmUDZ3RlBBVjlmcGxNWU1rTWdzWVVGcmlXc0ZyTEl3RXBRM2R5WWVIM0pQNkpiWk5BN0NzVXZ4cDBSZ2ZGR2FXQXBlcEE?oc=5
 - -0,95 · Memory chips (Google News) · SK Hynix in spotlight as BofA cuts estimates on weak China demand (SKHY) - Seeking Alpha (SK Hynix, China) — https://news.google.com/rss/articles/CBMipgFBVV95cUxNVjFMdVdTUlg0bEFBcWhiSWdFN0x0UkhUMkJlV0pOeUgtb0toQm5lWFc0R0djRXpsVEtlZHBUbFBGTUxzV3EwTXlOaFZsTVQ2d212czl4QU9TdXZ4WV9oOTNnamFLelJhRmtSV3pSamdlTFpVODZTb2VpMTUxU1RtaVRmRWRieVRQNUIyTzAwVGxXcXhDMVpqMEVKUUFjZjVwb210Sk1n?oc=5
 - -0,66 · Bloomberg (via Google News) · Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags - Bloomberg.com (China) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQNHR5dm5FU2gyNGYzYmotVEpFVHpmZnYwUjliQXhBTHJwQ2JkVDFSZkd4VnNBckQ4M04tcmlsRXpGZ09pZ01EU0NOb194S1NtaW5HSGpkNDNmbmpjSnduSXNtcDFaUHBmRTBLUk1NVjFZX1hialZHbXdpM0k2MFZmblRzQ2tOZjg2ZEhKbmpZX0xkYjA3NXpncVJFZ19VVmhtZWJXdDFoZnJ3RXlPTExYUF9CU2U?oc=5
 - -0,94 · Memory chips (Google News) · SK Hynix Tumbles 30% From July High as Analyst Flags Buyback and China Permit Risks - BigGo Finance (SK Hynix, China) — https://news.google.com/rss/articles/CBMidkFVX3lxTE5xRmVscUY2NGYwSGctZzI3aFdibkNncFdNX1FFOE1VcFVIOW84LWRWdEItNmtnZko4dzA2dGZpVGlvdGlOeURGYmQzYk9RYm9LMEFSUlRVY1RNX2Zac1k5Q3FKaGJWbmtSRWdvYUdmelNMMmYxNnc?oc=5
-- -0,97 · Memory chips (Google News) · Micron Director MaryAnn Wright Sold Nearly $4 Million of Stock Last Week. Now the Memory Giant Has Fallen 7% in a Week as a China Chip Deadline Looms - 24/7 Wall St. (Micron, Semiconductors, China) — https://news.google.com/rss/articles/CBMimgJBVV95cUxPRVhHUDlZYW9iOWo3ZkFNeVE3N19RLThieG5CX2FuRHhpaEc4SGV5UVhialU2TUFZUlZzUXZqOVJpZXpqMS1EeXNubDNnQ3RDU1VoMTBkeWUydjdKQVJobXpUQV9nMVJibUlycmR3WE1CRjF0ZVc1VDlUN3dYN2dsdlBYQS1iUmdyRU94TWNxSkx2Z0ljcUN3WWUwVGdFMDgyQUNhakxGNUVpeEhiVXdXaTdtS3RXOUUtUV9QZ0g3Y2NjOU5sejVLdFFPU1BVR2wtXzFpbVluT2d1U0RMWFc1Z3pRdWpXMkNGNm9yNmFZYmM1ekVoRjdCeEVxMGpIME9ud09UQnViM3h3dEtfSGgxb29XemdybGRGZGc?oc=5
-- -0,93 · Memory chips (Google News) · Micron Slides 7% in a Week as Insider Sale and China Permit Deadline Weigh on Memory Stocks - BigGo Finance (Micron, China) — https://news.google.com/rss/articles/CBMidkFVX3lxTE80V3ltVzFoYnBheE9MLVQtd3RSdXM3NEdRWDQxcTFjcWNTUmtibkpFcS13bDlBYTZOWmhjZTdZaDJrQ3p5NVFWYlFSQm1RNjVDVnZGMnRmdExiRGRoekswbUt6djdFMHBCRTBqcDlzM05BNTAzSmc?oc=5
-- +0,92 · Memory chips (Google News) · ASML secures €6.5 billion order from South Korean chipmaker SK Hynix - NL Times (SK Hynix, ASML, Semiconductors, Korea and Taiwan) — https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmZRUE9YWjhpc3FwMGxhd19VdXlnME1OdEROX2UtT1djazNPOHVPcjB3TnpOMENqeklrZ1JTUmFpdFg3bXhwNWU2Q0M2ejhIcDRGZWx3VUZBNzd0aTlRTURoMGptRklLUlNVN2hiSU53dTZYOTRLY0RkSGx2STJFQnZTd3pwdTJXbFVyTjZFUmJVWUhpN3VLMF9B?oc=5
-- -0,88 · Bloomberg (via Google News) · Hong Kong’s New Yuan Facility Sees Muted Demand in Second Tender - Bloomberg.com (China) — https://news.google.com/rss/articles/CBMitgFBVV95cUxNclhJb2pOTmN3XzN5c2lVcElQWDd5Q3lWblZYWlZDRmhHWE5md1JmRTJfblVqNjR3RUpWNWpRTzNLbzdRV2VTTWl4S0ZqcjN2NkVkZklmM3NCUGF3Q3dvaGhjbkpGeGttdWFZbFJUdDZOVU1iQ1hjYWNNTndjU1lPTHQyY2RYTXcydm9zM0JBZ1hvRWlqTTJVb2RnTHBzcm9OTDYxWFdMOUNYLUpGM1l0RVR3bnQtdw?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| VNM | Actions émergentes | hors univers | +0,5 % | -5,9 % | -20,3 % | -0,82 |
-| EWZ | Actions émergentes | univers | +0,4 % | -5,6 % | -0,7 % | -0,57 |
-| EIDO | Actions émergentes | hors univers | -0,3 % | -4,4 % | -43,8 % | -1,10 |
-| EPU | Actions émergentes | hors univers | -0,8 % | -4,4 % | +2,7 % | -0,65 |
-| VWO | Actions émergentes | hors univers | -0,1 % | -3,4 % | -2,5 % | -0,75 |
-| EWS | Actions monde | hors univers | +0,7 % | -2,8 % | +2,6 % | -0,82 |
-| IWF | Actions US | hors univers | -0,7 % | +3,5 % | -4,2 % | -0,20 |
-| QQQ | Actions US | hors univers | -0,6 % | +3,8 % | +10,4 % | +0,08 |
-| EWY | Actions émergentes | détenu | -0,1 % | +3,9 % | +45,2 % | +0,09 |
-| ARGT | Actions émergentes | hors univers | -0,3 % | +4,6 % | -19,8 % | -0,36 |
-| QAT | Actions émergentes | hors univers | +0,6 % | +6,4 % | +4,0 % | +1,39 |
-| MTUM | Actions US | univers | -0,0 % | +6,9 % | +8,7 % | +0,02 |
+| EWT | Actions émergentes | détenu | -1,2 % | -8,3 % | +31,2 % | -0,51 |
+| EWZ | Actions émergentes | univers | -0,9 % | -6,9 % | -1,5 % | -0,68 |
+| VNM | Actions émergentes | hors univers | -0,7 % | -6,8 % | -20,8 % | -0,88 |
+| VWO | Actions émergentes | hors univers | -0,5 % | -5,6 % | -3,0 % | -0,89 |
+| EIDO | Actions émergentes | hors univers | +0,1 % | -4,8 % | -43,8 % | -1,10 |
+| EPU | Actions émergentes | hors univers | -0,4 % | -4,5 % | +2,3 % | -0,62 |
+| EPHE | Actions émergentes | hors univers | -0,3 % | +1,3 % | -9,9 % | -0,22 |
+| EWI | Actions monde | hors univers | -0,5 % | +1,4 % | +5,5 % | +0,03 |
+| QQQ | Actions US | hors univers | -0,8 % | +1,9 % | +9,6 % | -0,05 |
+| TUR | Actions émergentes | hors univers | -0,2 % | +3,6 % | -10,7 % | -0,24 |
+| MTUM | Actions US | univers | -0,3 % | +3,8 % | +8,3 % | -0,13 |
+| QAT | Actions émergentes | hors univers | -0,6 % | +4,2 % | +3,4 % | +1,17 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -232,18 +232,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | +1,8 % | +1,0 % | -4,9 % |
-| Thématiques | 9 | -0,4 % | +1,0 % | -15,2 % |
-| Secteurs US | 17 | +1,4 % | +0,4 % | +12,5 % |
-| Actions US | 13 | +0,7 % | -0,1 % | +10,4 % |
-| Actions monde | 18 | +1,5 % | -0,2 % | +6,3 % |
-| Crédit | 16 | -0,0 % | -0,3 % | -0,8 % |
-| Obligations d'État | 12 | -0,1 % | -1,1 % | -1,0 % |
-| Actions émergentes | 22 | -0,3 % | -1,7 % | -4,9 % |
-| Devises | 9 | -0,3 % | -2,1 % | -4,1 % |
-| Stratégies alternatives | 15 | +0,1 % | -2,2 % | -2,2 % |
-| Matières premières | 18 | -2,1 % | -3,1 % | -6,0 % |
-| Crypto | 3 | +7,2 % | -19,9 % | -47,1 % |
+| Immobilier | 3 | +0,0 % | +0,9 % | -5,6 % |
+| Crédit | 16 | -0,1 % | -0,3 % | -0,8 % |
+| Actions monde | 18 | +0,3 % | -0,5 % | +5,9 % |
+| Actions US | 13 | +0,3 % | -0,7 % | +9,6 % |
+| Secteurs US | 17 | +0,2 % | -1,0 % | +10,6 % |
+| Thématiques | 9 | -1,3 % | -1,0 % | -15,1 % |
+| Obligations d'État | 12 | -0,2 % | -1,2 % | -1,0 % |
+| Devises | 9 | -0,5 % | -1,9 % | -3,9 % |
+| Actions émergentes | 22 | -0,4 % | -2,5 % | -5,4 % |
+| Stratégies alternatives | 15 | -0,7 % | -3,2 % | -3,8 % |
+| Matières premières | 18 | -2,3 % | -3,7 % | -5,8 % |
+| Crypto | 3 | +2,5 % | -17,1 % | -46,7 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 
