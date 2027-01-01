@@ -43,7 +43,7 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
 | Dollar (DXY) | 107,44 | 31/12 | +0,4 % | +1,0 % | +2,6 % |
-| EUR/USD | 1,06 | 01/01 | -0,4 % | -1,2 % | -2,8 % |
+| EUR/USD | 1,05 | 01/01 | -0,5 % | -1,2 % | -2,9 % |
 | USD/JPY | 162,55 | 01/01 | +0,1 % | +0,5 % | +1,1 % |
 | Brent | 90,33 | 31/12 | +3,8 % | -0,4 % | -4,7 % |
 | Or | 3596,70 | 31/12 | +1,8 % | -0,6 % | -0,9 % |

@@ -1,6 +1,6 @@
 # Changes (calcul GitHub)
 
-*`fx-strategist` — 01/01/2027 21:37 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`fx-strategist` — 01/01/2027 22:47 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US dollar index (long) (+0.4 pt/an) ; le moins attractif : Swiss franc (-0.6 pt/an).
 
@@ -11,7 +11,7 @@
 - **Marché au sens large**
 - DXY : 107 (+3 sur un mois, z +1.5 ; percentile 5 ans 92 %).
 - broad dollar : 125 (+1 sur un mois, z +0.7 ; percentile 5 ans 88 %).
-- EUR/USD : 1.06 (-0.03 sur un mois, z -1.5 ; percentile 5 ans 17 %).
+- EUR/USD : 1.05 (-0.03 sur un mois, z -1.5 ; percentile 5 ans 17 %).
 - USD/JPY : 163 (+2 sur un mois, z +0.3 ; percentile 5 ans 99 %).
 - USD/KRW : 1,327 (-1 sur un mois, z -0.0 ; percentile 5 ans 33 %).
 - US-euro 2Y differential : 1.80 (+0.09 sur un mois, z +0.5 ; percentile 5 ans 48 %).

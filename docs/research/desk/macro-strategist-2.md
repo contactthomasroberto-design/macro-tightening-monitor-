@@ -1,10 +1,10 @@
 # Tour d'horizon cross-asset : tous les marchés suivis (calcul GitHub)
 
-*`macro-strategist` — 01/01/2027 21:37 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`macro-strategist` — 01/01/2027 22:47 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : 23 marchés ; 0 mouvement(s) d'un mois au-delà de 2 écarts-types.
 
-- [FX] EUR/USD : 1.06 (-0.03 sur un mois, z -1.5 ; percentile 5 ans 17 %).
+- [FX] EUR/USD : 1.05 (-0.03 sur un mois, z -1.5 ; percentile 5 ans 17 %).
 - [Rates] Japan 2Y : 1.89 (+0.13 sur un mois, z +1.0 ; percentile 5 ans 98 %).
 - [Equities] S&P 500 : 7,266 (-139 sur un mois, z -0.9 ; percentile 5 ans 88 %).
 - [Volatility] MOVE (rates vol) : 100 (+11 sur un mois, z +0.8 ; percentile 5 ans 47 %).
