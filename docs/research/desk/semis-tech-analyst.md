@@ -1,6 +1,6 @@
 # Semi-conducteurs : noms et cycle (calcul GitHub)
 
-*`semis-tech-analyst` — 01/01/2027 11:04 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`semis-tech-analyst` — 01/01/2027 14:34 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Micron Technology (+6.9 pt/an) ; le moins attractif : NVIDIA (+0.6 pt/an).
 

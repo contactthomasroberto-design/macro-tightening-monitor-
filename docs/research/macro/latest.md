@@ -10,7 +10,7 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Fed, borne haute | 4,25 | 31/12 | +0 pb | +0 pb | +0 pb |
+| Fed, borne haute | 4,25 | 01/01 | +0 pb | +0 pb | +0 pb |
 | SOFR | 4,20 | 30/12 | -1 pb | +3 pb | +17 pb |
 | Treasury 2 ans | 4,83 | 30/12 | -2 pb | -2 pb | +9 pb |
 | Treasury 10 ans | 5,06 | 30/12 | -1 pb | +4 pb | +13 pb |
