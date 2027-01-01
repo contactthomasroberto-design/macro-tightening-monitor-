@@ -1,6 +1,6 @@
 # Stratégies de hedge funds (multi-stratégie, arbitrage, risk parity) (calcul GitHub)
 
-*`multi-strategy-analyst` — 01/01/2027 07:40 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`multi-strategy-analyst` — 01/01/2027 11:04 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Hedge-fund multi-strategy replication (QAI) (+0.5 pt/an) ; le moins attractif : Anti-beta market neutral (BTAL) (-0.9 pt/an).
 
