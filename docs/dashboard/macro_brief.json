@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "releases": [],
  "markets": [
   {
@@ -96,7 +96,7 @@
    "group": "2. Taux et banques centrales (variations en points de base)",
    "label": "BCE, taux de dépôt",
    "value": 2.75,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "d1": 0.0,
    "w1": 0.0,
    "m1": 25.0,
@@ -225,31 +225,31 @@
   {
    "group": "4. Devises et matières premières",
    "label": "Dollar (DXY)",
-   "value": 107.46099853515625,
+   "value": 107.4469985961914,
    "date": "2026-12-31",
-   "d1": 0.004308397524824814,
-   "w1": 0.010256611454391162,
-   "m1": 0.026174534783248493,
+   "d1": 0.0041775569737514395,
+   "w1": 0.010124995974431172,
+   "m1": 0.026040845528076284,
    "unit": "pct"
   },
   {
    "group": "4. Devises et matières premières",
    "label": "EUR/USD",
-   "value": 1.0539628267288208,
+   "value": 1.059714913368225,
    "date": "2026-12-31",
-   "d1": -0.008431707553960277,
-   "w1": -0.015261458652041537,
-   "m1": -0.03154525237844974,
+   "d1": -0.0030201440885408992,
+   "w1": -0.009887169100886828,
+   "m1": -0.02625983293728107,
    "unit": "pct"
   },
   {
    "group": "4. Devises et matières premières",
    "label": "USD/JPY",
-   "value": 162.75,
+   "value": 162.427001953125,
    "date": "2026-12-31",
-   "d1": 8.607541669225505e-05,
-   "w1": 0.007060290673197134,
-   "m1": 0.019666612684610563,
+   "d1": -0.0018987224270342606,
+   "w1": 0.005061651613456286,
+   "m1": 0.01764295477763178,
    "unit": "pct"
   },
   {
@@ -389,24 +389,6 @@
  ],
  "next": [
   {
-   "id": "MICH",
-   "description": "University of Michigan 1-year inflation expectations",
-   "period": "12/2026",
-   "eta": "2026-12-31"
-  },
-  {
-   "id": "UMCSENT",
-   "description": "University of Michigan consumer sentiment",
-   "period": "12/2026",
-   "eta": "2026-12-31"
-  },
-  {
-   "id": "USREC",
-   "description": "NBER recession indicator (dated with long lags by NBER)",
-   "period": "12/2026",
-   "eta": "2026-12-31"
-  },
-  {
    "id": "EA_UNRATE",
    "description": "Euro area unemployment rate (country group code may change with enlargement)",
    "period": "11/2026",
@@ -489,86 +471,86 @@
   {
    "classe": "Immobilier",
    "n": 3,
-   "w1": -0.01359,
-   "m1": 0.00384,
-   "ytd": -0.06314
+   "w1": 0.00042,
+   "m1": 0.00856,
+   "ytd": -0.05634
   },
   {
    "classe": "Crédit",
    "n": 16,
-   "w1": -0.009525,
-   "m1": -0.00733,
-   "ytd": -0.0169
-  },
-  {
-   "classe": "Obligations d'État",
-   "n": 12,
-   "w1": -0.00715,
-   "m1": -0.011315,
-   "ytd": -0.01523
+   "w1": -0.001265,
+   "m1": -0.003445,
+   "ytd": -0.008225
   },
   {
    "classe": "Actions monde",
    "n": 18,
-   "w1": -0.01032,
-   "m1": -0.01234,
-   "ytd": 0.05401
+   "w1": 0.00307,
+   "m1": -0.005495,
+   "ytd": 0.059295
   },
   {
    "classe": "Actions US",
    "n": 13,
-   "w1": -0.01274,
-   "m1": -0.02043,
-   "ytd": 0.08404
-  },
-  {
-   "classe": "Devises",
-   "n": 9,
-   "w1": -0.00628,
-   "m1": -0.02059,
-   "ytd": -0.04193
+   "w1": 0.00338,
+   "m1": -0.00693,
+   "ytd": 0.09567
   },
   {
    "classe": "Secteurs US",
    "n": 17,
-   "w1": -0.01885,
-   "m1": -0.02096,
-   "ytd": 0.1016
-  },
-  {
-   "classe": "Actions émergentes",
-   "n": 22,
-   "w1": -0.00907,
-   "m1": -0.024875,
-   "ytd": -0.05353
-  },
-  {
-   "classe": "Stratégies alternatives",
-   "n": 15,
-   "w1": -0.00352,
-   "m1": -0.02515,
-   "ytd": -0.04335
+   "w1": 0.00159,
+   "m1": -0.01022,
+   "ytd": 0.10633
   },
   {
    "classe": "Thématiques",
    "n": 9,
-   "w1": -0.01478,
-   "m1": -0.02861,
-   "ytd": -0.12128
+   "w1": -0.01332,
+   "m1": -0.01039,
+   "ytd": -0.15101
+  },
+  {
+   "classe": "Obligations d'État",
+   "n": 12,
+   "w1": -0.0018,
+   "m1": -0.011715,
+   "ytd": -0.009725000000000001
+  },
+  {
+   "classe": "Devises",
+   "n": 9,
+   "w1": -0.00502,
+   "m1": -0.01935,
+   "ytd": -0.03869
+  },
+  {
+   "classe": "Actions émergentes",
+   "n": 22,
+   "w1": -0.00384,
+   "m1": -0.024935,
+   "ytd": -0.054435
+  },
+  {
+   "classe": "Stratégies alternatives",
+   "n": 15,
+   "w1": -0.00657,
+   "m1": -0.0316,
+   "ytd": -0.03775
   },
   {
    "classe": "Matières premières",
    "n": 18,
-   "w1": -0.010125,
-   "m1": -0.028955,
-   "ytd": -0.025169999999999998
+   "w1": -0.022539999999999998,
+   "m1": -0.037239999999999995,
+   "ytd": -0.057595
   },
   {
    "classe": "Crypto",
    "n": 3,
-   "w1": 0.04337,
-   "m1": -0.18514,
-   "ytd": -0.45646
+   "w1": 0.02504,
+   "m1": -0.17072,
+   "ytd": -0.46734
   }
  ],
  "conditions": [
@@ -831,22 +813,22 @@
    "basket": "Activité, États-Unis",
    "now": -0.24429005860088435,
    "m1": -0.23712536921772212,
-   "m3": -0.17010848986880614,
+   "m3": -0.17010848986880608,
    "n": 29
   },
   {
    "basket": "Inflation, États-Unis",
-   "now": 0.06029286381969379,
+   "now": 0.06029286381969382,
    "m1": 0.6561850239606333,
-   "m3": -0.4514118939546434,
+   "m3": -0.45141189395464326,
    "n": 36
   },
   {
    "basket": "Activité, zone euro",
-   "now": -0.16417763904371918,
-   "m1": -0.6182831961868761,
-   "m3": -0.05017061684835495,
-   "n": 3
+   "now": -0.21879330671750452,
+   "m1": -0.16417763904371913,
+   "m3": 0.07649789737071612,
+   "n": 2
   },
   {
    "basket": "Inflation, zone euro",
@@ -1211,14 +1193,6 @@
  "auctions_next": [],
  "calendar": [
   {
-   "date": "2026-12-31",
-   "name": "Fed (communiqué du FOMC)"
-  },
-  {
-   "date": "2026-12-31",
-   "name": "Inscriptions au chômage"
-  },
-  {
    "date": "2027-01-01",
    "name": "Fed (communiqué du FOMC)"
   },
@@ -1281,6 +1255,10 @@
   {
    "date": "2027-01-14",
    "name": "Inscriptions au chômage"
+  },
+  {
+   "date": "2027-01-15",
+   "name": "Fed (communiqué du FOMC)"
   }
  ]
 }

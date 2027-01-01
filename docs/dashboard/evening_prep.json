@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "alerts": [
   {
    "id": "T10Y3M",
@@ -18,116 +18,36 @@
    "z": 2.319140853525471
   },
   {
-   "id": "EURUSD",
-   "label": "EURUSD spot",
-   "date": "2026-12-31",
-   "change": -0.008431707553960277,
+   "id": "DBMF",
+   "label": "DBMF (Stratégies alternatives)",
+   "date": "2026-12-30",
+   "change": -0.05132,
    "pct": true,
-   "z": -2.2030073627742275
+   "z": -5.268915688158121
   },
   {
-   "id": "CPER",
-   "label": "CPER (Matières premières)",
-   "date": "2026-12-31",
-   "change": 0.10108,
+   "id": "QAI",
+   "label": "QAI (Stratégies alternatives)",
+   "date": "2026-12-30",
+   "change": -0.02487,
    "pct": true,
-   "z": 4.859317571044042
+   "z": -3.9054210172822064
   },
   {
-   "id": "BIL",
-   "label": "BIL (Obligations d'État)",
-   "date": "2026-12-31",
-   "change": 0.00044,
+   "id": "BTAL",
+   "label": "BTAL (Stratégies alternatives)",
+   "date": "2026-12-30",
+   "change": -0.05022,
    "pct": true,
-   "z": 3.5099414377942306
+   "z": -2.807599172565531
   },
   {
-   "id": "VCIT",
-   "label": "VCIT (Crédit)",
-   "date": "2026-12-31",
-   "change": -0.00941,
+   "id": "RPAR",
+   "label": "RPAR (Stratégies alternatives)",
+   "date": "2026-12-30",
+   "change": -0.01641,
    "pct": true,
-   "z": -3.0510440976860047
-  },
-  {
-   "id": "LQD",
-   "label": "LQD (Crédit)",
-   "date": "2026-12-31",
-   "change": -0.01071,
-   "pct": true,
-   "z": -2.9948208428573295
-  },
-  {
-   "id": "MBB",
-   "label": "MBB (Crédit)",
-   "date": "2026-12-31",
-   "change": -0.01049,
-   "pct": true,
-   "z": -2.886524311291477
-  },
-  {
-   "id": "AGG",
-   "label": "AGG (Crédit)",
-   "date": "2026-12-31",
-   "change": -0.00809,
-   "pct": true,
-   "z": -2.71281725050856
-  },
-  {
-   "id": "HYG",
-   "label": "HYG (Crédit)",
-   "date": "2026-12-31",
-   "change": -0.00657,
-   "pct": true,
-   "z": -2.6667224925125588
-  },
-  {
-   "id": "DBB",
-   "label": "DBB (Matières premières)",
-   "date": "2026-12-31",
-   "change": 0.03566,
-   "pct": true,
-   "z": 2.6338107779992543
-  },
-  {
-   "id": "SHY",
-   "label": "SHY (Obligations d'État)",
-   "date": "2026-12-31",
-   "change": -0.00283,
-   "pct": true,
-   "z": -2.6179986749345425
-  },
-  {
-   "id": "PCY",
-   "label": "PCY (Crédit)",
-   "date": "2026-12-31",
-   "change": -0.01272,
-   "pct": true,
-   "z": -2.599764903572159
-  },
-  {
-   "id": "IEF",
-   "label": "IEF (Obligations d'État)",
-   "date": "2026-12-31",
-   "change": -0.01016,
-   "pct": true,
-   "z": -2.5863534304441544
-  },
-  {
-   "id": "BND",
-   "label": "BND (Crédit)",
-   "date": "2026-12-31",
-   "change": -0.00778,
-   "pct": true,
-   "z": -2.579441754396305
-  },
-  {
-   "id": "JNK",
-   "label": "JNK (Crédit)",
-   "date": "2026-12-31",
-   "change": -0.00659,
-   "pct": true,
-   "z": -2.5232273719125407
+   "z": -2.508915285441776
   }
  ],
  "analogs": [
@@ -182,13 +102,7 @@
    "recession_12m": "non"
   }
  ],
- "bets_due": [
-  {
-   "id": "2026-11-18-central-bank-watcher-2",
-   "agent": "central-bank-watcher",
-   "horizon": "2026-12-31"
-  }
- ],
+ "bets_due": [],
  "dossiers": [
   {
    "desk": "Macro et stratégie",
@@ -197,8 +111,8 @@
     "us-economist",
     "central-bank-watcher"
    ],
-   "path": "docs/research/meetings/2026-12-31/dossier-macro-et-strategie.md",
-   "synthese": "docs/research/meetings/2026-12-31/synthese-macro-et-strategie.md"
+   "path": "docs/research/meetings/2027-01-01/dossier-macro-et-strategie.md",
+   "synthese": "docs/research/meetings/2027-01-01/synthese-macro-et-strategie.md"
   },
   {
    "desk": "Actions par zone",
@@ -208,8 +122,8 @@
     "japan-asia-analyst",
     "emerging-markets-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-31/dossier-actions-par-zone.md",
-   "synthese": "docs/research/meetings/2026-12-31/synthese-actions-par-zone.md"
+   "path": "docs/research/meetings/2027-01-01/dossier-actions-par-zone.md",
+   "synthese": "docs/research/meetings/2027-01-01/synthese-actions-par-zone.md"
   },
   {
    "desk": "Secteurs",
@@ -221,8 +135,8 @@
     "financials-analyst",
     "defense-industrials-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-31/dossier-secteurs.md",
-   "synthese": "docs/research/meetings/2026-12-31/synthese-secteurs.md"
+   "path": "docs/research/meetings/2027-01-01/dossier-secteurs.md",
+   "synthese": "docs/research/meetings/2027-01-01/synthese-secteurs.md"
   },
   {
    "desk": "Taux, crédit et changes",
@@ -232,8 +146,8 @@
     "em-debt-analyst",
     "fx-strategist"
    ],
-   "path": "docs/research/meetings/2026-12-31/dossier-taux-credit-et-changes.md",
-   "synthese": "docs/research/meetings/2026-12-31/synthese-taux-credit-et-changes.md"
+   "path": "docs/research/meetings/2027-01-01/dossier-taux-credit-et-changes.md",
+   "synthese": "docs/research/meetings/2027-01-01/synthese-taux-credit-et-changes.md"
   },
   {
    "desk": "Stratégies alternatives",
@@ -242,8 +156,8 @@
     "volatility-tail-strategist",
     "multi-strategy-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-31/dossier-strategies-alternatives.md",
-   "synthese": "docs/research/meetings/2026-12-31/synthese-strategies-alternatives.md"
+   "path": "docs/research/meetings/2027-01-01/dossier-strategies-alternatives.md",
+   "synthese": "docs/research/meetings/2027-01-01/synthese-strategies-alternatives.md"
   },
   {
    "desk": "Quant et risque",
@@ -255,8 +169,8 @@
     "risk-manager",
     "stress-testing-analyst"
    ],
-   "path": "docs/research/meetings/2026-12-31/dossier-quant-et-risque.md",
-   "synthese": "docs/research/meetings/2026-12-31/synthese-quant-et-risque.md"
+   "path": "docs/research/meetings/2027-01-01/dossier-quant-et-risque.md",
+   "synthese": "docs/research/meetings/2027-01-01/synthese-quant-et-risque.md"
   }
  ]
 }
