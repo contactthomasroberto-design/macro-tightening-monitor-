@@ -5,8 +5,7 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- DBMF : -5,1 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
-- QAI : -2,5 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+Rien à signaler : toutes les clôtures du desk sont à jour.
 
 ## Ce que pense le modèle (why.csv)
 
@@ -24,6 +23,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,92 · Reuters (via Google News) · Indian shares slip as Middle East worries push oil above $90 - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5
 - +0,92 · MarketWatch · After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 (Micron, US stocks) — https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories
 - -0,95 · US stocks (Google News) · Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout - Nasdaq (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb25lZ0tXZHZfTHkwa2RENUlPZ1BpR3NzbXNULWR6TlRaYmV2UXh2TU1yV1R6djRETE5GZmpHVWxUaTZ5aHF2QmU0Um1kQUVxTUU3TFptQWxwWVRGZkZOcnpGdGJkSk52bkFoX3FualJJenB2bDZmR3JNWWlQNWVDdW1aY3YyU0NWemh2V0FfRjhVLU1kd2t5S2dCM3d1dDdVZXJQVUMtY1dOZw?oc=5
 - +0,89 · Bloomberg (via Google News) · MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment - Bloomberg (Credit, Japan) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQSk5VX1FpaG9KV01kd2YyWm9hZVcxaVhCUUplUlM1QUhTZ3RDTVFZbEhaMEhiaWE4aWQ3VmgzVDVRUHhxNFZLTDBUZTlGOEhiU3QtTU0zNV9ZV0JidV9zX0lOMUVFWWd0SUtxVE1VbVlURk9rWXRNeThYTEpvUlVxbVJPb2RBMXRzeDU5S1RZYzFSY1o4MjRoZWxNTTVZTF9aRFd2dERGSVpRVzhpWVc0OEl3Z0M?oc=5
@@ -31,32 +31,31 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,92 · Reuters (via Google News) · Fed rate hike fears drag gold towards worst annual loss since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
 - -0,93 · Bloomberg (via Google News) · US Futures Slump as Surging Copper, Oil Reignite Inflation Fears - Bloomberg (Inflation, Oil and energy, Copper and metals) — https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5
 - -0,93 · Reuters (via Google News) · Indian bonds suffer worst year since 2022 on oil shock, rate hikes - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNk85ejZhY3dkTXZMazlTS1VIT3hiS0NJZ3BrLTNmQkxFX0VCcjNIVjg5aEk4YTc0emVINjExVzlvZWhWVnVqQlZGUG92eDdnWk1sd29uY0JXdFhOWWtBUmVaVV9LYXdVZUNNMWpQdGhPTENhVGRlRGdTZkF6QjFjYl9EMWRScE92YkJEaFhhek53NVM1YlpBcFp5bXJ3d01lekZqRmJHbm9uTnJfbmh4UTJtUTNqQ193bFlPLTE0a3M?oc=5
-- +0,81 · BBC Business · Energy bills rise for millions as new price cap kicks in (Oil and energy) — https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss
 
 ## Paris en cours du desk
 
 - `volatility-tail-strategist` · échéance 2027-01-15 · p=0.70 · du bon côté · naïve 0.88 · SPY reste au-dessus de −4 % au 15/01. Invalidation : S&P 500 sous 6 800 ou VIX au-dessus de 30 deux jours de suite.
 - `volatility-tail-strategist` · échéance 2027-01-15 · p=0.58 · du bon côté · naïve 0.60 · VIXM finit négatif au 15/01. Invalidation : VIX au-dessus de 30 en clôture ou inversion durable de la courbe.
 - `cta-trend-strategist` · échéance 2027-01-15 · p=0.38 · du bon côté · naïve 0.29 · VIXM perd plus de 5 % d'ici le 15/01 (retour à la moyenne après +10,5 % en un mois, contango). Invalidation : VIX au-dessus de 30 en clôture, ou VIX/VIX3M au-dessus de 1,00 deux clôtures de suite, ou OAS HY au-dessus de 4,20.
-- `multi-strategy-analyst` · échéance 2027-01-15 · p=0.60 · contre · naïve 0.61 · MNA finit positif au 15/01 (arbitrage de fusion). Invalidation : MNA en baisse de plus de 1,5 % depuis le 16/12, ou OAS HY au-dessus de 4,20, ou VIX au-dessus de 30 en clôture.
+- `multi-strategy-analyst` · échéance 2027-01-15 · p=0.60 · du bon côté · naïve 0.61 · MNA finit positif au 15/01 (arbitrage de fusion). Invalidation : MNA en baisse de plus de 1,5 % depuis le 16/12, ou OAS HY au-dessus de 4,20, ou VIX au-dessus de 30 en clôture.
 - `volatility-tail-strategist` · échéance 2027-01-15 · p=0.55 · contre · naïve 0.52 · Le VIX (VIXCLS) reste au-dessus de 20 le 15/01. Invalidation : OAS HY sous 3,65 en clôture, ou VIX sous 17 deux clôtures de suite.
 
 ## Scanner : instruments du desk (classés par 1 mois)
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| BITO | Crypto | hors univers | +0,6 % | -17,2 % | -46,7 % | -1,29 |
-| IBIT | Crypto | hors univers | +0,7 % | -17,1 % | -45,0 % | -1,27 |
-| VIXY | Stratégies alternatives | hors univers | +2,4 % | -13,4 % | -31,7 % | -0,32 |
-| CTA | Stratégies alternatives | univers | -1,1 % | -8,0 % | -9,8 % | -1,29 |
-| VIXM | Stratégies alternatives | univers | +0,8 % | -6,8 % | -13,0 % | -0,31 |
-| BTAL | Stratégies alternatives | univers | -5,0 % | -5,9 % | -12,0 % | -0,31 |
-| WTMF | Stratégies alternatives | univers | +0,8 % | -0,4 % | +9,0 % | +0,11 |
-| REM | Immobilier | hors univers | -1,6 % | +0,7 % | -22,2 % | -0,67 |
-| VNQI | Immobilier | hors univers | -0,8 % | +0,9 % | -5,6 % | +0,01 |
-| VNQ | Immobilier | détenu | -1,4 % | +1,8 % | +12,6 % | +0,72 |
-| AMLP | Stratégies alternatives | hors univers | -0,3 % | +4,5 % | +18,5 % | +0,82 |
-| MLPX | Stratégies alternatives | hors univers | -0,6 % | +5,7 % | +29,7 % | +1,24 |
+| BITO | Crypto | hors univers | +2,0 % | -18,6 % | -45,6 % | -1,31 |
+| IBIT | Crypto | hors univers | +2,1 % | -18,5 % | -43,9 % | -1,30 |
+| CTA | Stratégies alternatives | univers | -0,4 % | -11,7 % | -10,1 % | -1,57 |
+| ETHA | Crypto | hors univers | +1,8 % | -5,9 % | -46,7 % | -0,72 |
+| DBMF | Stratégies alternatives | univers | +0,8 % | -4,4 % | +11,0 % | -0,51 |
+| VIXY | Stratégies alternatives | hors univers | +2,3 % | -4,3 % | -30,1 % | -0,15 |
+| MNA | Stratégies alternatives | univers | +0,3 % | -0,2 % | +2,7 % | +0,10 |
+| VNQI | Immobilier | hors univers | -0,7 % | +0,2 % | -6,3 % | -0,05 |
+| REM | Immobilier | hors univers | -0,3 % | +0,4 % | -22,5 % | -0,67 |
+| VNQ | Immobilier | détenu | -1,3 % | +0,7 % | +11,1 % | +0,56 |
+| MLPX | Stratégies alternatives | hors univers | -1,4 % | +1,5 % | +27,9 % | +0,83 |
+| AMLP | Stratégies alternatives | hors univers | -0,8 % | +1,8 % | +17,6 % | +0,51 |
 
 ## Mémoire des membres (partie rédigée)
 

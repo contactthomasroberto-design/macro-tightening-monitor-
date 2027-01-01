@@ -11,8 +11,8 @@ Rien à signaler : toutes les clôtures du desk sont à jour.
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,7 % | 38,4 % | -17,7 pts | value 58 %, committee 20 % | — |
-| VGK | 6,8 % | 9,0 % | -2,2 pts | value 78 %, regime 13 % | tendance, macro, portage |
+| SPY | 20,6 % | 38,4 % | -17,8 pts | value 58 %, committee 20 % | — |
+| VGK | 6,8 % | 9,0 % | -2,2 pts | value 77 %, regime 14 % | tendance, macro, portage |
 | MCHI | 0,0 % | 1,7 % | -1,7 pts | trend 100 % | valeur |
 | EWY | 0,1 % | 0,8 % | -0,7 pts | value 60 %, micro 40 % | tendance, macro |
 
@@ -37,6 +37,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,71 · Reuters (via Google News) · China vows countermeasures over US law banning Chinese cars - Reuters (China) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5
 - +0,92 · MarketWatch · After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 (Micron, US stocks) — https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories
 - -0,95 · US stocks (Google News) · Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout - Nasdaq (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb25lZ0tXZHZfTHkwa2RENUlPZ1BpR3NzbXNULWR6TlRaYmV2UXh2TU1yV1R6djRETE5GZmpHVWxUaTZ5aHF2QmU0Um1kQUVxTUU3TFptQWxwWVRGZkZOcnpGdGJkSk52bkFoX3FualJJenB2bDZmR3JNWWlQNWVDdW1aY3YyU0NWemh2V0FfRjhVLU1kd2t5S2dCM3d1dDdVZXJQVUMtY1dOZw?oc=5
 - +0,89 · Bloomberg (via Google News) · MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment - Bloomberg (Credit, Japan) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQSk5VX1FpaG9KV01kd2YyWm9hZVcxaVhCUUplUlM1QUhTZ3RDTVFZbEhaMEhiaWE4aWQ3VmgzVDVRUHhxNFZLTDBUZTlGOEhiU3QtTU0zNV9ZV0JidV9zX0lOMUVFWWd0SUtxVE1VbVlURk9rWXRNeThYTEpvUlVxbVJPb2RBMXRzeDU5S1RZYzFSY1o4MjRoZWxNTTVZTF9aRFd2dERGSVpRVzhpWVc0OEl3Z0M?oc=5
@@ -44,7 +45,6 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,96 · Bloomberg (via Google News) · China Growth Slows to 4.6% as Xi Projects Confidence for 2027 - Bloomberg (China) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQeVRmQ1JqMkJzblBfcnlpcVFJdWhTdW1pT2hnZFptelZtTEpyaV9YWFp4TkU1LUdHQjhVVHFvbW5fZm42ZnpmRmlWS1pCbE1aMng3Mk1sRk1KLUNRLU9EQWJWVFZLUHhHcnY5YXE1Q2FCSHNYdEhyODNnQWlpMDZxaktfcUVRY3ZiS01xSzRjQkF2OGVOU053dkZyb0lSYnp5ZlJUT2FpaWtFcmtGeUk2TA?oc=5
 - -0,94 · Reuters (via Google News) · BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters (China) — https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHB5T0FRTm4zYXJpdHY4d3FZcGh1N2E0SC1FV2FCZXk3N0VHYkNVWmlGS0taVWNTWUx5WmxmZGlWemwwbVZyYjdBNTN1cnZHeFRZRVB2SkloVi1BaFBUUFM4NFNHTzdJOVFTVm51bUdBb3JNUWkySld6OEwtbFJHaW16V0xZcGd1ZWxub3AxcHNnRnNGLVpQRVpjLS1vaXY2eVowak1Mc1lxWi04clowdTNyeDJiTTM4YlM2RTh1NWFMZjF0MXNuek5wSF9Vdw?oc=5
 - -0,96 · Memory chips (Google News) · Micron (NASDAQ:MU) Stock Falls 42% From Its Peak, but Wall Street Sees 91% Potential Upside in 2027 - Stocks Down Under (Micron, US stocks) — https://news.google.com/rss/articles/CBMif0FVX3lxTE1ndXRSamdEd2NCbzc1NlNWdHQzNEl3MlBaaUhIeGowR3Q0R0NqM3BtY3FYMGZRSFpLaXcwQ3dHa1lGSTMyMENPUkY1OVo0aFVqbVNJMnRhTV9KdkYyX2NVbjdUSDh4Y0d5ZlU5ZjBoRjNhQVQwNDYwck5RLTZobEE?oc=5
-- +0,86 · Reuters (via Google News) · Xi says China attains year's major economic goals, expects growth of about 4.6% - Reuters (China) — https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWZtNlV1eHgtcUhneGxSdzRmNnRnRkNGdHZKUjMwUGUzU2lKMHFWLXMwdFRvZWN3cEpsMm5nREhyVklGcmd2dHFYcGhBSWFBenktMGNxQnlWV213M1M3YkY1SzJ1bVNCMmNiUE11TG1pOTBka3NyN0xMVUp2SFF5U3paR08xcXl6STBYdnhpamJ4ZzZSeThDZHZueWNUVUlCazVtOHZmaDEzaVZNUjM5UTJRZGJfanRhOUlZMw?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| EWT | Actions émergentes | détenu | -1,2 % | -8,3 % | +31,2 % | -0,51 |
-| EWZ | Actions émergentes | univers | -0,9 % | -6,9 % | -1,5 % | -0,68 |
-| VNM | Actions émergentes | hors univers | -0,7 % | -6,8 % | -20,8 % | -0,88 |
-| VWO | Actions émergentes | hors univers | -0,5 % | -5,6 % | -3,0 % | -0,89 |
-| EIDO | Actions émergentes | hors univers | +0,1 % | -4,8 % | -43,8 % | -1,10 |
-| EPU | Actions émergentes | hors univers | -0,4 % | -4,5 % | +2,3 % | -0,62 |
-| EPHE | Actions émergentes | hors univers | -0,3 % | +1,3 % | -9,9 % | -0,22 |
-| EWI | Actions monde | hors univers | -0,5 % | +1,4 % | +5,5 % | +0,03 |
-| QQQ | Actions US | hors univers | -0,8 % | +1,9 % | +9,6 % | -0,05 |
-| TUR | Actions émergentes | hors univers | -0,2 % | +3,6 % | -10,7 % | -0,24 |
-| MTUM | Actions US | univers | -0,3 % | +3,8 % | +8,3 % | -0,13 |
-| QAT | Actions émergentes | hors univers | -0,6 % | +4,2 % | +3,4 % | +1,17 |
+| EWT | Actions émergentes | détenu | -0,6 % | -11,9 % | +30,5 % | -0,66 |
+| VNM | Actions émergentes | hors univers | +0,2 % | -7,7 % | -20,7 % | -0,91 |
+| EIDO | Actions émergentes | hors univers | -0,3 % | -6,6 % | -43,9 % | -1,17 |
+| EWY | Actions émergentes | détenu | -0,3 % | -6,5 % | +43,4 % | -0,25 |
+| VWO | Actions émergentes | hors univers | +0,2 % | -6,1 % | -2,8 % | -0,91 |
+| EEM | Actions émergentes | détenu | +0,1 % | -5,3 % | +5,1 % | -0,65 |
+| MTUM | Actions US | univers | -1,0 % | +0,8 % | +7,3 % | -0,32 |
+| ARGT | Actions émergentes | hors univers | +0,3 % | +0,9 % | -21,6 % | -0,51 |
+| EPHE | Actions émergentes | hors univers | -0,2 % | +1,2 % | -10,1 % | -0,21 |
+| FXI | Actions émergentes | hors univers | +1,0 % | +2,0 % | -14,8 % | -0,22 |
+| QAT | Actions émergentes | hors univers | -0,4 % | +2,9 % | +2,9 % | +1,05 |
+| TUR | Actions émergentes | hors univers | +2,2 % | +3,5 % | -8,7 % | -0,21 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -234,18 +234,18 @@ Dernières publications qui font l'indice (variation publiée, tendance, surpris
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | +0,0 % | +0,9 % | -5,6 % |
-| Crédit | 16 | -0,1 % | -0,3 % | -0,8 % |
-| Actions monde | 18 | +0,3 % | -0,5 % | +5,9 % |
-| Actions US | 13 | +0,3 % | -0,7 % | +9,6 % |
-| Secteurs US | 17 | +0,2 % | -1,0 % | +10,6 % |
-| Thématiques | 9 | -1,3 % | -1,0 % | -15,1 % |
-| Obligations d'État | 12 | -0,2 % | -1,2 % | -1,0 % |
-| Devises | 9 | -0,5 % | -1,9 % | -3,9 % |
-| Actions émergentes | 22 | -0,4 % | -2,5 % | -5,4 % |
-| Stratégies alternatives | 15 | -0,7 % | -3,2 % | -3,8 % |
-| Matières premières | 18 | -2,3 % | -3,7 % | -5,8 % |
-| Crypto | 3 | +2,5 % | -17,1 % | -46,7 % |
+| Immobilier | 3 | -1,4 % | +0,4 % | -6,3 % |
+| Crédit | 16 | -1,0 % | -0,7 % | -1,7 % |
+| Obligations d'État | 12 | -0,7 % | -1,1 % | -1,5 % |
+| Actions monde | 18 | -1,0 % | -1,2 % | +5,4 % |
+| Actions US | 13 | -1,3 % | -2,0 % | +8,4 % |
+| Devises | 9 | -0,6 % | -2,1 % | -4,2 % |
+| Secteurs US | 17 | -1,9 % | -2,1 % | +10,2 % |
+| Actions émergentes | 22 | -0,9 % | -2,5 % | -5,4 % |
+| Stratégies alternatives | 15 | -0,4 % | -2,5 % | -4,3 % |
+| Thématiques | 9 | -1,5 % | -2,9 % | -12,1 % |
+| Matières premières | 18 | -1,0 % | -2,9 % | -2,5 % |
+| Crypto | 3 | +4,3 % | -18,5 % | -45,6 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

@@ -5,21 +5,21 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- DBMF : -5,1 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
-- QAI : -2,5 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- BIL : +0,0 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- CPER : +10,1 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,7 % | 38,4 % | -17,7 pts | value 58 %, committee 20 % | — |
-| AGG | 28,5 % | 40,0 % | -11,5 pts | macro 80 %, value 13 % | tendance, portage |
-| UUP | 8,1 % | 0,0 % | +8,1 pts | trend 64 %, carry 27 % | valeur |
-| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 28 % | — |
-| XLE | 5,6 % | 0,0 % | +5,6 pts | trend 41 %, macro 39 % | valeur |
+| SPY | 20,6 % | 38,4 % | -17,8 pts | value 58 %, committee 20 % | — |
+| AGG | 28,4 % | 40,0 % | -11,6 pts | macro 80 %, value 13 % | tendance, portage |
+| UUP | 8,2 % | 0,0 % | +8,2 pts | trend 63 %, carry 26 % | valeur |
+| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 70 %, value 28 % | — |
+| XLE | 5,7 % | 0,0 % | +5,7 pts | macro 41 %, trend 40 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
-| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 57 %, macro 22 % | — |
-| SLV | -2,9 % | 0,0 % | -2,9 pts | trend 70 %, value 30 % | — |
+| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 56 %, macro 21 % | — |
+| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 70 %, value 30 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -50,14 +50,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,92 · Reuters (via Google News) · Indian shares slip as Middle East worries push oil above $90 - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5
 - -0,96 · MarketWatch · Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories
+- -0,96 · Memory chips (Google News) · Nvidia Ends 2026 Down 28% While Micron and AMD More Than Double as AI Chip Trade Splinters - BigGo Finance (Micron, NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMidkFVX3lxTE1QbEdNaWU1cHNEWnFjbWJDZkZkR1U2SWdGQzVqb0llbm5pOGVwVVEyMmtOem54U19EcGxxN2N3TmZtcHVRaWF6UkRFdnYwY1NsVmJ6Z1RqcW5SVzN4UU93LXRLUXNBRHlJRHFhR2EtbFVTQkRkMUE?oc=5
 - -0,79 · MarketWatch · Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback. (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories
+- -0,71 · Reuters (via Google News) · China vows countermeasures over US law banning Chinese cars - Reuters (China) — https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5
 - -0,92 · Memory chips (Google News) · Apple's Record $14.5 Billion Inventory Stockpile Could Pressure Micron's 2027 Memory Demand - BigGo Finance (Micron) — https://news.google.com/rss/articles/CBMidkFVX3lxTE96eEtIMmVTLUJLUHhkREVUcUl1MW16S3VCd2FHLUJtaEZ3UTJNTmJaRnhMaW8zM1Vzamw5WkxzN3pSZGZqY0wwVjY2Tjd6aWkxcUZkeFpKZnQ1dFNtaU1mb2tIMUJUNTl4a2luZmZKTlR6QkxKeWc?oc=5
 - +0,92 · MarketWatch · After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 (Micron, US stocks) — https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories
 - -0,95 · US stocks (Google News) · Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout - Nasdaq (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb25lZ0tXZHZfTHkwa2RENUlPZ1BpR3NzbXNULWR6TlRaYmV2UXh2TU1yV1R6djRETE5GZmpHVWxUaTZ5aHF2QmU0Um1kQUVxTUU3TFptQWxwWVRGZkZOcnpGdGJkSk52bkFoX3FualJJenB2bDZmR3JNWWlQNWVDdW1aY3YyU0NWemh2V0FfRjhVLU1kd2t5S2dCM3d1dDdVZXJQVUMtY1dOZw?oc=5
-- -0,95 · Memory chips (Google News) · Micron (MU) Stock Extends Slide to Ninth Straight Decline - GuruFocus (Micron) — https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUdpeEUwaXl3cW9iXzF0djk1T0I4Z3h5NnRfNU9YRlg0QjN0MWN4Y09lY3h0T0YtN2ZSbkZTOVRUN2xocHgtRUstYlNLZGprYXhzT0RZdHA5RjR4MXZsVVd4SGxsRUZyOU44UU9GRXd0NW9uY3B2V1E2M1liWWNTSk5sMllzNVhpdWRUaG9QQ3Zfbm55NTlSUXZ3?oc=5
-- -0,93 · Memory chips (Google News) · Micron stock on track for first 9-day losing streak since 2015 - TradingView (Micron) — https://news.google.com/rss/articles/CBMiwwFBVV95cUxOclRFeVhmS1JuSWVDOGdXYnFhVUxiaFQ4dE5LWUdyNUItRzZfeTFxLTBXYXpiNmpsbTNIUVZtQV92ejBfakIzZldUWURaUXBpeXhKa2xXZXRSdHlDVF94QmlMcTUtSmZmQmJSTFdXcUJwQnFBb01UdG1Fdzc5Nmk3UnhwN08wUzdCbjl3Nm4wdTJNd3k0d1MxdFRDY0VnY0NzM2ZqdVJ0REZYMzJHN094clQzYnVvMGsxVl84bjlSNkJ0YzA?oc=5
-- +0,89 · Bloomberg (via Google News) · MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment - Bloomberg (Credit, Japan) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQSk5VX1FpaG9KV01kd2YyWm9hZVcxaVhCUUplUlM1QUhTZ3RDTVFZbEhaMEhiaWE4aWQ3VmgzVDVRUHhxNFZLTDBUZTlGOEhiU3QtTU0zNV9ZV0JidV9zX0lOMUVFWWd0SUtxVE1VbVlURk9rWXRNeThYTEpvUlVxbVJPb2RBMXRzeDU5S1RZYzFSY1o4MjRoZWxNTTVZTF9aRFd2dERGSVpRVzhpWVc0OEl3Z0M?oc=5
 
 ## Paris en cours du desk
 

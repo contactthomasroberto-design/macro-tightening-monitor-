@@ -6,6 +6,7 @@
   "financials-analyst",
   "oil-gas-analyst",
   "metals-analyst",
+  "multi-strategy-analyst",
   "energy-commodities-analyst",
   "us-equity-analyst",
   "europe-analyst",
@@ -15,13 +16,12 @@
   "defense-industrials-analyst",
   "em-debt-analyst",
   "fx-strategist",
-  "multi-strategy-analyst",
   "macro-strategist",
   "us-economist",
   "emerging-markets-analyst",
+  "cta-trend-strategist",
   "semis-tech-analyst",
-  "central-bank-watcher",
-  "cta-trend-strategist"
+  "central-bank-watcher"
  ],
  "always": [
   "chief-investment-officer",

@@ -5,21 +5,21 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-- DBMF : -5,1 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
-- QAI : -2,5 % le 2026-12-30 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- BIL : +0,0 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
+- CPER : +10,1 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| SPY | 20,7 % | 38,4 % | -17,7 pts | value 58 %, committee 20 % | — |
-| AGG | 28,5 % | 40,0 % | -11,5 pts | macro 80 %, value 13 % | tendance, portage |
-| UUP | 8,1 % | 0,0 % | +8,1 pts | trend 64 %, carry 27 % | valeur |
-| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 28 % | — |
-| XLE | 5,6 % | 0,0 % | +5,6 pts | trend 41 %, macro 39 % | valeur |
+| SPY | 20,6 % | 38,4 % | -17,8 pts | value 58 %, committee 20 % | — |
+| AGG | 28,4 % | 40,0 % | -11,6 pts | macro 80 %, value 13 % | tendance, portage |
+| UUP | 8,2 % | 0,0 % | +8,2 pts | trend 63 %, carry 26 % | valeur |
+| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 70 %, value 28 % | — |
+| XLE | 5,7 % | 0,0 % | +5,7 pts | macro 41 %, trend 40 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
-| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 57 %, macro 22 % | — |
-| SLV | -2,9 % | 0,0 % | -2,9 pts | trend 70 %, value 30 % | — |
+| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 56 %, macro 21 % | — |
+| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 70 %, value 30 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -53,11 +53,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - -0,95 · US stocks (Google News) · S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice - moneywise.com (NVIDIA, Fed, US stocks) — https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5
 - -0,92 · Reuters (via Google News) · Fed rate hike fears drag gold towards worst annual loss since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
 - -0,93 · Bloomberg (via Google News) · US Futures Slump as Surging Copper, Oil Reignite Inflation Fears - Bloomberg (Inflation, Oil and energy, Copper and metals) — https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5
+- +0,66 · Memory chips (Google News) · Memory Wins Despite Halved Stock Prices as Nvidia Falls and Apple Rises - 조선일보 (NVIDIA, Inflation) — https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnozLXJVM245NHo4cDdtNTJXR2lBQlF3aGdSUl9adlBuLWZkb0ROUlZyT01tdW4zQ0ZicUhxNG5oSDdSUmsxZzJCWjRnMlNLZ2lfQWxWb1kxT1ZoaEFOWmgxZWdJbHBlNnJpcUFJWTc4dW9DOHdZMktWaDdQZktRZmgxX0IzNGpE?oc=5
 - -0,87 · Bloomberg (via Google News) · Treasuries Drop as Oil Jumps on Report US May Strike Iran - Bloomberg (Oil and energy, Rates) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHpJMmZ5V3JwSURPb3EzaEhYa0xsck0xeE5IbUdlTUJ4eUgyZEZQTmVjeTh4YlZSU09pcUMyQVQwRm4yWGE5bHJDb3VsajBONF9lN2V0alRMaFBGbVlwS25zNm1MU2Jud0JQNU1GaXVHY2JiY09FS3NndnNTQnZZeWVxRE9VX29oTG9YWnkwMG1MOHcyWjMyd1B2X2h5THpKQ1dVZkQtZ05FRHVHYXByZ2tKazY0dw?oc=5
 - -0,86 · Reuters (via Google News) · Fed tightening sets gold for worst year since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
-- -0,76 · Reuters (via Google News) · Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Reuters (Oil and energy, Tariffs and trade, Copper and metals) — https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5
-- +0,86 · Bloomberg (via Google News) · China Extends Tariff Relief on Canada Under Deal With Carney - Bloomberg (Tariffs and trade, China) — https://news.google.com/rss/articles/CBMisAFBVV95cUxNRVJFTE5EdWg2NFZFYnQzaTlCR1FjSGtlNUF3VnJCVm41Nk9MZWJzaVhDUVV1cnFoeld6cFBMVjl1ZnkwTXBtQ0xRN1ZMM1JRRDU0SXlROWxHNXFXVC1BaFJQa0owWlNKVnBZY2VhSzllVFczOGtCMS1IUVBRQ0J3dUZJZ2VreENLVnBMWHZ1bHdndl9uV05Xb2k0cTRpeS0zb3E5bFdzVkhHSDl4OGxKOA?oc=5
-- -0,63 · Bloomberg (via Google News) · Chile Vows to Raise Concerns With US Over Trump’s Copper Tariffs - Bloomberg (Tariffs and trade, Copper and metals) — https://news.google.com/rss/articles/CBMitgFBVV95cUxQWmdNaFo5cVdTQUJBcFdfUGdFWXZwUE1ObFJNdGFDX0dXenhqT09rYkVoX2tScHpFYnBMaDR4bEhNUk52S2U0M2U3ZGF4VUR5Y1JZdW51SjliUnVpU2FfUUVpMFFENkFZdnRBNlUzTDdaRWNuUUNiMmprZV9aMG01VDR1WjBHdlp4b0s5Q0NPOFA2aVpkUlNDZDVnanNKbjBjclQ3LXEzTlhISGNHTVJLdXo3a3FsZw?oc=5
+- -0,92 · Oil and commodities (Google News) · Rupee Slips As Oil Prices And Dollar Climb - Finimize (Inflation, Oil and energy, Dollar) — https://news.google.com/rss/articles/CBMie0FVX3lxTE5hRVJ0eVJoQjQ5ZDlQZDJGaVd3NUVvQzVGWm54eGVOcDdNNXhLaS1CX0Y2S2xfOW1CLUpUcXJ1VG13bFJVVTI5cmR3MTBCNTI1cDhLYlN4ZW5vb3lnYVNuRzV2YVdRdkh2bTdrdElGQjU4bW9HNldWRGRNMA?oc=5
+- -0,95 · Oil and commodities (Google News) · Indian Shares Slip As Oil Prices Climb - Finimize (Inflation, Oil and energy) — https://news.google.com/rss/articles/CBMidkFVX3lxTE11OURzS2J3V0Rwa2p2ZEZhRFlIOXNaVzkyTlMxcEpRMnUxUWFGYkFmQWpfaWhsNERUZE9McUVCUkFjUW5UUHFHZzFSSkJ2NU0xWHdtYWwyUGhmWXpick5fMmZYT2RrUDB6cTdqSDVzb2N1MWdaR2c?oc=5
 
 ## Paris en cours du desk
 

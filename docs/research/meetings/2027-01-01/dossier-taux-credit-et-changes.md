@@ -5,14 +5,14 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-Rien à signaler : toutes les clôtures du desk sont à jour.
+- BIL : +0,0 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| AGG | 28,5 % | 40,0 % | -11,5 pts | macro 80 %, value 13 % | tendance, portage |
-| UUP | 8,1 % | 0,0 % | +8,1 pts | trend 64 %, carry 27 % | valeur |
+| AGG | 28,4 % | 40,0 % | -11,6 pts | macro 80 %, value 13 % | tendance, portage |
+| UUP | 8,2 % | 0,0 % | +8,2 pts | trend 63 %, carry 26 % | valeur |
 | SHY | 5,1 % | 0,0 % | +5,1 pts | trend 80 % | — |
 
 ## Maisons publiées (6 derniers mois)
@@ -36,11 +36,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 - +0,89 · Bloomberg (via Google News) · MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment - Bloomberg (Credit, Japan) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQSk5VX1FpaG9KV01kd2YyWm9hZVcxaVhCUUplUlM1QUhTZ3RDTVFZbEhaMEhiaWE4aWQ3VmgzVDVRUHhxNFZLTDBUZTlGOEhiU3QtTU0zNV9ZV0JidV9zX0lOMUVFWWd0SUtxVE1VbVlURk9rWXRNeThYTEpvUlVxbVJPb2RBMXRzeDU5S1RZYzFSY1o4MjRoZWxNTTVZTF9aRFd2dERGSVpRVzhpWVc0OEl3Z0M?oc=5
 - -0,95 · US stocks (Google News) · S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice - moneywise.com (NVIDIA, Fed, US stocks) — https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5
 - -0,92 · Reuters (via Google News) · Fed rate hike fears drag gold towards worst annual loss since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
+- +0,78 · Bloomberg (via Google News) · Dollar Extends Rally to Reach Highest Level Since March 2025 - Bloomberg.com (Dollar) — https://news.google.com/rss/articles/CBMisAFBVV95cUxOdVM0dS1DTTBWMEtjTlItSWtDSm5ZOEdGU0hSZ1VySXBFNlc0X1Q3RzBSVlg0aFVJQzV0VEZNS0pvMEF1Y1U0Z2EwV3Y4UzJYU3NldGdLcDZ3QUZUdGVnbHl4ZUJhZV96alZ2R2FVX3Z0eFNLRGpwcDRSRURpTV9BMnhvMkpaMnBScjJpeWthWVJxX3QzajNJT2RkelJxeGdUcjhNVmZqWThRLWF1S1V6Sg?oc=5
 - +0,71 · Reuters (via Google News) · Dollar posts best year in a decade - Reuters (Dollar) — https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5
 - -0,87 · Bloomberg (via Google News) · Treasuries Drop as Oil Jumps on Report US May Strike Iran - Bloomberg (Oil and energy, Rates) — https://news.google.com/rss/articles/CBMitgFBVV95cUxPZHpJMmZ5V3JwSURPb3EzaEhYa0xsck0xeE5IbUdlTUJ4eUgyZEZQTmVjeTh4YlZSU09pcUMyQVQwRm4yWGE5bHJDb3VsajBONF9lN2V0alRMaFBGbVlwS25zNm1MU2Jud0JQNU1GaXVHY2JiY09FS3NndnNTQnZZeWVxRE9VX29oTG9YWnkwMG1MOHcyWjMyd1B2X2h5THpKQ1dVZkQtZ05FRHVHYXByZ2tKazY0dw?oc=5
 - -0,86 · Reuters (via Google News) · Fed tightening sets gold for worst year since 2013 - Reuters (Fed, Gold and silver) — https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5
-- -0,90 · Reuters (via Google News) · Indian rupee set for worst month since March as dollar, oil harden - Reuters (Oil and energy, Dollar) — https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5
-- -0,92 · Rates and bonds (Google News) · 10-Year Treasury Yields Hit Multi-Week Highs, Dow Jones Industrial Average (DJIA) Slides As Oil Surges On Final Trading Day Of 2026 - www.foreignpolicyjournal.com (Oil and energy, Rates, US stocks) — https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdk5vYndFSVFZZDA2SHhhMEFHZlBURDJxQ0IzTUk3VU1hdWUyQU0xb19yMEN3RHpTQVVzbzJrNmxIM1ZhZDN3ZjdpTHNsOUdFR2JwTk5KdF9VQ2pLYVZzYXQ0RVhzRkFla2xaNHVEVEkxZ1l5TzZJUVI5NkJlc3Q0eW9rV1JGLUFnaXpPNDBrYWp3WTlLMWQ4R25xalFibVZQeVEzV1hNa0FTTGxjTEJ0VkhRRERiTEtaMjJ5TkFjX2FlRmNOMm5oRXp5OHhXRmg0LVpVS3pQVmlLVFJaUzc3MkZhekhqckJNemNpWlhyR1FvdTI0T1J5VU5lQklMenlEMzZVbUkwWWc?oc=5
+- -0,92 · Oil and commodities (Google News) · Rupee Slips As Oil Prices And Dollar Climb - Finimize (Inflation, Oil and energy, Dollar) — https://news.google.com/rss/articles/CBMie0FVX3lxTE5hRVJ0eVJoQjQ5ZDlQZDJGaVd3NUVvQzVGWm54eGVOcDdNNXhLaS1CX0Y2S2xfOW1CLUpUcXJ1VG13bFJVVTI5cmR3MTBCNTI1cDhLYlN4ZW5vb3lnYVNuRzV2YVdRdkh2bTdrdElGQjU4bW9HNldWRGRNMA?oc=5
 
 ## Paris en cours du desk
 
@@ -54,18 +54,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| UDN | Devises | hors univers | -0,2 % | -6,3 % | -10,6 % | -2,43 |
-| EDV | Obligations d'État | hors univers | -0,6 % | -5,0 % | -10,0 % | -0,43 |
-| FXF | Devises | univers | -0,1 % | -3,3 % | -9,4 % | -1,20 |
-| IGOV | Obligations d'État | hors univers | -0,3 % | -2,7 % | -7,3 % | -0,90 |
-| FXE | Devises | univers | -0,3 % | -2,6 % | -9,0 % | -1,53 |
-| FXB | Devises | hors univers | -0,2 % | -2,4 % | -3,8 % | -1,01 |
-| BIL | Obligations d'État | univers | +0,0 % | +0,3 % | +3,7 % | +10,45 |
-| HYG | Crédit | univers | -0,3 % | +0,4 % | +0,2 % | +0,19 |
-| FLOT | Crédit | hors univers | -0,0 % | +0,4 % | +4,1 % | +1,81 |
-| UUP | Devises | détenu | +0,1 % | +0,4 % | +10,8 % | +1,05 |
-| BKLN | Crédit | hors univers | +0,0 % | +0,8 % | +3,9 % | +1,13 |
-| CWB | Crédit | hors univers | -0,6 % | +1,3 % | +4,5 % | -0,23 |
+| UDN | Devises | hors univers | -0,4 % | -6,4 % | -11,0 % | -2,45 |
+| EDV | Obligations d'État | hors univers | -2,2 % | -4,9 % | -12,0 % | -0,55 |
+| FXF | Devises | univers | -0,6 % | -3,3 % | -10,0 % | -1,30 |
+| FXE | Devises | univers | -0,5 % | -2,9 % | -9,5 % | -1,57 |
+| IGOV | Obligations d'État | hors univers | -0,9 % | -2,7 % | -8,1 % | -0,96 |
+| FXB | Devises | hors univers | -0,3 % | -2,6 % | -4,1 % | -1,01 |
+| SHY | Obligations d'État | détenu | -0,3 % | +0,1 % | +1,3 % | +0,62 |
+| SRLN | Crédit | hors univers | +0,0 % | +0,2 % | +3,7 % | +0,70 |
+| BKLN | Crédit | hors univers | -0,2 % | +0,3 % | +3,7 % | +0,84 |
+| FLOT | Crédit | hors univers | +0,0 % | +0,3 % | +4,2 % | +1,82 |
+| BIL | Obligations d'État | univers | +0,0 % | +0,4 % | +3,7 % | +10,63 |
+| UUP | Devises | détenu | +0,5 % | +0,7 % | +11,4 % | +1,10 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -228,11 +228,11 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 107,45 | 31/12 | +0,4 % | +1,0 % | +2,6 % |
-| EUR/USD | 1,06 | 31/12 | -0,3 % | -1,0 % | -2,6 % |
-| USD/JPY | 162,43 | 31/12 | -0,2 % | +0,5 % | +1,8 % |
-| Brent | 90,26 | 31/12 | +3,7 % | -0,4 % | -4,8 % |
-| Or | 3588,90 | 31/12 | +1,6 % | -0,8 % | -1,1 % |
+| Dollar (DXY) | 107,44 | 31/12 | +0,4 % | +1,0 % | +2,6 % |
+| EUR/USD | 1,06 | 01/01 | -0,4 % | -1,2 % | -2,8 % |
+| USD/JPY | 162,55 | 01/01 | +0,1 % | +0,5 % | +1,1 % |
+| Brent | 90,33 | 31/12 | +3,8 % | -0,4 % | -4,7 % |
+| Or | 3596,70 | 31/12 | +1,8 % | -0,6 % | -0,9 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 

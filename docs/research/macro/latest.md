@@ -42,11 +42,11 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 107,45 | 31/12 | +0,4 % | +1,0 % | +2,6 % |
-| EUR/USD | 1,06 | 31/12 | -0,3 % | -1,0 % | -2,6 % |
-| USD/JPY | 162,43 | 31/12 | -0,2 % | +0,5 % | +1,8 % |
-| Brent | 90,26 | 31/12 | +3,7 % | -0,4 % | -4,8 % |
-| Or | 3588,90 | 31/12 | +1,6 % | -0,8 % | -1,1 % |
+| Dollar (DXY) | 107,44 | 31/12 | +0,4 % | +1,0 % | +2,6 % |
+| EUR/USD | 1,06 | 01/01 | -0,4 % | -1,2 % | -2,8 % |
+| USD/JPY | 162,55 | 01/01 | +0,1 % | +0,5 % | +1,1 % |
+| Brent | 90,33 | 31/12 | +3,8 % | -0,4 % | -4,7 % |
+| Or | 3596,70 | 31/12 | +1,8 % | -0,6 % | -0,9 % |
 
 ## 4 bis. Conditions financières et spreads, replacés dans leur propre histoire
 
@@ -208,18 +208,18 @@ Source : Treasury, Fiscal Data (dernière adjudication publiée le 22/10/2026). 
 
 | Classe | Instruments | 1 semaine | 1 mois | Depuis le 1er janv. |
 |---|---|---|---|---|
-| Immobilier | 3 | +0,0 % | +0,9 % | -5,6 % |
-| Crédit | 16 | -0,1 % | -0,3 % | -0,8 % |
-| Actions monde | 18 | +0,3 % | -0,5 % | +5,9 % |
-| Actions US | 13 | +0,3 % | -0,7 % | +9,6 % |
-| Secteurs US | 17 | +0,2 % | -1,0 % | +10,6 % |
-| Thématiques | 9 | -1,3 % | -1,0 % | -15,1 % |
-| Obligations d'État | 12 | -0,2 % | -1,2 % | -1,0 % |
-| Devises | 9 | -0,5 % | -1,9 % | -3,9 % |
-| Actions émergentes | 22 | -0,4 % | -2,5 % | -5,4 % |
-| Stratégies alternatives | 15 | -0,7 % | -3,2 % | -3,8 % |
-| Matières premières | 18 | -2,3 % | -3,7 % | -5,8 % |
-| Crypto | 3 | +2,5 % | -17,1 % | -46,7 % |
+| Immobilier | 3 | -1,4 % | +0,4 % | -6,3 % |
+| Crédit | 16 | -1,0 % | -0,7 % | -1,7 % |
+| Obligations d'État | 12 | -0,7 % | -1,1 % | -1,5 % |
+| Actions monde | 18 | -1,0 % | -1,2 % | +5,4 % |
+| Actions US | 13 | -1,3 % | -2,0 % | +8,4 % |
+| Devises | 9 | -0,6 % | -2,1 % | -4,2 % |
+| Secteurs US | 17 | -1,9 % | -2,1 % | +10,2 % |
+| Actions émergentes | 22 | -0,9 % | -2,5 % | -5,4 % |
+| Stratégies alternatives | 15 | -0,4 % | -2,5 % | -4,3 % |
+| Thématiques | 9 | -1,5 % | -2,9 % | -12,1 % |
+| Matières premières | 18 | -1,0 % | -2,9 % | -2,5 % |
+| Crypto | 3 | +4,3 % | -18,5 % | -45,6 % |
 
 Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest.md).
 

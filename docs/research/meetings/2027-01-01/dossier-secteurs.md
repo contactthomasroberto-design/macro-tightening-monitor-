@@ -5,20 +5,20 @@ Ce dossier suffit pour tenir la réunion : modèle, maisons, paris, consensus, m
 
 ## Qualité des données (à lire d'abord)
 
-Rien à signaler : toutes les clôtures du desk sont à jour.
+- CPER : +10,1 % le 2026-12-31 (plus de 3 écarts-types) : **cote à recouper** (titres, devise, ETF voisins) avant d'en tirer quoi que ce soit.
 
 ## Ce que pense le modèle (why.csv)
 
 | Ligne | Poids | 60/40 | Actif | Porté par | Contre |
 |---|---|---|---|---|---|
-| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 71 %, value 28 % | — |
-| XLE | 5,6 % | 0,0 % | +5,6 pts | trend 41 %, macro 39 % | valeur |
-| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 57 %, macro 22 % | — |
-| SLV | -2,9 % | 0,0 % | -2,9 pts | trend 70 %, value 30 % | — |
-| MU | 2,1 % | 0,0 % | +2,1 pts | trend 41 %, micro 32 % | — |
-| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 43 %, macro 20 % | — |
+| XLV | 6,0 % | 0,0 % | +6,0 pts | trend 70 %, value 28 % | — |
+| XLE | 5,7 % | 0,0 % | +5,7 pts | macro 41 %, trend 40 % | valeur |
+| BNO | 4,0 % | 0,0 % | +4,0 pts | trend 56 %, macro 21 % | — |
+| SLV | -3,0 % | 0,0 % | -3,0 pts | trend 70 %, value 30 % | — |
+| MU | 2,0 % | 0,0 % | +2,0 pts | trend 41 %, micro 31 % | — |
+| SAMSUNG | 1,7 % | 0,0 % | +1,7 pts | trend 44 %, macro 20 % | — |
 | NVDA | -1,7 % | 0,0 % | -1,7 pts | trend 73 %, micro 22 % | — |
-| HYNIX | 1,5 % | 0,0 % | +1,5 pts | trend 74 %, macro 11 % | — |
+| HYNIX | 1,5 % | 0,0 % | +1,5 pts | trend 75 %, macro 11 % | — |
 
 ## Maisons publiées (6 derniers mois)
 
@@ -37,14 +37,14 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 ## News du desk (24 h, classées par impact)
 
+- -0,92 · Reuters (via Google News) · Indian shares slip as Middle East worries push oil above $90 - Reuters (Oil and energy) — https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5
 - -0,96 · MarketWatch · Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories
+- -0,96 · Memory chips (Google News) · Nvidia Ends 2026 Down 28% While Micron and AMD More Than Double as AI Chip Trade Splinters - BigGo Finance (Micron, NVIDIA, Semiconductors) — https://news.google.com/rss/articles/CBMidkFVX3lxTE1QbEdNaWU1cHNEWnFjbWJDZkZkR1U2SWdGQzVqb0llbm5pOGVwVVEyMmtOem54U19EcGxxN2N3TmZtcHVRaWF6UkRFdnYwY1NsVmJ6Z1RqcW5SVzN4UU93LXRLUXNBRHlJRHFhR2EtbFVTQkRkMUE?oc=5
 - -0,79 · MarketWatch · Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback. (NVIDIA) — https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories
 - -0,92 · Memory chips (Google News) · Apple's Record $14.5 Billion Inventory Stockpile Could Pressure Micron's 2027 Memory Demand - BigGo Finance (Micron) — https://news.google.com/rss/articles/CBMidkFVX3lxTE96eEtIMmVTLUJLUHhkREVUcUl1MW16S3VCd2FHLUJtaEZ3UTJNTmJaRnhMaW8zM1Vzamw5WkxzN3pSZGZqY0wwVjY2Tjd6aWkxcUZkeFpKZnQ1dFNtaU1mb2tIMUJUNTl4a2luZmZKTlR6QkxKeWc?oc=5
 - +0,92 · MarketWatch · After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027 (Micron, US stocks) — https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories
 - -0,95 · US stocks (Google News) · Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout - Nasdaq (NVIDIA, Semiconductors, US stocks) — https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb25lZ0tXZHZfTHkwa2RENUlPZ1BpR3NzbXNULWR6TlRaYmV2UXh2TU1yV1R6djRETE5GZmpHVWxUaTZ5aHF2QmU0Um1kQUVxTUU3TFptQWxwWVRGZkZOcnpGdGJkSk52bkFoX3FualJJenB2bDZmR3JNWWlQNWVDdW1aY3YyU0NWemh2V0FfRjhVLU1kd2t5S2dCM3d1dDdVZXJQVUMtY1dOZw?oc=5
-- -0,95 · Memory chips (Google News) · Micron (MU) Stock Extends Slide to Ninth Straight Decline - GuruFocus (Micron) — https://news.google.com/rss/articles/CBMimgFBVV95cUxPRUdpeEUwaXl3cW9iXzF0djk1T0I4Z3h5NnRfNU9YRlg0QjN0MWN4Y09lY3h0T0YtN2ZSbkZTOVRUN2xocHgtRUstYlNLZGprYXhzT0RZdHA5RjR4MXZsVVd4SGxsRUZyOU44UU9GRXd0NW9uY3B2V1E2M1liWWNTSk5sMllzNVhpdWRUaG9QQ3Zfbm55NTlSUXZ3?oc=5
-- -0,93 · Memory chips (Google News) · Micron stock on track for first 9-day losing streak since 2015 - TradingView (Micron) — https://news.google.com/rss/articles/CBMiwwFBVV95cUxOclRFeVhmS1JuSWVDOGdXYnFhVUxiaFQ4dE5LWUdyNUItRzZfeTFxLTBXYXpiNmpsbTNIUVZtQV92ejBfakIzZldUWURaUXBpeXhKa2xXZXRSdHlDVF94QmlMcTUtSmZmQmJSTFdXcUJwQnFBb01UdG1Fdzc5Nmk3UnhwN08wUzdCbjl3Nm4wdTJNd3k0d1MxdFRDY0VnY0NzM2ZqdVJ0REZYMzJHN094clQzYnVvMGsxVl84bjlSNkJ0YzA?oc=5
-- -0,95 · US stocks (Google News) · S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice - moneywise.com (NVIDIA, Fed, US stocks) — https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5
+- +0,89 · Memory chips (Google News) · Samsung Electronics eyes W500tr in operating profit this year after record-breaking 2026 - 헤럴드경제 (Samsung) — https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TWTBNYUJSSjQtMkRwbjVxS2tCRTNpc2l0U1pWRk9ic19FMFd3VGx5dXk2TEtkb2xnS1hBWFFmaUpSUmtqU3pRQ2Q4ZF94NnFlbEEzX3NGcw?oc=5
 
 ## Paris en cours du desk
 
@@ -60,18 +60,18 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 | Code | Classe | Statut | Jour | 1 mois | Depuis le 1er janv. | Tendance |
 |---|---|---|---|---|---|---|
-| KRE | Secteurs US | hors univers | -1,8 % | -12,8 % | -4,9 % | -0,97 |
-| XHB | Secteurs US | hors univers | -1,8 % | -8,8 % | -8,1 % | -0,54 |
-| DBB | Matières premières | hors univers | -0,2 % | -7,4 % | -9,5 % | -1,28 |
-| DBC | Matières premières | univers | -1,0 % | -6,3 % | +23,0 % | -0,56 |
-| COPX | Thématiques | hors univers | -2,0 % | -6,1 % | -18,1 % | -0,83 |
-| SLV | Matières premières | détenu | -1,8 % | -6,1 % | -43,5 % | -0,99 |
-| TAN | Thématiques | hors univers | -1,6 % | +2,1 % | -22,6 % | -0,37 |
-| XLK | Secteurs US | hors univers | -0,6 % | +2,3 % | +15,4 % | -0,11 |
-| XLRE | Secteurs US | hors univers | -1,3 % | +2,4 % | +13,5 % | +0,82 |
-| PPLT | Matières premières | hors univers | -0,6 % | +4,7 % | -33,4 % | -0,52 |
-| XLC | Secteurs US | hors univers | -1,3 % | +5,1 % | -1,5 % | +0,44 |
-| ITA | Secteurs US | univers | -0,3 % | +5,3 % | +5,0 % | +0,62 |
+| KRE | Secteurs US | hors univers | -0,4 % | -12,4 % | -5,3 % | -0,98 |
+| UNG | Matières premières | hors univers | -2,6 % | -11,2 % | -28,5 % | -0,57 |
+| XHB | Secteurs US | hors univers | -1,6 % | -9,7 % | -9,6 % | -0,65 |
+| SMH | Secteurs US | hors univers | -1,4 % | -7,4 % | +20,1 % | -0,54 |
+| WEAT | Matières premières | hors univers | -0,7 % | -6,9 % | +0,2 % | -0,93 |
+| DBC | Matières premières | univers | +2,5 % | -5,8 % | +26,1 % | -0,45 |
+| XLRE | Secteurs US | hors univers | -1,3 % | +1,3 % | +12,0 % | +0,67 |
+| ITA | Secteurs US | univers | -1,9 % | +1,9 % | +3,0 % | +0,33 |
+| XLC | Secteurs US | hors univers | -0,5 % | +3,1 % | -2,0 % | +0,30 |
+| PALL | Matières premières | hors univers | +5,2 % | +5,2 % | -41,1 % | -0,52 |
+| CPER | Matières premières | univers | +10,1 % | +8,1 % | +2,5 % | +0,13 |
+| PPLT | Matières premières | hors univers | +5,1 % | +10,0 % | -30,0 % | -0,28 |
 
 ## Mémoire des membres (partie rédigée)
 
@@ -206,11 +206,11 @@ _(date, erreur, leçon)_
 
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
-| Dollar (DXY) | 107,45 | 31/12 | +0,4 % | +1,0 % | +2,6 % |
-| EUR/USD | 1,06 | 31/12 | -0,3 % | -1,0 % | -2,6 % |
-| USD/JPY | 162,43 | 31/12 | -0,2 % | +0,5 % | +1,8 % |
-| Brent | 90,26 | 31/12 | +3,7 % | -0,4 % | -4,8 % |
-| Or | 3588,90 | 31/12 | +1,6 % | -0,8 % | -1,1 % |
+| Dollar (DXY) | 107,44 | 31/12 | +0,4 % | +1,0 % | +2,6 % |
+| EUR/USD | 1,06 | 01/01 | -0,4 % | -1,2 % | -2,8 % |
+| USD/JPY | 162,55 | 01/01 | +0,1 % | +0,5 % | +1,1 % |
+| Brent | 90,33 | 31/12 | +3,8 % | -0,4 % | -4,7 % |
+| Or | 3596,70 | 31/12 | +1,8 % | -0,6 % | -0,9 % |
 
 ## 5 quinquies. Stocks d'énergie aux États-Unis (EIA, hebdomadaire)
 

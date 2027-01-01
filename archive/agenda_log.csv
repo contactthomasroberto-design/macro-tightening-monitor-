@@ -83,6 +83,7 @@ date,agent
 2027-01-01,financials-analyst
 2027-01-01,oil-gas-analyst
 2027-01-01,metals-analyst
+2027-01-01,multi-strategy-analyst
 2027-01-01,energy-commodities-analyst
 2027-01-01,us-equity-analyst
 2027-01-01,europe-analyst
@@ -92,10 +93,9 @@ date,agent
 2027-01-01,defense-industrials-analyst
 2027-01-01,em-debt-analyst
 2027-01-01,fx-strategist
-2027-01-01,multi-strategy-analyst
 2027-01-01,macro-strategist
 2027-01-01,us-economist
 2027-01-01,emerging-markets-analyst
+2027-01-01,cta-trend-strategist
 2027-01-01,semis-tech-analyst
 2027-01-01,central-bank-watcher
-2027-01-01,cta-trend-strategist
