@@ -1,6 +1,6 @@
 # Émergents : actions et dette (calcul GitHub)
 
-*`emerging-markets-analyst` — 01/01/2027 16:10 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`emerging-markets-analyst` — 01/01/2027 17:05 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Emerging-market equities (broad) (+1.1 pt/an) ; le moins attractif : Chinese equities (-0.2 pt/an).
 

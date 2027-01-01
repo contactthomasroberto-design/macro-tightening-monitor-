@@ -1,6 +1,6 @@
 # Changes (calcul GitHub)
 
-*`fx-strategist` — 01/01/2027 16:10 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`fx-strategist` — 01/01/2027 17:05 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US dollar index (long) (+0.4 pt/an) ; le moins attractif : Swiss franc (-0.6 pt/an).
 
