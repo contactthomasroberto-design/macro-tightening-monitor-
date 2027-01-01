@@ -188,7 +188,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,56 | 30/12/2026 | 93 | +1,5 | 2,59 / 4,61 | 2024 |
 | Pente 10 ans - 3 mois | 0,75 | 31/12/2026 | 35 | -0,4 | -1,89 / 3,83 | 2007 |
 | Pente 10 ans - 2 ans | 0,23 | 31/12/2026 | 22 | -0,8 | -1,08 / 2,91 | 2007 |
-| Prime de terme 10 ans (ACM) | 0,71 | 30/12/2026 | 68 | +0,3 | -1,67 / 3,56 | 2007 |
+| Prime de terme 10 ans (ACM) | 0,79 | 31/12/2026 | 72 | +0,4 | -1,67 / 3,56 | 2007 |
 | Inflation anticipée 5 ans dans 5 ans | 2,18 | 31/12/2026 | 40 | -0,1 | 0,43 / 3,05 | 2007 |
 | Taux réel 10 ans | 2,90 | 30/12/2026 | 99 | +2,1 | -1,19 / 3,15 | 2007 |
 | Taux hypothécaire 30 ans | 7,25 | 31/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2007 |

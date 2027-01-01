@@ -35,12 +35,12 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 
 - -0,95 · Currencies (Google News) · Rupee ends 2026 about 4% lower against dollar - Goa Chronicle (Dollar) — https://news.google.com/rss/articles/CBMiekFVX3lxTFBVdHJNS1ZhckNHNHJDelROa2hWNXJwd0lQUWVZa2NpRFd1R25Ua1BWaXFVMzljQ2Y2M2NsUnVmcDhlalZNOHR2TEZVcmRPNlRUMnVkS1pPa3FYMGRDT2JuRzk2eHlBR2xkV2VWc0lkZFBnS25kVGtYYjJR?oc=5
 - -0,97 · Currencies (Google News) · Ghana cedi ends 2026 down 11.8% against US dollar - Modern Ghana (Dollar) — https://news.google.com/rss/articles/CBMimAFBVV95cUxOR3lIcW5uVkIzS1dPcW5wOWdhSkV4Um9GMHRpUS1WOVZIZHNDYm9VZEppYUMzV2NyZnpPTzQyN0UyUUdsM20xOVVsYzc4M3ZFUVNxekZmeUNsN3lyMzFjNkF1WVJJUTdBZ2YzYkVuYlJpQU9TVGdhUkRnZVFqT1dxWTBDYkQ1eTIwVFN5aWd1dTQ2MFc5YUZYd9IBlwFBVV95cUxNOHh4cXZYU0JIcWQwaXJPTVAtQk5UQlNjNThPZUNFeUw4RVRJOThxaXk1alV3NWNRS2FZamhUY0VwZy1lVEoyVDd5b3FUZ0hxbFB4VnhWT3RBazdkV09jQ2JtaDJ1aHZ1bVZaLVN3SkNJLTF3enF1VU1feVcyTy1CeTBTaXRlYlRXaEQ4VE95UGhBemdDWWpz?oc=5
+- +0,89 · Currencies (Google News) · Mauritian Rupee Strengthens Against Dollar And Euro, But Sustainability Of Recovery Remains Uncertain - Trendsnafrica (Dollar, Euro) — https://news.google.com/rss/articles/CBMixgFBVV95cUxQSUM2enFRTFVFc3ZtQzBlSXRibUJmQ3puNGJFSVR3Ym1CQ2V6b29udVNkOXQtNXpCZkdLQlhVLTE5d3FDRHVUSFp5VEVkOVliTVBpYVdDU013cDRaWkE3V0c5bk5hOHFOR3RTTmNLSkRZMTY3Q1Z3dWtYMi0za1h5cTE5ZXFJbWpfTXpJM096ZkZBclJFeUVxZ2FSYWVucE9YaXdXRF9FMVV1V245N1l2TE5JT2lheGJOZENaeHlVckxQdDhVTmfSAc4BQVVfeXFMT3JXQmNVbktLSmYwVmU2RVZVaUt4LTNBaFk0NW8zdm5jOFdJYlQ3clUzRHVkZlhEWThsRHNTUmNTVVlnXzJkQnBsdVNOOEhpUnNpTkFvbDlZa3lnOEg5Z3ItY2lLemFIcHBDYVY2dDlkdExyTWFjazBaeUowZ3prTEF1Q3R6a0x0WWlOVjg0bXBQY2RDcVlMeUMyMVoybXNVeHNjZng0b00wMzg1c1h4VzBNYmg1NGIxY1Z2QWxLSlRvUW91WEJXX0NMUUkzb2c?oc=5
 - +0,89 · Bloomberg (via Google News) · MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment - Bloomberg (Credit, Japan) — https://news.google.com/rss/articles/CBMitAFBVV95cUxQSk5VX1FpaG9KV01kd2YyWm9hZVcxaVhCUUplUlM1QUhTZ3RDTVFZbEhaMEhiaWE4aWQ3VmgzVDVRUHhxNFZLTDBUZTlGOEhiU3QtTU0zNV9ZV0JidV9zX0lOMUVFWWd0SUtxVE1VbVlURk9rWXRNeThYTEpvUlVxbVJPb2RBMXRzeDU5S1RZYzFSY1o4MjRoZWxNTTVZTF9aRFd2dERGSVpRVzhpWVc0OEl3Z0M?oc=5
 - -0,95 · US stocks (Google News) · S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice - moneywise.com (NVIDIA, Fed, US stocks) — https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5
 - +0,92 · Emerging markets (Google News) · Strong U.S. Dollar vs. Gold and Silver vs. Bitcoin - Longbridge (Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VQ0hxWjFNeGY0MUYzcXA2SFc3dVZ3amtuenZCXzJ1X2hTQTZseFo4aEpxX1hWWUpDdlQ2M09HZ19uTFVNVFo3RWxlckdnejc5MVE?oc=5
 - +0,78 · Bloomberg (via Google News) · Dollar Extends Rally to Reach Highest Level Since March 2025 - Bloomberg.com (Dollar) — https://news.google.com/rss/articles/CBMisAFBVV95cUxOdVM0dS1DTTBWMEtjTlItSWtDSm5ZOEdGU0hSZ1VySXBFNlc0X1Q3RzBSVlg0aFVJQzV0VEZNS0pvMEF1Y1U0Z2EwV3Y4UzJYU3NldGdLcDZ3QUZUdGVnbHl4ZUJhZV96alZ2R2FVX3Z0eFNLRGpwcDRSRURpTV9BMnhvMkpaMnBScjJpeWthWVJxX3QzajNJT2RkelJxeGdUcjhNVmZqWThRLWF1S1V6Sg?oc=5
 - +0,71 · Reuters (via Google News) · Dollar posts best year in a decade - Reuters (Dollar) — https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5
-- -0,79 · Gold and metals (Google News) · Interest Rates, the Dollar, and Fear Drive Gold Prices – Even Pros Can’t Forecast Them - Money Crashers (Inflation, Dollar, Gold and silver) — https://news.google.com/rss/articles/CBMiXkFVX3lxTE55OUd3N3dYUUxESjZTRmZZTDBzc3FTaEJUT0QyNzBKdG5GNmZ0bXNVY1NHSDlyNXp1X3N0Wmh1amtJbUZyV1BVOVBGZG9oZjBjQTUzRTFySWZMTDhFS3c?oc=5
 
 ## Paris en cours du desk
 
@@ -204,7 +204,7 @@ Dernière séance (2026-12-18) : 2 paris, 2 défensifs, 0 offensifs. Pas d'alert
 | Pente 10 ans - 2 ans | 0,23 | 31/12 | +0 pb | +6 pb | +1 pb |
 | Taux réel 10 ans (TIPS) | 2,90 | 30/12 | +1 pb | +4 pb | +12 pb |
 | Point mort d'inflation 10 ans | 2,20 | 31/12 | +4 pb | +3 pb | +2 pb |
-| Prime de terme 10 ans (ACM) | 0,71 | 30/12 | +1 pb | +5 pb | +8 pb |
+| Prime de terme 10 ans (ACM) | 0,79 | 31/12 | +8 pb | +13 pb | +13 pb |
 | BCE, taux de dépôt | 2,75 | 01/01 | +0 pb | +0 pb | +25 pb |
 | Zone euro AAA 2 ans | 3,03 | 29/12 | +2 pb | +5 pb | +1 pb |
 | Zone euro AAA 10 ans | 3,34 | 29/12 | +3 pb | +8 pb | +3 pb |
@@ -251,7 +251,7 @@ Percentile : part des observations de la fenêtre inférieures ou égales au der
 | Spread haut rendement (OAS ICE BofA) | 3,56 | 30/12/2026 | 93 | +1,5 | 2,59 / 4,61 | 2024 |
 | Pente 10 ans - 3 mois | 0,75 | 31/12/2026 | 35 | -0,4 | -1,89 / 3,83 | 2007 |
 | Pente 10 ans - 2 ans | 0,23 | 31/12/2026 | 22 | -0,8 | -1,08 / 2,91 | 2007 |
-| Prime de terme 10 ans (ACM) | 0,71 | 30/12/2026 | 68 | +0,3 | -1,67 / 3,56 | 2007 |
+| Prime de terme 10 ans (ACM) | 0,79 | 31/12/2026 | 72 | +0,4 | -1,67 / 3,56 | 2007 |
 | Inflation anticipée 5 ans dans 5 ans | 2,18 | 31/12/2026 | 40 | -0,1 | 0,43 / 3,05 | 2007 |
 | Taux réel 10 ans | 2,90 | 30/12/2026 | 99 | +2,1 | -1,19 / 3,15 | 2007 |
 | Taux hypothécaire 30 ans | 7,25 | 31/12/2026 | 99 | +1,9 | 2,65 / 7,79 | 2007 |

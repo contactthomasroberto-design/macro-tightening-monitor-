@@ -18,6 +18,14 @@
    "z": 2.318346602293049
   },
   {
+   "id": "ACMTP10",
+   "label": "ACM 10Y term premium (NY Fed, monthly file update)",
+   "date": "2026-12-31",
+   "change": 0.0815270914254187,
+   "pct": false,
+   "z": 2.1706397220812916
+  },
+  {
    "id": "CPER",
    "label": "CPER (Matières premières)",
    "date": "2026-12-31",

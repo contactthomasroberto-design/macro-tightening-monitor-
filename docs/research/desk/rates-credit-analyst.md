@@ -1,6 +1,6 @@
 # Taux et crédit (calcul GitHub)
 
-*`rates-credit-analyst` — 01/01/2027 17:05 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`rates-credit-analyst` — 01/01/2027 18:52 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : US high yield (+0.2 pt/an) ; le moins attractif : International government bonds (unhedged) (-0.4 pt/an). 2 désaccord(s) avec les vues publiées.
 
@@ -21,7 +21,7 @@
 - 10Y real : 2.90 (+0.12 sur un mois, z +0.5 ; percentile 5 ans 99 %).
 - 10Y breakeven : 2.20 (+0.02 sur un mois, z +0.2 ; percentile 5 ans 11 %).
 - 5y5y inflation : 2.18 (+0.02 sur un mois, z +0.3 ; percentile 5 ans 20 %).
-- ACM term premium 10Y : 0.71 (+0.05 sur un mois, z +0.2 ; percentile 5 ans 89 %).
+- ACM term premium 10Y : 0.79 (+0.14 sur un mois, z +0.8 ; percentile 5 ans 97 %).
 - Kim-Wright term premium 10Y : 0.90 (+0.03 sur un mois, z +0.1 ; percentile 5 ans 96 %).
 - MOVE : 100 (+11 sur un mois, z +0.8 ; percentile 5 ans 47 %).
 - IG OAS : 0.96 (+0.00 sur un mois, z +0.0 ; percentile 5 ans 85 %).

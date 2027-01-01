@@ -8,6 +8,7 @@
 |---|---|---|---|---|
 | 10Y minus 3M Treasury spread (`T10Y3M`) | 31/12 | 0.75 | +15 pb | **+3,3** |
 | ICE BofA MOVE index (Yahoo) (`MOVE`) | 31/12 | 100.29 | +13,14 % | **+2,3** |
+| ACM 10Y term premium (NY Fed, monthly file update) (`ACMTP10`) | 31/12 | 0.79 | +8 pb | **+2,2** |
 
 ## Instruments du scanner (|z| ≥ 2,5 sur le jour, volatilité 3 mois)
 
