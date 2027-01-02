@@ -1,6 +1,6 @@
 # Semi-conducteurs : noms et cycle (calcul GitHub)
 
-*`semis-tech-analyst` — 01/01/2027 22:47 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`semis-tech-analyst` — 02/01/2027 02:28 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Préféré : Micron Technology (+6.9 pt/an) ; le moins attractif : NVIDIA (+0.6 pt/an).
 
@@ -14,7 +14,7 @@
 - **Marché au sens large**
 - Philadelphia semis : 9,340 (-543 sur un mois, z -0.8 ; percentile 5 ans 87 %).
 - Nvidia (USD) : 135 (-22 sur un mois, z -1.3 ; percentile 5 ans 64 %).
-- USD/KRW : 1,327 (-1 sur un mois, z -0.0 ; percentile 5 ans 33 %).
+- USD/KRW : 1,334 (+10 sur un mois, z +0.3 ; percentile 5 ans 38 %).
 - Valeur relative candidate : long Micron Technology / short NVIDIA — écart de vues +6.3 pt/an, corrélation 1 an +0.53, ratio à z +1.0 sur un an .
 - Micron Technology (SEC) : CA 63.6 Md$ au 10/2026, +584 % sur un an, marge brute 87 % (85 % le trimestre précédent).
 - Cycle mémoire (accélération du CA de Micron) : +133.5 pt au 10/2026.

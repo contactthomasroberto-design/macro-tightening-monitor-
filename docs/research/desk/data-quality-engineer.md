@@ -1,6 +1,6 @@
 # Fraîcheur et anomalies des données (calcul GitHub)
 
-*`data-quality-engineer` — 01/01/2027 22:47 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
+*`data-quality-engineer` — 02/01/2027 02:28 UTC. Note calculée par GitHub Actions à partir des données et des modèles du dépôt : aucune opinion, les positions viennent des règles. Le comité du soir la discute.*
 
 **En bref** : Dernière date de prix : 31/12/2026 ; instruments en retard de plus de 3 jours : aucun.
 

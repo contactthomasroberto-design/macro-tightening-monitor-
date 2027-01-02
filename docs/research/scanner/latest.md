@@ -65,14 +65,14 @@
 
 ## Diversification : une tranche de 5 % sur 3 ans (non détenus)
 
-Sharpe du livre seul sur la période : 1.25. Sans coûts, période choisie après coup : à tester dans le labo avant toute décision.
+Sharpe du livre seul sur la période : 1.26. Sans coûts, période choisie après coup : à tester dans le labo avant toute décision.
 
 | Code | Classe | Statut | Δ Sharpe | Δ perte max | Corrélation au livre |
 |---|---|---|---|---|---|
-| VIXY | Stratégies alternatives | hors univers | +0.266 | +2,55 % | -0,80 |
-| USO | Matières premières | hors univers | +0.131 | +0,10 % | -0,01 |
+| VIXY | Stratégies alternatives | hors univers | +0.266 | +2,62 % | -0,80 |
+| USO | Matières premières | hors univers | +0.130 | +0,09 % | -0,01 |
 | VIXM | Stratégies alternatives | univers | +0.107 | +1,39 % | -0,73 |
-| MLPX | Stratégies alternatives | hors univers | +0.070 | +0,19 % | +0,34 |
+| MLPX | Stratégies alternatives | hors univers | +0.070 | +0,18 % | +0,34 |
 | GSG | Matières premières | hors univers | +0.066 | -0,02 % | +0,10 |
 | GDX | Thématiques | hors univers | +0.057 | -0,65 % | +0,45 |
 | EPU | Actions émergentes | hors univers | +0.056 | -0,62 % | +0,61 |

@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "alerts": [
   {
    "id": "T10Y3M",
@@ -191,8 +191,8 @@
     "us-economist",
     "central-bank-watcher"
    ],
-   "path": "docs/research/meetings/2027-01-01/dossier-macro-et-strategie.md",
-   "synthese": "docs/research/meetings/2027-01-01/synthese-macro-et-strategie.md"
+   "path": "docs/research/meetings/2027-01-02/dossier-macro-et-strategie.md",
+   "synthese": "docs/research/meetings/2027-01-02/synthese-macro-et-strategie.md"
   },
   {
    "desk": "Actions par zone",
@@ -202,8 +202,8 @@
     "japan-asia-analyst",
     "emerging-markets-analyst"
    ],
-   "path": "docs/research/meetings/2027-01-01/dossier-actions-par-zone.md",
-   "synthese": "docs/research/meetings/2027-01-01/synthese-actions-par-zone.md"
+   "path": "docs/research/meetings/2027-01-02/dossier-actions-par-zone.md",
+   "synthese": "docs/research/meetings/2027-01-02/synthese-actions-par-zone.md"
   },
   {
    "desk": "Secteurs",
@@ -215,8 +215,8 @@
     "financials-analyst",
     "defense-industrials-analyst"
    ],
-   "path": "docs/research/meetings/2027-01-01/dossier-secteurs.md",
-   "synthese": "docs/research/meetings/2027-01-01/synthese-secteurs.md"
+   "path": "docs/research/meetings/2027-01-02/dossier-secteurs.md",
+   "synthese": "docs/research/meetings/2027-01-02/synthese-secteurs.md"
   },
   {
    "desk": "Taux, crédit et changes",
@@ -226,8 +226,8 @@
     "em-debt-analyst",
     "fx-strategist"
    ],
-   "path": "docs/research/meetings/2027-01-01/dossier-taux-credit-et-changes.md",
-   "synthese": "docs/research/meetings/2027-01-01/synthese-taux-credit-et-changes.md"
+   "path": "docs/research/meetings/2027-01-02/dossier-taux-credit-et-changes.md",
+   "synthese": "docs/research/meetings/2027-01-02/synthese-taux-credit-et-changes.md"
   },
   {
    "desk": "Stratégies alternatives",
@@ -236,8 +236,8 @@
     "volatility-tail-strategist",
     "multi-strategy-analyst"
    ],
-   "path": "docs/research/meetings/2027-01-01/dossier-strategies-alternatives.md",
-   "synthese": "docs/research/meetings/2027-01-01/synthese-strategies-alternatives.md"
+   "path": "docs/research/meetings/2027-01-02/dossier-strategies-alternatives.md",
+   "synthese": "docs/research/meetings/2027-01-02/synthese-strategies-alternatives.md"
   },
   {
    "desk": "Quant et risque",
@@ -249,8 +249,8 @@
     "risk-manager",
     "stress-testing-analyst"
    ],
-   "path": "docs/research/meetings/2027-01-01/dossier-quant-et-risque.md",
-   "synthese": "docs/research/meetings/2027-01-01/synthese-quant-et-risque.md"
+   "path": "docs/research/meetings/2027-01-02/dossier-quant-et-risque.md",
+   "synthese": "docs/research/meetings/2027-01-02/synthese-quant-et-risque.md"
   }
  ]
 }

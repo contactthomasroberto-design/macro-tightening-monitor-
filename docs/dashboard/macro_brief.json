@@ -1,6 +1,16 @@
 {
- "date": "2027-01-01",
- "releases": [],
+ "date": "2027-01-02",
+ "releases": [
+  {
+   "id": "USREC",
+   "description": "NBER recession indicator (dated with long lags by NBER)",
+   "period": "12/2026",
+   "kind": "niveau",
+   "value": "0,00",
+   "prev": "0,00",
+   "region": "US"
+  }
+ ],
  "markets": [
   {
    "group": "2. Taux et banques centrales (variations en points de base)",
@@ -96,7 +106,7 @@
    "group": "2. Taux et banques centrales (variations en points de base)",
    "label": "BCE, taux de dépôt",
    "value": 2.75,
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "d1": 0.0,
    "w1": 0.0,
    "m1": 25.0,
@@ -235,21 +245,21 @@
   {
    "group": "4. Devises et matières premières",
    "label": "EUR/USD",
-   "value": 1.0544073581695557,
-   "date": "2027-01-01",
-   "d1": -0.005008474573411248,
-   "w1": -0.012231232554230864,
-   "m1": -0.028954150220019348,
+   "value": 1.059714913368225,
+   "date": "2026-12-31",
+   "d1": -0.0030201440885408992,
+   "w1": -0.009887169100886828,
+   "m1": -0.02625983293728107,
    "unit": "pct"
   },
   {
    "group": "4. Devises et matières premières",
    "label": "USD/JPY",
-   "value": 162.5500030517578,
-   "date": "2027-01-01",
-   "d1": 0.0007572700176310398,
-   "w1": 0.004579456570273477,
-   "m1": 0.01144917093536435,
+   "value": 162.427001953125,
+   "date": "2026-12-31",
+   "d1": -0.0018987224270342606,
+   "w1": 0.005061651613456286,
+   "m1": 0.01764295477763178,
    "unit": "pct"
   },
   {
@@ -388,18 +398,6 @@
   }
  ],
  "next": [
-  {
-   "id": "EA_UNRATE",
-   "description": "Euro area unemployment rate (country group code may change with enlargement)",
-   "period": "11/2026",
-   "eta": "2027-01-01"
-  },
-  {
-   "id": "JP_POLICY",
-   "description": "Japan uncollateralised overnight call rate, monthly average (Bank of Japan API; replaces the OECD MEI copy on FRED)",
-   "period": "12/2026",
-   "eta": "2027-01-01"
-  },
   {
    "id": "BOPTEXP",
    "description": "Exports of goods and services",
@@ -811,23 +809,23 @@
  "surprises": [
   {
    "basket": "Activité, États-Unis",
-   "now": -0.24429005860088435,
+   "now": -0.24429005860088432,
    "m1": -0.23712536921772212,
-   "m3": -0.17010848986880608,
+   "m3": -0.1701084898688061,
    "n": 29
   },
   {
    "basket": "Inflation, États-Unis",
-   "now": 0.06029286381969382,
-   "m1": 0.6561850239606333,
-   "m3": -0.45141189395464326,
+   "now": 0.06029286381969385,
+   "m1": 0.656185023960633,
+   "m3": -0.4514118939546432,
    "n": 36
   },
   {
    "basket": "Activité, zone euro",
-   "now": -0.21879330671750452,
-   "m1": -0.16417763904371913,
-   "m3": 0.07649789737071612,
+   "now": -0.2187933067175045,
+   "m1": -0.16417763904371924,
+   "m3": 0.07649789737071609,
    "n": 2
   },
   {
@@ -1193,10 +1191,6 @@
  "auctions_next": [],
  "calendar": [
   {
-   "date": "2027-01-01",
-   "name": "Fed (communiqué du FOMC)"
-  },
-  {
    "date": "2027-01-02",
    "name": "Fed (communiqué du FOMC)"
   },
@@ -1258,6 +1252,10 @@
   },
   {
    "date": "2027-01-15",
+   "name": "Fed (communiqué du FOMC)"
+  },
+  {
+   "date": "2027-01-16",
    "name": "Fed (communiqué du FOMC)"
   }
  ]

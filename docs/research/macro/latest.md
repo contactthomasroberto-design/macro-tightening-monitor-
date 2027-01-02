@@ -1,10 +1,12 @@
-# Bulletin macro — 01/01/2027
+# Bulletin macro — 02/01/2027
 
 Calculé par GitHub sans IA à partir des séries publiques du dépôt (config/series.yaml : FRED, BCE, BoJ, NY Fed, Yahoo…). Des faits et leurs sources : aucune prévision, aucune opinion. Portefeuille modèle sur papier.
 
 ## 1. Nouvelles publications depuis le bulletin précédent
 
-Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le bulletin précédent.
+| Série | Période | Lecture | Dernier | Précédent | Région |
+|---|---|---|---|---|---|
+| NBER recession indicator (dated with long lags by NBER) (`USREC`) | 12/2026 | niveau | **0,00** | 0,00 | US |
 
 ## 2. Taux et banques centrales (variations en points de base)
 
@@ -19,7 +21,7 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Taux réel 10 ans (TIPS) | 2,90 | 30/12 | +1 pb | +4 pb | +12 pb |
 | Point mort d'inflation 10 ans | 2,20 | 31/12 | +4 pb | +3 pb | +2 pb |
 | Prime de terme 10 ans (ACM) | 0,79 | 31/12 | +8 pb | +13 pb | +13 pb |
-| BCE, taux de dépôt | 2,75 | 01/01 | +0 pb | +0 pb | +25 pb |
+| BCE, taux de dépôt | 2,75 | 02/01 | +0 pb | +0 pb | +25 pb |
 | Zone euro AAA 2 ans | 3,03 | 29/12 | +2 pb | +5 pb | +1 pb |
 | Zone euro AAA 10 ans | 3,34 | 29/12 | +3 pb | +8 pb | +3 pb |
 | BoJ, taux au jour le jour | 1,48 | 28/12 | +0 pb | +0 pb | +25 pb |
@@ -43,8 +45,8 @@ Aucune nouvelle publication mensuelle, trimestrielle ou hebdomadaire depuis le b
 | Indicateur | Dernier | Date | 1 jour | 1 semaine | 1 mois |
 |---|---|---|---|---|---|
 | Dollar (DXY) | 107,44 | 31/12 | +0,4 % | +1,0 % | +2,6 % |
-| EUR/USD | 1,05 | 01/01 | -0,5 % | -1,2 % | -2,9 % |
-| USD/JPY | 162,55 | 01/01 | +0,1 % | +0,5 % | +1,1 % |
+| EUR/USD | 1,06 | 31/12 | -0,3 % | -1,0 % | -2,6 % |
+| USD/JPY | 162,43 | 31/12 | -0,2 % | +0,5 % | +1,8 % |
 | Brent | 90,33 | 31/12 | +3,8 % | -0,4 % | -4,7 % |
 | Or | 3596,70 | 31/12 | +1,8 % | -0,6 % | -0,9 % |
 
@@ -227,7 +229,6 @@ Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest
 
 | Date | Publication |
 |---|---|
-| Fri 01/01 | Fed (communiqué du FOMC) |
 | Sat 02/01 | Fed (communiqué du FOMC) |
 | Sun 03/01 | Fed (communiqué du FOMC) |
 | Mon 04/01 | Fed (communiqué du FOMC) |
@@ -244,6 +245,7 @@ Détail et diversification : [docs/research/scanner/latest.md](../scanner/latest
 | Thu 14/01 | Fed (communiqué du FOMC) |
 | Thu 14/01 | Inscriptions au chômage |
 | Fri 15/01 | Fed (communiqué du FOMC) |
+| Sat 16/01 | Fed (communiqué du FOMC) |
 
 ## 8. Prochaines publications estimées (10 jours)
 
@@ -251,8 +253,6 @@ Estimation à partir de la dernière période publiée et du délai habituel de 
 
 | Série | Période attendue | Vers le |
 |---|---|---|
-| Euro area unemployment rate (country group code may change with enlargement) (`EA_UNRATE`) | 11/2026 | 01/01 |
-| Japan uncollateralised overnight call rate, monthly average (Bank of Japan API; replaces the OECD MEI copy on FRED) (`JP_POLICY`) | 12/2026 | 01/01 |
 | Exports of goods and services (`BOPTEXP`) | 11/2026 | 04/01 |
 | NY Fed Global Supply Chain Pressure Index (`GSCPI`) | 12/2026 | 04/01 |
 | Excess bond premium (Gilchrist-Zakrajsek, Fed Board staff, revised monthly) (`EBP`) | 12/2026 | 05/01 |
