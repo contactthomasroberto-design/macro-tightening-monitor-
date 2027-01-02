@@ -1,32 +1,32 @@
-# Laboratoire des stratégies — 2026-12-30
+# Laboratoire des stratégies — 2027-01-02
 
 *Calculé par GitHub Actions sur données réelles, net de coûts (scripts/strategy_lab.py). Hypothèses H57 à H59 pré-enregistrées le 14/12/2026 dans docs/research_log.md. Résultats hypothétiques : backtest, pas un track record.*
 
 ## Verdicts
 
-- **H57** (TREND protège et rapporte) : **rejetée** — Sharpe 0.03, corrélation au 60/40 -0.17, rendement moyen dans les 10 % pires semaines du 60/40 +0.17 %.
+- **H57** (TREND protège et rapporte) : **rejetée** — Sharpe 0.03, corrélation au 60/40 -0.17, rendement moyen dans les 10 % pires semaines du 60/40 +0.19 %.
 - **H58** (CRISIS paie dans les baisses) : **rejetée** — positif dans 7 baisses sur 7, rendement annuel 0.6 % contre 3.3 % pour le cash.
-- **H59** (le livre avec les stratégies) : **confirmée** — drawdown maximal +1.3 pt, Sharpe +0.041 ; 2022 : -2.4 % contre -4.2 %.
+- **H59** (le livre avec les stratégies) : **confirmée** — drawdown maximal +1.3 pt, Sharpe +0.041 ; 2022 : -2.6 % contre -4.2 %.
 
 ## 1. Chaque stratégie et véhicule seul (hebdomadaire)
 
 | index | from | annual return | volatility | Sharpe | max drawdown | corr 60/40 | mean in worst 60/40 weeks |
 |---|---|---|---|---|---|---|---|
-| TREND | 1994-02 | 0.023 | 0.099 | 0.034 | -0.321 | -0.174 | 0.002 |
+| TREND | 1994-02 | 0.023 | 0.099 | 0.033 | -0.321 | -0.175 | 0.002 |
 | CRISIS | 1994-02 | 0.006 | 0.063 | -0.258 | -0.391 | -0.462 | 0.008 |
-| DBMF | 2019-05 | 0.092 | 0.114 | 0.598 | -0.199 | 0.142 | -0.004 |
-| KMLM | 2020-12 | 0.052 | 0.139 | 0.212 | -0.310 | -0.263 | 0.011 |
-| CTA | 2022-03 | 0.045 | 0.177 | 0.117 | -0.238 | -0.215 | 0.005 |
-| WTMF | 2011-01 | 0.011 | 0.066 | -0.018 | -0.307 | 0.143 | -0.004 |
-| TAIL | 2017-04 | -0.073 | 0.136 | -0.665 | -0.549 | -0.683 | 0.027 |
-| VIXM | 2011-01 | -0.180 | 0.303 | -0.553 | -0.964 | -0.735 | 0.064 |
-| BTAL | 2011-09 | -0.028 | 0.157 | -0.202 | -0.523 | -0.567 | 0.025 |
-| QAI | 2009-04 | 0.033 | 0.058 | 0.369 | -0.149 | 0.882 | -0.013 |
-| MNA | 2009-11 | 0.027 | 0.057 | 0.253 | -0.130 | 0.529 | -0.007 |
-| RPAR | 2019-12 | 0.028 | 0.127 | 0.065 | -0.295 | 0.813 | -0.023 |
-| SPY | 1993-02 | 0.106 | 0.171 | 0.533 | -0.546 | 0.952 | -0.041 |
-| TLT | 2002-08 | 0.033 | 0.134 | 0.184 | -0.478 | -0.109 | 0.006 |
-| GLD | 2004-11 | 0.093 | 0.175 | 0.501 | -0.447 | 0.193 | -0.007 |
+| DBMF | 2019-05 | 0.086 | 0.115 | 0.542 | -0.199 | 0.148 | -0.005 |
+| KMLM | 2020-12 | 0.053 | 0.139 | 0.219 | -0.310 | -0.265 | 0.011 |
+| CTA | 2022-03 | 0.042 | 0.177 | 0.099 | -0.250 | -0.208 | 0.004 |
+| WTMF | 2011-01 | 0.011 | 0.066 | -0.019 | -0.307 | 0.143 | -0.004 |
+| TAIL | 2017-04 | -0.072 | 0.136 | -0.662 | -0.549 | -0.683 | 0.026 |
+| VIXM | 2011-01 | -0.179 | 0.303 | -0.549 | -0.964 | -0.735 | 0.063 |
+| BTAL | 2011-09 | -0.031 | 0.157 | -0.219 | -0.523 | -0.564 | 0.024 |
+| QAI | 2009-04 | 0.032 | 0.058 | 0.340 | -0.149 | 0.880 | -0.013 |
+| MNA | 2009-11 | 0.027 | 0.057 | 0.252 | -0.130 | 0.528 | -0.007 |
+| RPAR | 2019-12 | 0.025 | 0.127 | 0.039 | -0.295 | 0.814 | -0.023 |
+| SPY | 1993-02 | 0.105 | 0.171 | 0.530 | -0.546 | 0.952 | -0.040 |
+| TLT | 2002-08 | 0.032 | 0.134 | 0.178 | -0.478 | -0.108 | 0.006 |
+| GLD | 2004-11 | 0.094 | 0.175 | 0.503 | -0.447 | 0.194 | -0.007 |
 
 ## 2. Les grandes baisses du S&P 500, du plus haut au plus bas
 
@@ -46,14 +46,14 @@ Case vide : le véhicule n'existait pas encore.
 
 | index | 0.4.0 (avec stratégies) | 0.3.2 (sans) | 60/40 |
 |---|---|---|---|
-| annual return | 0.088 | 0.082 | 0.065 |
+| annual return | 0.087 | 0.082 | 0.065 |
 | volatility | 0.096 | 0.094 | 0.113 |
-| Sharpe | 0.751 | 0.710 | 0.464 |
+| Sharpe | 0.746 | 0.706 | 0.458 |
 | max drawdown | -0.174 | -0.187 | -0.382 |
 | worst 52 weeks | -0.152 | -0.173 | -0.330 |
-| Calmar | 0.504 | 0.440 | 0.170 |
+| Calmar | 0.502 | 0.438 | 0.169 |
 | tracking error | 0.064 | 0.061 | nan |
-| information ratio | 0.301 | 0.230 | nan |
-| beta to benchmark | 0.696 | 0.697 | nan |
+| information ratio | 0.304 | 0.234 | nan |
+| beta to benchmark | 0.697 | 0.697 | nan |
 
-Poids moyens tenus par le modèle : TREND 1.9 %, CRISIS 0.8 %, BTAL 0.7 %, VIXM 0.5 %, CTA 0.3 %.
+Poids moyens tenus par le modèle : TREND 1.9 %, BTAL 0.7 %, CRISIS 0.7 %, VIXM 0.5 %, CTA 0.3 %.
