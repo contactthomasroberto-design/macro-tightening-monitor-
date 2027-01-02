@@ -7,11 +7,11 @@ IC en série temporelle (rang du score contre rendement futur normalisé par la 
 | famille | IC 1 sem. | IC 13 sem. | IC 26 sem. | t 1 sem. | t 26 sem. | lecture |
 |---|---|---|---|---|---|---|
 | carry | 0.014 | -0.007 | 0.036 | 0.017 | 0.221 | sans preuve |
-| macro | -0.003 | -0.011 | -0.048 | 0.731 | 0.012 | sans preuve |
+| macro | -0.003 | -0.011 | -0.048 | 0.730 | 0.011 | sans preuve |
 | micro | 0.010 | 0.034 | 0.061 | 0.760 | 1.006 | sans preuve |
-| regime | -0.028 | 0.061 | 0.189 | -0.155 | 0.429 | sans preuve |
-| trend | 0.036 | 0.003 | -0.068 | 5.745 | 2.264 | rapide |
-| value | 0.008 | 0.021 | -0.001 | 0.748 | -0.479 | sans preuve |
+| regime | -0.028 | 0.062 | 0.189 | -0.154 | 0.429 | sans preuve |
+| trend | 0.036 | 0.003 | -0.068 | 5.746 | 2.263 | rapide |
+| value | 0.008 | 0.021 | -0.002 | 0.748 | -0.479 | sans preuve |
 
 Détail par classe d'actifs : `archive/quant_lab/family_ic_horizons.csv`.
 
@@ -33,8 +33,8 @@ Même signal, mêmes marchés, mêmes coûts ; seul le dimensionnement change. C
 
 | index | from | annual return | volatility | Sharpe | max drawdown |
 |---|---|---|---|---|---|
-| actuel (cible/√n) | 1994-01 | 0.022 | 0.104 | 0.185 | -0.328 |
-| H68 (covariance) | 1994-01 | 0.022 | 0.104 | 0.185 | -0.328 |
+| actuel (cible/√n) | 1994-01 | 0.022 | 0.104 | 0.181 | -0.328 |
+| H68 (covariance) | 1994-01 | 0.022 | 0.104 | 0.181 | -0.328 |
 
 Verdict H68 : **non confirmé**.
 
@@ -42,8 +42,8 @@ Effet sur le modèle (information, pas un critère) :
 
 | index | annual return | volatility | Sharpe | Sharpe since 2019 | max drawdown |
 |---|---|---|---|---|---|
-| Modèle sans sélection, TREND actuel | 0.069 | 0.094 | 0.571 | 0.557 | -0.190 |
-| Modèle sans sélection, TREND H68 | 0.069 | 0.094 | 0.571 | 0.557 | -0.190 |
+| Modèle sans sélection, TREND actuel | 0.069 | 0.094 | 0.572 | 0.561 | -0.189 |
+| Modèle sans sélection, TREND H68 | 0.069 | 0.094 | 0.572 | 0.561 | -0.189 |
 
 ## H69 : le modèle bat-il une allocation sans vues ?
 
@@ -51,7 +51,7 @@ ERC et HRP sans liquidités, sans stratégies maison ni sélection du gérant, r
 
 | index | annual return | volatility | Sharpe | Sharpe since 2019 | max drawdown |
 |---|---|---|---|---|---|
-| Modèle sans sélection | 0.069 | 0.094 | 0.571 | 0.557 | -0.190 |
+| Modèle sans sélection | 0.069 | 0.094 | 0.572 | 0.561 | -0.189 |
 | ERC à la volatilité du 60/40 | 0.043 | 0.051 | 0.516 | 0.358 | -0.179 |
 | HRP à la volatilité du 60/40 | 0.025 | 0.038 | 0.213 | -0.175 | -0.118 |
 | 60/40 | 0.065 | 0.113 | 0.458 | 0.551 | -0.382 |
